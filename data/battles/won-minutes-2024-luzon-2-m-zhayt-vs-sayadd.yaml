@@ -11,7 +11,7 @@ participants:
 event_id: won-minutes-2024-luzon-2
 event_name: Won Minutes 2024 (Luzon 2)
 event_date: '2024-05-04'
-battle_format: exhibition
+battle_format: promo
 tournament: null
 tournament_round: null
 is_judged: false
@@ -35,4 +35,4 @@ source_urls:
 - https://www.youtube.com/watch?v=jMIyyzSvRSA
 collected_at: '2026-12-30T11:04:15Z'
 verification_status: verified
-notes: Promo / unjudged exhibition battle
+notes: Promo / unjudged battle

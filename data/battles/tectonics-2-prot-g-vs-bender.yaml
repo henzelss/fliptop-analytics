@@ -11,7 +11,7 @@ participants:
 event_id: tectonics-2
 event_name: Tectonics 2
 event_date: '2013-04-27'
-battle_format: exhibition
+battle_format: promo
 tournament: null
 tournament_round: null
 is_judged: false
@@ -35,4 +35,4 @@ source_urls:
 - https://www.youtube.com/watch?v=CImQ3mNJYnQ
 collected_at: '2026-12-30T11:04:15Z'
 verification_status: verified
-notes: Promo / unjudged exhibition battle
+notes: Promo / unjudged battle

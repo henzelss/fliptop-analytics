@@ -11,7 +11,7 @@ participants:
 event_id: gubat-9
 event_name: Gubat 9
 event_date: '2019-09-08'
-battle_format: exhibition
+battle_format: promo
 tournament: null
 tournament_round: null
 is_judged: false
@@ -35,4 +35,4 @@ source_urls:
 - https://www.youtube.com/watch?v=kI7oBrjC0CE
 collected_at: '2026-12-30T11:04:15Z'
 verification_status: verified
-notes: Promo / unjudged exhibition battle
+notes: Promo / unjudged battle

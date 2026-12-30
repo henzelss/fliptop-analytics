@@ -1,5 +1,5 @@
 export type VerificationStatus = 'verified' | 'unverified' | 'conflicting' | 'unknown';
-export type BattleFormat = '1v1' | '2v2' | 'royal_rumble' | 'exhibition' | 'other';
+export type BattleFormat = '1v1' | '2v2' | 'royal_rumble' | 'promo' | 'other';
 export type DecisionType = 'unanimous_decision' | 'split_decision' | 'draw' | 'other_documented' | 'unknown';
 
 export interface StatBucket {
@@ -36,7 +36,7 @@ export interface RapperStatistics {
     '2v2': StatBucket;
     royal_rumble: StatBucket;
     tournament: StatBucket;
-    exhibition: StatBucket;
+    promo: StatBucket;
   };
   battle_ids: string[];
   opponents: string[];

@@ -75,7 +75,7 @@ Contributions are welcome! To add missing judge scores, correct battle metadata,
 
 ## Data Policy
 
-- Unjudged exhibitions/promo battles (`is_judged: false`) are never counted as wins or losses.
+- Unjudged promo / no-show battles (`is_judged: false`) are never counted as wins or losses.
 - Missing or undocumented outcomes use `null` and `unknown` — results are never fabricated.
 
 ## Credits & License

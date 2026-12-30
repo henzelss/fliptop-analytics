@@ -42,7 +42,7 @@ properties:
     type: ["string", "null"]
   battle_format:
     type: string
-    enum: ["1v1", "2v2", "royal_rumble", "exhibition", "other"]
+    enum: ["1v1", "2v2", "royal_rumble", "promo", "other"]
   tournament:
     type: ["string", "null"]
   tournament_round:

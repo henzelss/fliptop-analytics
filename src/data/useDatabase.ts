@@ -29,7 +29,7 @@ export function formatSide(ids: string[], fallback: string | null): string {
 
 export function formatWinner(b: Battle): string {
   if (b.decision_type === 'draw') return 'Draw';
-  if (!b.is_judged || b.battle_format === 'exhibition') return 'Exhibition (Unjudged)';
+  if (!b.is_judged || b.battle_format === 'promo') return 'Promo (Unjudged)';
   if (!b.winner) return 'Unknown';
   if (Array.isArray(b.winner)) {
     return b.winner.map((id) => getRapperName(id)).join(' & ');

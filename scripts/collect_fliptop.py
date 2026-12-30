@@ -245,10 +245,10 @@ def main() -> None:
 
         if outcome == "Promo":
             is_judged = False
-            battle_format = "exhibition"
+            battle_format = "promo"
             decision_type = "other_documented"
             verification_status = "verified"
-            notes = "Promo / unjudged exhibition battle"
+            notes = "Promo / unjudged battle"
         elif outcome == "No show":
             is_judged = False
             decision_type = "other_documented"

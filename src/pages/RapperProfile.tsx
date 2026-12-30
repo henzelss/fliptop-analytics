@@ -42,7 +42,7 @@ export function RapperProfile() {
     { key: '2v2', label: '2v2' },
     { key: 'royal_rumble', label: 'Royal Rumble' },
     { key: 'tournament', label: 'Tournament' },
-    { key: 'exhibition', label: 'Exhibition' },
+    { key: 'promo', label: 'Promo' },
   ] as const;
 
   return (
@@ -193,12 +193,12 @@ export function RapperProfile() {
                 <div key={key} className="bg-zinc-950/60 border border-zinc-800/80 rounded p-3">
                   <div className="text-[11px] text-zinc-400 font-medium">{label}</div>
                   <div className="text-base font-mono font-bold text-white mt-1">
-                    {key === 'exhibition'
+                    {key === 'promo'
                       ? `${fb.battles} doc`
                       : `${fb.wins}-${fb.losses}${fb.draws ? `-${fb.draws}` : ''}`}
                   </div>
                   <div className="text-[11px] font-mono text-zinc-500 mt-0.5">
-                    {key === 'exhibition'
+                    {key === 'promo'
                       ? 'Unjudged'
                       : fb.win_percentage != null
                       ? `${fb.win_percentage}% (${fb.battles} tot)`

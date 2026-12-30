@@ -13,7 +13,7 @@ participants:
 event_id: unibersikulo-10
 event_name: Unibersikulo 10
 event_date: '2021-06-08'
-battle_format: exhibition
+battle_format: promo
 tournament: null
 tournament_round: null
 is_judged: false
@@ -38,4 +38,4 @@ source_urls:
 - https://www.youtube.com/watch?v=aXriDACC53k
 collected_at: '2026-12-30T11:04:15Z'
 verification_status: verified
-notes: Promo / unjudged exhibition battle
+notes: Promo / unjudged battle

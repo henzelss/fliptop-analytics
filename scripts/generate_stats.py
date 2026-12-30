@@ -102,7 +102,7 @@ def main() -> None:
             "2v2": empty_bucket(),
             "royal_rumble": empty_bucket(),
             "tournament": empty_bucket(),
-            "exhibition": empty_bucket(),
+            "promo": empty_bucket(),
         }
         h2h: dict[str, dict[str, Any]] = {}
         opponents_set: set[str] = set()
@@ -115,12 +115,12 @@ def main() -> None:
 
         for b in r_battles:
             fmt = b.get("battle_format", "other")
-            is_judged = b.get("is_judged", True) and fmt != "exhibition"
+            is_judged = b.get("is_judged", True) and fmt != "promo"
             is_verified = b.get("verification_status") == "verified"
             events_set.add(b["event_id"])
 
             # Opponents
-            if fmt in ("1v1", "2v2", "exhibition"):
+            if fmt in ("1v1", "2v2", "promo"):
                 if rid in (b.get("team_a") or []):
                     opps = b.get("team_b") or []
                 elif rid in (b.get("team_b") or []):
@@ -136,7 +136,7 @@ def main() -> None:
             # Determine outcome for this rapper
             outcome = "unknown"
             if not is_judged:
-                outcome = "exhibition"
+                outcome = "promo"
             elif is_verified:
                 if b.get("decision_type") == "draw":
                     outcome = "draw"
@@ -145,7 +145,7 @@ def main() -> None:
                 elif is_rapper_loser(b, rid):
                     outcome = "loss"
 
-            # Update overall (only judged battles count in W/L/D; exhibitions are tracked separately)
+            # Update overall (only judged battles count in W/L/D; promos are tracked separately)
             overall["battles"] += 1
             if fmt in by_format:
                 by_format[fmt]["battles"] += 1
@@ -187,8 +187,8 @@ def main() -> None:
                 if b.get("tournament"):
                     by_format["tournament"]["verified_battles"] += 1
                     by_format["tournament"]["draws"] += 1
-            elif outcome == "exhibition":
-                by_format["exhibition"]["verified_battles"] += 1
+            elif outcome == "promo":
+                by_format["promo"]["verified_battles"] += 1
             else:
                 overall["unknown"] += 1
                 if fmt in by_format:
