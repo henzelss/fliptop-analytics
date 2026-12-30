@@ -1,0 +1,38 @@
+id: gubat-13-mimack-vs-deadline
+rapper_a: mimack
+rapper_b: deadline
+team_a:
+- mimack
+team_b:
+- deadline
+participants:
+- mimack
+- deadline
+event_id: gubat-13
+event_name: Gubat 13
+event_date: '2024-04-20'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: deadline
+loser: mimack
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: SQp-0hvDxuc
+  url: https://www.youtube.com/watch?v=SQp-0hvDxuc
+  title: FlipTop - Mimack vs Deadline
+  published_at: null
+  view_count: 409000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2275
+  duration_formatted: '37:55'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=SQp-0hvDxuc
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

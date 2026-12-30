@@ -1,0 +1,184 @@
+id: fongger
+stage_name: Fongger
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2012-07-28'
+year_joined: 2012
+titles: []
+source_urls:
+- https://battlerapph.com/battles/fongger-vs-bogchick
+- https://www.fliptop.com.ph/videos/battle/ahon-4-day-1
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 8
+    verified_battles: 4
+    wins: 1
+    losses: 3
+    draws: 0
+    unknown: 1
+    win_percentage: 25.0
+    current_win_streak: 0
+    current_loss_streak: 3
+    longest_win_streak: 1
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 6
+      verified_battles: 3
+      wins: 1
+      losses: 2
+      draws: 0
+      unknown: 1
+      win_percentage: 33.3
+    2v2:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 2
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 1
+      verified_battles: 3
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - dagitay-tweng-vs-fongger
+  - ahon-4-day-1-fongger-vs-bogchick
+  - pakusganay-fongger-w-beat-vs-snob-dopee
+  - gubat-fongger-vs-batang-rebelde
+  - gubat-2-andy-g-vs-fongger
+  - ahon-5-day-1-shernan-vs-fongger
+  - second-sight-3-fongger-vs-sak-maestro
+  - gubat-3-aelekz-vs-fongger
+  opponents:
+  - aelekz
+  - andy-g
+  - batang-rebelde
+  - bogchick
+  - dopee
+  - sak-maestro
+  - shernan
+  - snob
+  - tweng
+  events:
+  - ahon-4-day-1
+  - ahon-5-day-1
+  - dagitay
+  - gubat
+  - gubat-2
+  - gubat-3
+  - pakusganay
+  - second-sight-3
+  head_to_head:
+    tweng:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - dagitay-tweng-vs-fongger
+    bogchick:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-4-day-1-fongger-vs-bogchick
+    snob:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-fongger-w-beat-vs-snob-dopee
+    dopee:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-fongger-w-beat-vs-snob-dopee
+    batang-rebelde:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - gubat-fongger-vs-batang-rebelde
+    andy-g:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - gubat-2-andy-g-vs-fongger
+    shernan:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-5-day-1-shernan-vs-fongger
+    sak-maestro:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - second-sight-3-fongger-vs-sak-maestro
+    aelekz:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - gubat-3-aelekz-vs-fongger
+  media:
+    total_views: 13703000
+    videos_with_views: 6
+    avg_duration_seconds: 1518
+    longest_battle_seconds: 2168

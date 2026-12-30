@@ -1,0 +1,42 @@
+id: tournament-round-2-day-2-icaruz-rapido-vs-dopee-snob
+rapper_a: Icaruz / Rapido
+rapper_b: Snob / Dopee
+team_a: &id001
+- icaruz
+- rapido
+team_b: &id002
+- snob
+- dopee
+participants:
+- icaruz
+- rapido
+- snob
+- dopee
+event_id: tournament-round-2-day-2
+event_name: Tournament Round 2 (Day 2)
+event_date: '2013-07-20'
+battle_format: 2v2
+tournament: Dos Por Dos 2013
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: cK6U40HPYCM
+  url: https://www.youtube.com/watch?v=cK6U40HPYCM
+  title: FlipTop - Rapido/Icaruz vs Dopee/Snob @ Dos Por Dos 2
+  published_at: null
+  view_count: 538000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2156
+  duration_formatted: '35:56'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=cK6U40HPYCM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,30 @@
+id: grain-assault
+name: Grain Assault
+event_date: '2010-02-06'
+year: 2010
+location: Quantum Cafe, Makati City, Philippines
+division: null
+venue: Quantum Cafe, Makati City, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- abra
+- apoc
+- batas
+- cameltoe
+- datu
+- fuego
+- jedli
+- nothingelse
+- prot-g
+- rbto
+battle_ids:
+- grain-assault-nothingelse-vs-rbto
+- grain-assault-apoc-vs-jedli
+- grain-assault-batas-vs-abra
+- grain-assault-datu-vs-cameltoe
+- grain-assault-prot-g-vs-fuego
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

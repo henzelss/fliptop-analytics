@@ -1,0 +1,38 @@
+id: gapo-de-gulat-aklas-vs-lirikal
+rapper_a: aklas
+rapper_b: lirikal
+team_a:
+- aklas
+team_b:
+- lirikal
+participants:
+- aklas
+- lirikal
+event_id: gapo-de-gulat
+event_name: Gapo de Gulat
+event_date: '2010-10-29'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: aklas
+loser: lirikal
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: Tb5x9JfFXWc
+  url: https://www.youtube.com/watch?v=Tb5x9JfFXWc
+  title: FlipTop - Aklas vs Lirikal
+  published_at: null
+  view_count: 204000
+  like_count: null
+  comment_count: null
+  duration_seconds: 667
+  duration_formatted: '11:07'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=Tb5x9JfFXWc
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

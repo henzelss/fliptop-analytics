@@ -1,0 +1,38 @@
+id: won-minutes-2024-luzon-1-negho-gy-vs-frinze
+rapper_a: negho-gy
+rapper_b: frinze
+team_a:
+- negho-gy
+team_b:
+- frinze
+participants:
+- negho-gy
+- frinze
+event_id: won-minutes-2024-luzon-1
+event_name: Won Minutes 2024 (Luzon 1)
+event_date: '2024-02-24'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: negho-gy
+loser: frinze
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: U3HXIfZXJgw
+  url: https://www.youtube.com/watch?v=U3HXIfZXJgw
+  title: FlipTop - Negho Gy vs Frinze
+  published_at: null
+  view_count: 178000
+  like_count: null
+  comment_count: null
+  duration_seconds: 834
+  duration_formatted: '13:54'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=U3HXIfZXJgw
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

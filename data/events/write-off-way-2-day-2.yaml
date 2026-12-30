@@ -1,0 +1,39 @@
+id: write-off-way-2-day-2
+name: Write Off Way 2 (Day 2)
+event_date: '2026-08-08'
+year: 2026
+location: Matchpoint, Mandaluyong City, Metro Manila, Philippines
+division: null
+venue: Matchpoint, Mandaluyong City, Metro Manila, Philippines
+tournament: Langit Lupa 2026
+tournament_results: null
+participating_rappers:
+- blitzen
+- blizzard
+- diddle
+- exodus
+- jawz
+- k-ram
+- kulas
+- luxuria
+- negho-gy
+- pamoso
+- saff
+- sensei
+- si7ick
+- sirdeo
+- steven
+- z-han
+battle_ids:
+- write-off-way-2-day-2-si7ick-vs-blitzen
+- write-off-way-2-day-2-diddle-vs-steven
+- write-off-way-2-day-2-sirdeo-vs-negho-gy
+- write-off-way-2-day-2-sensei-vs-jawz
+- write-off-way-2-day-2-k-ram-vs-blizzard
+- write-off-way-2-day-2-luxuria-vs-pamoso
+- write-off-way-2-day-2-kulas-vs-saff
+- write-off-way-2-day-2-exodus-vs-z-han
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

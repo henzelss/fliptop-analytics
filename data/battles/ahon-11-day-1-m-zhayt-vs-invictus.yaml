@@ -1,0 +1,38 @@
+id: ahon-11-day-1-m-zhayt-vs-invictus
+rapper_a: m-zhayt
+rapper_b: invictus
+team_a:
+- m-zhayt
+team_b:
+- invictus
+participants:
+- m-zhayt
+- invictus
+event_id: ahon-11-day-1
+event_name: Ahon 11 (Day 1)
+event_date: '2020-12-01'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: m-zhayt
+loser: invictus
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: i7MWRGoftQE
+  url: https://www.youtube.com/watch?v=i7MWRGoftQE
+  title: FlipTop - M Zhayt vs Invictus
+  published_at: null
+  view_count: 682000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1631
+  duration_formatted: '27:11'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=i7MWRGoftQE
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

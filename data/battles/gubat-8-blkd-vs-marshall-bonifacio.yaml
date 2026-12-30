@@ -1,0 +1,38 @@
+id: gubat-8-blkd-vs-marshall-bonifacio
+rapper_a: blkd
+rapper_b: marshall-bonifacio
+team_a:
+- blkd
+team_b:
+- marshall-bonifacio
+participants:
+- blkd
+- marshall-bonifacio
+event_id: gubat-8
+event_name: Gubat 8
+event_date: '2019-04-13'
+battle_format: 1v1
+tournament: Isabuhay 2019
+tournament_round: null
+is_judged: true
+rounds: null
+winner: blkd
+loser: marshall-bonifacio
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: pR4axEbcEbQ
+  url: https://www.youtube.com/watch?v=pR4axEbcEbQ
+  title: FlipTop - BLKD vs Marshall Bonifacio @ Isabuhay 2019
+  published_at: null
+  view_count: 2200000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1512
+  duration_formatted: '25:12'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=pR4axEbcEbQ
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

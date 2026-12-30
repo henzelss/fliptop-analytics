@@ -1,0 +1,30 @@
+id: second-sight-8
+name: Second Sight 8
+event_date: '2020-07-01'
+year: 2020
+location: Quarantine Battle
+division: null
+venue: Quarantine Battle
+tournament: Isabuhay 2020
+tournament_results: null
+participating_rappers:
+- bagsik
+- c-quence
+- hazky
+- illtimate
+- jonas
+- m-zhayt
+- pareng-elbiz
+- poison-13
+- vitrum
+- yuniko
+battle_ids:
+- second-sight-8-hazky-vs-poison-13
+- second-sight-8-m-zhayt-vs-yuniko
+- second-sight-8-jonas-vs-pareng-elbiz
+- second-sight-8-bagsik-vs-vitrum
+- second-sight-8-illtimate-vs-c-quence
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

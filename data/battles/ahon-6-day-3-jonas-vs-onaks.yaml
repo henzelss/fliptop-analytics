@@ -1,0 +1,38 @@
+id: ahon-6-day-3-jonas-vs-onaks
+rapper_a: jonas
+rapper_b: onaks
+team_a:
+- jonas
+team_b:
+- onaks
+participants:
+- jonas
+- onaks
+event_id: ahon-6-day-3
+event_name: Ahon 6 (Day 3)
+event_date: '2015-12-13'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: jonas
+loser: onaks
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 951knu3FaAM
+  url: https://www.youtube.com/watch?v=951knu3FaAM
+  title: FlipTop - Jonas vs Onaks
+  published_at: null
+  view_count: 500000
+  like_count: null
+  comment_count: null
+  duration_seconds: 797
+  duration_formatted: '13:17'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=951knu3FaAM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

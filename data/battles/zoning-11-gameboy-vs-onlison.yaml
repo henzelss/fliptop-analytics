@@ -1,0 +1,38 @@
+id: zoning-11-gameboy-vs-onlison
+rapper_a: gameboy
+rapper_b: onlison
+team_a:
+- gameboy
+team_b:
+- onlison
+participants:
+- gameboy
+- onlison
+event_id: zoning-11
+event_name: Zoning 11
+event_date: '2021-06-03'
+battle_format: 1v1
+tournament: Isabuhay 2020
+tournament_round: null
+is_judged: true
+rounds: null
+winner: onlison
+loser: gameboy
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: ClWtHno_ou4
+  url: https://www.youtube.com/watch?v=ClWtHno_ou4
+  title: FlipTop - GameBoy vs OnliSon @ Isabuhay 2020
+  published_at: null
+  view_count: 237000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1552
+  duration_formatted: '25:52'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=ClWtHno_ou4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

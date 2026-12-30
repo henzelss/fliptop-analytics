@@ -1,0 +1,38 @@
+id: dagitay-jaytee-vs-jojo
+rapper_a: jaytee
+rapper_b: jojo
+team_a:
+- jaytee
+team_b:
+- jojo
+participants:
+- jaytee
+- jojo
+event_id: dagitay
+event_name: Dagitay
+event_date: '2012-07-28'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: jaytee
+loser: jojo
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: WcgLqPNtiFE
+  url: https://www.youtube.com/watch?v=WcgLqPNtiFE
+  title: FlipTop - Jaytee vs Jojo
+  published_at: null
+  view_count: 264000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1216
+  duration_formatted: '20:16'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=WcgLqPNtiFE
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,200 @@
+id: fangs
+stage_name: Fangs
+real_name: null
+division: Visayas
+hometown: Cebu
+reppin:
+- Evolclowns
+- Rapollo
+- AMF
+- Whutitdo
+- Selda Kwarto
+debut_date: '2014-04-25'
+year_joined: 2014
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/fangs
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 9
+    verified_battles: 8
+    wins: 5
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 62.5
+    current_win_streak: 1
+    current_loss_streak: 0
+    longest_win_streak: 4
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 7
+      verified_battles: 7
+      wins: 5
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 71.4
+    2v2:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - gubat-fangs-vs-zeus
+  - gubat-2-fangs-vs-mackata
+  - gubat-3-fangs-vs-range
+  - gubat-4-fangs-vs-onlison
+  - bwelta-balentong-3-j-king-vs-fangs
+  - ahon-7-day-2-mhot-vs-fangs
+  - gubat-6-sinio-tipsy-d-vs-aelekz-fangs
+  - gubat-9-fangs-vs-marshall-bonifacio
+  - gubat-10-asser-vs-fangs
+  opponents:
+  - asser
+  - j-king
+  - mackata
+  - marshall-bonifacio
+  - mhot
+  - onlison
+  - range
+  - sinio
+  - tipsy-d
+  - zeus
+  events:
+  - ahon-7-day-2
+  - bwelta-balentong-3
+  - gubat
+  - gubat-10
+  - gubat-2
+  - gubat-3
+  - gubat-4
+  - gubat-6
+  - gubat-9
+  head_to_head:
+    zeus:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-fangs-vs-zeus
+    mackata:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-2-fangs-vs-mackata
+    range:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-3-fangs-vs-range
+    onlison:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-4-fangs-vs-onlison
+    j-king:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-3-j-king-vs-fangs
+    mhot:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-7-day-2-mhot-vs-fangs
+    sinio:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-6-sinio-tipsy-d-vs-aelekz-fangs
+    tipsy-d:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-6-sinio-tipsy-d-vs-aelekz-fangs
+    marshall-bonifacio:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - gubat-9-fangs-vs-marshall-bonifacio
+    asser:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-10-asser-vs-fangs
+  media:
+    total_views: 31095000
+    videos_with_views: 9
+    avg_duration_seconds: 1743
+    longest_battle_seconds: 2804

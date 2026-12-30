@@ -1,0 +1,38 @@
+id: aspakan-prosecutor-billy-vs-el-d-no
+rapper_a: prosecutor-billy
+rapper_b: el-d-no
+team_a:
+- prosecutor-billy
+team_b:
+- el-d-no
+participants:
+- prosecutor-billy
+- el-d-no
+event_id: aspakan
+event_name: Aspakan
+event_date: '2012-10-06'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: prosecutor-billy
+loser: el-d-no
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: sfqTztCnbG4
+  url: https://www.youtube.com/watch?v=sfqTztCnbG4
+  title: FlipTop - Prosecutor Billy vs El D'no
+  published_at: null
+  view_count: 179000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1260
+  duration_formatted: '21:00'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=sfqTztCnbG4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

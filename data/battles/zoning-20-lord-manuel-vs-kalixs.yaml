@@ -1,0 +1,38 @@
+id: zoning-20-lord-manuel-vs-kalixs
+rapper_a: lord-manuel
+rapper_b: kalixs
+team_a:
+- lord-manuel
+team_b:
+- kalixs
+participants:
+- lord-manuel
+- kalixs
+event_id: zoning-20
+event_name: Zoning 20
+event_date: '2025-10-24'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: kalixs
+loser: lord-manuel
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: aDBnSKEPQOY
+  url: https://www.youtube.com/watch?v=aDBnSKEPQOY
+  title: FlipTop - Lord Manuel vs Kalixs
+  published_at: null
+  view_count: 127000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1877
+  duration_formatted: '31:17'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=aDBnSKEPQOY
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

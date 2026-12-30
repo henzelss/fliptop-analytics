@@ -1,0 +1,38 @@
+id: gubat-15-nadnad-vs-ryl
+rapper_a: nadnad
+rapper_b: ryl
+team_a:
+- nadnad
+team_b:
+- ryl
+participants:
+- nadnad
+- ryl
+event_id: gubat-15
+event_name: Gubat 15
+event_date: '2025-06-28'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: ryl
+loser: nadnad
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: wSVla2kXR9Q
+  url: https://www.youtube.com/watch?v=wSVla2kXR9Q
+  title: FlipTop - Nadnad vs Ryl
+  published_at: null
+  view_count: 158000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2034
+  duration_formatted: '33:54'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=wSVla2kXR9Q
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

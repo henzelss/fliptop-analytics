@@ -1,0 +1,28 @@
+id: ahon-17-day-1-gl-vs-shernan
+rapper_a: gl
+rapper_b: shernan
+team_a:
+- gl
+team_b:
+- shernan
+participants:
+- gl
+- shernan
+event_id: ahon-17-day-1
+event_name: Ahon 17 (Day 1)
+event_date: '2026-12-19'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: gl
+loser: shernan
+decision_type: split_decision
+judge_votes: 4-1
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: Video not yet uploaded to YouTube

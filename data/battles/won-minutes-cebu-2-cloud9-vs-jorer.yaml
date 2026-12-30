@@ -1,0 +1,38 @@
+id: won-minutes-cebu-2-cloud9-vs-jorer
+rapper_a: cloud9
+rapper_b: jorer
+team_a:
+- cloud9
+team_b:
+- jorer
+participants:
+- cloud9
+- jorer
+event_id: won-minutes-cebu-2
+event_name: Won Minutes (Cebu) 2
+event_date: '2019-09-27'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: cloud9
+loser: jorer
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: zjOjzbno8jk
+  url: https://www.youtube.com/watch?v=zjOjzbno8jk
+  title: FlipTop - Cloud9 vs Jorer
+  published_at: '2019-12-03T00:55:49-08:00'
+  view_count: 594000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1307
+  duration_formatted: '21:47'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=zjOjzbno8jk
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

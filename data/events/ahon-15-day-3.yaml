@@ -1,0 +1,39 @@
+id: ahon-15-day-3
+name: Ahon 15 (Day 3)
+event_date: '2025-03-29'
+year: 2025
+location: The Events Pavilion, 500 Shaw Zentrum, Shaw Blvd., Mandaluyong City, Philippines
+division: null
+venue: The Events Pavilion, 500 Shaw Zentrum, Shaw Blvd., Mandaluyong City, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- class-g
+- dodong-saypa
+- emar-industriya
+- ets
+- hazky
+- karisma
+- mastafeat
+- meraj
+- plazma
+- poison-13
+- r-zone
+- rapido
+- shaboy
+- sinio
+- slockone
+- tulala
+battle_ids:
+- ahon-15-day-3-sinio-vs-poison-13
+- ahon-15-day-3-hazky-vs-slockone
+- ahon-15-day-3-plazma-vs-emar-industriya
+- ahon-15-day-3-dodong-saypa-vs-tulala
+- ahon-15-day-3-shaboy-vs-meraj
+- ahon-15-day-3-karisma-vs-class-g
+- ahon-15-day-3-rapido-vs-mastafeat
+- ahon-15-day-3-r-zone-vs-ets
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

@@ -1,0 +1,150 @@
+id: dosage
+stage_name: Dosage
+real_name: null
+division: Mindanao
+hometown: Davao City
+reppin:
+- Kalawakan Krew
+debut_date: '2015-11-27'
+year_joined: 2015
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/dosage
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 6
+    verified_battles: 6
+    wins: 0
+    losses: 6
+    draws: 0
+    unknown: 0
+    win_percentage: 0.0
+    current_win_streak: 0
+    current_loss_streak: 6
+    longest_win_streak: 0
+    longest_loss_streak: 6
+  by_format:
+    1v1:
+      battles: 6
+      verified_battles: 6
+      wins: 0
+      losses: 6
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - 082-magnitude-3-tatz-maven-vs-dosage
+  - pakusganay-2-fukuda-vs-dosage
+  - pakusganay-4-rudic-vs-dosage
+  - pakusganay-5-poison-13-vs-dosage
+  - pakusganay-6-dosage-vs-zend-luke
+  - pakusganay-8-dosage-vs-article-clipted
+  opponents:
+  - article-clipted
+  - fukuda
+  - poison-13
+  - rudic
+  - tatz-maven
+  - zend-luke
+  events:
+  - 082-magnitude-3
+  - pakusganay-2
+  - pakusganay-4
+  - pakusganay-5
+  - pakusganay-6
+  - pakusganay-8
+  head_to_head:
+    tatz-maven:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - 082-magnitude-3-tatz-maven-vs-dosage
+    fukuda:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-2-fukuda-vs-dosage
+    rudic:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-4-rudic-vs-dosage
+    poison-13:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-5-poison-13-vs-dosage
+    zend-luke:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-6-dosage-vs-zend-luke
+    article-clipted:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-8-dosage-vs-article-clipted
+  media:
+    total_views: 2528000
+    videos_with_views: 6
+    avg_duration_seconds: 1236
+    longest_battle_seconds: 1559

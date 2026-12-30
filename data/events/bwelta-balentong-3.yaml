@@ -1,0 +1,39 @@
+id: bwelta-balentong-3
+name: Bwelta Balentong 3
+event_date: '2016-09-17'
+year: 2016
+location: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+division: null
+venue: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+tournament: Isabuhay 2016
+tournament_results: null
+participating_rappers:
+- ej-power
+- fangs
+- j-king
+- j-skeelz
+- jonas
+- juan-lazy
+- lil-john
+- loonie
+- mhot
+- onaks
+- rapido
+- romano
+- smugglaz
+- target
+- thike
+- tipsy-d
+battle_ids:
+- bwelta-balentong-3-loonie-vs-tipsy-d
+- bwelta-balentong-3-smugglaz-vs-rapido
+- bwelta-balentong-3-lil-john-vs-ej-power
+- bwelta-balentong-3-j-king-vs-fangs
+- bwelta-balentong-3-target-vs-thike
+- bwelta-balentong-3-romano-vs-jonas
+- bwelta-balentong-3-mhot-vs-onaks
+- bwelta-balentong-3-j-skeelz-vs-juan-lazy
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

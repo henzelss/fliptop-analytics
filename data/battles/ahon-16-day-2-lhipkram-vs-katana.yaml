@@ -1,0 +1,38 @@
+id: ahon-16-day-2-lhipkram-vs-katana
+rapper_a: lhipkram
+rapper_b: katana
+team_a:
+- lhipkram
+team_b:
+- katana
+participants:
+- lhipkram
+- katana
+event_id: ahon-16-day-2
+event_name: Ahon 16 (Day 2)
+event_date: '2025-12-14'
+battle_format: 1v1
+tournament: Isabuhay 2025
+tournament_round: null
+is_judged: true
+rounds: null
+winner: katana
+loser: lhipkram
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: WJiSYDu5ato
+  url: https://www.youtube.com/watch?v=WJiSYDu5ato
+  title: FlipTop - Katana vs Lhipkram @ Isabuhay 2025 Finals
+  published_at: '2025-12-24T08:27:33-08:00'
+  view_count: 3100000
+  like_count: null
+  comment_count: null
+  duration_seconds: 3239
+  duration_formatted: '53:59'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=WJiSYDu5ato
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

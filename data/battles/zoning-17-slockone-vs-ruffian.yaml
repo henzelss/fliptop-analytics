@@ -1,0 +1,38 @@
+id: zoning-17-slockone-vs-ruffian
+rapper_a: slockone
+rapper_b: ruffian
+team_a:
+- slockone
+team_b:
+- ruffian
+participants:
+- slockone
+- ruffian
+event_id: zoning-17
+event_name: Zoning 17
+event_date: '2024-06-01'
+battle_format: 1v1
+tournament: Isabuhay 2024
+tournament_round: null
+is_judged: true
+rounds: null
+winner: slockone
+loser: ruffian
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: O6mS83BSivI
+  url: https://www.youtube.com/watch?v=O6mS83BSivI
+  title: FlipTop - SlockOne vs Ruffian @ Isabuhay 2024
+  published_at: '2024-08-08T06:11:15-07:00'
+  view_count: 1300000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2297
+  duration_formatted: '38:17'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=O6mS83BSivI
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,38 @@
+id: 082-magnitude-3-pistolero-vs-nikki
+rapper_a: pistolero
+rapper_b: nikki
+team_a:
+- pistolero
+team_b:
+- nikki
+participants:
+- pistolero
+- nikki
+event_id: 082-magnitude-3
+event_name: 082 Magnitude 3
+event_date: '2015-11-27'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: pistolero
+loser: nikki
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 6rbRPPUEuUI
+  url: https://www.youtube.com/watch?v=6rbRPPUEuUI
+  title: FlipTop - Pistolero vs Nikki
+  published_at: null
+  view_count: 3100000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2213
+  duration_formatted: '36:53'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=6rbRPPUEuUI
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

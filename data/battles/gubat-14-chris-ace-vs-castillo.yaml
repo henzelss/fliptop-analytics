@@ -1,0 +1,38 @@
+id: gubat-14-chris-ace-vs-castillo
+rapper_a: chris-ace
+rapper_b: castillo
+team_a:
+- chris-ace
+team_b:
+- castillo
+participants:
+- chris-ace
+- castillo
+event_id: gubat-14
+event_name: Gubat 14
+event_date: '2024-11-23'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: castillo
+loser: chris-ace
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: UpuXF9IOWpw
+  url: https://www.youtube.com/watch?v=UpuXF9IOWpw
+  title: FlipTop - Castillo vs Chris Ace
+  published_at: null
+  view_count: 273000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1887
+  duration_formatted: '31:27'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=UpuXF9IOWpw
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

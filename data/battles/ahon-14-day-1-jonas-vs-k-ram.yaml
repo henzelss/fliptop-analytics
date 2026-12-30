@@ -1,0 +1,38 @@
+id: ahon-14-day-1-jonas-vs-k-ram
+rapper_a: jonas
+rapper_b: k-ram
+team_a:
+- jonas
+team_b:
+- k-ram
+participants:
+- jonas
+- k-ram
+event_id: ahon-14-day-1
+event_name: Ahon 14 (Day 1)
+event_date: '2023-12-16'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: jonas
+loser: k-ram
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: YdQanPDK-4Y
+  url: https://www.youtube.com/watch?v=YdQanPDK-4Y
+  title: FlipTop - Jonas vs K-Ram
+  published_at: null
+  view_count: 5500000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2183
+  duration_formatted: '36:23'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=YdQanPDK-4Y
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

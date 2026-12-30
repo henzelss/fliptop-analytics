@@ -1,0 +1,42 @@
+id: won-minutes-2024-luzon-3
+name: Won Minutes 2024 (Luzon 3)
+event_date: '2024-08-03'
+year: 2024
+location: 88Fryer, Panay Avenue, corner Timog Avenue, Quezon City, Philippines
+division: null
+venue: 88Fryer, Panay Avenue, corner Timog Avenue, Quezon City, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- atoms
+- aztec
+- blizzard
+- caytriyu
+- crispy-fetus
+- cygnus
+- earth-j
+- fernie
+- goriong-talas
+- hempphil
+- james-overman
+- jamy-sykes
+- pamoso
+- r-zone
+- sensei
+- tipsy-d
+- tulala
+- val
+battle_ids:
+- won-minutes-2024-luzon-3-fernie-vs-pamoso
+- won-minutes-2024-luzon-3-tulala-vs-crispy-fetus
+- won-minutes-2024-luzon-3-r-zone-vs-james-overman
+- won-minutes-2024-luzon-3-earth-j-vs-hempphil
+- won-minutes-2024-luzon-3-tipsy-d-vs-goriong-talas
+- won-minutes-2024-luzon-3-atoms-vs-caytriyu
+- won-minutes-2024-luzon-3-cygnus-vs-jamy-sykes
+- won-minutes-2024-luzon-3-blizzard-vs-sensei
+- won-minutes-2024-luzon-3-val-vs-aztec
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

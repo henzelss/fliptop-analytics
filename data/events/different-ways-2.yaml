@@ -1,0 +1,41 @@
+id: different-ways-2
+name: Different Ways 2
+event_date: '2012-05-19'
+year: 2012
+location: ' GSP Gym, Davao Council, Ponciano Street, Metro Davao, Philippines'
+division: null
+venue: ' GSP Gym, Davao Council, Ponciano Street, Metro Davao, Philippines'
+tournament: null
+tournament_results: null
+participating_rappers:
+- aklas
+- akt
+- blackleaf
+- d-flow-uno
+- dopee
+- g-spot
+- kalidido
+- kamandag
+- kaream
+- mac-t
+- malupet
+- maxford
+- psykadelik
+- rudic
+- silent-effect
+- snob
+- zero-hour
+battle_ids:
+- different-ways-2-aklas-vs-silent-effect
+- different-ways-2-d-flow-uno-vs-malupet
+- different-ways-2-rudic-vs-g-spot
+- different-ways-2-mac-t-vs-kaream
+- different-ways-2-akt-vs-blackleaf
+- different-ways-2-snob-vs-kalidido
+- different-ways-2-maxford-vs-dopee
+- different-ways-2-kamandag-vs-psykadelik
+- different-ways-2-aklas-vs-zero-hour
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

@@ -1,0 +1,37 @@
+id: tournament-semis
+name: Tournament Semis
+event_date: '2013-09-27'
+year: 2013
+location: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+division: null
+venue: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+tournament: Dos Por Dos 2013
+tournament_results: null
+participating_rappers:
+- aklas
+- bassilyo
+- batang-rebelde
+- blkd
+- crazymix
+- flict-g
+- flip
+- frooz
+- icaruz
+- pareng-elbiz
+- rapido
+- rudic
+- sinio
+- thike
+- third-d
+- tipsy-d
+battle_ids:
+- tournament-semis-frooz-pareng-elbiz-vs-icaruz-rapido
+- tournament-semis-thike-vs-flip
+- tournament-semis-aklas-vs-sinio
+- tournament-semis-rudic-vs-batang-rebelde
+- tournament-semis-crazymix-bassilyo-vs-tipsy-d-third-d
+- tournament-semis-blkd-vs-flict-g
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

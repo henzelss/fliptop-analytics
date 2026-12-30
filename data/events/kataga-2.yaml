@@ -1,0 +1,42 @@
+id: kataga-2
+name: Kataga 2
+event_date: '2014-06-28'
+year: 2014
+location: Meg`z Crib Bar and Grill, Aguinaldo Highway, Anabu 1-A, Imus, Cavite, Philippines
+division: null
+venue: Meg`z Crib Bar and Grill, Aguinaldo Highway, Anabu 1-A, Imus, Cavite, Philippines
+tournament: Isabuhay 2014
+tournament_results: null
+participating_rappers:
+- andy-g
+- badang
+- batang-rebelde
+- bogchick
+- damsa
+- g-clown
+- hazky
+- hizuka
+- icaruz
+- j-lem
+- k-vill
+- lil-john
+- melchrist
+- nerdskillz
+- omar-baliw
+- pareng-elbiz
+- rapido
+- thike
+battle_ids:
+- kataga-2-melchrist-vs-pareng-elbiz
+- kataga-2-andy-g-vs-badang
+- kataga-2-rapido-vs-hizuka
+- kataga-2-thike-vs-icaruz
+- kataga-2-batang-rebelde-vs-g-clown
+- kataga-2-nerdskillz-vs-hazky
+- kataga-2-omar-baliw-vs-k-vill
+- kataga-2-bogchick-vs-j-lem
+- kataga-2-lil-john-vs-damsa
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

@@ -1,0 +1,42 @@
+id: pakusganay-maxford-malupet-vs-icaruz-rapido
+rapper_a: Maxford / Malupet
+rapper_b: Icaruz / Rapido
+team_a: &id002
+- maxford
+- malupet
+team_b: &id001
+- icaruz
+- rapido
+participants:
+- maxford
+- malupet
+- icaruz
+- rapido
+event_id: pakusganay
+event_name: Pakusganay
+event_date: '2013-03-02'
+battle_format: 2v2
+tournament: Dos Por Dos 2013
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: q_tnoVTBduI
+  url: https://www.youtube.com/watch?v=q_tnoVTBduI
+  title: FlipTop - Maxford/Malupet vs Icaruz/Rapido @ Dos Por Dos 2 Tournament
+  published_at: null
+  view_count: 599000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1992
+  duration_formatted: '33:12'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=q_tnoVTBduI
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

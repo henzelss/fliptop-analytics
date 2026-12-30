@@ -1,0 +1,39 @@
+id: different-ways-maxford-vs-whitey-uno
+rapper_a: maxford
+rapper_b: whitey-uno
+team_a:
+- maxford
+team_b:
+- whitey-uno
+participants:
+- maxford
+- whitey-uno
+event_id: different-ways
+event_name: Different Ways
+event_date: '2011-05-28'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: maxford
+loser: whitey-uno
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: -VkMrtq0gMQ
+  url: https://www.youtube.com/watch?v=-VkMrtq0gMQ
+  title: FlipTop - Maxford vs Whitey Uno (First Bisaya Conference, last-minute freestyle
+    battle)
+  published_at: '2011-08-17T10:54:00-07:00'
+  view_count: 113000
+  like_count: null
+  comment_count: null
+  duration_seconds: 986
+  duration_formatted: '16:26'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=-VkMrtq0gMQ
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

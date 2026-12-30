@@ -1,0 +1,37 @@
+id: zoning-15
+name: Zoning 15
+event_date: '2022-11-05'
+year: 2022
+location: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+division: null
+venue: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- arma
+- batang-rebelde
+- j-blaque
+- j-king
+- k-ram
+- lhipkram
+- m-zhayt
+- manda-baliw
+- marshall-bonifacio
+- mastafeat
+- onlison
+- pen-pluma
+- plaridhel
+- prince-rhyme
+- slockone
+battle_ids:
+- zoning-15-lhipkram-vs-j-king
+- zoning-15-j-blaque-vs-marshall-bonifacio
+- zoning-15-m-zhayt-manda-baliw-vs-k-ram-slockone
+- zoning-15-mastafeat-vs-plaridhel
+- zoning-15-batang-rebelde-vs-prince-rhyme
+- zoning-15-k-ram-vs-pen-pluma
+- zoning-15-onlison-vs-arma
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

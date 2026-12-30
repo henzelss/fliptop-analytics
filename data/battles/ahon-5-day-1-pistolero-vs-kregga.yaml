@@ -1,0 +1,38 @@
+id: ahon-5-day-1-pistolero-vs-kregga
+rapper_a: pistolero
+rapper_b: kregga
+team_a:
+- pistolero
+team_b:
+- kregga
+participants:
+- pistolero
+- kregga
+event_id: ahon-5-day-1
+event_name: Ahon 5 (Day 1)
+event_date: '2014-12-09'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: kregga
+loser: pistolero
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: Al5apOaya2Y
+  url: https://www.youtube.com/watch?v=Al5apOaya2Y
+  title: FlipTop - Pistolero vs Kregga
+  published_at: null
+  view_count: 1600000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1308
+  duration_formatted: '21:48'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=Al5apOaya2Y
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

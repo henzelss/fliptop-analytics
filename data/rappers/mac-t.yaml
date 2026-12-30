@@ -1,0 +1,235 @@
+id: mac-t
+stage_name: Mac T
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2011-05-28'
+year_joined: 2011
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/videos/battle/pakusganay
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 9
+    verified_battles: 9
+    wins: 5
+    losses: 4
+    draws: 0
+    unknown: 0
+    win_percentage: 55.6
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 3
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 4
+      verified_battles: 4
+      wins: 3
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 75.0
+    2v2:
+      battles: 5
+      verified_battles: 5
+      wins: 2
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 40.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 2
+      verified_battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - different-ways-dopee-vs-mac-t
+  - different-ways-2-mac-t-vs-kaream
+  - ahon-4-day-2-mac-t-vs-w-beat
+  - pakusganay-mac-t-g-spot-vs-melchrist-papew
+  - tournament-round-2-day-1-tipsy-d-third-d-vs-mac-t-g-spot
+  - 082-magnitude-ikaduha-mac-t-vs-fukuda
+  - gubat-mac-t-g-spot-vs-lazta-mastamine
+  - ahon-5-day-1-harlem-juan-lazy-vs-mac-t-g-spot
+  - pakusganay-7-frooz-pareng-elbiz-vs-mac-t-g-spot
+  opponents:
+  - dopee
+  - frooz
+  - fukuda
+  - harlem
+  - juan-lazy
+  - kaream
+  - lazta
+  - mastamine
+  - melchrist
+  - papew
+  - pareng-elbiz
+  - third-d
+  - tipsy-d
+  - w-beat
+  events:
+  - 082-magnitude-ikaduha
+  - ahon-4-day-2
+  - ahon-5-day-1
+  - different-ways
+  - different-ways-2
+  - gubat
+  - pakusganay
+  - pakusganay-7
+  - tournament-round-2-day-1
+  head_to_head:
+    dopee:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - different-ways-dopee-vs-mac-t
+    kaream:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - different-ways-2-mac-t-vs-kaream
+    w-beat:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-4-day-2-mac-t-vs-w-beat
+    melchrist:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-mac-t-g-spot-vs-melchrist-papew
+    papew:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-mac-t-g-spot-vs-melchrist-papew
+    tipsy-d:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tournament-round-2-day-1-tipsy-d-third-d-vs-mac-t-g-spot
+    third-d:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tournament-round-2-day-1-tipsy-d-third-d-vs-mac-t-g-spot
+    fukuda:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - 082-magnitude-ikaduha-mac-t-vs-fukuda
+    lazta:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-mac-t-g-spot-vs-lazta-mastamine
+    mastamine:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-mac-t-g-spot-vs-lazta-mastamine
+    harlem:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-5-day-1-harlem-juan-lazy-vs-mac-t-g-spot
+    juan-lazy:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-5-day-1-harlem-juan-lazy-vs-mac-t-g-spot
+    frooz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-7-frooz-pareng-elbiz-vs-mac-t-g-spot
+    pareng-elbiz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-7-frooz-pareng-elbiz-vs-mac-t-g-spot
+  media:
+    total_views: 4973000
+    videos_with_views: 9
+    avg_duration_seconds: 1601
+    longest_battle_seconds: 2352

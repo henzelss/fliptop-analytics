@@ -1,0 +1,38 @@
+id: unibersikulo-8-lemi-vs-one-lie-ace
+rapper_a: lemi
+rapper_b: one-lie-ace
+team_a:
+- lemi
+team_b:
+- one-lie-ace
+participants:
+- lemi
+- one-lie-ace
+event_id: unibersikulo-8
+event_name: Unibersikulo 8
+event_date: '2020-07-02'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: one-lie-ace
+loser: lemi
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 0xbnNthStkU
+  url: https://www.youtube.com/watch?v=0xbnNthStkU
+  title: FlipTop - Lemi vs One Lie Ace | Quarantine Battles
+  published_at: null
+  view_count: 162000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1559
+  duration_formatted: '25:59'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=0xbnNthStkU
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

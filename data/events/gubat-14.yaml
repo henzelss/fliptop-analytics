@@ -1,0 +1,44 @@
+id: gubat-14
+name: Gubat 14
+event_date: '2024-11-23'
+year: 2024
+location: IEC Convention Center, Cebu City, Philippines
+division: null
+venue: IEC Convention Center, Cebu City, Philippines
+tournament: Dos Por Dos 2024
+tournament_results: null
+participating_rappers:
+- atoms
+- ban
+- barbarian
+- batang-rebelde
+- castillo
+- chris-ace
+- cripli
+- cygnus
+- frooz
+- j-blaque
+- kenzer
+- kregga
+- mimack
+- mistah-lefty
+- nadnad
+- negho-gy
+- pamoso
+- pistolero
+- zend-luke
+- zero-mb
+battle_ids:
+- gubat-14-pistolero-vs-frooz
+- gubat-14-batang-rebelde-vs-cripli
+- gubat-14-j-blaque-vs-kregga
+- gubat-14-zend-luke-vs-mistah-lefty
+- gubat-14-negho-gy-pamoso-vs-atoms-cygnus
+- gubat-14-ban-vs-kenzer
+- gubat-14-chris-ace-vs-castillo
+- gubat-14-mimack-vs-barbarian
+- gubat-14-nadnad-vs-zero-mb
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

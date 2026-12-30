@@ -1,0 +1,38 @@
+id: ahon-12-day-2-goriong-talas-vs-j-blaque
+rapper_a: goriong-talas
+rapper_b: j-blaque
+team_a:
+- goriong-talas
+team_b:
+- j-blaque
+participants:
+- goriong-talas
+- j-blaque
+event_id: ahon-12-day-2
+event_name: Ahon 12 (Day 2)
+event_date: '2021-12-02'
+battle_format: 1v1
+tournament: Isabuhay 2021
+tournament_round: null
+is_judged: true
+rounds: null
+winner: j-blaque
+loser: goriong-talas
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: -OV0BU4JZLI
+  url: https://www.youtube.com/watch?v=-OV0BU4JZLI
+  title: FlipTop - Goriong Talas vs J-Blaque @ Isabuhay 2021 Finals
+  published_at: null
+  view_count: 2000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 3645
+  duration_formatted: '1:00:45'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=-OV0BU4JZLI
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

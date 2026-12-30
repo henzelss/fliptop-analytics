@@ -1,0 +1,42 @@
+id: bwelta-balentong-4-sinio-tipsy-d-vs-pricetagg-kris-delano
+rapper_a: Sinio / Tipsy D
+rapper_b: PriceTagg / Kris Delano
+team_a: &id001
+- sinio
+- tipsy-d
+team_b: &id002
+- pricetagg
+- kris-delano
+participants:
+- sinio
+- tipsy-d
+- pricetagg
+- kris-delano
+event_id: bwelta-balentong-4
+event_name: Bwelta Balentong 4
+event_date: '2017-08-25'
+battle_format: 2v2
+tournament: Dos Por Dos 2017
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: C79_XopDOCA
+  url: https://www.youtube.com/watch?v=C79_XopDOCA
+  title: FlipTop - Sinio/Tipsy D vs PriceTagg/Kris Delano @ DosPorDos 2017
+  published_at: '2017-10-29T06:12:29-07:00'
+  view_count: 24000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2005
+  duration_formatted: '33:25'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=C79_XopDOCA
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

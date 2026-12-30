@@ -1,0 +1,36 @@
+id: pakusganay-5
+name: Pakusganay 5
+event_date: '2019-03-30'
+year: 2019
+location: CAP Auditorium, Poblacion District, Metro Davao, Philippines
+division: null
+venue: CAP Auditorium, Poblacion District, Metro Davao, Philippines
+tournament: Isabuhay 2019
+tournament_results: null
+participating_rappers:
+- dosage
+- emar-industriya
+- fukuda
+- mardszen
+- n-flowinz
+- nikki
+- onlison
+- poison-13
+- rudic
+- sinio
+- sixth-threat
+- tatz-maven
+- zend-luke
+- zero-hour
+battle_ids:
+- pakusganay-5-sinio-vs-nikki
+- pakusganay-5-poison-13-vs-dosage
+- pakusganay-5-sixth-threat-vs-rudic
+- pakusganay-5-zero-hour-vs-emar-industriya
+- pakusganay-5-zend-luke-vs-n-flowinz
+- pakusganay-5-fukuda-vs-tatz-maven
+- pakusganay-5-onlison-vs-mardszen
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

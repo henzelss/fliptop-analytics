@@ -1,0 +1,38 @@
+id: bwelta-balentong-12-katana-vs-saint-ice
+rapper_a: katana
+rapper_b: saint-ice
+team_a:
+- katana
+team_b:
+- saint-ice
+participants:
+- katana
+- saint-ice
+event_id: bwelta-balentong-12
+event_name: Bwelta Balentong 12
+event_date: '2025-09-20'
+battle_format: 1v1
+tournament: Isabuhay 2025
+tournament_round: null
+is_judged: true
+rounds: null
+winner: katana
+loser: saint-ice
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: BQhUyT5VlaI
+  url: https://www.youtube.com/watch?v=BQhUyT5VlaI
+  title: FlipTop - Katana vs Saint Ice @ Isabuhay 2025 Semifinals
+  published_at: null
+  view_count: 1700000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2787
+  duration_formatted: '46:27'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=BQhUyT5VlaI
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,38 @@
+id: second-sight-3-g-clown-vs-lil-john
+rapper_a: g-clown
+rapper_b: lil-john
+team_a:
+- g-clown
+team_b:
+- lil-john
+participants:
+- g-clown
+- lil-john
+event_id: second-sight-3
+event_name: Second Sight 3
+event_date: '2015-03-13'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: g-clown
+loser: lil-john
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: mJ3WBQYM4hI
+  url: https://www.youtube.com/watch?v=mJ3WBQYM4hI
+  title: FlipTop - G-Clown vs LilJohn
+  published_at: null
+  view_count: 687000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1360
+  duration_formatted: '22:40'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=mJ3WBQYM4hI
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

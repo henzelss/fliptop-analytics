@@ -1,0 +1,39 @@
+id: bwelta-balentong-13
+name: Bwelta Balentong 13
+event_date: '2026-10-10'
+year: 2026
+location: MetroTent, MetroWalk, Pasig City, Metro Manila, Philippines
+division: null
+venue: MetroTent, MetroWalk, Pasig City, Metro Manila, Philippines
+tournament: Isabuhay 2026
+tournament_results: null
+participating_rappers:
+- baltz
+- cripli
+- ej-power
+- hazky
+- j-blaque
+- jabo
+- k-ram
+- keelan
+- manda-baliw
+- pistolero
+- poison-13
+- saint-ice
+- sayadd
+- shehyee
+- sur-henyo
+- zaito
+battle_ids:
+- bwelta-balentong-13-poison-13-vs-manda-baliw
+- bwelta-balentong-13-hazky-vs-ej-power
+- bwelta-balentong-13-cripli-vs-sayadd
+- bwelta-balentong-13-shehyee-vs-keelan
+- bwelta-balentong-13-zaito-vs-k-ram
+- bwelta-balentong-13-pistolero-vs-saint-ice
+- bwelta-balentong-13-jabo-vs-baltz
+- bwelta-balentong-13-j-blaque-vs-sur-henyo
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

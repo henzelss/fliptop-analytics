@@ -1,0 +1,38 @@
+id: kataga-2-bogchick-vs-j-lem
+rapper_a: bogchick
+rapper_b: j-lem
+team_a:
+- bogchick
+team_b:
+- j-lem
+participants:
+- bogchick
+- j-lem
+event_id: kataga-2
+event_name: Kataga 2
+event_date: '2014-06-28'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: bogchick
+loser: j-lem
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: pUqNl9LWwhw
+  url: https://www.youtube.com/watch?v=pUqNl9LWwhw
+  title: FlipTop - Bogchick vs J-Lem
+  published_at: null
+  view_count: 183000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1034
+  duration_formatted: '17:14'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=pUqNl9LWwhw
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,38 @@
+id: ahon-6-day-1-j-king-vs-aelekz
+rapper_a: j-king
+rapper_b: aelekz
+team_a:
+- j-king
+team_b:
+- aelekz
+participants:
+- j-king
+- aelekz
+event_id: ahon-6-day-1
+event_name: Ahon 6 (Day 1)
+event_date: '2015-12-11'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: j-king
+loser: aelekz
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: nm8qwjNbg0w
+  url: https://www.youtube.com/watch?v=nm8qwjNbg0w
+  title: FlipTop  - J-King vs Aelekz
+  published_at: null
+  view_count: 1500000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1370
+  duration_formatted: '22:50'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=nm8qwjNbg0w
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

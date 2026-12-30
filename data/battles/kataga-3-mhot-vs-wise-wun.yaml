@@ -1,0 +1,38 @@
+id: kataga-3-mhot-vs-wise-wun
+rapper_a: mhot
+rapper_b: wise-wunn
+team_a:
+- mhot
+team_b:
+- wise-wunn
+participants:
+- mhot
+- wise-wunn
+event_id: kataga-3
+event_name: Kataga 3
+event_date: '2016-02-20'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: mhot
+loser: wise-wunn
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 8dB8lNFiOEw
+  url: https://www.youtube.com/watch?v=8dB8lNFiOEw
+  title: FlipTop - Mhot vs Wise Wun
+  published_at: null
+  view_count: 938000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1186
+  duration_formatted: '19:46'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=8dB8lNFiOEw
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,57 @@
+id: zoning-12
+name: Zoning 12
+event_date: '2021-06-05'
+year: 2021
+location: Quarantine Battle
+division: null
+venue: Quarantine Battle
+tournament: Isabuhay 2021
+tournament_results: null
+participating_rappers:
+- apoc
+- batang-rebelde
+- c-quence
+- cnine
+- g-clown
+- gl
+- harlem
+- hazky
+- invictus
+- j-blaque
+- jdee
+- jonas
+- k-ram
+- kregga
+- lhipkram
+- luxuria
+- m-zhayt
+- mastafeat
+- onaks
+- one-lie-ace
+- onlison
+- pareng-elbiz
+- pistolero
+- poison-13
+- sirdeo
+- slockone
+- thike
+- zend-luke
+battle_ids:
+- zoning-12-harlem-vs-zend-luke
+- zoning-12-lhipkram-vs-kregga
+- zoning-12-jonas-vs-onlison
+- zoning-12-invictus-vs-batang-rebelde
+- zoning-12-m-zhayt-vs-gl
+- zoning-12-g-clown-vs-j-blaque
+- zoning-12-mastafeat-vs-sirdeo
+- zoning-12-onaks-vs-jdee
+- zoning-12-slockone-vs-one-lie-ace
+- zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+- zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+- zoning-12-apoc-vs-poison-13
+- zoning-12-hazky-vs-pareng-elbiz
+- zoning-12-c-quence-vs-k-ram
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

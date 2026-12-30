@@ -1,0 +1,38 @@
+id: aspakan-apoc-vs-sayantipiko
+rapper_a: apoc
+rapper_b: sayantipiko
+team_a:
+- apoc
+team_b:
+- sayantipiko
+participants:
+- apoc
+- sayantipiko
+event_id: aspakan
+event_name: Aspakan
+event_date: '2012-10-06'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: apoc
+loser: sayantipiko
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: CWTEW8i6GIY
+  url: https://www.youtube.com/watch?v=CWTEW8i6GIY
+  title: FlipTop - Apoc vs Sayantipiko
+  published_at: null
+  view_count: 550000
+  like_count: null
+  comment_count: null
+  duration_seconds: 970
+  duration_formatted: '16:10'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=CWTEW8i6GIY
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

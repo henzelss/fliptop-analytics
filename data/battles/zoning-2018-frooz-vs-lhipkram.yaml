@@ -1,0 +1,38 @@
+id: zoning-2018-frooz-vs-lhipkram
+rapper_a: frooz
+rapper_b: lhipkram
+team_a:
+- frooz
+team_b:
+- lhipkram
+participants:
+- frooz
+- lhipkram
+event_id: zoning-2018
+event_name: Zoning 2018
+event_date: '2018-06-29'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: lhipkram
+loser: frooz
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: nrIJyYiA4rU
+  url: https://www.youtube.com/watch?v=nrIJyYiA4rU
+  title: FlipTop - Frooz vs Lhipkram
+  published_at: null
+  view_count: 813000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1495
+  duration_formatted: '24:55'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=nrIJyYiA4rU
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

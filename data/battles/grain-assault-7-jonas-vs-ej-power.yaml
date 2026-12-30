@@ -1,0 +1,38 @@
+id: grain-assault-7-jonas-vs-ej-power
+rapper_a: jonas
+rapper_b: ej-power
+team_a:
+- jonas
+team_b:
+- ej-power
+participants:
+- jonas
+- ej-power
+event_id: grain-assault-7
+event_name: Grain Assault 7
+event_date: '2016-02-06'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: jonas
+loser: ej-power
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: pefDgL-3QeU
+  url: https://www.youtube.com/watch?v=pefDgL-3QeU
+  title: FlipTop - Jonas vs EJ Power
+  published_at: null
+  view_count: 4200000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1611
+  duration_formatted: '26:51'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=pefDgL-3QeU
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

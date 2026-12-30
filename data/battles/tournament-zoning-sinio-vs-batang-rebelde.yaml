@@ -1,0 +1,28 @@
+id: tournament-zoning-sinio-vs-batang-rebelde
+rapper_a: sinio
+rapper_b: batang-rebelde
+team_a:
+- sinio
+team_b:
+- batang-rebelde
+participants:
+- sinio
+- batang-rebelde
+event_id: tournament-zoning
+event_name: Tournament Zoning
+event_date: '2013-05-17'
+battle_format: 1v1
+tournament: Isabuhay 2013
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sinio
+loser: batang-rebelde
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

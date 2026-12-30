@@ -1,0 +1,38 @@
+id: aspakan-3-cerberus-vs-lanzeta
+rapper_a: cerberus
+rapper_b: lanzeta
+team_a:
+- cerberus
+team_b:
+- lanzeta
+participants:
+- cerberus
+- lanzeta
+event_id: aspakan-3
+event_name: Aspakan 3
+event_date: '2015-10-10'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: cerberus
+loser: lanzeta
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: nifdkNZFp_E
+  url: https://www.youtube.com/watch?v=nifdkNZFp_E
+  title: FlipTop - Cerberus vs Lanzeta
+  published_at: null
+  view_count: 572000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1384
+  duration_formatted: '23:04'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=nifdkNZFp_E
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

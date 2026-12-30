@@ -1,0 +1,44 @@
+id: ahon-5-day-1
+name: Ahon 5 (Day 1)
+event_date: '2014-12-09'
+year: 2014
+location: San Juan Gym, N. Domingo, San Juan City, Metro Manila, Philippines
+division: null
+venue: San Juan Gym, N. Domingo, San Juan City, Metro Manila, Philippines
+tournament: Isabuhay 2014
+tournament_results: null
+participating_rappers:
+- andy-g
+- badang
+- batas
+- flict-g
+- fongger
+- frooz
+- g-spot
+- harlem
+- juan-lazy
+- kregga
+- lil-john
+- mac-t
+- melchrist
+- pareng-elbiz
+- pistolero
+- pricetagg
+- shernan
+- smugglaz
+- thike
+- zaito
+battle_ids:
+- ahon-5-day-1-batas-vs-melchrist
+- ahon-5-day-1-smugglaz-vs-zaito
+- ahon-5-day-1-frooz-vs-pricetagg
+- ahon-5-day-1-pistolero-vs-kregga
+- ahon-5-day-1-flict-g-vs-badang
+- ahon-5-day-1-harlem-juan-lazy-vs-mac-t-g-spot
+- ahon-5-day-1-shernan-vs-fongger
+- ahon-5-day-1-pareng-elbiz-vs-andy-g
+- ahon-5-day-1-thike-vs-lil-john
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

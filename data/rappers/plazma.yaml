@@ -1,0 +1,428 @@
+id: plazma
+stage_name: Plazma
+real_name: null
+division: Metro Manila
+hometown: Quezon City
+reppin:
+- Uprising
+- MDK
+- Writers’ Block
+debut_date: '2010-03-20'
+year_joined: 2010
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/plazma
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 29
+    verified_battles: 28
+    wins: 15
+    losses: 13
+    draws: 0
+    unknown: 0
+    win_percentage: 53.6
+    current_win_streak: 1
+    current_loss_streak: 0
+    longest_win_streak: 6
+    longest_loss_streak: 5
+  by_format:
+    1v1:
+      battles: 28
+      verified_battles: 28
+      wins: 15
+      losses: 13
+      draws: 0
+      unknown: 0
+      win_percentage: 53.6
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 7
+      verified_battles: 7
+      wins: 4
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 57.1
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - second-sight-plazma-vs-apoc
+  - ahon-plazma-vs-cleave-heckler
+  - tectonics-plazma-vs-kris-delano
+  - silat-plazma-vs-double-dice
+  - 082-magnitude-plazma-vs-double-d
+  - zoning-plazma-vs-sincity
+  - tectonics-2-plazma-vs-tantrum
+  - grain-assault-6-plazma-vs-troublesome
+  - unibersikulo-3-plazma-vs-omar-baliw
+  - ahon-6-day-2-harlem-vs-plazma
+  - grain-assault-7-plazma-vs-kjap
+  - second-sight-4-plazma-vs-m-zhayt
+  - gubat-5-plazma-vs-asser
+  - ahon-7-day-2-loonie-vs-plazma
+  - unibersikulo-5-plazma-vs-mhot
+  - bwelta-balentong-4-plazma-vs-lil-john
+  - ahon-8-day-1-plazma-vs-romano
+  - second-sight-6-plazma-vs-batang-rebelde
+  - bwelta-balentong-5-plazma-vs-pistolero
+  - zoning-2019-plazma-vs-invictus
+  - ahon-10-day-2-sur-henyo-vs-plazma
+  - ahon-11-day-2-poison-13-vs-plazma
+  - zoning-13-plazma-vs-marshall-bonifacio
+  - ahon-12-day-1-plazma-vs-fukuda
+  - unibersikulo-11-plazma-vs-zend-luke
+  - pakusganay-7-plazma-vs-nikki
+  - second-sight-12-jonas-vs-plazma
+  - ahon-15-day-3-plazma-vs-emar-industriya
+  - zoning-21-plazma-vs-plaridhel
+  opponents:
+  - apoc
+  - asser
+  - batang-rebelde
+  - cleave-heckler
+  - double-d
+  - double-dice
+  - emar-industriya
+  - fukuda
+  - harlem
+  - invictus
+  - jonas
+  - kjap
+  - kris-delano
+  - lil-john
+  - loonie
+  - m-zhayt
+  - marshall-bonifacio
+  - mhot
+  - nikki
+  - omar-baliw
+  - pistolero
+  - plaridhel
+  - poison-13
+  - romano
+  - sincity
+  - sur-henyo
+  - tantrum
+  - troublesome
+  - zend-luke
+  events:
+  - 082-magnitude
+  - ahon
+  - ahon-10-day-2
+  - ahon-11-day-2
+  - ahon-12-day-1
+  - ahon-15-day-3
+  - ahon-6-day-2
+  - ahon-7-day-2
+  - ahon-8-day-1
+  - bwelta-balentong-4
+  - bwelta-balentong-5
+  - grain-assault-6
+  - grain-assault-7
+  - gubat-5
+  - pakusganay-7
+  - second-sight
+  - second-sight-12
+  - second-sight-4
+  - second-sight-6
+  - silat
+  - tectonics
+  - tectonics-2
+  - unibersikulo-11
+  - unibersikulo-3
+  - unibersikulo-5
+  - zoning
+  - zoning-13
+  - zoning-2019
+  - zoning-21
+  head_to_head:
+    apoc:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-plazma-vs-apoc
+    cleave-heckler:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-plazma-vs-cleave-heckler
+    kris-delano:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tectonics-plazma-vs-kris-delano
+    double-dice:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - silat-plazma-vs-double-dice
+    double-d:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - 082-magnitude-plazma-vs-double-d
+    sincity:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-plazma-vs-sincity
+    tantrum:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - tectonics-2-plazma-vs-tantrum
+    troublesome:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-6-plazma-vs-troublesome
+    omar-baliw:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-3-plazma-vs-omar-baliw
+    harlem:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-6-day-2-harlem-vs-plazma
+    kjap:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-7-plazma-vs-kjap
+    m-zhayt:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-4-plazma-vs-m-zhayt
+    asser:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-5-plazma-vs-asser
+    loonie:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-7-day-2-loonie-vs-plazma
+    mhot:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-5-plazma-vs-mhot
+    lil-john:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-4-plazma-vs-lil-john
+    romano:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-8-day-1-plazma-vs-romano
+    batang-rebelde:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-6-plazma-vs-batang-rebelde
+    pistolero:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-5-plazma-vs-pistolero
+    invictus:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-2019-plazma-vs-invictus
+    sur-henyo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-10-day-2-sur-henyo-vs-plazma
+    poison-13:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-11-day-2-poison-13-vs-plazma
+    marshall-bonifacio:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-13-plazma-vs-marshall-bonifacio
+    fukuda:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-12-day-1-plazma-vs-fukuda
+    zend-luke:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-11-plazma-vs-zend-luke
+    nikki:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-7-plazma-vs-nikki
+    jonas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-12-jonas-vs-plazma
+    emar-industriya:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-15-day-3-plazma-vs-emar-industriya
+    plaridhel:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-21-plazma-vs-plaridhel
+  media:
+    total_views: 26223000
+    videos_with_views: 29
+    avg_duration_seconds: 1313
+    longest_battle_seconds: 2016

@@ -1,0 +1,28 @@
+id: different-ways-malupet-vs-don-busabos
+rapper_a: malupet
+rapper_b: don-busabos
+team_a:
+- malupet
+team_b:
+- don-busabos
+participants:
+- malupet
+- don-busabos
+event_id: different-ways
+event_name: Different Ways
+event_date: '2011-05-28'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: don-busabos
+loser: malupet
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

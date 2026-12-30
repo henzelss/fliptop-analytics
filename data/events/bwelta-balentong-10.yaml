@@ -1,0 +1,36 @@
+id: bwelta-balentong-10
+name: Bwelta Balentong 10
+event_date: '2023-10-07'
+year: 2023
+location: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+division: null
+venue: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+tournament: Isabuhay 2023
+tournament_results: null
+participating_rappers:
+- bagsik
+- batang-rebelde
+- class-g
+- emar-industriya
+- gl
+- hazky
+- j-king
+- karisma
+- lhipkram
+- manda-baliw
+- plaridhel
+- ruffian
+- sirdeo
+- vitrum
+battle_ids:
+- bwelta-balentong-10-hazky-vs-plaridhel
+- bwelta-balentong-10-gl-vs-lhipkram
+- bwelta-balentong-10-j-king-vs-sirdeo
+- bwelta-balentong-10-batang-rebelde-vs-manda-baliw
+- bwelta-balentong-10-vitrum-vs-ruffian
+- bwelta-balentong-10-emar-industriya-vs-class-g
+- bwelta-balentong-10-bagsik-vs-karisma
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

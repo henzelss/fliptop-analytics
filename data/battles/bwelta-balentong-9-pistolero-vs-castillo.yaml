@@ -1,0 +1,38 @@
+id: bwelta-balentong-9-pistolero-vs-castillo
+rapper_a: pistolero
+rapper_b: castillo
+team_a:
+- pistolero
+team_b:
+- castillo
+participants:
+- pistolero
+- castillo
+event_id: bwelta-balentong-9
+event_name: Bwelta Balentong 9
+event_date: '2022-09-03'
+battle_format: 1v1
+tournament: Isabuhay 2022
+tournament_round: null
+is_judged: true
+rounds: null
+winner: pistolero
+loser: castillo
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: zPBdg-uEDio
+  url: https://www.youtube.com/watch?v=zPBdg-uEDio
+  title: FlipTop - Pistolero vs Castillo @ Isabuhay 2022
+  published_at: '2022-09-14T05:32:07-07:00'
+  view_count: 1200000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2604
+  duration_formatted: '43:24'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=zPBdg-uEDio
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

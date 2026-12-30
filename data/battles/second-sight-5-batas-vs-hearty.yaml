@@ -1,0 +1,38 @@
+id: second-sight-5-batas-vs-hearty
+rapper_a: batas
+rapper_b: hearty
+team_a:
+- batas
+team_b:
+- hearty
+participants:
+- batas
+- hearty
+event_id: second-sight-5
+event_name: Second Sight 5
+event_date: '2017-02-24'
+battle_format: 1v1
+tournament: Isabuhay 2017
+tournament_round: null
+is_judged: true
+rounds: null
+winner: batas
+loser: hearty
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 87f6nD_l-JU
+  url: https://www.youtube.com/watch?v=87f6nD_l-JU
+  title: FlipTop - Batas vs Hearty @ Isabuhay 2017
+  published_at: '2017-04-26T05:04:44-07:00'
+  view_count: 6800000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1361
+  duration_formatted: '22:41'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=87f6nD_l-JU
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

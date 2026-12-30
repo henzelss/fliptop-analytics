@@ -1,0 +1,38 @@
+id: bwelta-balentong-3-loonie-vs-tipsy-d
+rapper_a: loonie
+rapper_b: tipsy-d
+team_a:
+- loonie
+team_b:
+- tipsy-d
+participants:
+- loonie
+- tipsy-d
+event_id: bwelta-balentong-3
+event_name: Bwelta Balentong 3
+event_date: '2016-09-17'
+battle_format: 1v1
+tournament: Isabuhay 2016
+tournament_round: null
+is_judged: true
+rounds: null
+winner: loonie
+loser: tipsy-d
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: TdUeQZpzrmY
+  url: https://www.youtube.com/watch?v=TdUeQZpzrmY
+  title: FlipTop - Loonie vs Tipsy D @ Isabuhay 2016 Semifinals
+  published_at: '2016-10-15T23:36:33-07:00'
+  view_count: 30000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2159
+  duration_formatted: '35:59'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=TdUeQZpzrmY
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

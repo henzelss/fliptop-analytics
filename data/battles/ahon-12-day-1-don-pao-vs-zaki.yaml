@@ -1,0 +1,38 @@
+id: ahon-12-day-1-don-pao-vs-zaki
+rapper_a: don-pao
+rapper_b: zaki
+team_a:
+- don-pao
+team_b:
+- zaki
+participants:
+- don-pao
+- zaki
+event_id: ahon-12-day-1
+event_name: Ahon 12 (Day 1)
+event_date: '2021-12-01'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: don-pao
+loser: zaki
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: Ys_lr96EMWE
+  url: https://www.youtube.com/watch?v=Ys_lr96EMWE
+  title: FlipTop - Don Pao vs Zaki
+  published_at: null
+  view_count: 1200000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1897
+  duration_formatted: '31:37'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=Ys_lr96EMWE
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

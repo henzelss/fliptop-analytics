@@ -1,0 +1,45 @@
+id: zoning-20
+name: Zoning 20
+event_date: '2025-10-24'
+year: 2025
+location: Matchpoint Sports Bar, Mandaluyong City, Metro Manila, Philippines
+division: null
+venue: Matchpoint Sports Bar, Mandaluyong City, Metro Manila, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- 3rdy
+- antonym
+- article-clipted
+- bisente
+- blizzard
+- cnine
+- dodong-saypa
+- don-rafael
+- freek
+- goriong-talas
+- harlem
+- hespero
+- j-king
+- jamy-sykes
+- kalixs
+- lord-manuel
+- negho-gy
+- r-zone
+- thike
+- tulala
+battle_ids:
+- zoning-20-harlem-vs-goriong-talas
+- zoning-20-thike-vs-j-king
+- zoning-20-cnine-vs-3rdy
+- zoning-20-negho-gy-vs-dodong-saypa
+- zoning-20-article-clipted-vs-jamy-sykes
+- zoning-20-bisente-vs-don-rafael
+- zoning-20-hespero-vs-r-zone
+- zoning-20-blizzard-vs-tulala
+- zoning-20-freek-vs-antonym
+- zoning-20-lord-manuel-vs-kalixs
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

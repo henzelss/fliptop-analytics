@@ -1,0 +1,38 @@
+id: bwelta-balentong-5-shernan-vs-hearty
+rapper_a: shernan
+rapper_b: hearty
+team_a:
+- shernan
+team_b:
+- hearty
+participants:
+- shernan
+- hearty
+event_id: bwelta-balentong-5
+event_name: Bwelta Balentong 5
+event_date: '2018-09-08'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: shernan
+loser: hearty
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: t1lTYxSr3tM
+  url: https://www.youtube.com/watch?v=t1lTYxSr3tM
+  title: FlipTop - Shernan vs Hearty
+  published_at: null
+  view_count: 11000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1467
+  duration_formatted: '24:27'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=t1lTYxSr3tM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

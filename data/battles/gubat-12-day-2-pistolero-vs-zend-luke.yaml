@@ -1,0 +1,38 @@
+id: gubat-12-day-2-pistolero-vs-zend-luke
+rapper_a: pistolero
+rapper_b: zend-luke
+team_a:
+- pistolero
+team_b:
+- zend-luke
+participants:
+- pistolero
+- zend-luke
+event_id: gubat-12-day-2
+event_name: Gubat 12 (Day 2)
+event_date: '2023-09-30'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: pistolero
+loser: zend-luke
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: CPEyyDFNEvc
+  url: https://www.youtube.com/watch?v=CPEyyDFNEvc
+  title: FlipTop - Pistolero vs Zend Luke
+  published_at: null
+  view_count: 1300000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1852
+  duration_formatted: '30:52'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=CPEyyDFNEvc
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

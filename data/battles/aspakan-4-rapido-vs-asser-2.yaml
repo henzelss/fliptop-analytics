@@ -1,0 +1,39 @@
+id: aspakan-4-rapido-vs-asser-2
+rapper_a: rapido
+rapper_b: asser
+team_a:
+- rapido
+team_b:
+- asser
+participants:
+- rapido
+- asser
+event_id: aspakan-4
+event_name: Aspakan 4
+event_date: '2016-06-11'
+battle_format: 1v1
+tournament: Isabuhay 2016
+tournament_round: null
+is_judged: true
+rounds: null
+winner: asser
+loser: rapido
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 9xwBIOUF_lI
+  url: https://www.youtube.com/watch?v=9xwBIOUF_lI
+  title: FlipTop - Rapido vs Asser 2 @ Isabuhay 2016
+  published_at: null
+  view_count: 2400000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1625
+  duration_formatted: '27:05'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=5mYgPAwGqf8
+- https://www.youtube.com/watch?v=9xwBIOUF_lI
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

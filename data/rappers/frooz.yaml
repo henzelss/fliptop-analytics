@@ -1,0 +1,561 @@
+id: frooz
+stage_name: Frooz
+real_name: null
+division: Metro Manila
+hometown: Binangonan
+reppin:
+- Tha Green House
+debut_date: '2012-03-17'
+year_joined: 2012
+titles:
+- Dos Por Dos 2013 Champion
+source_urls:
+- https://www.fliptop.com.ph/emcees/frooz
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 35
+    verified_battles: 34
+    wins: 18
+    losses: 16
+    draws: 0
+    unknown: 0
+    win_percentage: 52.9
+    current_win_streak: 0
+    current_loss_streak: 5
+    longest_win_streak: 5
+    longest_loss_streak: 5
+  by_format:
+    1v1:
+      battles: 27
+      verified_battles: 27
+      wins: 12
+      losses: 15
+      draws: 0
+      unknown: 0
+      win_percentage: 44.4
+    2v2:
+      battles: 7
+      verified_battles: 7
+      wins: 6
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 85.7
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 8
+      verified_battles: 8
+      wins: 5
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 62.5
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - hukuman-frooz-pareng-elbiz-vs-supreme-flip
+  - dos-por-dos-zoning-shehyee-smugglaz-vs-frooz-pareng-elbiz
+  - unibersikulo-silencer-vs-frooz
+  - aspakan-frooz-vs-japormz
+  - ahon-4-day-1-frooz-vs-sayadd
+  - tournament-zoning-frooz-pareng-elbiz-vs-yelshawn-bogchick
+  - tournament-round-2-day-2-frooz-pareng-elbiz-vs-abra-apekz
+  - tournament-semis-frooz-pareng-elbiz-vs-icaruz-rapido
+  - unibersikulo-2-frooz-pareng-elbiz-vs-crazymix-bassilyo
+  - aspakan-2-frooz-vs-third-d
+  - ahon-5-day-1-frooz-vs-pricetagg
+  - bwelta-balentong-2-sinio-vs-frooz
+  - ahon-6-day-2-frooz-vs-asser
+  - kataga-3-frooz-vs-g-clown
+  - ahon-7-day-1-frooz-vs-tweng
+  - second-sight-5-frooz-vs-ej-power
+  - kabanata-frooz-vs-righteous1
+  - gubat-6-frooz-vs-range
+  - zoning-a-frooz-vs-batang-rebelde
+  - aspakan-5-frooz-vs-harlem
+  - ahon-8-day-1-kregga-vs-frooz
+  - zoning-2018-frooz-vs-lhipkram
+  - bwelta-balentong-6-blkd-vs-frooz
+  - ahon-11-day-2-shernan-vs-frooz
+  - second-sight-9-frooz-vs-luxuria
+  - unibersikulo-10-zaito-vs-frooz
+  - ahon-12-day-2-frooz-vs-thike
+  - pakusganay-7-frooz-pareng-elbiz-vs-mac-t-g-spot
+  - ahon-14-day-2-frooz-vs-fukuda
+  - unibersikulo-12-frooz-vs-cripli
+  - gubat-14-pistolero-vs-frooz
+  - ahon-15-day-1-tipsy-d-vs-frooz
+  - ahon-15-day-2-frooz-vs-m-zhayt
+  - bwelta-balentong-12-jonas-vs-frooz
+  - second-sight-15-day-2-frooz-vs-keelan
+  opponents:
+  - abra
+  - apekz
+  - asser
+  - bassilyo
+  - batang-rebelde
+  - blkd
+  - bogchick
+  - crazymix
+  - cripli
+  - ej-power
+  - fukuda
+  - g-clown
+  - g-spot
+  - harlem
+  - icaruz
+  - japormz
+  - jonas
+  - keelan
+  - kregga
+  - lhipkram
+  - luxuria
+  - m-zhayt
+  - mac-t
+  - pareng-elbiz
+  - pistolero
+  - pricetagg
+  - range
+  - rapido
+  - righteous1
+  - sayadd
+  - shehyee
+  - shernan
+  - silencer
+  - sinio
+  - smugglaz
+  - thike
+  - third-d
+  - tipsy-d
+  - tweng
+  - yelshawn
+  - zaito
+  events:
+  - ahon-11-day-2
+  - ahon-12-day-2
+  - ahon-14-day-2
+  - ahon-15-day-1
+  - ahon-15-day-2
+  - ahon-4-day-1
+  - ahon-5-day-1
+  - ahon-6-day-2
+  - ahon-7-day-1
+  - ahon-8-day-1
+  - aspakan
+  - aspakan-2
+  - aspakan-5
+  - bwelta-balentong-12
+  - bwelta-balentong-2
+  - bwelta-balentong-6
+  - dos-por-dos-zoning
+  - gubat-14
+  - gubat-6
+  - hukuman
+  - kabanata
+  - kataga-3
+  - pakusganay-7
+  - second-sight-15-day-2
+  - second-sight-5
+  - second-sight-9
+  - tournament-round-2-day-2
+  - tournament-semis
+  - tournament-zoning
+  - unibersikulo
+  - unibersikulo-10
+  - unibersikulo-12
+  - unibersikulo-2
+  - zoning-2018
+  - zoning-a
+  head_to_head:
+    pareng-elbiz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - hukuman-frooz-pareng-elbiz-vs-supreme-flip
+    shehyee:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - dos-por-dos-zoning-shehyee-smugglaz-vs-frooz-pareng-elbiz
+    smugglaz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - dos-por-dos-zoning-shehyee-smugglaz-vs-frooz-pareng-elbiz
+    silencer:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-silencer-vs-frooz
+    japormz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - aspakan-frooz-vs-japormz
+    sayadd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-4-day-1-frooz-vs-sayadd
+    bogchick:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-zoning-frooz-pareng-elbiz-vs-yelshawn-bogchick
+    yelshawn:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-zoning-frooz-pareng-elbiz-vs-yelshawn-bogchick
+    abra:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-round-2-day-2-frooz-pareng-elbiz-vs-abra-apekz
+    apekz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-round-2-day-2-frooz-pareng-elbiz-vs-abra-apekz
+    icaruz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-semis-frooz-pareng-elbiz-vs-icaruz-rapido
+    rapido:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-semis-frooz-pareng-elbiz-vs-icaruz-rapido
+    crazymix:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-2-frooz-pareng-elbiz-vs-crazymix-bassilyo
+    bassilyo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-2-frooz-pareng-elbiz-vs-crazymix-bassilyo
+    third-d:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - aspakan-2-frooz-vs-third-d
+    pricetagg:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-5-day-1-frooz-vs-pricetagg
+    sinio:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-2-sinio-vs-frooz
+    asser:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-6-day-2-frooz-vs-asser
+    g-clown:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - kataga-3-frooz-vs-g-clown
+    tweng:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-7-day-1-frooz-vs-tweng
+    ej-power:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-5-frooz-vs-ej-power
+    righteous1:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - kabanata-frooz-vs-righteous1
+    range:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-6-frooz-vs-range
+    batang-rebelde:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-a-frooz-vs-batang-rebelde
+    harlem:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - aspakan-5-frooz-vs-harlem
+    kregga:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-8-day-1-kregga-vs-frooz
+    lhipkram:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-2018-frooz-vs-lhipkram
+    blkd:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-6-blkd-vs-frooz
+    shernan:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-11-day-2-shernan-vs-frooz
+    luxuria:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-9-frooz-vs-luxuria
+    zaito:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-10-zaito-vs-frooz
+    thike:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-12-day-2-frooz-vs-thike
+    mac-t:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-7-frooz-pareng-elbiz-vs-mac-t-g-spot
+    g-spot:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-7-frooz-pareng-elbiz-vs-mac-t-g-spot
+    fukuda:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-14-day-2-frooz-vs-fukuda
+    cripli:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-12-frooz-vs-cripli
+    pistolero:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-14-pistolero-vs-frooz
+    tipsy-d:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-15-day-1-tipsy-d-vs-frooz
+    m-zhayt:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-15-day-2-frooz-vs-m-zhayt
+    jonas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-12-jonas-vs-frooz
+    keelan:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-15-day-2-frooz-vs-keelan
+  media:
+    total_views: 77356000
+    videos_with_views: 32
+    avg_duration_seconds: 1726
+    longest_battle_seconds: 2461
+previous_names:
+- Frooztreitted Hoemmizyd

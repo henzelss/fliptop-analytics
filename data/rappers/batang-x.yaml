@@ -1,0 +1,112 @@
+id: batang-x
+stage_name: Batang X
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2012-07-28'
+year_joined: 2012
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 3
+    verified_battles: 3
+    wins: 1
+    losses: 2
+    draws: 0
+    unknown: 0
+    win_percentage: 33.3
+    current_win_streak: 1
+    current_loss_streak: 0
+    longest_win_streak: 1
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 3
+      verified_battles: 3
+      wins: 1
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 33.3
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - dagitay-stielo-vs-batang-x
+  - ahon-4-day-1-prosecutor-billy-vs-batang-x
+  - gubat-tweng-vs-batang-x
+  opponents:
+  - prosecutor-billy
+  - stielo
+  - tweng
+  events:
+  - ahon-4-day-1
+  - dagitay
+  - gubat
+  head_to_head:
+    stielo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - dagitay-stielo-vs-batang-x
+    prosecutor-billy:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-4-day-1-prosecutor-billy-vs-batang-x
+    tweng:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-tweng-vs-batang-x
+  media:
+    total_views: 776000
+    videos_with_views: 3
+    avg_duration_seconds: 1189
+    longest_battle_seconds: 1497

@@ -1,0 +1,178 @@
+id: zeus
+stage_name: Zeus
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2014-04-25'
+year_joined: 2014
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 6
+    verified_battles: 6
+    wins: 0
+    losses: 6
+    draws: 0
+    unknown: 0
+    win_percentage: 0.0
+    current_win_streak: 0
+    current_loss_streak: 6
+    longest_win_streak: 0
+    longest_loss_streak: 6
+  by_format:
+    1v1:
+      battles: 5
+      verified_battles: 5
+      wins: 0
+      losses: 5
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - gubat-fangs-vs-zeus
+  - gubat-2-range-vs-zeus
+  - gubat-3-mackata-vs-zeus
+  - gubat-4-lil-john-vs-zeus
+  - gubat-5-makii-vs-zeus-vs-munchito-vs-vampi-vs-raizen
+  - gubat-6-jamal-vs-zeus
+  opponents:
+  - fangs
+  - jamal
+  - lil-john
+  - mackata
+  - makii
+  - munchito
+  - raizen
+  - range
+  - vampi
+  events:
+  - gubat
+  - gubat-2
+  - gubat-3
+  - gubat-4
+  - gubat-5
+  - gubat-6
+  head_to_head:
+    fangs:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-fangs-vs-zeus
+    range:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-2-range-vs-zeus
+    mackata:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-3-mackata-vs-zeus
+    lil-john:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-4-lil-john-vs-zeus
+    makii:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-5-makii-vs-zeus-vs-munchito-vs-vampi-vs-raizen
+    munchito:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-5-makii-vs-zeus-vs-munchito-vs-vampi-vs-raizen
+    vampi:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-5-makii-vs-zeus-vs-munchito-vs-vampi-vs-raizen
+    raizen:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-5-makii-vs-zeus-vs-munchito-vs-vampi-vs-raizen
+    jamal:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-6-jamal-vs-zeus
+  media:
+    total_views: 1810000
+    videos_with_views: 6
+    avg_duration_seconds: 1264
+    longest_battle_seconds: 2223

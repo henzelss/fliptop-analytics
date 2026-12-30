@@ -1,0 +1,38 @@
+id: bwelta-balentong-9-goriong-talas-vs-jdee
+rapper_a: goriong-talas
+rapper_b: jdee
+team_a:
+- goriong-talas
+team_b:
+- jdee
+participants:
+- goriong-talas
+- jdee
+event_id: bwelta-balentong-9
+event_name: Bwelta Balentong 9
+event_date: '2022-09-03'
+battle_format: 1v1
+tournament: Isabuhay 2022
+tournament_round: null
+is_judged: true
+rounds: null
+winner: goriong-talas
+loser: jdee
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: ETvDvEuJfok
+  url: https://www.youtube.com/watch?v=ETvDvEuJfok
+  title: FlipTop - Goriong Talas vs JDee @ Isabuhay 2022
+  published_at: null
+  view_count: 601000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2526
+  duration_formatted: '42:06'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=ETvDvEuJfok
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

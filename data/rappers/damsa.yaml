@@ -1,0 +1,507 @@
+id: damsa
+stage_name: Damsa
+real_name: null
+division: Metro Manila
+hometown: Laguna
+reppin:
+- Outright
+- SundaloniSadam
+- Vigilante Family
+- Lloks
+- Rep The Hood Ent
+debut_date: '2010-09-25'
+year_joined: 2010
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/damsa
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 31
+    verified_battles: 30
+    wins: 11
+    losses: 19
+    draws: 0
+    unknown: 0
+    win_percentage: 36.7
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 5
+    longest_loss_streak: 5
+  by_format:
+    1v1:
+      battles: 26
+      verified_battles: 26
+      wins: 9
+      losses: 17
+      draws: 0
+      unknown: 0
+      win_percentage: 34.6
+    2v2:
+      battles: 4
+      verified_battles: 4
+      wins: 2
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 3
+      verified_battles: 3
+      wins: 2
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 66.7
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - down-n-south-damsa-vs-smugglaz
+  - grain-assault-2-akt-vs-damsa
+  - ahon-2-day-1-daddy-joe-d-vs-damsa
+  - ahon-2-day-2-damsa-flict-g-vs-aklas-sayadd
+  - gapo-de-gulat-2-damsa-vs-2khelle
+  - grain-assault-3-damsa-vs-badang
+  - kataga-thike-vs-damsa
+  - kataga-2-lil-john-vs-damsa
+  - zoning-quarter-finals-m-zhayt-vs-damsa
+  - zoning-semifinals-damsa-vs-pistolero
+  - ahon-5-day-2-crazymix-vs-damsa
+  - ahon-6-day-2-g-clown-vs-damsa
+  - kataga-3-damsa-vs-left-eye-blind
+  - second-sight-4-damsa-vs-jonas
+  - gubat-5-flict-g-vs-damsa
+  - unibersikulo-4-rapido-vs-damsa
+  - ahon-7-day-2-abra-vs-damsa
+  - kabanata-damsa-flict-g-vs-invictus-lanzeta
+  - bwelta-balentong-4-damsa-flict-g-vs-dilim-sibil
+  - zoning-b-shernan-m-zhayt-vs-damsa-flict-g
+  - ahon-8-day-1-damsa-vs-asser
+  - zoning-2018-damsa-vs-khen-magat
+  - unibersikulo-6-blkd-vs-damsa
+  - ahon-9-day-1-damsa-vs-range
+  - unibersikulo-7-damsa-vs-towpher
+  - ahon-10-day-2-damsa-vs-numerhus
+  - bwelta-balentong-7-day-1-damsa-vs-poison-13
+  - ahon-11-day-1-damsa-vs-mastafeat
+  - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+  - ahon-12-day-1-lanzeta-vs-damsa
+  - bwelta-balentong-9-damsa-vs-cnine
+  opponents:
+  - 2khelle
+  - abra
+  - aklas
+  - akt
+  - arma
+  - asser
+  - badang
+  - bagsik
+  - blkd
+  - cnine
+  - crazymix
+  - daddy-joe-d
+  - dilim
+  - flict-g
+  - g-clown
+  - invictus
+  - jonas
+  - khen-magat
+  - lanzeta
+  - left-eye-blind
+  - lil-john
+  - m-zhayt
+  - mastafeat
+  - numerhus
+  - pistolero
+  - poison-13
+  - range
+  - rapido
+  - sayadd
+  - shernan
+  - sibil
+  - slockone
+  - smugglaz
+  - thike
+  - towpher
+  - zaito
+  events:
+  - ahon-10-day-2
+  - ahon-11-day-1
+  - ahon-12-day-1
+  - ahon-2-day-1
+  - ahon-2-day-2
+  - ahon-5-day-2
+  - ahon-6-day-2
+  - ahon-7-day-2
+  - ahon-8-day-1
+  - ahon-9-day-1
+  - bwelta-balentong-4
+  - bwelta-balentong-7-day-1
+  - bwelta-balentong-9
+  - down-n-south
+  - gapo-de-gulat-2
+  - grain-assault-2
+  - grain-assault-3
+  - gubat-5
+  - kabanata
+  - kataga
+  - kataga-2
+  - kataga-3
+  - second-sight-4
+  - unibersikulo-10
+  - unibersikulo-4
+  - unibersikulo-6
+  - unibersikulo-7
+  - zoning-2018
+  - zoning-b
+  - zoning-quarter-finals
+  - zoning-semifinals
+  head_to_head:
+    smugglaz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - down-n-south-damsa-vs-smugglaz
+    akt:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-2-akt-vs-damsa
+    daddy-joe-d:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-2-day-1-daddy-joe-d-vs-damsa
+    aklas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-2-day-2-damsa-flict-g-vs-aklas-sayadd
+    sayadd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-2-day-2-damsa-flict-g-vs-aklas-sayadd
+    2khelle:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gapo-de-gulat-2-damsa-vs-2khelle
+    badang:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-3-damsa-vs-badang
+    thike:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - kataga-thike-vs-damsa
+    lil-john:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - kataga-2-lil-john-vs-damsa
+    m-zhayt:
+      battles: 3
+      wins: 0
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-quarter-finals-m-zhayt-vs-damsa
+      - zoning-b-shernan-m-zhayt-vs-damsa-flict-g
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    pistolero:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-semifinals-damsa-vs-pistolero
+    crazymix:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-5-day-2-crazymix-vs-damsa
+    g-clown:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-6-day-2-g-clown-vs-damsa
+    left-eye-blind:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - kataga-3-damsa-vs-left-eye-blind
+    jonas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-4-damsa-vs-jonas
+    flict-g:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-5-flict-g-vs-damsa
+    rapido:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-4-rapido-vs-damsa
+    abra:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-7-day-2-abra-vs-damsa
+    invictus:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - kabanata-damsa-flict-g-vs-invictus-lanzeta
+    lanzeta:
+      battles: 2
+      wins: 2
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - kabanata-damsa-flict-g-vs-invictus-lanzeta
+      - ahon-12-day-1-lanzeta-vs-damsa
+    dilim:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-4-damsa-flict-g-vs-dilim-sibil
+    sibil:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-4-damsa-flict-g-vs-dilim-sibil
+    shernan:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-b-shernan-m-zhayt-vs-damsa-flict-g
+    asser:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-8-day-1-damsa-vs-asser
+    khen-magat:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-2018-damsa-vs-khen-magat
+    blkd:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-6-blkd-vs-damsa
+    range:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-9-day-1-damsa-vs-range
+    towpher:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-7-damsa-vs-towpher
+    numerhus:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-10-day-2-damsa-vs-numerhus
+    poison-13:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-7-day-1-damsa-vs-poison-13
+    mastafeat:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-11-day-1-damsa-vs-mastafeat
+    zaito:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    slockone:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    bagsik:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    arma:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    cnine:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-9-damsa-vs-cnine
+  media:
+    total_views: 49140000
+    videos_with_views: 29
+    avg_duration_seconds: 1471
+    longest_battle_seconds: 2344

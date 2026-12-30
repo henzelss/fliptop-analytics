@@ -1,0 +1,38 @@
+id: gubat-asser-vs-ejo
+rapper_a: asser
+rapper_b: ejo
+team_a:
+- asser
+team_b:
+- ejo
+participants:
+- asser
+- ejo
+event_id: gubat
+event_name: Gubat
+event_date: '2014-04-25'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: asser
+loser: ejo
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: W-w7s55c9z4
+  url: https://www.youtube.com/watch?v=W-w7s55c9z4
+  title: FlipTop - Asser vs Ejo
+  published_at: '2014-06-11T02:15:49-07:00'
+  view_count: 316000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1567
+  duration_formatted: '26:07'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=W-w7s55c9z4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

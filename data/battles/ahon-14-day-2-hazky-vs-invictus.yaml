@@ -1,0 +1,38 @@
+id: ahon-14-day-2-hazky-vs-invictus
+rapper_a: hazky
+rapper_b: invictus
+team_a:
+- hazky
+team_b:
+- invictus
+participants:
+- hazky
+- invictus
+event_id: ahon-14-day-2
+event_name: Ahon 14 (Day 2)
+event_date: '2023-12-15'
+battle_format: 1v1
+tournament: Isabuhay 2023
+tournament_round: null
+is_judged: true
+rounds: null
+winner: invictus
+loser: hazky
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 1nzfB0KCKN4
+  url: https://www.youtube.com/watch?v=1nzfB0KCKN4
+  title: FlipTop - Invictus vs Hazky @ Isabuhay 2023 Finals
+  published_at: '2023-12-25T05:12:15-08:00'
+  view_count: 1700000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1952
+  duration_formatted: '32:32'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=1nzfB0KCKN4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

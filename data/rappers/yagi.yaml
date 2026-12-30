@@ -1,0 +1,124 @@
+id: yagi
+stage_name: Yagi
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2023-06-04'
+year_joined: 2023
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 4
+    verified_battles: 4
+    wins: 4
+    losses: 0
+    draws: 0
+    unknown: 0
+    win_percentage: 100.0
+    current_win_streak: 4
+    current_loss_streak: 0
+    longest_win_streak: 4
+    longest_loss_streak: 0
+  by_format:
+    1v1:
+      battles: 4
+      verified_battles: 4
+      wins: 4
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-2023-mindanao-yagi-vs-ron-aaron
+  - pakusganay-8-jp-vs-yagi
+  - write-off-way-day-2-deadline-vs-yagi
+  - pakusganay-9-yagi-vs-boy-sleuth
+  opponents:
+  - boy-sleuth
+  - deadline
+  - jp
+  - ron-aaron
+  events:
+  - pakusganay-8
+  - pakusganay-9
+  - won-minutes-2023-mindanao
+  - write-off-way-day-2
+  head_to_head:
+    ron-aaron:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-2023-mindanao-yagi-vs-ron-aaron
+    jp:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-8-jp-vs-yagi
+    deadline:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - write-off-way-day-2-deadline-vs-yagi
+    boy-sleuth:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-9-yagi-vs-boy-sleuth
+  media:
+    total_views: 1247000
+    videos_with_views: 4
+    avg_duration_seconds: 1845
+    longest_battle_seconds: 2378

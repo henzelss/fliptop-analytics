@@ -1,0 +1,36 @@
+id: second-sight-10
+name: Second Sight 10
+event_date: '2022-04-23'
+year: 2022
+location: TIU Theater, Makati City, Metro Manila, Philippines
+division: null
+venue: TIU Theater, Makati City, Metro Manila, Philippines
+tournament: Isabuhay 2022
+tournament_results: null
+participating_rappers:
+- bagsik
+- batang-rebelde
+- c-quence
+- harlem
+- jdee
+- luxuria
+- mastafeat
+- onaks
+- one-lie-ace
+- poison-13
+- prince-rhyme
+- slockone
+- zaito
+- zaki
+battle_ids:
+- second-sight-10-zaito-vs-luxuria
+- second-sight-10-harlem-vs-c-quence
+- second-sight-10-poison-13-vs-slockone
+- second-sight-10-jdee-vs-zaki
+- second-sight-10-batang-rebelde-vs-mastafeat
+- second-sight-10-bagsik-vs-prince-rhyme
+- second-sight-10-onaks-vs-one-lie-ace
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

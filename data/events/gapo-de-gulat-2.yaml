@@ -1,0 +1,41 @@
+id: gapo-de-gulat-2
+name: Gapo de Gulat 2
+event_date: '2011-11-05'
+year: 2011
+location: Jax Comedy Bar, Magsaysay, Olongapo City, Zambales, Philippines
+division: null
+venue: Jax Comedy Bar, Magsaysay, Olongapo City, Zambales, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- 2khelle
+- aklas
+- akt
+- damsa
+- el-d-no
+- jaffie
+- japormz
+- kamandag
+- lirikal
+- mocks-wun
+- prosecutor-billy
+- sayadd
+- sayantipiko
+- shehyee
+- sinio
+- third-d
+- tipsy-d
+- toma-hawk
+battle_ids:
+- gapo-de-gulat-2-damsa-vs-2khelle
+- gapo-de-gulat-2-tipsy-d-vs-toma-hawk
+- gapo-de-gulat-2-sayadd-vs-japormz
+- gapo-de-gulat-2-jaffie-sayantipiko-vs-akt-lirikal
+- gapo-de-gulat-2-third-d-vs-mocks-wun
+- gapo-de-gulat-2-el-d-no-vs-sinio
+- gapo-de-gulat-2-prosecutor-billy-vs-aklas
+- gapo-de-gulat-2-kamandag-vs-shehyee
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

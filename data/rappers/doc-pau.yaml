@@ -1,0 +1,112 @@
+id: doc-pau
+stage_name: Doc Pau
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2015-12-13'
+year_joined: 2015
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 3
+    verified_battles: 3
+    wins: 2
+    losses: 1
+    draws: 0
+    unknown: 0
+    win_percentage: 66.7
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 2
+    longest_loss_streak: 1
+  by_format:
+    1v1:
+      battles: 3
+      verified_battles: 3
+      wins: 2
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 66.7
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - ahon-6-day-3-lhipkram-vs-doc-pau
+  - second-sight-7-doc-pau-vs-flip
+  - gubat-9-doc-pau-vs-gl
+  opponents:
+  - flip
+  - gl
+  - lhipkram
+  events:
+  - ahon-6-day-3
+  - gubat-9
+  - second-sight-7
+  head_to_head:
+    lhipkram:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-6-day-3-lhipkram-vs-doc-pau
+    flip:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-7-doc-pau-vs-flip
+    gl:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-9-doc-pau-vs-gl
+  media:
+    total_views: 1350000
+    videos_with_views: 3
+    avg_duration_seconds: 1333
+    longest_battle_seconds: 1519

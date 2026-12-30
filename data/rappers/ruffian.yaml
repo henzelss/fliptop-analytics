@@ -1,0 +1,235 @@
+id: ruffian
+stage_name: Ruffian
+real_name: null
+division: Metro Manila
+hometown: Baras, Rizal
+reppin:
+- Bars
+- Rizal
+debut_date: '2023-03-18'
+year_joined: 2023
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/ruffian
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 13
+    verified_battles: 13
+    wins: 8
+    losses: 5
+    draws: 0
+    unknown: 0
+    win_percentage: 61.5
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 3
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 13
+      verified_battles: 13
+      wins: 8
+      losses: 5
+      draws: 0
+      unknown: 0
+      win_percentage: 61.5
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 4
+      verified_battles: 4
+      wins: 2
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - second-sight-11-ruffian-vs-karisma
+  - zoning-16-ruffian-vs-class-g
+  - bwelta-balentong-10-vitrum-vs-ruffian
+  - ahon-14-day-1-prince-rhyme-vs-ruffian
+  - second-sight-12-apoc-vs-ruffian
+  - zoning-17-slockone-vs-ruffian
+  - ahon-15-day-1-ruffian-vs-saint-ice
+  - zoning-18-ruffian-vs-jdee
+  - gubat-15-ruffian-vs-plaridhel
+  - bwelta-balentong-12-gl-vs-ruffian
+  - ahon-16-day-1-m-zhayt-vs-ruffian
+  - second-sight-15-day-2-goriong-talas-vs-ruffian
+  - zoning-22-ruffian-vs-keelan
+  opponents:
+  - apoc
+  - class-g
+  - gl
+  - goriong-talas
+  - jdee
+  - karisma
+  - keelan
+  - m-zhayt
+  - plaridhel
+  - prince-rhyme
+  - saint-ice
+  - slockone
+  - vitrum
+  events:
+  - ahon-14-day-1
+  - ahon-15-day-1
+  - ahon-16-day-1
+  - bwelta-balentong-10
+  - bwelta-balentong-12
+  - gubat-15
+  - second-sight-11
+  - second-sight-12
+  - second-sight-15-day-2
+  - zoning-16
+  - zoning-17
+  - zoning-18
+  - zoning-22
+  head_to_head:
+    karisma:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-11-ruffian-vs-karisma
+    class-g:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-16-ruffian-vs-class-g
+    vitrum:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-10-vitrum-vs-ruffian
+    prince-rhyme:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-14-day-1-prince-rhyme-vs-ruffian
+    apoc:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-12-apoc-vs-ruffian
+    slockone:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-17-slockone-vs-ruffian
+    saint-ice:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-15-day-1-ruffian-vs-saint-ice
+    jdee:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-18-ruffian-vs-jdee
+    plaridhel:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-15-ruffian-vs-plaridhel
+    gl:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-12-gl-vs-ruffian
+    m-zhayt:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-1-m-zhayt-vs-ruffian
+    goriong-talas:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-15-day-2-goriong-talas-vs-ruffian
+    keelan:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-22-ruffian-vs-keelan
+  media:
+    total_views: 14670000
+    videos_with_views: 13
+    avg_duration_seconds: 2311
+    longest_battle_seconds: 2839

@@ -1,0 +1,36 @@
+id: grain-assault-6
+name: Grain Assault 6
+event_date: '2015-02-07'
+year: 2015
+location: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+division: null
+venue: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+tournament: Isabuhay 2015
+tournament_results: null
+participating_rappers:
+- andy-g
+- badang
+- batas
+- dello
+- m-zhayt
+- plazma
+- pricetagg
+- rapido
+- righteous1
+- romano
+- shernan
+- target
+- troublesome
+- zero-hour
+battle_ids:
+- grain-assault-6-dello-vs-badang
+- grain-assault-6-batas-vs-andy-g
+- grain-assault-6-rapido-vs-shernan
+- grain-assault-6-m-zhayt-vs-romano
+- grain-assault-6-target-vs-zero-hour
+- grain-assault-6-pricetagg-vs-righteous1
+- grain-assault-6-plazma-vs-troublesome
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

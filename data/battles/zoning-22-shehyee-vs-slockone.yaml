@@ -1,0 +1,38 @@
+id: zoning-22-shehyee-vs-slockone
+rapper_a: shehyee
+rapper_b: slockone
+team_a:
+- shehyee
+team_b:
+- slockone
+participants:
+- shehyee
+- slockone
+event_id: zoning-22
+event_name: Zoning 22
+event_date: '2026-07-04'
+battle_format: 1v1
+tournament: Isabuhay 2026
+tournament_round: null
+is_judged: true
+rounds: null
+winner: shehyee
+loser: slockone
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 0UQz8vVVSNY
+  url: https://www.youtube.com/watch?v=0UQz8vVVSNY
+  title: FlipTop - Shehyee vs SlockOne @ Isabuhay 2026
+  published_at: null
+  view_count: 1600000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2976
+  duration_formatted: '49:36'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=0UQz8vVVSNY
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

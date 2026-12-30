@@ -1,0 +1,38 @@
+id: ahon-10-day-1-sayadd-vs-ilaya
+rapper_a: sayadd
+rapper_b: ilaya
+team_a:
+- sayadd
+team_b:
+- ilaya
+participants:
+- sayadd
+- ilaya
+event_id: ahon-10-day-1
+event_name: Ahon 10 (Day 1)
+event_date: '2019-12-13'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sayadd
+loser: ilaya
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 7RFE3Zwb5zQ
+  url: https://www.youtube.com/watch?v=7RFE3Zwb5zQ
+  title: FlipTop - Sayadd vs Ilaya
+  published_at: null
+  view_count: 745000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1268
+  duration_formatted: '21:08'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=7RFE3Zwb5zQ
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

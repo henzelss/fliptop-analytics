@@ -1,0 +1,38 @@
+id: zoning-11-tipsy-d-vs-poison-13
+rapper_a: tipsy-d
+rapper_b: poison-13
+team_a:
+- tipsy-d
+team_b:
+- poison-13
+participants:
+- tipsy-d
+- poison-13
+event_id: zoning-11
+event_name: Zoning 11
+event_date: '2021-06-03'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: tipsy-d
+loser: poison-13
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: StPj0lYkZgY
+  url: https://www.youtube.com/watch?v=StPj0lYkZgY
+  title: FlipTop - Tipsy D vs Poison13
+  published_at: null
+  view_count: 6100000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1736
+  duration_formatted: '28:56'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=StPj0lYkZgY
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

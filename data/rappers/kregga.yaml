@@ -1,0 +1,366 @@
+id: kregga
+stage_name: Kregga
+real_name: null
+division: Mindanao
+hometown: Cagayan de Oro
+reppin:
+- Uprising
+debut_date: '2013-11-09'
+year_joined: 2013
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/kregga
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 23
+    verified_battles: 22
+    wins: 11
+    losses: 10
+    draws: 1
+    unknown: 0
+    win_percentage: 50.0
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 3
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 21
+      verified_battles: 21
+      wins: 11
+      losses: 9
+      draws: 1
+      unknown: 0
+      win_percentage: 52.4
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    tournament:
+      battles: 4
+      verified_battles: 4
+      wins: 1
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 25.0
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - 082-magnitude-ikaduha-kregga-vs-jb
+  - oro-mata-g-clown-vs-kregga
+  - uprising-in-davao-kregga-vs-nikki
+  - ahon-5-day-1-pistolero-vs-kregga
+  - second-sight-3-sayadd-vs-kregga
+  - gubat-3-m-zhayt-vs-kregga
+  - 082-magnitude-3-kregga-vs-maxford
+  - ahon-6-day-1-kregga-vs-cerberus
+  - pakusganay-2-kregga-vs-sak-maestro
+  - ahon-7-day-1-kregga-vs-asser
+  - pakusganay-3-blkd-vs-kregga
+  - ahon-8-day-1-kregga-vs-frooz
+  - zoning-2018-kregga-vs-sur-henyo
+  - ahon-9-day-1-kregga-vs-invictus
+  - pakusganay-6-kregga-vs-jonas
+  - ahon-10-day-1-mhot-vs-kregga
+  - zoning-11-kregga-vs-marshall-bonifacio
+  - zoning-12-lhipkram-vs-kregga
+  - ahon-12-day-1-kregga-vs-batang-rebelde
+  - ahon-13-day-2-sur-henyo-vs-kregga-vs-batang-rebelde-vs-lil-strocks-vs-bagsik
+  - gubat-13-kregga-vs-mistah-lefty
+  - gubat-14-j-blaque-vs-kregga
+  - second-sight-15-day-1-kregga-vs-slockone
+  opponents:
+  - asser
+  - bagsik
+  - batang-rebelde
+  - blkd
+  - cerberus
+  - frooz
+  - g-clown
+  - invictus
+  - j-blaque
+  - jb
+  - jonas
+  - lhipkram
+  - lil-strocks
+  - m-zhayt
+  - marshall-bonifacio
+  - maxford
+  - mhot
+  - mistah-lefty
+  - nikki
+  - pistolero
+  - sak-maestro
+  - sayadd
+  - slockone
+  - sur-henyo
+  events:
+  - 082-magnitude-3
+  - 082-magnitude-ikaduha
+  - ahon-10-day-1
+  - ahon-12-day-1
+  - ahon-13-day-2
+  - ahon-5-day-1
+  - ahon-6-day-1
+  - ahon-7-day-1
+  - ahon-8-day-1
+  - ahon-9-day-1
+  - gubat-13
+  - gubat-14
+  - gubat-3
+  - oro-mata
+  - pakusganay-2
+  - pakusganay-3
+  - pakusganay-6
+  - second-sight-15-day-1
+  - second-sight-3
+  - uprising-in-davao
+  - zoning-11
+  - zoning-12
+  - zoning-2018
+  head_to_head:
+    jb:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - 082-magnitude-ikaduha-kregga-vs-jb
+    g-clown:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - oro-mata-g-clown-vs-kregga
+    nikki:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - uprising-in-davao-kregga-vs-nikki
+    pistolero:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-5-day-1-pistolero-vs-kregga
+    sayadd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-3-sayadd-vs-kregga
+    m-zhayt:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 1
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-3-m-zhayt-vs-kregga
+    maxford:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - 082-magnitude-3-kregga-vs-maxford
+    cerberus:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-6-day-1-kregga-vs-cerberus
+    sak-maestro:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-2-kregga-vs-sak-maestro
+    asser:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-7-day-1-kregga-vs-asser
+    blkd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-3-blkd-vs-kregga
+    frooz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-8-day-1-kregga-vs-frooz
+    sur-henyo:
+      battles: 2
+      wins: 0
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-2018-kregga-vs-sur-henyo
+      - ahon-13-day-2-sur-henyo-vs-kregga-vs-batang-rebelde-vs-lil-strocks-vs-bagsik
+    invictus:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-9-day-1-kregga-vs-invictus
+    jonas:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-6-kregga-vs-jonas
+    mhot:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-10-day-1-mhot-vs-kregga
+    marshall-bonifacio:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-11-kregga-vs-marshall-bonifacio
+    lhipkram:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-12-lhipkram-vs-kregga
+    batang-rebelde:
+      battles: 2
+      wins: 0
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-12-day-1-kregga-vs-batang-rebelde
+      - ahon-13-day-2-sur-henyo-vs-kregga-vs-batang-rebelde-vs-lil-strocks-vs-bagsik
+    lil-strocks:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-2-sur-henyo-vs-kregga-vs-batang-rebelde-vs-lil-strocks-vs-bagsik
+    bagsik:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-2-sur-henyo-vs-kregga-vs-batang-rebelde-vs-lil-strocks-vs-bagsik
+    mistah-lefty:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-13-kregga-vs-mistah-lefty
+    j-blaque:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-14-j-blaque-vs-kregga
+    slockone:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-15-day-1-kregga-vs-slockone
+  media:
+    total_views: 26494000
+    videos_with_views: 23
+    avg_duration_seconds: 1597
+    longest_battle_seconds: 3156

@@ -1,0 +1,38 @@
+id: unibersikulo-3-plazma-vs-omar-baliw
+rapper_a: plazma
+rapper_b: omar-baliw
+team_a:
+- plazma
+team_b:
+- omar-baliw
+participants:
+- plazma
+- omar-baliw
+event_id: unibersikulo-3
+event_name: Unibersikulo 3
+event_date: '2015-09-12'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: plazma
+loser: omar-baliw
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 1ZTZoVklqCk
+  url: https://www.youtube.com/watch?v=1ZTZoVklqCk
+  title: FlipTop - Plazma vs Omar Baliw
+  published_at: null
+  view_count: 292000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1111
+  duration_formatted: '18:31'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=1ZTZoVklqCk
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

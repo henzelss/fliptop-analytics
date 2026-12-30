@@ -1,0 +1,44 @@
+id: pakusganay-8
+name: Pakusganay 8
+event_date: '2024-11-16'
+year: 2024
+location: Davao City. Philippines
+division: null
+venue: Davao City. Philippines
+tournament: Dos Por Dos 2024
+tournament_results: null
+participating_rappers:
+- 3rdy
+- article-clipted
+- aubrey
+- caspher
+- derekta
+- dosage
+- emar-industriya
+- empithri
+- fukuda
+- goriong-talas
+- hespero
+- jp
+- jr-zero
+- lhipkram
+- marichu
+- mistah-lefty
+- plaridhel
+- sak-maestro
+- sickreto
+- yagi
+battle_ids:
+- pakusganay-8-sak-maestro-vs-lhipkram
+- pakusganay-8-goriong-talas-vs-jr-zero
+- pakusganay-8-fukuda-vs-emar-industriya
+- pakusganay-8-plaridhel-vs-mistah-lefty
+- pakusganay-8-caspher-hespero-vs-aubrey-marichu
+- pakusganay-8-dosage-vs-article-clipted
+- pakusganay-8-empithri-vs-3rdy
+- pakusganay-8-sickreto-vs-derekta
+- pakusganay-8-jp-vs-yagi
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

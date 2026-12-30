@@ -1,0 +1,153 @@
+id: gameboy
+stage_name: Gameboy
+real_name: null
+division: Mindanao
+hometown: Kidapawan City
+reppin:
+- CPM
+- Kidap Music
+- Locco Space
+- LSCrib
+debut_date: '2019-03-29'
+year_joined: 2019
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/gameboy
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 6
+    verified_battles: 6
+    wins: 2
+    losses: 4
+    draws: 0
+    unknown: 0
+    win_percentage: 33.3
+    current_win_streak: 0
+    current_loss_streak: 4
+    longest_win_streak: 2
+    longest_loss_streak: 4
+  by_format:
+    1v1:
+      battles: 6
+      verified_battles: 6
+      wins: 2
+      losses: 4
+      draws: 0
+      unknown: 0
+      win_percentage: 33.3
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-davao-gameboy-vs-sael
+  - pakusganay-6-dopee-vs-gameboy
+  - zoning-11-gameboy-vs-onlison
+  - ahon-12-day-2-lil-strocks-vs-gameboy
+  - ahon-13-day-1-manda-baliw-vs-gameboy
+  - pakusganay-7-zend-luke-vs-gameboy
+  opponents:
+  - dopee
+  - lil-strocks
+  - manda-baliw
+  - onlison
+  - sael
+  - zend-luke
+  events:
+  - ahon-12-day-2
+  - ahon-13-day-1
+  - pakusganay-6
+  - pakusganay-7
+  - won-minutes-davao
+  - zoning-11
+  head_to_head:
+    sael:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-davao-gameboy-vs-sael
+    dopee:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-6-dopee-vs-gameboy
+    onlison:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-11-gameboy-vs-onlison
+    lil-strocks:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-12-day-2-lil-strocks-vs-gameboy
+    manda-baliw:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-1-manda-baliw-vs-gameboy
+    zend-luke:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-7-zend-luke-vs-gameboy
+  media:
+    total_views: 3535000
+    videos_with_views: 6
+    avg_duration_seconds: 1475
+    longest_battle_seconds: 1814

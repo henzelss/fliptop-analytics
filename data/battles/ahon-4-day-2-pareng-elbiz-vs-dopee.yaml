@@ -1,0 +1,38 @@
+id: ahon-4-day-2-pareng-elbiz-vs-dopee
+rapper_a: pareng-elbiz
+rapper_b: dopee
+team_a:
+- pareng-elbiz
+team_b:
+- dopee
+participants:
+- pareng-elbiz
+- dopee
+event_id: ahon-4-day-2
+event_name: Ahon 4 (Day 2)
+event_date: '2012-11-10'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: pareng-elbiz
+loser: dopee
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: HXlPq4WBrns
+  url: https://www.youtube.com/watch?v=HXlPq4WBrns
+  title: FlipTop - Elbiz vs Dopee
+  published_at: null
+  view_count: 374000
+  like_count: null
+  comment_count: null
+  duration_seconds: 940
+  duration_formatted: '15:40'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=HXlPq4WBrns
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

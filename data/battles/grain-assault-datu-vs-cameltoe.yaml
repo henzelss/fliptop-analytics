@@ -1,0 +1,54 @@
+id: grain-assault-datu-vs-cameltoe
+rapper_a: datu
+rapper_b: cameltoe
+team_a:
+- datu
+team_b:
+- cameltoe
+participants:
+- datu
+- cameltoe
+event_id: grain-assault
+event_name: Grain Assault
+event_date: '2010-02-06'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: datu
+loser: cameltoe
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: RniJ4PflyMI
+  url: https://www.youtube.com/watch?v=RniJ4PflyMI
+  title: FlipTop - Datu VS Cameltoe pt. 1
+  published_at: null
+  view_count: 3900000
+  like_count: null
+  comment_count: null
+  duration_seconds: 677
+  duration_formatted: '11:17'
+  parts:
+  - label: Part 1
+    video_id: RniJ4PflyMI
+    url: https://www.youtube.com/watch?v=RniJ4PflyMI
+    title: FlipTop - Datu VS Cameltoe pt. 1
+    view_count: 2400000
+    duration_seconds: 373
+    duration_formatted: '6:13'
+  - label: Part 2
+    video_id: ca9h4YBFr68
+    url: https://www.youtube.com/watch?v=ca9h4YBFr68
+    title: FlipTop - Datu VS Cameltoe pt. 2
+    view_count: 1500000
+    duration_seconds: 304
+    duration_formatted: '5:04'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=ca9h4YBFr68
+- https://www.youtube.com/watch?v=RniJ4PflyMI
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

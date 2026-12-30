@@ -1,0 +1,38 @@
+id: ahon-10-day-2-sixth-threat-vs-apekz
+rapper_a: sixth-threat
+rapper_b: apekz
+team_a:
+- sixth-threat
+team_b:
+- apekz
+participants:
+- sixth-threat
+- apekz
+event_id: ahon-10-day-2
+event_name: Ahon 10 (Day 2)
+event_date: '2019-12-14'
+battle_format: 1v1
+tournament: Isabuhay 2019
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sixth-threat
+loser: apekz
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: tK1X1rfEuRg
+  url: https://www.youtube.com/watch?v=tK1X1rfEuRg
+  title: FlipTop - Sixth Threat vs Apekz @ Isabuhay 2019 Finals
+  published_at: '2020-01-11T03:34:26-08:00'
+  view_count: 14000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2147
+  duration_formatted: '35:47'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=tK1X1rfEuRg
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

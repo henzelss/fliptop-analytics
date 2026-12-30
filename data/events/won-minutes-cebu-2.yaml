@@ -1,0 +1,39 @@
+id: won-minutes-cebu-2
+name: Won Minutes (Cebu) 2
+event_date: '2019-09-27'
+year: 2019
+location: Azul Tuslob Buwa, Gorordo Ave, Metro Cebu, Philippines
+division: null
+venue: Azul Tuslob Buwa, Gorordo Ave, Metro Cebu, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- acid
+- ares
+- arma
+- barbarian
+- castillo
+- chung
+- cj
+- climax
+- cloud9
+- gustav
+- jorer
+- makii
+- paktisoy
+- parz
+- vampi
+- zinntax
+battle_ids:
+- won-minutes-cebu-2-cloud9-vs-jorer
+- won-minutes-cebu-2-makii-vs-vampi
+- won-minutes-cebu-2-arma-vs-ares
+- won-minutes-cebu-2-gustav-vs-chung
+- won-minutes-cebu-2-climax-vs-paktisoy
+- won-minutes-cebu-2-castillo-vs-parz
+- won-minutes-cebu-2-barbarian-vs-zinntax
+- won-minutes-cebu-2-acid-vs-cj
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

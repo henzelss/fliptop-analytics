@@ -1,0 +1,27 @@
+id: rapollo-mindfields-2026
+name: Rapollo Mindfields 2026
+event_date: '2026-08-28'
+year: 2026
+location: Club Confidential, Panagdait, Kasambagan, Mabolo, Cebu City, Philippines
+division: null
+venue: Club Confidential, Panagdait, Kasambagan, Mabolo, Cebu City, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- bwayn
+- cedie
+- dee
+- lil-strocks
+- loco
+- lucas
+- omerta
+- shydo
+battle_ids:
+- rapollo-mindfields-2026-lil-strocks-vs-loco
+- rapollo-mindfields-2026-omerta-vs-cedie
+- rapollo-mindfields-2026-bwayn-vs-lucas
+- rapollo-mindfields-2026-shydo-vs-dee
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

@@ -1,0 +1,38 @@
+id: won-minutes-manila-yuniko-vs-lil-weng
+rapper_a: yuniko
+rapper_b: lil-weng
+team_a:
+- yuniko
+team_b:
+- lil-weng
+participants:
+- yuniko
+- lil-weng
+event_id: won-minutes-manila
+event_name: Won Minutes (Manila)
+event_date: '2019-03-22'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: yuniko
+loser: lil-weng
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: NN615PdJZP4
+  url: https://www.youtube.com/watch?v=NN615PdJZP4
+  title: FlipTop - Yuniko vs Lil Weng
+  published_at: '2019-03-30T03:11:57-07:00'
+  view_count: 482000
+  like_count: null
+  comment_count: null
+  duration_seconds: 729
+  duration_formatted: '12:09'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=NN615PdJZP4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

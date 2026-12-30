@@ -1,0 +1,42 @@
+id: ahon-13-day-2-k-ram-slockone-vs-vitrum-illtimate
+rapper_a: K-Ram / SlockOne
+rapper_b: Vitrum / Illtimate
+team_a: &id001
+- k-ram
+- slockone
+team_b: &id002
+- vitrum
+- illtimate
+participants:
+- k-ram
+- slockone
+- vitrum
+- illtimate
+event_id: ahon-13-day-2
+event_name: Ahon 13 (Day 2)
+event_date: '2022-12-17'
+battle_format: 2v2
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: v-NFpakxwbk
+  url: https://www.youtube.com/watch?v=v-NFpakxwbk
+  title: FlipTop - K-Ram/SlockOne vs Vitrum/Illtimate
+  published_at: null
+  view_count: 1200000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2254
+  duration_formatted: '37:34'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=v-NFpakxwbk
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

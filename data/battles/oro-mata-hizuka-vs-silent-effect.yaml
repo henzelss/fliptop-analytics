@@ -1,0 +1,38 @@
+id: oro-mata-hizuka-vs-silent-effect
+rapper_a: hizuka
+rapper_b: silent-effect
+team_a:
+- hizuka
+team_b:
+- silent-effect
+participants:
+- hizuka
+- silent-effect
+event_id: oro-mata
+event_name: Oro/Mata
+event_date: '2014-05-09'
+battle_format: 1v1
+tournament: Isabuhay 2014
+tournament_round: null
+is_judged: true
+rounds: null
+winner: hizuka
+loser: silent-effect
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: w-stMqCduMg
+  url: https://www.youtube.com/watch?v=w-stMqCduMg
+  title: FlipTop - Hizuka vs Silent Effect
+  published_at: null
+  view_count: 131000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1539
+  duration_formatted: '25:39'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=w-stMqCduMg
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

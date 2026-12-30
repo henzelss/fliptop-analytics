@@ -1,0 +1,38 @@
+id: ahon-10-day-2-lanzeta-vs-apoc
+rapper_a: lanzeta
+rapper_b: apoc
+team_a:
+- lanzeta
+team_b:
+- apoc
+participants:
+- lanzeta
+- apoc
+event_id: ahon-10-day-2
+event_name: Ahon 10 (Day 2)
+event_date: '2019-12-14'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: lanzeta
+loser: apoc
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: y5jcCqyNoMg
+  url: https://www.youtube.com/watch?v=y5jcCqyNoMg
+  title: FlipTop - Lanzeta vs Apoc
+  published_at: null
+  view_count: 1100000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1346
+  duration_formatted: '22:26'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=y5jcCqyNoMg
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

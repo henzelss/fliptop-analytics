@@ -1,0 +1,38 @@
+id: unibersikulo-2-aklas-vs-blkd
+rapper_a: aklas
+rapper_b: blkd
+team_a:
+- aklas
+team_b:
+- blkd
+participants:
+- aklas
+- blkd
+event_id: unibersikulo-2
+event_name: Unibersikulo 2
+event_date: '2013-12-21'
+battle_format: 1v1
+tournament: Isabuhay 2013
+tournament_round: null
+is_judged: true
+rounds: null
+winner: aklas
+loser: blkd
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: qQPTSgWVb7M
+  url: https://www.youtube.com/watch?v=qQPTSgWVb7M
+  title: FlipTop - Aklas vs BLKD @ Isabuhay Tournament Finals
+  published_at: '2014-02-06T04:29:20-08:00'
+  view_count: 5300000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2562
+  duration_formatted: '42:42'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=qQPTSgWVb7M
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

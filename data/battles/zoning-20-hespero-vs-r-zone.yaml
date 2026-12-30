@@ -1,0 +1,38 @@
+id: zoning-20-hespero-vs-r-zone
+rapper_a: hespero
+rapper_b: r-zone
+team_a:
+- hespero
+team_b:
+- r-zone
+participants:
+- hespero
+- r-zone
+event_id: zoning-20
+event_name: Zoning 20
+event_date: '2025-10-24'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: r-zone
+loser: hespero
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: iReYgDruGEM
+  url: https://www.youtube.com/watch?v=iReYgDruGEM
+  title: FlipTop - Hespero vs R-Zone
+  published_at: null
+  view_count: 137000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1681
+  duration_formatted: '28:01'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=iReYgDruGEM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,38 @@
+id: won-minutes-2023-mindanao-kros-vs-driex
+rapper_a: kros
+rapper_b: driex
+team_a:
+- kros
+team_b:
+- driex
+participants:
+- kros
+- driex
+event_id: won-minutes-2023-mindanao
+event_name: Won Minutes 2023 (Mindanao)
+event_date: '2023-06-04'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: kros
+loser: driex
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: pEWUBby0_xk
+  url: https://www.youtube.com/watch?v=pEWUBby0_xk
+  title: FlipTop - Kros vs Driex | Won Minutes Mindanao
+  published_at: null
+  view_count: 59000
+  like_count: null
+  comment_count: null
+  duration_seconds: 651
+  duration_formatted: '10:51'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=pEWUBby0_xk
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

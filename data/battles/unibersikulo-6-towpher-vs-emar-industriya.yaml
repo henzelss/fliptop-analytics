@@ -1,0 +1,38 @@
+id: unibersikulo-6-towpher-vs-emar-industriya
+rapper_a: towpher
+rapper_b: emar-industriya
+team_a:
+- towpher
+team_b:
+- emar-industriya
+participants:
+- towpher
+- emar-industriya
+event_id: unibersikulo-6
+event_name: Unibersikulo 6
+event_date: '2018-10-20'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: towpher
+loser: emar-industriya
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: UslUIIgeK9I
+  url: https://www.youtube.com/watch?v=UslUIIgeK9I
+  title: FlipTop - Towpher vs Emar Industriya
+  published_at: null
+  view_count: 1000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1347
+  duration_formatted: '22:27'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=UslUIIgeK9I
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

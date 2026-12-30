@@ -1,0 +1,36 @@
+id: zoning-semifinals
+name: Zoning Semifinals
+event_date: '2014-11-09'
+year: 2014
+location: Club Z/Barbaric Bar, Dr. A. Santos Avenue, Paranaque City, Metro Manila,
+  Philippines
+division: null
+venue: Club Z/Barbaric Bar, Dr. A. Santos Avenue, Paranaque City, Metro Manila, Philippines
+tournament: Isabuhay 2014
+tournament_results: null
+participating_rappers:
+- batang-rebelde
+- batas
+- cerberus
+- damsa
+- g-clown
+- kris-delano
+- lil-john
+- m-zhayt
+- melchrist
+- pistolero
+- rapido
+- romano
+- shernan
+- thike
+battle_ids:
+- zoning-semifinals-batas-vs-rapido
+- zoning-semifinals-melchrist-vs-kris-delano
+- zoning-semifinals-damsa-vs-pistolero
+- zoning-semifinals-romano-vs-cerberus
+- zoning-semifinals-batang-rebelde-vs-lil-john
+- zoning-semifinals-shernan-m-zhayt-vs-thike-g-clown
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

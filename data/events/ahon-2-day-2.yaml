@@ -1,0 +1,42 @@
+id: ahon-2-day-2
+name: Ahon 2 (Day 2)
+event_date: '2011-07-02'
+year: 2011
+location: Hades Bar, Quezon City, Philippines
+division: null
+venue: Hades Bar, Quezon City, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- 2khelle
+- aklas
+- asero
+- blkd
+- damsa
+- dello
+- flict-g
+- goriong-talas
+- harlem
+- juan-lazy
+- kahir
+- krack
+- kritiko
+- lil-coli
+- lirikal
+- melchrist
+- ranieboy
+- sayadd
+- zaito
+battle_ids:
+- ahon-2-day-2-dello-vs-goriong-talas
+- ahon-2-day-2-blkd-kahir-vs-harlem-juan-lazy
+- ahon-2-day-2-lil-coli-vs-krack
+- ahon-2-day-2-damsa-flict-g-vs-aklas-sayadd
+- ahon-2-day-2-dello-vs-zaito
+- ahon-2-day-2-2khelle-vs-ranieboy
+- ahon-2-day-2-asero-vs-melchrist
+- ahon-2-day-2-kritiko-vs-lirikal
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

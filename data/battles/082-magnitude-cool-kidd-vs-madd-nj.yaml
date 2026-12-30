@@ -1,0 +1,38 @@
+id: 082-magnitude-cool-kidd-vs-madd-nj
+rapper_a: cool-kidd
+rapper_b: madd-nj
+team_a:
+- cool-kidd
+team_b:
+- madd-nj
+participants:
+- cool-kidd
+- madd-nj
+event_id: 082-magnitude
+event_name: 082 Magnitude
+event_date: '2011-09-24'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: cool-kidd
+loser: madd-nj
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: FfwXgpdv28A
+  url: https://www.youtube.com/watch?v=FfwXgpdv28A
+  title: FlipTop - Cool Kidd vs Madd NJ
+  published_at: null
+  view_count: 87000
+  like_count: null
+  comment_count: null
+  duration_seconds: 734
+  duration_formatted: '12:14'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=FfwXgpdv28A
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

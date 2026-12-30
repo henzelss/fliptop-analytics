@@ -1,0 +1,506 @@
+id: lhipkram
+stage_name: Lhipkram
+real_name: null
+division: Metro Manila
+hometown: Malaban, Las Pinas
+reppin:
+- 3GS
+- URBAN CALI
+- Team Pinsan
+debut_date: '2015-12-13'
+year_joined: 2015
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/lhipkram
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 32
+    verified_battles: 31
+    wins: 20
+    losses: 11
+    draws: 0
+    unknown: 0
+    win_percentage: 64.5
+    current_win_streak: 2
+    current_loss_streak: 0
+    longest_win_streak: 9
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 28
+      verified_battles: 28
+      wins: 19
+      losses: 9
+      draws: 0
+      unknown: 0
+      win_percentage: 67.9
+    2v2:
+      battles: 3
+      verified_battles: 3
+      wins: 1
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 33.3
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 12
+      verified_battles: 12
+      wins: 7
+      losses: 5
+      draws: 0
+      unknown: 0
+      win_percentage: 58.3
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - ahon-6-day-3-lhipkram-vs-doc-pau
+  - second-sight-4-lhipkram-vs-el-quiel
+  - ahon-7-day-2-lhipkram-vs-marshall-bonifacio
+  - zoning-a-lhipkram-jonas-vs-dilim-sibil
+  - aspakan-5-lhipkram-vs-mocks-wun
+  - ahon-8-day-2-lhipkram-vs-sixth-threat
+  - second-sight-6-shehyee-vs-lhipkram
+  - zoning-2018-frooz-vs-lhipkram
+  - bwelta-balentong-5-lhipkram-vs-jonas
+  - ahon-9-day-2-mhot-sur-henyo-vs-lhipkram-jonas
+  - gubat-8-lhipkram-vs-j-blaque
+  - zoning-2019-lhipkram-vs-g-clown
+  - ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+  - the-fliptop-festival-day-1-sinio-tipsy-d-vs-lhipkram-jonas
+  - unibersikulo-8-lhipkram-vs-lanzeta
+  - ahon-11-day-2-lhipkram-vs-hazky
+  - zoning-12-lhipkram-vs-kregga
+  - unibersikulo-9-lhipkram-vs-jonas
+  - ahon-12-day-2-m-zhayt-vs-lhipkram
+  - zoning-15-lhipkram-vs-j-king
+  - ahon-13-day-1-lhipkram-vs-apoc
+  - bwelta-balentong-10-gl-vs-lhipkram
+  - ahon-14-day-2-lhipkram-vs-goriong-talas
+  - zoning-17-lhipkram-vs-sirdeo
+  - pakusganay-8-sak-maestro-vs-lhipkram
+  - ahon-15-day-1-lhipkram-vs-sayadd
+  - second-sight-14-lhipkram-vs-aubrey
+  - unibersikulo-13-lhipkram-vs-k-ram
+  - bwelta-balentong-12-lhipkram-vs-ban
+  - ahon-16-day-2-lhipkram-vs-katana
+  - gubat-16-lhipkram-vs-saint-ice
+  - ahon-17-day-1-lhipkram-vs-zend-luke
+  opponents:
+  - apoc
+  - aubrey
+  - ban
+  - dilim
+  - doc-pau
+  - el-quiel
+  - frooz
+  - g-clown
+  - gl
+  - goriong-talas
+  - hazky
+  - j-blaque
+  - j-king
+  - jonas
+  - k-ram
+  - katana
+  - kregga
+  - lanzeta
+  - m-zhayt
+  - marshall-bonifacio
+  - mhot
+  - mocks-wun
+  - pistolero
+  - romano
+  - saint-ice
+  - sak-maestro
+  - sayadd
+  - shehyee
+  - shernan
+  - sibil
+  - sinio
+  - sirdeo
+  - sixth-threat
+  - sur-henyo
+  - tipsy-d
+  - zend-luke
+  events:
+  - ahon-10-day-2
+  - ahon-11-day-2
+  - ahon-12-day-2
+  - ahon-13-day-1
+  - ahon-14-day-2
+  - ahon-15-day-1
+  - ahon-16-day-2
+  - ahon-17-day-1
+  - ahon-6-day-3
+  - ahon-7-day-2
+  - ahon-8-day-2
+  - ahon-9-day-2
+  - aspakan-5
+  - bwelta-balentong-10
+  - bwelta-balentong-12
+  - bwelta-balentong-5
+  - gubat-16
+  - gubat-8
+  - pakusganay-8
+  - second-sight-14
+  - second-sight-4
+  - second-sight-6
+  - the-fliptop-festival-day-1
+  - unibersikulo-13
+  - unibersikulo-8
+  - unibersikulo-9
+  - zoning-12
+  - zoning-15
+  - zoning-17
+  - zoning-2018
+  - zoning-2019
+  - zoning-a
+  head_to_head:
+    doc-pau:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-6-day-3-lhipkram-vs-doc-pau
+    el-quiel:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-4-lhipkram-vs-el-quiel
+    marshall-bonifacio:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-7-day-2-lhipkram-vs-marshall-bonifacio
+    dilim:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-a-lhipkram-jonas-vs-dilim-sibil
+    sibil:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-a-lhipkram-jonas-vs-dilim-sibil
+    mocks-wun:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - aspakan-5-lhipkram-vs-mocks-wun
+    sixth-threat:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-8-day-2-lhipkram-vs-sixth-threat
+    shehyee:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-6-shehyee-vs-lhipkram
+    frooz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-2018-frooz-vs-lhipkram
+    jonas:
+      battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+      battle_ids:
+      - bwelta-balentong-5-lhipkram-vs-jonas
+      - unibersikulo-9-lhipkram-vs-jonas
+    mhot:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-9-day-2-mhot-sur-henyo-vs-lhipkram-jonas
+    sur-henyo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-9-day-2-mhot-sur-henyo-vs-lhipkram-jonas
+    j-blaque:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-8-lhipkram-vs-j-blaque
+    g-clown:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-2019-lhipkram-vs-g-clown
+    shernan:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+    m-zhayt:
+      battles: 2
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+      - ahon-12-day-2-m-zhayt-vs-lhipkram
+    pistolero:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+    romano:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+    sinio:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - the-fliptop-festival-day-1-sinio-tipsy-d-vs-lhipkram-jonas
+    tipsy-d:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - the-fliptop-festival-day-1-sinio-tipsy-d-vs-lhipkram-jonas
+    lanzeta:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-8-lhipkram-vs-lanzeta
+    hazky:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-11-day-2-lhipkram-vs-hazky
+    kregga:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-12-lhipkram-vs-kregga
+    j-king:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-15-lhipkram-vs-j-king
+    apoc:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-13-day-1-lhipkram-vs-apoc
+    gl:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-10-gl-vs-lhipkram
+    goriong-talas:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-14-day-2-lhipkram-vs-goriong-talas
+    sirdeo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-17-lhipkram-vs-sirdeo
+    sak-maestro:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-8-sak-maestro-vs-lhipkram
+    sayadd:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-15-day-1-lhipkram-vs-sayadd
+    aubrey:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-14-lhipkram-vs-aubrey
+    k-ram:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-13-lhipkram-vs-k-ram
+    ban:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-12-lhipkram-vs-ban
+    katana:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-2-lhipkram-vs-katana
+    saint-ice:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-16-lhipkram-vs-saint-ice
+    zend-luke:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-17-day-1-lhipkram-vs-zend-luke
+  media:
+    total_views: 74721000
+    videos_with_views: 31
+    avg_duration_seconds: 2110
+    longest_battle_seconds: 3265

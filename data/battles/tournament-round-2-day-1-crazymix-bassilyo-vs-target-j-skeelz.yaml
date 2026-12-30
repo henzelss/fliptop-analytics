@@ -1,0 +1,32 @@
+id: tournament-round-2-day-1-crazymix-bassilyo-vs-target-j-skeelz
+rapper_a: Crazymix / Bassilyo
+rapper_b: Target / J Skeelz
+team_a: &id001
+- crazymix
+- bassilyo
+team_b: &id002
+- target
+- j-skeelz
+participants:
+- crazymix
+- bassilyo
+- target
+- j-skeelz
+event_id: tournament-round-2-day-1
+event_name: Tournament Round 2 (Day 1)
+event_date: '2013-07-19'
+battle_format: 2v2
+tournament: Dos Por Dos 2013
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

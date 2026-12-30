@@ -1,0 +1,41 @@
+id: gubat
+name: Gubat
+event_date: '2014-04-25'
+year: 2014
+location: CAP Center, Osmena Blvd., Metro Cebu, Cebu, Philippines
+division: null
+venue: CAP Center, Osmena Blvd., Metro Cebu, Cebu, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- aelekz
+- asser
+- batang-rebelde
+- batang-x
+- ejo
+- fangs
+- fongger
+- g-spot
+- lazta
+- mac-t
+- mackata
+- makii
+- mastamine
+- range
+- thike
+- tweng
+- w-beat
+- zeus
+battle_ids:
+- gubat-asser-vs-ejo
+- gubat-fongger-vs-batang-rebelde
+- gubat-thike-vs-makii
+- gubat-tweng-vs-batang-x
+- gubat-mac-t-g-spot-vs-lazta-mastamine
+- gubat-fangs-vs-zeus
+- gubat-aelekz-vs-range
+- gubat-mackata-vs-w-beat
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

@@ -1,0 +1,39 @@
+id: ahon-11-day-1
+name: Ahon 11 (Day 1)
+event_date: '2020-12-01'
+year: 2020
+location: Quarantine Battle
+division: null
+venue: Quarantine Battle
+tournament: null
+tournament_results: null
+participating_rappers:
+- batang-rebelde
+- batas
+- cnine
+- damsa
+- duma
+- goriong-talas
+- invictus
+- jonas
+- lanzeta
+- lil-weng
+- m-zhayt
+- marshall-bonifacio
+- mastafeat
+- pistolero
+- slockone
+- supremo
+battle_ids:
+- ahon-11-day-1-batas-vs-pistolero
+- ahon-11-day-1-m-zhayt-vs-invictus
+- ahon-11-day-1-jonas-vs-cnine
+- ahon-11-day-1-goriong-talas-vs-batang-rebelde
+- ahon-11-day-1-damsa-vs-mastafeat
+- ahon-11-day-1-lanzeta-vs-marshall-bonifacio
+- ahon-11-day-1-lil-weng-vs-slockone
+- ahon-11-day-1-duma-vs-supremo
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

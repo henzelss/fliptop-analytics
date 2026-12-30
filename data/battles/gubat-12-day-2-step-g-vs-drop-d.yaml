@@ -1,0 +1,38 @@
+id: gubat-12-day-2-step-g-vs-drop-d
+rapper_a: step-g
+rapper_b: drop-d
+team_a:
+- step-g
+team_b:
+- drop-d
+participants:
+- step-g
+- drop-d
+event_id: gubat-12-day-2
+event_name: Gubat 12 (Day 2)
+event_date: '2023-09-30'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: step-g
+loser: drop-d
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: H5p5Qnh1XE4
+  url: https://www.youtube.com/watch?v=H5p5Qnh1XE4
+  title: FlipTop - $tep G vs Drop D
+  published_at: null
+  view_count: 172000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1396
+  duration_formatted: '23:16'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=H5p5Qnh1XE4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

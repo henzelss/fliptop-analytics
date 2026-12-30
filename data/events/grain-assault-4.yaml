@@ -1,0 +1,37 @@
+id: grain-assault-4
+name: Grain Assault 4
+event_date: '2013-02-08'
+year: 2013
+location: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+division: null
+venue: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+tournament: Isabuhay 2013
+tournament_results: null
+participating_rappers:
+- 2khelle
+- andy-g
+- blkd
+- bogchick
+- el-d-no
+- flip
+- g-clown
+- gin
+- goriong-talas
+- jade-wunn
+- ranieboy
+- sparo
+- thike
+- third-d
+- tipsy-d
+- yelshawn
+battle_ids:
+- grain-assault-4-andy-g-vs-flip
+- grain-assault-4-tipsy-d-third-d-vs-thike-g-clown
+- grain-assault-4-goriong-talas-vs-sparo
+- grain-assault-4-bogchick-yelshawn-vs-2khelle-el-d-no
+- grain-assault-4-blkd-vs-gin
+- grain-assault-4-jade-wunn-vs-ranieboy
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

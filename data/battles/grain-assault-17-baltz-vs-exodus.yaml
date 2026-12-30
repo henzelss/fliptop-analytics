@@ -1,0 +1,38 @@
+id: grain-assault-17-baltz-vs-exodus
+rapper_a: baltz
+rapper_b: exodus
+team_a:
+- baltz
+team_b:
+- exodus
+participants:
+- baltz
+- exodus
+event_id: grain-assault-17
+event_name: Grain Assault 17
+event_date: '2026-03-21'
+battle_format: 1v1
+tournament: Langit Lupa 2026
+tournament_round: null
+is_judged: true
+rounds: null
+winner: baltz
+loser: exodus
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: OepVPDWPxeo
+  url: https://www.youtube.com/watch?v=OepVPDWPxeo
+  title: FlipTop - Baltz vs Exodus @ Langit Lupa 2026
+  published_at: null
+  view_count: 460000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1982
+  duration_formatted: '33:02'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=OepVPDWPxeo
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

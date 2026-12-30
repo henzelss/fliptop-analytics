@@ -1,0 +1,38 @@
+id: won-minutes-davao-plaridhel-vs-jr-zero
+rapper_a: plaridhel
+rapper_b: jr-zero
+team_a:
+- plaridhel
+team_b:
+- jr-zero
+participants:
+- plaridhel
+- jr-zero
+event_id: won-minutes-davao
+event_name: Won Minutes (Davao)
+event_date: '2019-03-29'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: jr-zero
+loser: plaridhel
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: eb2aZkIcs2k
+  url: https://www.youtube.com/watch?v=eb2aZkIcs2k
+  title: FlipTop - Plaridhel vs JR Zero
+  published_at: null
+  view_count: 114000
+  like_count: null
+  comment_count: null
+  duration_seconds: 657
+  duration_formatted: '10:57'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=eb2aZkIcs2k
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

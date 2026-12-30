@@ -1,0 +1,54 @@
+id: second-sight-loonie-vs-gap
+rapper_a: loonie
+rapper_b: gap
+team_a:
+- loonie
+team_b:
+- gap
+participants:
+- loonie
+- gap
+event_id: second-sight
+event_name: Second Sight
+event_date: '2010-03-20'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: loonie
+loser: gap
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: sm_XzM8EvyI
+  url: https://www.youtube.com/watch?v=sm_XzM8EvyI
+  title: FlipTop - Loonie vs Gap pt. 1
+  published_at: null
+  view_count: 9700000
+  like_count: null
+  comment_count: null
+  duration_seconds: 635
+  duration_formatted: '10:35'
+  parts:
+  - label: Part 1
+    video_id: sm_XzM8EvyI
+    url: https://www.youtube.com/watch?v=sm_XzM8EvyI
+    title: FlipTop - Loonie vs Gap pt. 1
+    view_count: 5900000
+    duration_seconds: 401
+    duration_formatted: '6:41'
+  - label: Part 2
+    video_id: nnkf1YVfFq4
+    url: https://www.youtube.com/watch?v=nnkf1YVfFq4
+    title: FlipTop - Loonie vs Gap pt. 2
+    view_count: 3800000
+    duration_seconds: 234
+    duration_formatted: '3:54'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=nnkf1YVfFq4
+- https://www.youtube.com/watch?v=sm_XzM8EvyI
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

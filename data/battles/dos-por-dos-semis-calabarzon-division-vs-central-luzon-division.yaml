@@ -1,0 +1,34 @@
+id: dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+rapper_a: Calabarzon Division
+rapper_b: Central Luzon Division
+team_a: []
+team_b: []
+participants:
+- zaito
+- rapido
+- mizayld
+- icaruz
+- batang-rebelde
+- akt
+- kamandag
+- tipsy-d
+- third-d
+- sayantipiko
+event_id: dos-por-dos-semis
+event_name: Dos Por Dos Semis
+event_date: '2012-07-06'
+battle_format: other
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: null
+loser: null
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

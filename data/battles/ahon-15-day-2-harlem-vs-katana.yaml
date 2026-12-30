@@ -1,0 +1,38 @@
+id: ahon-15-day-2-harlem-vs-katana
+rapper_a: harlem
+rapper_b: katana
+team_a:
+- harlem
+team_b:
+- katana
+participants:
+- harlem
+- katana
+event_id: ahon-15-day-2
+event_name: Ahon 15 (Day 2)
+event_date: '2024-12-21'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: katana
+loser: harlem
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: nF94vBh9Ac0
+  url: https://www.youtube.com/watch?v=nF94vBh9Ac0
+  title: FlipTop - Harlem vs Katana
+  published_at: null
+  view_count: 1300000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2570
+  duration_formatted: '42:50'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=nF94vBh9Ac0
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

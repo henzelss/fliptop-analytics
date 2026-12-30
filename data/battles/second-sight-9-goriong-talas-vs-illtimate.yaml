@@ -1,0 +1,38 @@
+id: second-sight-9-goriong-talas-vs-illtimate
+rapper_a: goriong-talas
+rapper_b: illtimate
+team_a:
+- goriong-talas
+team_b:
+- illtimate
+participants:
+- goriong-talas
+- illtimate
+event_id: second-sight-9
+event_name: Second Sight 9
+event_date: '2021-06-02'
+battle_format: 1v1
+tournament: Isabuhay 2021
+tournament_round: null
+is_judged: true
+rounds: null
+winner: goriong-talas
+loser: illtimate
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 4EkD9bZHBKw
+  url: https://www.youtube.com/watch?v=4EkD9bZHBKw
+  title: FlipTop - Goriong Talas vs Illtimate @ Isabuhay 2021
+  published_at: null
+  view_count: 283000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1660
+  duration_formatted: '27:40'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=4EkD9bZHBKw
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

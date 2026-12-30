@@ -1,0 +1,42 @@
+id: oro-mata-malupet-don-busabos-vs-stiff-fukuda
+rapper_a: Malupet / Don Busabos
+rapper_b: Stiff / Fukuda
+team_a: &id002
+- malupet
+- don-busabos
+team_b: &id001
+- stiff
+- fukuda
+participants:
+- malupet
+- don-busabos
+- stiff
+- fukuda
+event_id: oro-mata
+event_name: Oro/Mata
+event_date: '2014-05-09'
+battle_format: 2v2
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: uE_UF8eUd5o
+  url: https://www.youtube.com/watch?v=uE_UF8eUd5o
+  title: FlipTop - Malupet/Don Busabos vs Stiffler/Fukuda
+  published_at: null
+  view_count: 230000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2476
+  duration_formatted: '41:16'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=uE_UF8eUd5o
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

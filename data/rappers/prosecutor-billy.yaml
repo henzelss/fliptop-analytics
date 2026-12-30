@@ -1,0 +1,174 @@
+id: prosecutor-billy
+stage_name: Prosecutor Billy
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2011-11-05'
+year_joined: 2011
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 8
+    verified_battles: 8
+    wins: 4
+    losses: 4
+    draws: 0
+    unknown: 0
+    win_percentage: 50.0
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 3
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 8
+      verified_battles: 8
+      wins: 4
+      losses: 4
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 2
+      verified_battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - gapo-de-gulat-2-prosecutor-billy-vs-aklas
+  - ahon-3-prosecutor-billy-vs-singleshot
+  - hukuman-prosecutor-billy-vs-andy-g
+  - aspakan-prosecutor-billy-vs-el-d-no
+  - ahon-4-day-1-prosecutor-billy-vs-batang-x
+  - second-sight-2-notorious-vs-prosecutor-billy
+  - zoning-quarter-finals-kris-delano-vs-prosecutor-billy
+  - aspakan-3-prosecutor-billy-vs-j-king
+  opponents:
+  - aklas
+  - andy-g
+  - batang-x
+  - el-d-no
+  - j-king
+  - kris-delano
+  - notorious
+  - singleshot
+  events:
+  - ahon-3
+  - ahon-4-day-1
+  - aspakan
+  - aspakan-3
+  - gapo-de-gulat-2
+  - hukuman
+  - second-sight-2
+  - zoning-quarter-finals
+  head_to_head:
+    aklas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gapo-de-gulat-2-prosecutor-billy-vs-aklas
+    singleshot:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-3-prosecutor-billy-vs-singleshot
+    andy-g:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - hukuman-prosecutor-billy-vs-andy-g
+    el-d-no:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - aspakan-prosecutor-billy-vs-el-d-no
+    batang-x:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-4-day-1-prosecutor-billy-vs-batang-x
+    notorious:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-2-notorious-vs-prosecutor-billy
+    kris-delano:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-quarter-finals-kris-delano-vs-prosecutor-billy
+    j-king:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-3-prosecutor-billy-vs-j-king
+  media:
+    total_views: 2928000
+    videos_with_views: 8
+    avg_duration_seconds: 1224
+    longest_battle_seconds: 1641
+previous_names:
+- B.I.L.L.Y

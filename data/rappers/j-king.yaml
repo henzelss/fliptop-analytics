@@ -1,0 +1,369 @@
+id: j-king
+stage_name: J-King
+real_name: null
+division: Central Luzon
+hometown: Cabanatuan
+reppin:
+- Cmpro
+- Outright
+- 3GS
+- Teritoryo
+debut_date: '2015-10-10'
+year_joined: 2015
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/j-king
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 23
+    verified_battles: 23
+    wins: 11
+    losses: 12
+    draws: 0
+    unknown: 0
+    win_percentage: 47.8
+    current_win_streak: 1
+    current_loss_streak: 0
+    longest_win_streak: 3
+    longest_loss_streak: 4
+  by_format:
+    1v1:
+      battles: 20
+      verified_battles: 20
+      wins: 9
+      losses: 11
+      draws: 0
+      unknown: 0
+      win_percentage: 45.0
+    2v2:
+      battles: 3
+      verified_battles: 3
+      wins: 2
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 66.7
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 9
+      verified_battles: 9
+      wins: 4
+      losses: 5
+      draws: 0
+      unknown: 0
+      win_percentage: 44.4
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - aspakan-3-prosecutor-billy-vs-j-king
+  - ahon-6-day-1-j-king-vs-aelekz
+  - grain-assault-7-pistolero-vs-j-king
+  - aspakan-4-tipsy-d-vs-j-king
+  - bwelta-balentong-3-j-king-vs-fangs
+  - ahon-7-day-2-j-king-vs-jonas
+  - kabanata-thike-hazky-vs-j-king-romano
+  - bwelta-balentong-4-j-king-romano-vs-maxford-snob
+  - aspakan-5-sinio-tipsy-d-vs-j-king-romano
+  - ahon-8-day-1-j-king-vs-poison-13
+  - second-sight-6-sayadd-vs-j-king
+  - bwelta-balentong-5-shehyee-vs-j-king
+  - ahon-9-day-1-j-king-vs-tatz-maven
+  - gubat-8-j-king-vs-martin
+  - unibersikulo-7-sur-henyo-vs-j-king
+  - ahon-10-day-2-j-king-vs-cripli
+  - unibersikulo-8-batas-vs-j-king
+  - zoning-14-fukuda-vs-j-king
+  - zoning-15-lhipkram-vs-j-king
+  - ahon-13-day-2-j-king-vs-jdee
+  - second-sight-11-zaito-vs-j-king
+  - bwelta-balentong-10-j-king-vs-sirdeo
+  - zoning-20-thike-vs-j-king
+  opponents:
+  - aelekz
+  - batas
+  - cripli
+  - fangs
+  - fukuda
+  - hazky
+  - jdee
+  - jonas
+  - lhipkram
+  - martin
+  - maxford
+  - pistolero
+  - poison-13
+  - prosecutor-billy
+  - sayadd
+  - shehyee
+  - sinio
+  - sirdeo
+  - snob
+  - sur-henyo
+  - tatz-maven
+  - thike
+  - tipsy-d
+  - zaito
+  events:
+  - ahon-10-day-2
+  - ahon-13-day-2
+  - ahon-6-day-1
+  - ahon-7-day-2
+  - ahon-8-day-1
+  - ahon-9-day-1
+  - aspakan-3
+  - aspakan-4
+  - aspakan-5
+  - bwelta-balentong-10
+  - bwelta-balentong-3
+  - bwelta-balentong-4
+  - bwelta-balentong-5
+  - grain-assault-7
+  - gubat-8
+  - kabanata
+  - second-sight-11
+  - second-sight-6
+  - unibersikulo-7
+  - unibersikulo-8
+  - zoning-14
+  - zoning-15
+  - zoning-20
+  head_to_head:
+    prosecutor-billy:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - aspakan-3-prosecutor-billy-vs-j-king
+    aelekz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-6-day-1-j-king-vs-aelekz
+    pistolero:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-7-pistolero-vs-j-king
+    tipsy-d:
+      battles: 2
+      wins: 0
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-4-tipsy-d-vs-j-king
+      - aspakan-5-sinio-tipsy-d-vs-j-king-romano
+    fangs:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-3-j-king-vs-fangs
+    jonas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-7-day-2-j-king-vs-jonas
+    thike:
+      battles: 2
+      wins: 2
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - kabanata-thike-hazky-vs-j-king-romano
+      - zoning-20-thike-vs-j-king
+    hazky:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - kabanata-thike-hazky-vs-j-king-romano
+    maxford:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-4-j-king-romano-vs-maxford-snob
+    snob:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-4-j-king-romano-vs-maxford-snob
+    sinio:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-5-sinio-tipsy-d-vs-j-king-romano
+    poison-13:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-8-day-1-j-king-vs-poison-13
+    sayadd:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-6-sayadd-vs-j-king
+    shehyee:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-5-shehyee-vs-j-king
+    tatz-maven:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-9-day-1-j-king-vs-tatz-maven
+    martin:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-8-j-king-vs-martin
+    sur-henyo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-7-sur-henyo-vs-j-king
+    cripli:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-10-day-2-j-king-vs-cripli
+    batas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-8-batas-vs-j-king
+    fukuda:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-14-fukuda-vs-j-king
+    lhipkram:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-15-lhipkram-vs-j-king
+    jdee:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-2-j-king-vs-jdee
+    zaito:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-11-zaito-vs-j-king
+    sirdeo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-10-j-king-vs-sirdeo
+  media:
+    total_views: 68500000
+    videos_with_views: 23
+    avg_duration_seconds: 1811
+    longest_battle_seconds: 2427

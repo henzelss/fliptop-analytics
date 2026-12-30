@@ -1,0 +1,224 @@
+id: atoms
+stage_name: Atoms
+real_name: null
+division: Metro Manila
+hometown: Polangui, Albay
+reppin:
+- 7 Heads Production
+- The Hagda
+debut_date: '2024-08-03'
+year_joined: 2024
+titles:
+- Dos Por Dos² 2024 Champion
+source_urls:
+- https://www.fliptop.com.ph/emcees/atoms
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 7
+    verified_battles: 7
+    wins: 3
+    losses: 4
+    draws: 0
+    unknown: 0
+    win_percentage: 42.9
+    current_win_streak: 0
+    current_loss_streak: 3
+    longest_win_streak: 3
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 3
+      verified_battles: 3
+      wins: 0
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    2v2:
+      battles: 3
+      verified_battles: 3
+      wins: 3
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+    royal_rumble:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    tournament:
+      battles: 3
+      verified_battles: 3
+      wins: 3
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-2024-luzon-3-atoms-vs-caytriyu
+  - second-sight-13-jawz-bisente-vs-atoms-cygnus
+  - gubat-14-negho-gy-pamoso-vs-atoms-cygnus
+  - ahon-15-day-2-caspher-hespero-vs-atoms-cygnus
+  - zoning-19-atoms-vs-sickreto
+  - zoning-21-atoms-vs-class-g
+  - ahon-16-day-1-gl-vs-keelan-vs-3rdy-vs-bagsik-vs-atoms
+  opponents:
+  - 3rdy
+  - bagsik
+  - bisente
+  - caspher
+  - caytriyu
+  - class-g
+  - gl
+  - hespero
+  - jawz
+  - keelan
+  - negho-gy
+  - pamoso
+  - sickreto
+  events:
+  - ahon-15-day-2
+  - ahon-16-day-1
+  - gubat-14
+  - second-sight-13
+  - won-minutes-2024-luzon-3
+  - zoning-19
+  - zoning-21
+  head_to_head:
+    caytriyu:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - won-minutes-2024-luzon-3-atoms-vs-caytriyu
+    jawz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-13-jawz-bisente-vs-atoms-cygnus
+    bisente:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-13-jawz-bisente-vs-atoms-cygnus
+    negho-gy:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-14-negho-gy-pamoso-vs-atoms-cygnus
+    pamoso:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-14-negho-gy-pamoso-vs-atoms-cygnus
+    caspher:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-15-day-2-caspher-hespero-vs-atoms-cygnus
+    hespero:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-15-day-2-caspher-hespero-vs-atoms-cygnus
+    sickreto:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-19-atoms-vs-sickreto
+    class-g:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-21-atoms-vs-class-g
+    gl:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-1-gl-vs-keelan-vs-3rdy-vs-bagsik-vs-atoms
+    keelan:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-1-gl-vs-keelan-vs-3rdy-vs-bagsik-vs-atoms
+    3rdy:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-1-gl-vs-keelan-vs-3rdy-vs-bagsik-vs-atoms
+    bagsik:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-1-gl-vs-keelan-vs-3rdy-vs-bagsik-vs-atoms
+  media:
+    total_views: 4575000
+    videos_with_views: 7
+    avg_duration_seconds: 2684
+    longest_battle_seconds: 3788

@@ -1,0 +1,558 @@
+id: jonas
+stage_name: Jonas
+real_name: null
+division: Calabarzon
+hometown: Cavite
+reppin:
+- Breezy Music
+- Anak Ng Madre
+- Beats By Foe
+- 3GS
+debut_date: '2011-12-17'
+year_joined: 2011
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/jonas
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 38
+    verified_battles: 35
+    wins: 23
+    losses: 12
+    draws: 0
+    unknown: 0
+    win_percentage: 65.7
+    current_win_streak: 5
+    current_loss_streak: 0
+    longest_win_streak: 5
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 32
+      verified_battles: 32
+      wins: 22
+      losses: 10
+      draws: 0
+      unknown: 0
+      win_percentage: 68.8
+    2v2:
+      battles: 3
+      verified_battles: 3
+      wins: 1
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 33.3
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 7
+      verified_battles: 7
+      wins: 2
+      losses: 5
+      draws: 0
+      unknown: 0
+      win_percentage: 28.6
+    exhibition:
+      battles: 3
+      verified_battles: 3
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - bara-ko-barako-batang-rebelde-vs-jonas
+  - ahon-6-day-3-jonas-vs-onaks
+  - grain-assault-7-jonas-vs-ej-power
+  - second-sight-4-damsa-vs-jonas
+  - bwelta-balentong-3-romano-vs-jonas
+  - unibersikulo-4-m-zhayt-vs-jonas
+  - ahon-7-day-2-j-king-vs-jonas
+  - zoning-a-lhipkram-jonas-vs-dilim-sibil
+  - bwelta-balentong-4-invictus-vs-jonas
+  - ahon-8-day-1-jonas-vs-cripli
+  - second-sight-6-batas-vs-jonas
+  - zoning-2018-jonas-vs-hazky
+  - bwelta-balentong-5-lhipkram-vs-jonas
+  - ahon-9-day-2-mhot-sur-henyo-vs-lhipkram-jonas
+  - gubat-8-asser-vs-jonas
+  - pakusganay-6-kregga-vs-jonas
+  - ahon-10-day-2-jonas-vs-range
+  - the-fliptop-festival-day-1-sinio-tipsy-d-vs-lhipkram-jonas
+  - second-sight-8-jonas-vs-pareng-elbiz
+  - bwelta-balentong-7-day-2-jonas-vs-sayadd
+  - ahon-11-day-1-jonas-vs-cnine
+  - grain-assault-11-jonas-vs-batang-rebelde
+  - grain-assault-11-m-zhayt-jonas-vs-one-lie-ace-slockone
+  - zoning-12-jonas-vs-onlison
+  - unibersikulo-9-lhipkram-vs-jonas
+  - ahon-12-day-2-shernan-vs-jonas
+  - zoning-14-jonas-vs-sirdeo
+  - ahon-13-day-2-jonas-vs-tweng
+  - gubat-12-day-1-jonas-vs-castillo
+  - ahon-14-day-1-jonas-vs-k-ram
+  - second-sight-12-jonas-vs-plazma
+  - ahon-15-day-2-jonas-vs-zend-luke
+  - second-sight-14-jonas-vs-saint-ice
+  - bwelta-balentong-12-jonas-vs-frooz
+  - ahon-16-day-1-jonas-vs-emar-industriya
+  - second-sight-15-day-1-jonas-vs-empithri
+  - gubat-16-jonas-vs-ban
+  - ahon-17-day-1-zaito-vs-jonas
+  opponents:
+  - asser
+  - ban
+  - batang-rebelde
+  - batas
+  - castillo
+  - cnine
+  - cripli
+  - damsa
+  - dilim
+  - ej-power
+  - emar-industriya
+  - empithri
+  - frooz
+  - hazky
+  - invictus
+  - j-king
+  - k-ram
+  - kregga
+  - lhipkram
+  - m-zhayt
+  - mhot
+  - onaks
+  - one-lie-ace
+  - onlison
+  - pareng-elbiz
+  - plazma
+  - range
+  - romano
+  - saint-ice
+  - sayadd
+  - shernan
+  - sibil
+  - sinio
+  - sirdeo
+  - slockone
+  - sur-henyo
+  - tipsy-d
+  - tweng
+  - zaito
+  - zend-luke
+  events:
+  - ahon-10-day-2
+  - ahon-11-day-1
+  - ahon-12-day-2
+  - ahon-13-day-2
+  - ahon-14-day-1
+  - ahon-15-day-2
+  - ahon-16-day-1
+  - ahon-17-day-1
+  - ahon-6-day-3
+  - ahon-7-day-2
+  - ahon-8-day-1
+  - ahon-9-day-2
+  - bara-ko-barako
+  - bwelta-balentong-12
+  - bwelta-balentong-3
+  - bwelta-balentong-4
+  - bwelta-balentong-5
+  - bwelta-balentong-7-day-2
+  - grain-assault-11
+  - grain-assault-7
+  - gubat-12-day-1
+  - gubat-16
+  - gubat-8
+  - pakusganay-6
+  - second-sight-12
+  - second-sight-14
+  - second-sight-15-day-1
+  - second-sight-4
+  - second-sight-6
+  - second-sight-8
+  - the-fliptop-festival-day-1
+  - unibersikulo-4
+  - unibersikulo-9
+  - zoning-12
+  - zoning-14
+  - zoning-2018
+  - zoning-a
+  head_to_head:
+    batang-rebelde:
+      battles: 2
+      wins: 0
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bara-ko-barako-batang-rebelde-vs-jonas
+      - grain-assault-11-jonas-vs-batang-rebelde
+    onaks:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-6-day-3-jonas-vs-onaks
+    ej-power:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-7-jonas-vs-ej-power
+    damsa:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-4-damsa-vs-jonas
+    romano:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-3-romano-vs-jonas
+    m-zhayt:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-4-m-zhayt-vs-jonas
+    j-king:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-7-day-2-j-king-vs-jonas
+    dilim:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-a-lhipkram-jonas-vs-dilim-sibil
+    sibil:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-a-lhipkram-jonas-vs-dilim-sibil
+    invictus:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-4-invictus-vs-jonas
+    cripli:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-8-day-1-jonas-vs-cripli
+    batas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-6-batas-vs-jonas
+    hazky:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-2018-jonas-vs-hazky
+    lhipkram:
+      battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+      battle_ids:
+      - bwelta-balentong-5-lhipkram-vs-jonas
+      - unibersikulo-9-lhipkram-vs-jonas
+    mhot:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-9-day-2-mhot-sur-henyo-vs-lhipkram-jonas
+    sur-henyo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-9-day-2-mhot-sur-henyo-vs-lhipkram-jonas
+    asser:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-8-asser-vs-jonas
+    kregga:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-6-kregga-vs-jonas
+    range:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-10-day-2-jonas-vs-range
+    sinio:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - the-fliptop-festival-day-1-sinio-tipsy-d-vs-lhipkram-jonas
+    tipsy-d:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - the-fliptop-festival-day-1-sinio-tipsy-d-vs-lhipkram-jonas
+    pareng-elbiz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-8-jonas-vs-pareng-elbiz
+    sayadd:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-7-day-2-jonas-vs-sayadd
+    cnine:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-11-day-1-jonas-vs-cnine
+    one-lie-ace:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - grain-assault-11-m-zhayt-jonas-vs-one-lie-ace-slockone
+    slockone:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - grain-assault-11-m-zhayt-jonas-vs-one-lie-ace-slockone
+    onlison:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-12-jonas-vs-onlison
+    shernan:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-12-day-2-shernan-vs-jonas
+    sirdeo:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-14-jonas-vs-sirdeo
+    tweng:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-13-day-2-jonas-vs-tweng
+    castillo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-12-day-1-jonas-vs-castillo
+    k-ram:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-14-day-1-jonas-vs-k-ram
+    plazma:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-12-jonas-vs-plazma
+    zend-luke:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-15-day-2-jonas-vs-zend-luke
+    saint-ice:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-14-jonas-vs-saint-ice
+    frooz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-12-jonas-vs-frooz
+    emar-industriya:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-16-day-1-jonas-vs-emar-industriya
+    empithri:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-15-day-1-jonas-vs-empithri
+    ban:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-16-jonas-vs-ban
+    zaito:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-17-day-1-zaito-vs-jonas
+  media:
+    total_views: 97525000
+    videos_with_views: 37
+    avg_duration_seconds: 1863
+    longest_battle_seconds: 2670

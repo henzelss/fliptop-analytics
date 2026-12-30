@@ -1,0 +1,39 @@
+id: unibersikulo-12
+name: Unibersikulo 12
+event_date: '2024-06-29'
+year: 2024
+location: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+division: null
+venue: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+tournament: Isabuhay 2024
+tournament_results: null
+participating_rappers:
+- batang-rebelde
+- bisente
+- blzr
+- cripli
+- dodong-saypa
+- ej-power
+- freek
+- frooz
+- gl
+- jawz
+- lord-manuel
+- philos
+- romano
+- shaboy
+- sur-henyo
+- tipsy-d
+battle_ids:
+- unibersikulo-12-tipsy-d-vs-batang-rebelde
+- unibersikulo-12-ej-power-vs-romano
+- unibersikulo-12-sur-henyo-vs-gl
+- unibersikulo-12-frooz-vs-cripli
+- unibersikulo-12-bisente-vs-jawz
+- unibersikulo-12-blzr-vs-freek
+- unibersikulo-12-lord-manuel-vs-philos
+- unibersikulo-12-shaboy-vs-dodong-saypa
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

@@ -1,0 +1,39 @@
+id: ahon-6-day-3
+name: Ahon 6 (Day 3)
+event_date: '2015-12-13'
+year: 2015
+location: San Juan Gym, N. Domingo, San Juan City, Metro Manila, Philippines
+division: null
+venue: San Juan Gym, N. Domingo, San Juan City, Metro Manila, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- akt
+- blackfaith
+- crazy3ck
+- doc-pau
+- ej-power
+- el-quiel
+- hazky
+- jigsaw
+- jonas
+- lhipkram
+- maxford
+- mhot
+- onaks
+- poison-13
+- prince-rhyme
+- sibil
+battle_ids:
+- ahon-6-day-3-hazky-vs-blackfaith
+- ahon-6-day-3-lhipkram-vs-doc-pau
+- ahon-6-day-3-ej-power-vs-el-quiel
+- ahon-6-day-3-jonas-vs-onaks
+- ahon-6-day-3-poison-13-vs-crazy3ck
+- ahon-6-day-3-jigsaw-vs-prince-rhyme
+- ahon-6-day-3-mhot-vs-sibil
+- ahon-6-day-3-akt-vs-maxford
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

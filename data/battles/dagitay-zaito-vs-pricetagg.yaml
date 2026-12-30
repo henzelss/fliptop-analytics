@@ -1,0 +1,38 @@
+id: dagitay-zaito-vs-pricetagg
+rapper_a: zaito
+rapper_b: pricetagg
+team_a:
+- zaito
+team_b:
+- pricetagg
+participants:
+- zaito
+- pricetagg
+event_id: dagitay
+event_name: Dagitay
+event_date: '2012-07-28'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: pricetagg
+loser: zaito
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: PCNfLqPOmSg
+  url: https://www.youtube.com/watch?v=PCNfLqPOmSg
+  title: FlipTop - Zaito vs PriceTagg
+  published_at: '2012-09-06T05:35:13-07:00'
+  view_count: 3100000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1472
+  duration_formatted: '24:32'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=PCNfLqPOmSg
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

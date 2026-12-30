@@ -1,0 +1,38 @@
+id: ahon-verb-vs-mike-makata
+rapper_a: verb
+rapper_b: mike-makata
+team_a:
+- verb
+team_b:
+- mike-makata
+participants:
+- verb
+- mike-makata
+event_id: ahon
+event_name: Ahon
+event_date: '2010-05-15'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: verb
+loser: mike-makata
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: oiaPWXuhLeY
+  url: https://www.youtube.com/watch?v=oiaPWXuhLeY
+  title: FlipTop - Verb vs Mike Makata
+  published_at: null
+  view_count: 412000
+  like_count: null
+  comment_count: null
+  duration_seconds: 590
+  duration_formatted: '9:50'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=oiaPWXuhLeY
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

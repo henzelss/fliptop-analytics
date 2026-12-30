@@ -1,0 +1,38 @@
+id: unibersikulo-9-lhipkram-vs-jonas
+rapper_a: lhipkram
+rapper_b: jonas
+team_a:
+- lhipkram
+team_b:
+- jonas
+participants:
+- lhipkram
+- jonas
+event_id: unibersikulo-9
+event_name: Unibersikulo 9
+event_date: '2021-06-06'
+battle_format: 1v1
+tournament: Isabuhay 2020
+tournament_round: null
+is_judged: true
+rounds: null
+winner: lhipkram
+loser: jonas
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: ZmJhgW1ZxVc
+  url: https://www.youtube.com/watch?v=ZmJhgW1ZxVc
+  title: FlipTop - Lhipkram vs Jonas
+  published_at: null
+  view_count: 1500000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1718
+  duration_formatted: '28:38'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=ZmJhgW1ZxVc
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,54 @@
+id: down-n-south
+name: Down N South
+event_date: '2010-09-25'
+year: 2010
+location: Friday`s Super Club, Las Pinas City, Philippines
+division: null
+venue: Friday`s Super Club, Las Pinas City, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- abra
+- aklas
+- andy-g
+- apekz
+- apoc
+- blkd
+- caliber
+- damsa
+- flict-g
+- fuego
+- goriong-talas
+- harlem
+- juan-lazy
+- kahir
+- kris-delano
+- libs
+- one3d
+- prot-g
+- rbto
+- redd-blot
+- sayadd
+- sincity
+- skarm
+- smugglaz
+- verb
+- zaito
+battle_ids:
+- down-n-south-skarm-vs-sincity
+- down-n-south-damsa-vs-smugglaz
+- down-n-south-abra-vs-zaito
+- down-n-south-fuego-vs-kris-delano
+- down-n-south-juan-lazy-vs-flict-g
+- down-n-south-blkd-vs-sayadd
+- down-n-south-prot-g-vs-rbto
+- down-n-south-one3d-vs-libs
+- down-n-south-aklas-vs-kahir
+- down-n-south-apoc-vs-verb
+- down-n-south-harlem-vs-caliber
+- down-n-south-apekz-vs-andy-g
+- down-n-south-goriong-talas-vs-redd-blot
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

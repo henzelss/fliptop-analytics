@@ -1,0 +1,38 @@
+id: aspakan-3-badang-vs-romano
+rapper_a: badang
+rapper_b: romano
+team_a:
+- badang
+team_b:
+- romano
+participants:
+- badang
+- romano
+event_id: aspakan-3
+event_name: Aspakan 3
+event_date: '2015-10-10'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: romano
+loser: badang
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: f6xKMWLHy-Y
+  url: https://www.youtube.com/watch?v=f6xKMWLHy-Y
+  title: FlipTop - Badang vs Romano
+  published_at: '2015-11-23T02:46:14-08:00'
+  view_count: 2600000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2076
+  duration_formatted: '34:36'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=f6xKMWLHy-Y
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

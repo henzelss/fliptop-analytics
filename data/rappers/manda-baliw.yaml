@@ -1,0 +1,285 @@
+id: manda-baliw
+stage_name: Manda Baliw
+real_name: null
+division: Metro Manila
+hometown: Antipolo
+reppin:
+- Mybngthugs
+- WPCHood
+- Alyansa Paikot
+- RIHIPMO
+- Antipolo’s Finest
+debut_date: '2022-10-15'
+year_joined: 2022
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/manda-baliw
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 16
+    verified_battles: 15
+    wins: 10
+    losses: 5
+    draws: 0
+    unknown: 0
+    win_percentage: 66.7
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 5
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 15
+      verified_battles: 15
+      wins: 10
+      losses: 5
+      draws: 0
+      unknown: 0
+      win_percentage: 66.7
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 4
+      verified_battles: 4
+      wins: 2
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - unibersikulo-11-bagsik-vs-manda-baliw
+  - zoning-15-m-zhayt-manda-baliw-vs-k-ram-slockone
+  - ahon-13-day-1-manda-baliw-vs-gameboy
+  - second-sight-11-manda-baliw-vs-vitrum
+  - zoning-16-cnine-vs-manda-baliw
+  - bwelta-balentong-10-batang-rebelde-vs-manda-baliw
+  - ahon-14-day-1-zaki-vs-manda-baliw
+  - bwelta-balentong-11-manda-baliw-vs-katana
+  - ahon-15-day-1-manda-baliw-vs-meraj
+  - second-sight-14-manda-baliw-vs-ban
+  - unibersikulo-13-zaito-vs-manda-baliw
+  - ahon-16-day-1-manda-baliw-vs-slockone
+  - second-sight-15-day-1-harlem-vs-manda-baliw
+  - zoning-22-sak-maestro-vs-manda-baliw
+  - bwelta-balentong-13-poison-13-vs-manda-baliw
+  - ahon-17-day-1-hazky-vs-manda-baliw
+  opponents:
+  - bagsik
+  - ban
+  - batang-rebelde
+  - cnine
+  - gameboy
+  - harlem
+  - hazky
+  - k-ram
+  - katana
+  - m-zhayt
+  - meraj
+  - poison-13
+  - sak-maestro
+  - slockone
+  - vitrum
+  - zaito
+  - zaki
+  events:
+  - ahon-13-day-1
+  - ahon-14-day-1
+  - ahon-15-day-1
+  - ahon-16-day-1
+  - ahon-17-day-1
+  - bwelta-balentong-10
+  - bwelta-balentong-11
+  - bwelta-balentong-13
+  - second-sight-11
+  - second-sight-14
+  - second-sight-15-day-1
+  - unibersikulo-11
+  - unibersikulo-13
+  - zoning-15
+  - zoning-16
+  - zoning-22
+  head_to_head:
+    bagsik:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-11-bagsik-vs-manda-baliw
+    m-zhayt:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-15-m-zhayt-manda-baliw-vs-k-ram-slockone
+    k-ram:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-15-m-zhayt-manda-baliw-vs-k-ram-slockone
+    slockone:
+      battles: 2
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-15-m-zhayt-manda-baliw-vs-k-ram-slockone
+      - ahon-16-day-1-manda-baliw-vs-slockone
+    gameboy:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-13-day-1-manda-baliw-vs-gameboy
+    vitrum:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-11-manda-baliw-vs-vitrum
+    cnine:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-16-cnine-vs-manda-baliw
+    batang-rebelde:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-10-batang-rebelde-vs-manda-baliw
+    zaki:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-14-day-1-zaki-vs-manda-baliw
+    katana:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-11-manda-baliw-vs-katana
+    meraj:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-15-day-1-manda-baliw-vs-meraj
+    ban:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-14-manda-baliw-vs-ban
+    zaito:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-13-zaito-vs-manda-baliw
+    harlem:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-15-day-1-harlem-vs-manda-baliw
+    sak-maestro:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-22-sak-maestro-vs-manda-baliw
+    poison-13:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-13-poison-13-vs-manda-baliw
+    hazky:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-1-hazky-vs-manda-baliw
+  media:
+    total_views: 28946000
+    videos_with_views: 15
+    avg_duration_seconds: 2123
+    longest_battle_seconds: 3081

@@ -1,0 +1,38 @@
+id: write-off-way-day-1-uno-mas-vs-yv
+rapper_a: uno-mas
+rapper_b: yv
+team_a:
+- uno-mas
+team_b:
+- yv
+participants:
+- uno-mas
+- yv
+event_id: write-off-way-day-1
+event_name: Write Off Way (Day 1)
+event_date: '2026-05-23'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: yv
+loser: uno-mas
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: n4z0MA1GC6Y
+  url: https://www.youtube.com/watch?v=n4z0MA1GC6Y
+  title: FlipTop - Uno Mas vs YV
+  published_at: null
+  view_count: 182000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2164
+  duration_formatted: '36:04'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=n4z0MA1GC6Y
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

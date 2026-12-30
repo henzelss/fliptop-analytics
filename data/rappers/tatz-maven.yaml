@@ -1,0 +1,176 @@
+id: tatz-maven
+stage_name: Tatz Maven
+real_name: null
+division: Mindanao
+hometown: General Santos City
+reppin:
+- Uprising
+- Pangkat Magat
+- OSD
+debut_date: '2015-11-27'
+year_joined: 2015
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/tatz-maven
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 8
+    verified_battles: 8
+    wins: 4
+    losses: 4
+    draws: 0
+    unknown: 0
+    win_percentage: 50.0
+    current_win_streak: 0
+    current_loss_streak: 3
+    longest_win_streak: 2
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 8
+      verified_battles: 8
+      wins: 4
+      losses: 4
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - 082-magnitude-3-tatz-maven-vs-dosage
+  - pakusganay-2-cool-kidd-vs-tatz-maven
+  - ahon-7-day-1-poison-13-vs-tatz-maven
+  - pakusganay-3-tatz-maven-vs-marshall-bonifacio
+  - ahon-8-day-2-invictus-vs-tatz-maven
+  - pakusganay-4-sixth-threat-vs-tatz-maven
+  - ahon-9-day-1-j-king-vs-tatz-maven
+  - pakusganay-5-fukuda-vs-tatz-maven
+  opponents:
+  - cool-kidd
+  - dosage
+  - fukuda
+  - invictus
+  - j-king
+  - marshall-bonifacio
+  - poison-13
+  - sixth-threat
+  events:
+  - 082-magnitude-3
+  - ahon-7-day-1
+  - ahon-8-day-2
+  - ahon-9-day-1
+  - pakusganay-2
+  - pakusganay-3
+  - pakusganay-4
+  - pakusganay-5
+  head_to_head:
+    dosage:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - 082-magnitude-3-tatz-maven-vs-dosage
+    cool-kidd:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-2-cool-kidd-vs-tatz-maven
+    poison-13:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-7-day-1-poison-13-vs-tatz-maven
+    marshall-bonifacio:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-3-tatz-maven-vs-marshall-bonifacio
+    invictus:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-8-day-2-invictus-vs-tatz-maven
+    sixth-threat:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-4-sixth-threat-vs-tatz-maven
+    j-king:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-9-day-1-j-king-vs-tatz-maven
+    fukuda:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-5-fukuda-vs-tatz-maven
+  media:
+    total_views: 8575000
+    videos_with_views: 8
+    avg_duration_seconds: 1419
+    longest_battle_seconds: 1669

@@ -1,0 +1,323 @@
+id: melchrist
+stage_name: Melchrist
+real_name: null
+division: Metro Manila
+hometown: Batangas & Iligan
+reppin:
+- Mongol Unit
+- Aki Rhyme State
+debut_date: '2010-11-12'
+year_joined: 2010
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/melchrist
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 17
+    verified_battles: 17
+    wins: 8
+    losses: 9
+    draws: 0
+    unknown: 0
+    win_percentage: 47.1
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 3
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 13
+      verified_battles: 13
+      wins: 6
+      losses: 7
+      draws: 0
+      unknown: 0
+      win_percentage: 46.2
+    2v2:
+      battles: 4
+      verified_battles: 4
+      wins: 2
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 8
+      verified_battles: 8
+      wins: 5
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 62.5
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - sabong-sumulong-blkd-vs-melchrist
+  - ahon-2-day-2-asero-vs-melchrist
+  - bara-ko-barako-goriong-talas-vs-melchrist
+  - fliptop-ilocos-norte-melchrist-vs-notorious
+  - grain-assault-3-melchrist-papew-vs-dopee-malupet
+  - dos-por-dos-zoning-aklas-sayadd-vs-melchrist-papew
+  - dos-por-dos-semis-melchrist-papew-vs-harlem-juan-lazy
+  - kataga-melchrist-vs-troublesome
+  - ahon-4-day-1-melchrist-vs-rudic
+  - pakusganay-mac-t-g-spot-vs-melchrist-papew
+  - unibersikulo-2-negatibo-vs-melchrist
+  - second-sight-2-melchrist-vs-maxford
+  - kataga-2-melchrist-vs-pareng-elbiz
+  - zoning-semifinals-melchrist-vs-kris-delano
+  - ahon-5-day-1-batas-vs-melchrist
+  - unibersikulo-4-melchrist-vs-pistolero
+  - ahon-7-day-2-melchrist-vs-romano
+  opponents:
+  - aklas
+  - asero
+  - batas
+  - blkd
+  - dopee
+  - g-spot
+  - goriong-talas
+  - harlem
+  - juan-lazy
+  - kris-delano
+  - mac-t
+  - malupet
+  - maxford
+  - negatibo
+  - notorious
+  - pareng-elbiz
+  - pistolero
+  - romano
+  - rudic
+  - sayadd
+  - troublesome
+  events:
+  - ahon-2-day-2
+  - ahon-4-day-1
+  - ahon-5-day-1
+  - ahon-7-day-2
+  - bara-ko-barako
+  - dos-por-dos-semis
+  - dos-por-dos-zoning
+  - fliptop-ilocos-norte
+  - grain-assault-3
+  - kataga
+  - kataga-2
+  - pakusganay
+  - sabong-sumulong
+  - second-sight-2
+  - unibersikulo-2
+  - unibersikulo-4
+  - zoning-semifinals
+  head_to_head:
+    blkd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - sabong-sumulong-blkd-vs-melchrist
+    asero:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-2-day-2-asero-vs-melchrist
+    goriong-talas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bara-ko-barako-goriong-talas-vs-melchrist
+    notorious:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - fliptop-ilocos-norte-melchrist-vs-notorious
+    dopee:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-3-melchrist-papew-vs-dopee-malupet
+    malupet:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-3-melchrist-papew-vs-dopee-malupet
+    aklas:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - dos-por-dos-zoning-aklas-sayadd-vs-melchrist-papew
+    sayadd:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - dos-por-dos-zoning-aklas-sayadd-vs-melchrist-papew
+    harlem:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - dos-por-dos-semis-melchrist-papew-vs-harlem-juan-lazy
+    juan-lazy:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - dos-por-dos-semis-melchrist-papew-vs-harlem-juan-lazy
+    troublesome:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - kataga-melchrist-vs-troublesome
+    rudic:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-4-day-1-melchrist-vs-rudic
+    mac-t:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-mac-t-g-spot-vs-melchrist-papew
+    g-spot:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-mac-t-g-spot-vs-melchrist-papew
+    negatibo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-2-negatibo-vs-melchrist
+    maxford:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-2-melchrist-vs-maxford
+    pareng-elbiz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - kataga-2-melchrist-vs-pareng-elbiz
+    kris-delano:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-semifinals-melchrist-vs-kris-delano
+    batas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-5-day-1-batas-vs-melchrist
+    pistolero:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-4-melchrist-vs-pistolero
+    romano:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-7-day-2-melchrist-vs-romano
+  media:
+    total_views: 12020000
+    videos_with_views: 17
+    avg_duration_seconds: 1339
+    longest_battle_seconds: 2047

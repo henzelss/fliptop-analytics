@@ -1,0 +1,42 @@
+id: zoning-a-lhipkram-jonas-vs-dilim-sibil
+rapper_a: Lhipkram / Jonas
+rapper_b: Dilim / Sibil
+team_a: &id002
+- lhipkram
+- jonas
+team_b: &id001
+- dilim
+- sibil
+participants:
+- lhipkram
+- jonas
+- dilim
+- sibil
+event_id: zoning-a
+event_name: Zoning (A)
+event_date: '2017-06-16'
+battle_format: 2v2
+tournament: Dos Por Dos 2017
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: vO8La8-5Ztg
+  url: https://www.youtube.com/watch?v=vO8La8-5Ztg
+  title: FlipTop - Jonas/Lhipkram vs Dilim/Sibil @ DosPorDos 2017
+  published_at: null
+  view_count: 1800000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2324
+  duration_formatted: '38:44'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=vO8La8-5Ztg
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,488 @@
+id: rapido
+stage_name: Rapido
+real_name: null
+division: Calabarzon
+hometown: Cavite
+reppin:
+- SundaloniSadam
+- Team DF
+debut_date: '2011-12-17'
+year_joined: 2011
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/rapido
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 24
+    verified_battles: 22
+    wins: 9
+    losses: 12
+    draws: 1
+    unknown: 1
+    win_percentage: 40.9
+    current_win_streak: 1
+    current_loss_streak: 0
+    longest_win_streak: 2
+    longest_loss_streak: 5
+  by_format:
+    1v1:
+      battles: 18
+      verified_battles: 17
+      wins: 6
+      losses: 10
+      draws: 1
+      unknown: 0
+      win_percentage: 35.3
+    2v2:
+      battles: 5
+      verified_battles: 5
+      wins: 3
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 60.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 11
+      verified_battles: 10
+      wins: 4
+      losses: 6
+      draws: 0
+      unknown: 0
+      win_percentage: 40.0
+    exhibition:
+      battles: 0
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - bara-ko-barako-papew-vs-rapido
+  - grain-assault-3-apoc-dhictah-vs-rapido-batang-rebelde
+  - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+  - kataga-crazymix-vs-rapido
+  - ahon-4-day-2-rapido-vs-mocks-wun
+  - pakusganay-maxford-malupet-vs-icaruz-rapido
+  - tournament-round-2-day-2-icaruz-rapido-vs-dopee-snob
+  - tournament-semis-frooz-pareng-elbiz-vs-icaruz-rapido
+  - unibersikulo-2-rapido-mocks-wun-vs-lil-sisa-hearty
+  - grain-assault-5-sinio-vs-rapido
+  - second-sight-2-rapido-vs-goriong-talas
+  - kataga-2-rapido-vs-hizuka
+  - zoning-semifinals-batas-vs-rapido
+  - grain-assault-6-rapido-vs-shernan
+  - gubat-3-rapido-vs-asser
+  - 082-magnitude-3-rapido-vs-silent-effect
+  - ahon-6-day-1-rapido-vs-sayadd
+  - grain-assault-7-rapido-vs-romano
+  - aspakan-4-rapido-vs-asser-2
+  - bwelta-balentong-3-smugglaz-vs-rapido
+  - unibersikulo-4-rapido-vs-damsa
+  - ahon-7-day-2-rapido-vs-badang
+  - second-sight-12-g-clown-vs-rapido
+  - ahon-15-day-3-rapido-vs-mastafeat
+  opponents:
+  - akt
+  - apoc
+  - asser
+  - badang
+  - batang-rebelde
+  - batas
+  - crazymix
+  - damsa
+  - dhictah
+  - dopee
+  - frooz
+  - g-clown
+  - goriong-talas
+  - hearty
+  - hizuka
+  - icaruz
+  - kamandag
+  - lil-sisa
+  - malupet
+  - mastafeat
+  - maxford
+  - mizayld
+  - mocks-wun
+  - papew
+  - pareng-elbiz
+  - romano
+  - sayadd
+  - sayantipiko
+  - shernan
+  - silent-effect
+  - sinio
+  - smugglaz
+  - snob
+  - third-d
+  - tipsy-d
+  - zaito
+  events:
+  - 082-magnitude-3
+  - ahon-15-day-3
+  - ahon-4-day-2
+  - ahon-6-day-1
+  - ahon-7-day-2
+  - aspakan-4
+  - bara-ko-barako
+  - bwelta-balentong-3
+  - dos-por-dos-semis
+  - grain-assault-3
+  - grain-assault-5
+  - grain-assault-6
+  - grain-assault-7
+  - gubat-3
+  - kataga
+  - kataga-2
+  - pakusganay
+  - second-sight-12
+  - second-sight-2
+  - tournament-round-2-day-2
+  - tournament-semis
+  - unibersikulo-2
+  - unibersikulo-4
+  - zoning-semifinals
+  head_to_head:
+    papew:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bara-ko-barako-papew-vs-rapido
+    apoc:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-3-apoc-dhictah-vs-rapido-batang-rebelde
+    dhictah:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-3-apoc-dhictah-vs-rapido-batang-rebelde
+    zaito:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    mizayld:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    icaruz:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    batang-rebelde:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    akt:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    kamandag:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    tipsy-d:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    third-d:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    sayantipiko:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    crazymix:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - kataga-crazymix-vs-rapido
+    mocks-wun:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-4-day-2-rapido-vs-mocks-wun
+    maxford:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-maxford-malupet-vs-icaruz-rapido
+    malupet:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-maxford-malupet-vs-icaruz-rapido
+    snob:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-round-2-day-2-icaruz-rapido-vs-dopee-snob
+    dopee:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-round-2-day-2-icaruz-rapido-vs-dopee-snob
+    frooz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tournament-semis-frooz-pareng-elbiz-vs-icaruz-rapido
+    pareng-elbiz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tournament-semis-frooz-pareng-elbiz-vs-icaruz-rapido
+    lil-sisa:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-2-rapido-mocks-wun-vs-lil-sisa-hearty
+    hearty:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-2-rapido-mocks-wun-vs-lil-sisa-hearty
+    sinio:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-5-sinio-vs-rapido
+    goriong-talas:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-2-rapido-vs-goriong-talas
+    hizuka:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - kataga-2-rapido-vs-hizuka
+    batas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-semifinals-batas-vs-rapido
+    shernan:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-6-rapido-vs-shernan
+    asser:
+      battles: 2
+      wins: 0
+      losses: 1
+      draws: 1
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-3-rapido-vs-asser
+      - aspakan-4-rapido-vs-asser-2
+    silent-effect:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - 082-magnitude-3-rapido-vs-silent-effect
+    sayadd:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-6-day-1-rapido-vs-sayadd
+    romano:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - grain-assault-7-rapido-vs-romano
+    smugglaz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-3-smugglaz-vs-rapido
+    damsa:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-4-rapido-vs-damsa
+    badang:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-7-day-2-rapido-vs-badang
+    g-clown:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-12-g-clown-vs-rapido
+    mastafeat:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-15-day-3-rapido-vs-mastafeat
+  media:
+    total_views: 83781000
+    videos_with_views: 22
+    avg_duration_seconds: 1812
+    longest_battle_seconds: 2461

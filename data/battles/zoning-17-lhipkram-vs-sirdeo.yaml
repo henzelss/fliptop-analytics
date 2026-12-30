@@ -1,0 +1,38 @@
+id: zoning-17-lhipkram-vs-sirdeo
+rapper_a: lhipkram
+rapper_b: sirdeo
+team_a:
+- lhipkram
+team_b:
+- sirdeo
+participants:
+- lhipkram
+- sirdeo
+event_id: zoning-17
+event_name: Zoning 17
+event_date: '2024-06-01'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: lhipkram
+loser: sirdeo
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 0R8EkQKxA8Y
+  url: https://www.youtube.com/watch?v=0R8EkQKxA8Y
+  title: FlipTop - Lhipkram vs SirDeo
+  published_at: null
+  view_count: 1200000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2403
+  duration_formatted: '40:03'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=0R8EkQKxA8Y
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

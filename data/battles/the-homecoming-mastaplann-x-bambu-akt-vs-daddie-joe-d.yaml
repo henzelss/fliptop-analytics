@@ -1,0 +1,38 @@
+id: the-homecoming-mastaplann-x-bambu-akt-vs-daddie-joe-d
+rapper_a: akt
+rapper_b: daddie-joe-d
+team_a:
+- akt
+team_b:
+- daddie-joe-d
+participants:
+- akt
+- daddie-joe-d
+event_id: the-homecoming-mastaplann-x-bambu
+event_name: The Homecoming - MastaPlann x Bambu
+event_date: '2012-04-14'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: akt
+loser: daddie-joe-d
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: hGSMHOzoHJU
+  url: https://www.youtube.com/watch?v=hGSMHOzoHJU
+  title: FlipTop - Nico vs Daddie Joe D @ The Homecoming, MastaPlann x Bambu
+  published_at: null
+  view_count: 218000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1479
+  duration_formatted: '24:39'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=hGSMHOzoHJU
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,38 @@
+id: won-minutes-2024-luzon-3-blizzard-vs-sensei
+rapper_a: blizzard
+rapper_b: sensei
+team_a:
+- blizzard
+team_b:
+- sensei
+participants:
+- blizzard
+- sensei
+event_id: won-minutes-2024-luzon-3
+event_name: Won Minutes 2024 (Luzon 3)
+event_date: '2024-08-03'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sensei
+loser: blizzard
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: dA7SyMGymN4
+  url: https://www.youtube.com/watch?v=dA7SyMGymN4
+  title: FlipTop - Blizzard vs Sensei
+  published_at: null
+  view_count: 125000
+  like_count: null
+  comment_count: null
+  duration_seconds: 781
+  duration_formatted: '13:01'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=dA7SyMGymN4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

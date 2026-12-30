@@ -1,0 +1,127 @@
+id: blitzen
+stage_name: Blitzen
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2026-03-21'
+year_joined: 2026
+titles: []
+source_urls:
+- https://battlerapph.com/battles/si7ick-vs-blitzen
+- https://www.fliptop.com.ph/tournaments/langit-lupa-2026
+- https://www.fliptop.com.ph/videos/battle/write-off-way-2-day-2
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 4
+    verified_battles: 4
+    wins: 3
+    losses: 1
+    draws: 0
+    unknown: 0
+    win_percentage: 75.0
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 3
+    longest_loss_streak: 1
+  by_format:
+    1v1:
+      battles: 4
+      verified_battles: 4
+      wins: 3
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 75.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 4
+      verified_battles: 4
+      wins: 3
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 75.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - grain-assault-17-blitzen-vs-vld
+  - write-off-way-day-1-blitzen-vs-john-delo
+  - write-off-way-2-day-2-si7ick-vs-blitzen
+  - ahon-17-day-2-blitzen-vs-steven
+  opponents:
+  - john-delo
+  - si7ick
+  - steven
+  - vld
+  events:
+  - ahon-17-day-2
+  - grain-assault-17
+  - write-off-way-2-day-2
+  - write-off-way-day-1
+  head_to_head:
+    vld:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-17-blitzen-vs-vld
+    john-delo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - write-off-way-day-1-blitzen-vs-john-delo
+    si7ick:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - write-off-way-2-day-2-si7ick-vs-blitzen
+    steven:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-2-blitzen-vs-steven
+  media:
+    total_views: 1762000
+    videos_with_views: 3
+    avg_duration_seconds: 2192
+    longest_battle_seconds: 2333

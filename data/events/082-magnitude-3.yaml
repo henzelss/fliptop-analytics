@@ -1,0 +1,42 @@
+id: 082-magnitude-3
+name: 082 Magnitude 3
+event_date: '2015-11-27'
+year: 2015
+location: CAP Auditorium, Rizal Street, Poblacion District, Metro Davao, Philippines
+division: null
+venue: CAP Auditorium, Rizal Street, Poblacion District, Metro Davao, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- badang
+- cool-kidd
+- dave-ill
+- dopee
+- dosage
+- fukuda
+- g-spot
+- hizuka
+- kregga
+- maxford
+- nikki
+- onlison
+- pistolero
+- rapido
+- silent-effect
+- snob
+- stiff
+- tatz-maven
+battle_ids:
+- 082-magnitude-3-badang-vs-g-spot
+- 082-magnitude-3-pistolero-vs-nikki
+- 082-magnitude-3-kregga-vs-maxford
+- 082-magnitude-3-rapido-vs-silent-effect
+- 082-magnitude-3-dopee-vs-onlison
+- 082-magnitude-3-cool-kidd-vs-stiff
+- 082-magnitude-3-hizuka-vs-dave-ill
+- 082-magnitude-3-snob-vs-fukuda
+- 082-magnitude-3-tatz-maven-vs-dosage
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

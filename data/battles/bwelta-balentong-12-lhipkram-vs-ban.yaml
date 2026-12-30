@@ -1,0 +1,38 @@
+id: bwelta-balentong-12-lhipkram-vs-ban
+rapper_a: lhipkram
+rapper_b: ban
+team_a:
+- lhipkram
+team_b:
+- ban
+participants:
+- lhipkram
+- ban
+event_id: bwelta-balentong-12
+event_name: Bwelta Balentong 12
+event_date: '2025-09-20'
+battle_format: 1v1
+tournament: Isabuhay 2025
+tournament_round: null
+is_judged: true
+rounds: null
+winner: lhipkram
+loser: ban
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: mO3X6qzjpAo
+  url: https://www.youtube.com/watch?v=mO3X6qzjpAo
+  title: FlipTop - Lhipkram vs Ban @ Isabuhay 2025 Semifinals
+  published_at: null
+  view_count: 1800000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2743
+  duration_formatted: '45:43'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=mO3X6qzjpAo
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

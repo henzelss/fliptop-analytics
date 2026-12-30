@@ -1,0 +1,38 @@
+id: dos-por-dos-semis-apekz-vs-aklas
+rapper_a: apekz
+rapper_b: aklas
+team_a:
+- apekz
+team_b:
+- aklas
+participants:
+- apekz
+- aklas
+event_id: dos-por-dos-semis
+event_name: Dos Por Dos Semis
+event_date: '2012-07-06'
+battle_format: exhibition
+tournament: null
+tournament_round: null
+is_judged: false
+rounds: null
+winner: null
+loser: null
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: B2lUNjvFsmI
+  url: https://www.youtube.com/watch?v=B2lUNjvFsmI
+  title: FlipTop - Apekz vs Aklas
+  published_at: null
+  view_count: 3700000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1145
+  duration_formatted: '19:05'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=B2lUNjvFsmI
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: Promo / unjudged exhibition battle

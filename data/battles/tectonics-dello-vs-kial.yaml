@@ -1,0 +1,38 @@
+id: tectonics-dello-vs-kial
+rapper_a: dello
+rapper_b: kial
+team_a:
+- dello
+team_b:
+- kial
+participants:
+- dello
+- kial
+event_id: tectonics
+event_name: Tectonics
+event_date: '2010-12-04'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: dello
+loser: kial
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: BmOn5Vgbh_I
+  url: https://www.youtube.com/watch?v=BmOn5Vgbh_I
+  title: FlipTop - Dello vs Kial
+  published_at: null
+  view_count: 4900000
+  like_count: null
+  comment_count: null
+  duration_seconds: 973
+  duration_formatted: '16:13'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=BmOn5Vgbh_I
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

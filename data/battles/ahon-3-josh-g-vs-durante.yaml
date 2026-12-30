@@ -1,0 +1,38 @@
+id: ahon-3-josh-g-vs-durante
+rapper_a: josh-g
+rapper_b: durante
+team_a:
+- josh-g
+team_b:
+- durante
+participants:
+- josh-g
+- durante
+event_id: ahon-3
+event_name: Ahon 3
+event_date: '2011-12-10'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: josh-g
+loser: durante
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: cxQGj6YFX-o
+  url: https://www.youtube.com/watch?v=cxQGj6YFX-o
+  title: FlipTop - joshG vs Durante
+  published_at: null
+  view_count: 122000
+  like_count: null
+  comment_count: null
+  duration_seconds: 873
+  duration_formatted: '14:33'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=cxQGj6YFX-o
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

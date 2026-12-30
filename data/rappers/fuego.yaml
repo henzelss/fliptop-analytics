@@ -1,0 +1,148 @@
+id: fuego
+stage_name: Fuego
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2010-02-06'
+year_joined: 2010
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 6
+    verified_battles: 6
+    wins: 0
+    losses: 6
+    draws: 0
+    unknown: 0
+    win_percentage: 0.0
+    current_win_streak: 0
+    current_loss_streak: 6
+    longest_win_streak: 0
+    longest_loss_streak: 6
+  by_format:
+    1v1:
+      battles: 6
+      verified_battles: 6
+      wins: 0
+      losses: 6
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - grain-assault-prot-g-vs-fuego
+  - ahon-batas-vs-fuego
+  - bwelta-balentong-dhictah-vs-fuego
+  - down-n-south-fuego-vs-kris-delano
+  - tectonics-josh-g-vs-fuego
+  - silat-zain-azrai-vs-fuego
+  opponents:
+  - batas
+  - dhictah
+  - josh-g
+  - kris-delano
+  - prot-g
+  - zain-azrai
+  events:
+  - ahon
+  - bwelta-balentong
+  - down-n-south
+  - grain-assault
+  - silat
+  - tectonics
+  head_to_head:
+    prot-g:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-prot-g-vs-fuego
+    batas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-batas-vs-fuego
+    dhictah:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-dhictah-vs-fuego
+    kris-delano:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - down-n-south-fuego-vs-kris-delano
+    josh-g:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tectonics-josh-g-vs-fuego
+    zain-azrai:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - silat-zain-azrai-vs-fuego
+  media:
+    total_views: 12000000
+    videos_with_views: 6
+    avg_duration_seconds: 893
+    longest_battle_seconds: 1138

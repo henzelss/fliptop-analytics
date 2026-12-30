@@ -1,0 +1,38 @@
+id: zoning-21-zend-luke-vs-yuniko
+rapper_a: zend-luke
+rapper_b: yuniko
+team_a:
+- zend-luke
+team_b:
+- yuniko
+participants:
+- zend-luke
+- yuniko
+event_id: zoning-21
+event_name: Zoning 21
+event_date: '2025-10-25'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: zend-luke
+loser: yuniko
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: DRQi8u1BZVs
+  url: https://www.youtube.com/watch?v=DRQi8u1BZVs
+  title: FlipTop - Zend Luke vs Yuniko
+  published_at: null
+  view_count: 798000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2096
+  duration_formatted: '34:56'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=DRQi8u1BZVs
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

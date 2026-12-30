@@ -1,0 +1,38 @@
+id: pakusganay-cool-kidd-vs-psykadelik
+rapper_a: cool-kidd
+rapper_b: psykadelik
+team_a:
+- cool-kidd
+team_b:
+- psykadelik
+participants:
+- cool-kidd
+- psykadelik
+event_id: pakusganay
+event_name: Pakusganay
+event_date: '2013-03-02'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: cool-kidd
+loser: psykadelik
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: LKuTlQmJfmA
+  url: https://www.youtube.com/watch?v=LKuTlQmJfmA
+  title: FlipTop - Cool Kidd vs Psykadelik
+  published_at: null
+  view_count: 149000
+  like_count: null
+  comment_count: null
+  duration_seconds: 917
+  duration_formatted: '15:17'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=LKuTlQmJfmA
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

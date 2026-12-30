@@ -1,0 +1,38 @@
+id: write-off-way-day-1-fourth-tune-vs-xzvt
+rapper_a: fourth-tune
+rapper_b: xzvt
+team_a:
+- fourth-tune
+team_b:
+- xzvt
+participants:
+- fourth-tune
+- xzvt
+event_id: write-off-way-day-1
+event_name: Write Off Way (Day 1)
+event_date: '2026-05-23'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: fourth-tune
+loser: xzvt
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: h1wAYPbx1e4
+  url: https://www.youtube.com/watch?v=h1wAYPbx1e4
+  title: FlipTop - Fourth Tune vs XZVT
+  published_at: null
+  view_count: 178000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1864
+  duration_formatted: '31:04'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=h1wAYPbx1e4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

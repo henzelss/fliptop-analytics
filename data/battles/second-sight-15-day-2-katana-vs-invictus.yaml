@@ -1,0 +1,38 @@
+id: second-sight-15-day-2-katana-vs-invictus
+rapper_a: katana
+rapper_b: invictus
+team_a:
+- katana
+team_b:
+- invictus
+participants:
+- katana
+- invictus
+event_id: second-sight-15-day-2
+event_name: Second Sight 15 (Day 2)
+event_date: '2026-04-26'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: katana
+loser: invictus
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 1k6hPM09Qac
+  url: https://www.youtube.com/watch?v=1k6hPM09Qac
+  title: FlipTop - Katana vs Invictus
+  published_at: null
+  view_count: 1100000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2295
+  duration_formatted: '38:15'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=1k6hPM09Qac
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

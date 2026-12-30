@@ -1,0 +1,38 @@
+id: grain-assault-5-goriong-talas-vs-kris-delano
+rapper_a: goriong-talas
+rapper_b: kris-delano
+team_a:
+- goriong-talas
+team_b:
+- kris-delano
+participants:
+- goriong-talas
+- kris-delano
+event_id: grain-assault-5
+event_name: Grain Assault 5
+event_date: '2014-02-07'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: kris-delano
+loser: goriong-talas
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 6AifhCa39w4
+  url: https://www.youtube.com/watch?v=6AifhCa39w4
+  title: FlipTop - Spade vs Kris Delano
+  published_at: null
+  view_count: 294000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1352
+  duration_formatted: '22:32'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=6AifhCa39w4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

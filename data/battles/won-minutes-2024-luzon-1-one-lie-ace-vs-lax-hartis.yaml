@@ -1,0 +1,38 @@
+id: won-minutes-2024-luzon-1-one-lie-ace-vs-lax-hartis
+rapper_a: one-lie-ace
+rapper_b: lax-hartis
+team_a:
+- one-lie-ace
+team_b:
+- lax-hartis
+participants:
+- one-lie-ace
+- lax-hartis
+event_id: won-minutes-2024-luzon-1
+event_name: Won Minutes 2024 (Luzon 1)
+event_date: '2024-02-24'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: one-lie-ace
+loser: lax-hartis
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: MsUnIHqWlmY
+  url: https://www.youtube.com/watch?v=MsUnIHqWlmY
+  title: FlipTop - One Lie Ace vs Lax Hartis
+  published_at: null
+  view_count: 125000
+  like_count: null
+  comment_count: null
+  duration_seconds: 820
+  duration_formatted: '13:40'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=MsUnIHqWlmY
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

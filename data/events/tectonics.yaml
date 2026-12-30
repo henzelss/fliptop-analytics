@@ -1,0 +1,45 @@
+id: tectonics
+name: Tectonics
+event_date: '2010-12-04'
+year: 2010
+location: Katips Bar and Grillery, Katipunan Extension, Quezon City, Philippines
+division: null
+venue: Katips Bar and Grillery, Katipunan Extension, Quezon City, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- anygma
+- blasian
+- blkd
+- datu
+- dello
+- dhictah
+- dirtbag-dan
+- fuego
+- harlem
+- jedli
+- josh-g
+- kial
+- kris-delano
+- luck-loosh
+- nothingelse
+- plazma
+- shehyee
+- sincity
+- skarm
+- target
+battle_ids:
+- tectonics-anygma-vs-dirtbag-dan
+- tectonics-target-vs-datu
+- tectonics-skarm-vs-luck-loosh
+- tectonics-dello-vs-kial
+- tectonics-plazma-vs-kris-delano
+- tectonics-jedli-vs-blasian
+- tectonics-josh-g-vs-fuego
+- tectonics-shehyee-vs-blkd
+- tectonics-sincity-vs-nothingelse
+- tectonics-harlem-vs-dhictah
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

@@ -1,0 +1,38 @@
+id: bwelta-balentong-6-sixth-threat-vs-poison-13
+rapper_a: sixth-threat
+rapper_b: poison-13
+team_a:
+- sixth-threat
+team_b:
+- poison-13
+participants:
+- sixth-threat
+- poison-13
+event_id: bwelta-balentong-6
+event_name: Bwelta Balentong 6
+event_date: '2019-10-12'
+battle_format: 1v1
+tournament: Isabuhay 2019
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sixth-threat
+loser: poison-13
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: gkNYlG4e8hY
+  url: https://www.youtube.com/watch?v=gkNYlG4e8hY
+  title: FlipTop - Sixth Threat vs Poison13 @ Isabuhay 2019 Semi-Finals
+  published_at: null
+  view_count: 11000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1787
+  duration_formatted: '29:47'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=gkNYlG4e8hY
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

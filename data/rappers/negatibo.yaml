@@ -1,0 +1,150 @@
+id: negatibo
+stage_name: Negatibo
+real_name: null
+division: Metro Manila
+hometown: Quezon City
+reppin:
+- Martial Camp
+- Tuesday Troop
+- Konektado
+debut_date: '2010-11-12'
+year_joined: 2010
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/negatibo
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 5
+    verified_battles: 5
+    wins: 3
+    losses: 2
+    draws: 0
+    unknown: 0
+    win_percentage: 60.0
+    current_win_streak: 1
+    current_loss_streak: 0
+    longest_win_streak: 2
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 4
+      verified_battles: 4
+      wins: 3
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 75.0
+    2v2:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - sabong-sumulong-daddy-joe-d-vs-negatibo
+  - unibersikulo-negatibo-vs-caliber
+  - ahon-4-day-1-batang-rebelde-vs-negatibo
+  - tournament-zoning-target-j-skeelz-vs-negatibo-righteous1
+  - unibersikulo-2-negatibo-vs-melchrist
+  opponents:
+  - batang-rebelde
+  - caliber
+  - daddy-joe-d
+  - j-skeelz
+  - melchrist
+  - target
+  events:
+  - ahon-4-day-1
+  - sabong-sumulong
+  - tournament-zoning
+  - unibersikulo
+  - unibersikulo-2
+  head_to_head:
+    daddy-joe-d:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - sabong-sumulong-daddy-joe-d-vs-negatibo
+    caliber:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-negatibo-vs-caliber
+    batang-rebelde:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-4-day-1-batang-rebelde-vs-negatibo
+    target:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tournament-zoning-target-j-skeelz-vs-negatibo-righteous1
+    j-skeelz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tournament-zoning-target-j-skeelz-vs-negatibo-righteous1
+    melchrist:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-2-negatibo-vs-melchrist
+  media:
+    total_views: 4454000
+    videos_with_views: 5
+    avg_duration_seconds: 1505
+    longest_battle_seconds: 2786

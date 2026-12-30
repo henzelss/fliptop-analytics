@@ -1,0 +1,27 @@
+id: grain-assault-11
+name: Grain Assault 11
+event_date: '2021-06-01'
+year: 2021
+location: Quarantine Battle
+division: null
+venue: Quarantine Battle
+tournament: null
+tournament_results: null
+participating_rappers:
+- batang-rebelde
+- jdee
+- jonas
+- m-zhayt
+- numerhus
+- one-lie-ace
+- slockone
+- thike
+battle_ids:
+- grain-assault-11-jonas-vs-batang-rebelde
+- grain-assault-11-thike-vs-numerhus
+- grain-assault-11-slockone-vs-jdee
+- grain-assault-11-m-zhayt-jonas-vs-one-lie-ace-slockone
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

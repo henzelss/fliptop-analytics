@@ -1,0 +1,38 @@
+id: gubat-10-makii-vs-gi
+rapper_a: makii
+rapper_b: gi
+team_a:
+- makii
+team_b:
+- gi
+participants:
+- makii
+- gi
+event_id: gubat-10
+event_name: Gubat 10
+event_date: '2022-05-14'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: makii
+loser: gi
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: zCFALB8QkvQ
+  url: https://www.youtube.com/watch?v=zCFALB8QkvQ
+  title: FlipTop - Makii vs GI (2 Rounds Tagalog, 1 Round Bisaya)
+  published_at: null
+  view_count: 745000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2227
+  duration_formatted: '37:07'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=zCFALB8QkvQ
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

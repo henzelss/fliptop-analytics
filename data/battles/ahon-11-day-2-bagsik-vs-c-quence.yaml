@@ -1,0 +1,38 @@
+id: ahon-11-day-2-bagsik-vs-c-quence
+rapper_a: bagsik
+rapper_b: c-quence
+team_a:
+- bagsik
+team_b:
+- c-quence
+participants:
+- bagsik
+- c-quence
+event_id: ahon-11-day-2
+event_name: Ahon 11 (Day 2)
+event_date: '2020-12-02'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: c-quence
+loser: bagsik
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: yeKIOhMONxg
+  url: https://www.youtube.com/watch?v=yeKIOhMONxg
+  title: FlipTop - Bagsik vs C-Quence
+  published_at: null
+  view_count: 437000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1695
+  duration_formatted: '28:15'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=yeKIOhMONxg
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

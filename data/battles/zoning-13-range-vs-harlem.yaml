@@ -1,0 +1,38 @@
+id: zoning-13-range-vs-harlem
+rapper_a: range
+rapper_b: harlem
+team_a:
+- range
+team_b:
+- harlem
+participants:
+- range
+- harlem
+event_id: zoning-13
+event_name: Zoning 13
+event_date: '2021-06-07'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: harlem
+loser: range
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 84zTU423C4c
+  url: https://www.youtube.com/watch?v=84zTU423C4c
+  title: FlipTop - Range vs Harlem
+  published_at: '2021-10-16T05:33:47-07:00'
+  view_count: 1300000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1997
+  duration_formatted: '33:17'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=84zTU423C4c
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

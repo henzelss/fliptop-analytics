@@ -1,0 +1,38 @@
+id: gubat-8-j-king-vs-martin
+rapper_a: j-king
+rapper_b: martin
+team_a:
+- j-king
+team_b:
+- martin
+participants:
+- j-king
+- martin
+event_id: gubat-8
+event_name: Gubat 8
+event_date: '2019-04-13'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: j-king
+loser: martin
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: CyETE05hTTg
+  url: https://www.youtube.com/watch?v=CyETE05hTTg
+  title: FlipTop - J-King vs Martin
+  published_at: null
+  view_count: 1000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1699
+  duration_formatted: '28:19'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=CyETE05hTTg
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

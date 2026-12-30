@@ -1,0 +1,38 @@
+id: zoning-17-frinze-vs-hespero
+rapper_a: frinze
+rapper_b: hespero
+team_a:
+- frinze
+team_b:
+- hespero
+participants:
+- frinze
+- hespero
+event_id: zoning-17
+event_name: Zoning 17
+event_date: '2024-06-01'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: hespero
+loser: frinze
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: YoFx5KeltMQ
+  url: https://www.youtube.com/watch?v=YoFx5KeltMQ
+  title: FlipTop - Hespero vs Frinze
+  published_at: null
+  view_count: 186000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2223
+  duration_formatted: '37:03'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=YoFx5KeltMQ
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,30 @@
+id: bwelta-balentong
+name: Bwelta Balentong
+event_date: '2010-07-17'
+year: 2010
+location: Freedom Bar, Quezon City, Philippines
+division: null
+venue: Freedom Bar, Quezon City, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- abra
+- apekz
+- daddy-joe-d
+- dhictah
+- fuego
+- harlem
+- juan-lazy
+- shehyee
+- silencer
+- zaito
+battle_ids:
+- bwelta-balentong-zaito-vs-silencer
+- bwelta-balentong-abra-vs-harlem
+- bwelta-balentong-apekz-vs-daddy-joe-d
+- bwelta-balentong-shehyee-vs-juan-lazy
+- bwelta-balentong-dhictah-vs-fuego
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

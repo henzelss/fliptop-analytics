@@ -1,0 +1,38 @@
+id: unibersikulo-13-sirdeo-vs-shaboy
+rapper_a: sirdeo
+rapper_b: shaboy
+team_a:
+- sirdeo
+team_b:
+- shaboy
+participants:
+- sirdeo
+- shaboy
+event_id: unibersikulo-13
+event_name: Unibersikulo 13
+event_date: '2025-07-19'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: shaboy
+loser: sirdeo
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: zlu2YRX9Ve0
+  url: https://www.youtube.com/watch?v=zlu2YRX9Ve0
+  title: FlipTop - SirDeo vs Shaboy
+  published_at: null
+  view_count: 512000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2282
+  duration_formatted: '38:02'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=zlu2YRX9Ve0
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

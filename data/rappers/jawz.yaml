@@ -1,0 +1,204 @@
+id: jawz
+stage_name: Jawz
+real_name: null
+division: Metro Manila
+hometown: Tondo, Manila
+reppin:
+- '996'
+- 2Botts
+- All Goods
+debut_date: '2024-05-04'
+year_joined: 2024
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/jawz
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 7
+    verified_battles: 7
+    wins: 4
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 57.1
+    current_win_streak: 1
+    current_loss_streak: 0
+    longest_win_streak: 2
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 5
+      verified_battles: 5
+      wins: 4
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 80.0
+    2v2:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    royal_rumble:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    tournament:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-2024-luzon-2-jawz-vs-pamoso
+  - unibersikulo-12-bisente-vs-jawz
+  - second-sight-13-jawz-bisente-vs-atoms-cygnus
+  - zoning-19-jawz-vs-lord-manuel
+  - zoning-21-jawz-vs-dave-denver
+  - ahon-16-day-2-shaboy-vs-yuniko-vs-article-clipted-vs-crhyme-vs-jawz
+  - write-off-way-2-day-2-sensei-vs-jawz
+  opponents:
+  - article-clipted
+  - atoms
+  - bisente
+  - crhyme
+  - cygnus
+  - dave-denver
+  - lord-manuel
+  - pamoso
+  - sensei
+  - shaboy
+  - yuniko
+  events:
+  - ahon-16-day-2
+  - second-sight-13
+  - unibersikulo-12
+  - won-minutes-2024-luzon-2
+  - write-off-way-2-day-2
+  - zoning-19
+  - zoning-21
+  head_to_head:
+    pamoso:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-2024-luzon-2-jawz-vs-pamoso
+    bisente:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-12-bisente-vs-jawz
+    atoms:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-13-jawz-bisente-vs-atoms-cygnus
+    cygnus:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-13-jawz-bisente-vs-atoms-cygnus
+    lord-manuel:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-19-jawz-vs-lord-manuel
+    dave-denver:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-21-jawz-vs-dave-denver
+    shaboy:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-2-shaboy-vs-yuniko-vs-article-clipted-vs-crhyme-vs-jawz
+    yuniko:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-2-shaboy-vs-yuniko-vs-article-clipted-vs-crhyme-vs-jawz
+    article-clipted:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-2-shaboy-vs-yuniko-vs-article-clipted-vs-crhyme-vs-jawz
+    crhyme:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-2-shaboy-vs-yuniko-vs-article-clipted-vs-crhyme-vs-jawz
+    sensei:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - write-off-way-2-day-2-sensei-vs-jawz
+  media:
+    total_views: 3034000
+    videos_with_views: 7
+    avg_duration_seconds: 2417
+    longest_battle_seconds: 3925

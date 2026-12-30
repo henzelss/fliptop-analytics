@@ -1,0 +1,38 @@
+id: zoning-12-mastafeat-vs-sirdeo
+rapper_a: mastafeat
+rapper_b: sirdeo
+team_a:
+- mastafeat
+team_b:
+- sirdeo
+participants:
+- mastafeat
+- sirdeo
+event_id: zoning-12
+event_name: Zoning 12
+event_date: '2021-06-05'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sirdeo
+loser: mastafeat
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 0QXZ4Ujh4Ys
+  url: https://www.youtube.com/watch?v=0QXZ4Ujh4Ys
+  title: FlipTop - MastaFeat vs SirDeo
+  published_at: null
+  view_count: 870000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2240
+  duration_formatted: '37:20'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=0QXZ4Ujh4Ys
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,38 @@
+id: ahon-8-day-1-plazma-vs-romano
+rapper_a: plazma
+rapper_b: romano
+team_a:
+- plazma
+team_b:
+- romano
+participants:
+- plazma
+- romano
+event_id: ahon-8-day-1
+event_name: Ahon 8 (Day 1)
+event_date: '2017-12-08'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: romano
+loser: plazma
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: mXmZ3hQLOY0
+  url: https://www.youtube.com/watch?v=mXmZ3hQLOY0
+  title: FlipTop - Plazma vs Romano
+  published_at: null
+  view_count: 1000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1508
+  duration_formatted: '25:08'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=mXmZ3hQLOY0
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

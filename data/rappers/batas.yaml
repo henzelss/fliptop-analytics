@@ -1,0 +1,450 @@
+id: batas
+stage_name: Batas
+real_name: null
+division: Metro Manila
+hometown: Paranaque
+reppin:
+- Illustrado
+- Uprising
+- Brgy. Tibay
+- Balian Ng Leeg
+- Wild Ones Tattoo
+debut_date: '2010-02-06'
+year_joined: 2010
+titles:
+- Isabuhay 2014 Champion
+- Isabuhay 2015 Champion
+source_urls:
+- https://www.fliptop.com.ph/emcees/batas
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 28
+    verified_battles: 27
+    wins: 20
+    losses: 7
+    draws: 0
+    unknown: 0
+    win_percentage: 74.1
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 10
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 27
+      verified_battles: 27
+      wins: 20
+      losses: 7
+      draws: 0
+      unknown: 0
+      win_percentage: 74.1
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 14
+      verified_battles: 14
+      wins: 11
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 78.6
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - grain-assault-batas-vs-abra
+  - second-sight-dello-vs-batas
+  - ahon-batas-vs-fuego
+  - ahon-2-day-1-batas-vs-righteous1
+  - unibersikulo-j-skeelz-vs-batas
+  - tectonics-2-batas-vs-shazaam
+  - oro-mata-batas-vs-dopee
+  - zoning-quarter-finals-batas-vs-rudic
+  - zoning-semifinals-batas-vs-rapido
+  - ahon-5-day-1-batas-vs-melchrist
+  - grain-assault-6-batas-vs-andy-g
+  - bwelta-balentong-2-batas-vs-sayadd
+  - unibersikulo-3-batas-vs-shernan
+  - ahon-6-day-1-batas-vs-romano
+  - unibersikulo-4-batas-vs-badang
+  - ahon-7-day-1-batas-vs-pricetagg
+  - second-sight-5-batas-vs-hearty
+  - zoning-a-batas-vs-sur-henyo
+  - ahon-8-day-1-batas-vs-blkd-vs-apoc-vs-goriong-talas-vs-tweng
+  - second-sight-6-batas-vs-jonas
+  - bwelta-balentong-5-batas-vs-fukuda
+  - second-sight-7-batas-vs-sak-maestro
+  - unibersikulo-7-batas-vs-mhot
+  - gubat-9-batas-vs-range
+  - ahon-10-day-1-batas-vs-tipsy-d
+  - unibersikulo-8-batas-vs-j-king
+  - ahon-11-day-1-batas-vs-pistolero
+  - bwelta-balentong-8-batas-vs-luxuria
+  opponents:
+  - abra
+  - andy-g
+  - apoc
+  - badang
+  - blkd
+  - dello
+  - dopee
+  - fuego
+  - fukuda
+  - goriong-talas
+  - hearty
+  - j-king
+  - j-skeelz
+  - jonas
+  - luxuria
+  - melchrist
+  - mhot
+  - pistolero
+  - pricetagg
+  - range
+  - rapido
+  - righteous1
+  - romano
+  - rudic
+  - sak-maestro
+  - sayadd
+  - shazaam
+  - shernan
+  - sur-henyo
+  - tipsy-d
+  - tweng
+  events:
+  - ahon
+  - ahon-10-day-1
+  - ahon-11-day-1
+  - ahon-2-day-1
+  - ahon-5-day-1
+  - ahon-6-day-1
+  - ahon-7-day-1
+  - ahon-8-day-1
+  - bwelta-balentong-2
+  - bwelta-balentong-5
+  - bwelta-balentong-8
+  - grain-assault
+  - grain-assault-6
+  - gubat-9
+  - oro-mata
+  - second-sight
+  - second-sight-5
+  - second-sight-6
+  - second-sight-7
+  - tectonics-2
+  - unibersikulo
+  - unibersikulo-3
+  - unibersikulo-4
+  - unibersikulo-7
+  - unibersikulo-8
+  - zoning-a
+  - zoning-quarter-finals
+  - zoning-semifinals
+  head_to_head:
+    abra:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-batas-vs-abra
+    dello:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-dello-vs-batas
+    fuego:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-batas-vs-fuego
+    righteous1:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-2-day-1-batas-vs-righteous1
+    j-skeelz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-j-skeelz-vs-batas
+    shazaam:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tectonics-2-batas-vs-shazaam
+    dopee:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - oro-mata-batas-vs-dopee
+    rudic:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-quarter-finals-batas-vs-rudic
+    rapido:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-semifinals-batas-vs-rapido
+    melchrist:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-5-day-1-batas-vs-melchrist
+    andy-g:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-6-batas-vs-andy-g
+    sayadd:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-2-batas-vs-sayadd
+    shernan:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-3-batas-vs-shernan
+    romano:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-6-day-1-batas-vs-romano
+    badang:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-4-batas-vs-badang
+    pricetagg:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-7-day-1-batas-vs-pricetagg
+    hearty:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-5-batas-vs-hearty
+    sur-henyo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-a-batas-vs-sur-henyo
+    blkd:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-8-day-1-batas-vs-blkd-vs-apoc-vs-goriong-talas-vs-tweng
+    apoc:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-8-day-1-batas-vs-blkd-vs-apoc-vs-goriong-talas-vs-tweng
+    goriong-talas:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-8-day-1-batas-vs-blkd-vs-apoc-vs-goriong-talas-vs-tweng
+    tweng:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-8-day-1-batas-vs-blkd-vs-apoc-vs-goriong-talas-vs-tweng
+    jonas:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-6-batas-vs-jonas
+    fukuda:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-5-batas-vs-fukuda
+    sak-maestro:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-7-batas-vs-sak-maestro
+    mhot:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-7-batas-vs-mhot
+    range:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-9-batas-vs-range
+    tipsy-d:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-10-day-1-batas-vs-tipsy-d
+    j-king:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-8-batas-vs-j-king
+    pistolero:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-11-day-1-batas-vs-pistolero
+    luxuria:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-8-batas-vs-luxuria
+  media:
+    total_views: 101313000
+    videos_with_views: 28
+    avg_duration_seconds: 1475
+    longest_battle_seconds: 1993

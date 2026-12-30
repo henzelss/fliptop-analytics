@@ -1,0 +1,102 @@
+id: cloud9
+stage_name: Cloud9
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2019-04-12'
+year_joined: 2019
+titles: []
+source_urls:
+- https://battlerapph.com/battles/cloud9-vs-jorer
+- https://www.fliptop.com.ph/videos/battle/won-minutes-cebu-2
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 2
+    verified_battles: 2
+    wins: 2
+    losses: 0
+    draws: 0
+    unknown: 0
+    win_percentage: 100.0
+    current_win_streak: 2
+    current_loss_streak: 0
+    longest_win_streak: 2
+    longest_loss_streak: 0
+  by_format:
+    1v1:
+      battles: 2
+      verified_battles: 2
+      wins: 2
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-cebu-cloud9-vs-paktisoy
+  - won-minutes-cebu-2-cloud9-vs-jorer
+  opponents:
+  - jorer
+  - paktisoy
+  events:
+  - won-minutes-cebu
+  - won-minutes-cebu-2
+  head_to_head:
+    paktisoy:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-cebu-cloud9-vs-paktisoy
+    jorer:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-cebu-2-cloud9-vs-jorer
+  media:
+    total_views: 746000
+    videos_with_views: 2
+    avg_duration_seconds: 1037
+    longest_battle_seconds: 1307

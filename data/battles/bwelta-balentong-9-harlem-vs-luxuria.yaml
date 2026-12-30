@@ -1,0 +1,38 @@
+id: bwelta-balentong-9-harlem-vs-luxuria
+rapper_a: harlem
+rapper_b: luxuria
+team_a:
+- harlem
+team_b:
+- luxuria
+participants:
+- harlem
+- luxuria
+event_id: bwelta-balentong-9
+event_name: Bwelta Balentong 9
+event_date: '2022-09-03'
+battle_format: 1v1
+tournament: Isabuhay 2022
+tournament_round: null
+is_judged: true
+rounds: null
+winner: luxuria
+loser: harlem
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: O_J8J9FaITk
+  url: https://www.youtube.com/watch?v=O_J8J9FaITk
+  title: FlipTop - Harlem vs Luxuria @ Isabuhay 2022
+  published_at: null
+  view_count: 796000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2241
+  duration_formatted: '37:21'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=O_J8J9FaITk
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

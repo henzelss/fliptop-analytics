@@ -1,0 +1,238 @@
+id: lil-strocks
+stage_name: Lil Strocks
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2019-04-12'
+year_joined: 2019
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 11
+    verified_battles: 11
+    wins: 5
+    losses: 6
+    draws: 0
+    unknown: 0
+    win_percentage: 45.5
+    current_win_streak: 1
+    current_loss_streak: 0
+    longest_win_streak: 2
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 10
+      verified_battles: 10
+      wins: 5
+      losses: 5
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    tournament:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-cebu-lil-strocks-vs-jorer
+  - gubat-9-gi-vs-lil-strocks
+  - bwelta-balentong-8-j-blaque-vs-lil-strocks
+  - ahon-12-day-2-lil-strocks-vs-gameboy
+  - gubat-10-gl-vs-lil-strocks
+  - bwelta-balentong-9-slockone-vs-lil-strocks
+  - ahon-13-day-2-sur-henyo-vs-kregga-vs-batang-rebelde-vs-lil-strocks-vs-bagsik
+  - gubat-11-tweng-vs-lil-strocks
+  - gubat-12-day-2-mastafeat-vs-lil-strocks
+  - rapollo-mindfields-2025-lil-strocks-vs-chris-ace
+  - rapollo-mindfields-2026-lil-strocks-vs-loco
+  opponents:
+  - bagsik
+  - batang-rebelde
+  - chris-ace
+  - gameboy
+  - gi
+  - gl
+  - j-blaque
+  - jorer
+  - kregga
+  - loco
+  - mastafeat
+  - slockone
+  - sur-henyo
+  - tweng
+  events:
+  - ahon-12-day-2
+  - ahon-13-day-2
+  - bwelta-balentong-8
+  - bwelta-balentong-9
+  - gubat-10
+  - gubat-11
+  - gubat-12-day-2
+  - gubat-9
+  - rapollo-mindfields-2025
+  - rapollo-mindfields-2026
+  - won-minutes-cebu
+  head_to_head:
+    jorer:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-cebu-lil-strocks-vs-jorer
+    gi:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-9-gi-vs-lil-strocks
+    j-blaque:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-8-j-blaque-vs-lil-strocks
+    gameboy:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-12-day-2-lil-strocks-vs-gameboy
+    gl:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-10-gl-vs-lil-strocks
+    slockone:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-9-slockone-vs-lil-strocks
+    sur-henyo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-2-sur-henyo-vs-kregga-vs-batang-rebelde-vs-lil-strocks-vs-bagsik
+    kregga:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-2-sur-henyo-vs-kregga-vs-batang-rebelde-vs-lil-strocks-vs-bagsik
+    batang-rebelde:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-2-sur-henyo-vs-kregga-vs-batang-rebelde-vs-lil-strocks-vs-bagsik
+    bagsik:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-2-sur-henyo-vs-kregga-vs-batang-rebelde-vs-lil-strocks-vs-bagsik
+    tweng:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-11-tweng-vs-lil-strocks
+    mastafeat:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-12-day-2-mastafeat-vs-lil-strocks
+    chris-ace:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - rapollo-mindfields-2025-lil-strocks-vs-chris-ace
+    loco:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - rapollo-mindfields-2026-lil-strocks-vs-loco
+  media:
+    total_views: 6825000
+    videos_with_views: 11
+    avg_duration_seconds: 1716
+    longest_battle_seconds: 3156

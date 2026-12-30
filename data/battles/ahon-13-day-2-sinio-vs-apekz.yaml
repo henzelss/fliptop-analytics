@@ -1,0 +1,38 @@
+id: ahon-13-day-2-sinio-vs-apekz
+rapper_a: sinio
+rapper_b: apekz
+team_a:
+- sinio
+team_b:
+- apekz
+participants:
+- sinio
+- apekz
+event_id: ahon-13-day-2
+event_name: Ahon 13 (Day 2)
+event_date: '2022-12-17'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: apekz
+loser: sinio
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: Ua64zisXhCs
+  url: https://www.youtube.com/watch?v=Ua64zisXhCs
+  title: FlipTop - Sinio vs Apekz
+  published_at: '2022-12-26T05:05:58-08:00'
+  view_count: 29000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 3588
+  duration_formatted: '59:48'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=Ua64zisXhCs
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

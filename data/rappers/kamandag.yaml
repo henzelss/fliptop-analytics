@@ -1,0 +1,295 @@
+id: kamandag
+stage_name: Kamandag
+real_name: null
+division: Central Luzon
+hometown: Olongapo
+reppin:
+- Skrmsh Entertainment
+- SKRMSHTRXXPZ
+debut_date: '2010-10-29'
+year_joined: 2010
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/kamandag
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 8
+    verified_battles: 7
+    wins: 3
+    losses: 4
+    draws: 0
+    unknown: 1
+    win_percentage: 42.9
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 2
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 5
+      verified_battles: 5
+      wins: 3
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 60.0
+    2v2:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    royal_rumble:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    tournament:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - gapo-de-gulat-kjah-vs-kamandag
+  - ahon-2-day-1-raynoa-vs-kamandag
+  - gapo-de-gulat-2-kamandag-vs-shehyee
+  - grain-assault-3-harlem-juan-lazy-vs-akt-kamandag
+  - different-ways-2-kamandag-vs-psykadelik
+  - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+  - ahon-4-day-1-snob-vs-kamandag
+  - aspakan-4-mocks-wun-vs-kamandag-vs-sur-henyo-vs-twsiter-vs-rich-flo
+  opponents:
+  - akt
+  - batang-rebelde
+  - harlem
+  - icaruz
+  - juan-lazy
+  - kjah
+  - mizayld
+  - mocks-wun
+  - psykadelik
+  - rapido
+  - raynoa
+  - rich-flo
+  - sayantipiko
+  - shehyee
+  - snob
+  - sur-henyo
+  - third-d
+  - tipsy-d
+  - twister
+  - zaito
+  events:
+  - ahon-2-day-1
+  - ahon-4-day-1
+  - aspakan-4
+  - different-ways-2
+  - dos-por-dos-semis
+  - gapo-de-gulat
+  - gapo-de-gulat-2
+  - grain-assault-3
+  head_to_head:
+    kjah:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gapo-de-gulat-kjah-vs-kamandag
+    raynoa:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-2-day-1-raynoa-vs-kamandag
+    shehyee:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gapo-de-gulat-2-kamandag-vs-shehyee
+    harlem:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-3-harlem-juan-lazy-vs-akt-kamandag
+    juan-lazy:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-3-harlem-juan-lazy-vs-akt-kamandag
+    psykadelik:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - different-ways-2-kamandag-vs-psykadelik
+    zaito:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    rapido:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    mizayld:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    icaruz:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    batang-rebelde:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    akt:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    tipsy-d:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    third-d:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    sayantipiko:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    snob:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-4-day-1-snob-vs-kamandag
+    mocks-wun:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-4-mocks-wun-vs-kamandag-vs-sur-henyo-vs-twsiter-vs-rich-flo
+    sur-henyo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-4-mocks-wun-vs-kamandag-vs-sur-henyo-vs-twsiter-vs-rich-flo
+    twister:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-4-mocks-wun-vs-kamandag-vs-sur-henyo-vs-twsiter-vs-rich-flo
+    rich-flo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-4-mocks-wun-vs-kamandag-vs-sur-henyo-vs-twsiter-vs-rich-flo
+  media:
+    total_views: 5307000
+    videos_with_views: 7
+    avg_duration_seconds: 1179
+    longest_battle_seconds: 2086

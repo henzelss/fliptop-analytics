@@ -1,0 +1,38 @@
+id: grain-assault-6-batas-vs-andy-g
+rapper_a: batas
+rapper_b: andy-g
+team_a:
+- batas
+team_b:
+- andy-g
+participants:
+- batas
+- andy-g
+event_id: grain-assault-6
+event_name: Grain Assault 6
+event_date: '2015-02-07'
+battle_format: 1v1
+tournament: Isabuhay 2015
+tournament_round: null
+is_judged: true
+rounds: null
+winner: batas
+loser: andy-g
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: r7IswnOaSA4
+  url: https://www.youtube.com/watch?v=r7IswnOaSA4
+  title: FlipTop - Batas vs Andy G @ Isabuhay 2015
+  published_at: null
+  view_count: 1300000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1434
+  duration_formatted: '23:54'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=r7IswnOaSA4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,287 @@
+id: rudic
+stage_name: Rudic
+real_name: null
+division: Mindanao
+hometown: Pagadian
+reppin:
+- MTM Brand
+- Ruby Ibarra Beats
+- Bangsamoro Artist
+- Morobeats
+debut_date: '2011-05-28'
+year_joined: 2011
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/rudic
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 17
+    verified_battles: 17
+    wins: 8
+    losses: 9
+    draws: 0
+    unknown: 0
+    win_percentage: 47.1
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 5
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 17
+      verified_battles: 17
+      wins: 8
+      losses: 9
+      draws: 0
+      unknown: 0
+      win_percentage: 47.1
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 6
+      verified_battles: 6
+      wins: 2
+      losses: 4
+      draws: 0
+      unknown: 0
+      win_percentage: 33.3
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - different-ways-rudic-vs-kuscan
+  - ahon-2-day-1-rudic-vs-notorious
+  - 082-magnitude-rudic-vs-malupet
+  - different-ways-2-rudic-vs-g-spot
+  - dagitay-rudic-vs-mastamine
+  - ahon-4-day-1-melchrist-vs-rudic
+  - pakusganay-juan-lazy-vs-rudic
+  - tournament-round-2-day-2-flict-g-vs-rudic
+  - tournament-semis-rudic-vs-batang-rebelde
+  - 082-magnitude-ikaduha-rudic-vs-hizuka
+  - oro-mata-rudic-vs-nikki
+  - zoning-quarter-finals-batas-vs-rudic
+  - pakusganay-2-rudic-vs-maxford
+  - pakusganay-3-asser-vs-rudic
+  - pakusganay-4-rudic-vs-dosage
+  - pakusganay-5-sixth-threat-vs-rudic
+  - pakusganay-6-rudic-vs-onlison
+  opponents:
+  - asser
+  - batang-rebelde
+  - batas
+  - dosage
+  - flict-g
+  - g-spot
+  - hizuka
+  - juan-lazy
+  - kuscan
+  - malupet
+  - mastamine
+  - maxford
+  - melchrist
+  - nikki
+  - notorious
+  - onlison
+  - sixth-threat
+  events:
+  - 082-magnitude
+  - 082-magnitude-ikaduha
+  - ahon-2-day-1
+  - ahon-4-day-1
+  - dagitay
+  - different-ways
+  - different-ways-2
+  - oro-mata
+  - pakusganay
+  - pakusganay-2
+  - pakusganay-3
+  - pakusganay-4
+  - pakusganay-5
+  - pakusganay-6
+  - tournament-round-2-day-2
+  - tournament-semis
+  - zoning-quarter-finals
+  head_to_head:
+    kuscan:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - different-ways-rudic-vs-kuscan
+    notorious:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-2-day-1-rudic-vs-notorious
+    malupet:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - 082-magnitude-rudic-vs-malupet
+    g-spot:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - different-ways-2-rudic-vs-g-spot
+    mastamine:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - dagitay-rudic-vs-mastamine
+    melchrist:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-4-day-1-melchrist-vs-rudic
+    juan-lazy:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-juan-lazy-vs-rudic
+    flict-g:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tournament-round-2-day-2-flict-g-vs-rudic
+    batang-rebelde:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tournament-semis-rudic-vs-batang-rebelde
+    hizuka:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - 082-magnitude-ikaduha-rudic-vs-hizuka
+    nikki:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - oro-mata-rudic-vs-nikki
+    batas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-quarter-finals-batas-vs-rudic
+    maxford:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-2-rudic-vs-maxford
+    asser:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-3-asser-vs-rudic
+    dosage:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-4-rudic-vs-dosage
+    sixth-threat:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-5-sixth-threat-vs-rudic
+    onlison:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-6-rudic-vs-onlison
+  media:
+    total_views: 7779151
+    videos_with_views: 16
+    avg_duration_seconds: 1365
+    longest_battle_seconds: 2073
+previous_names:
+- Makatang Taga Mindanao

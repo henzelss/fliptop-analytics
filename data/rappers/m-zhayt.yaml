@@ -1,0 +1,679 @@
+id: m-zhayt
+stage_name: M Zhayt
+real_name: null
+division: Metro Manila
+hometown: Pasig
+reppin:
+- 3GS
+- Rapskallion
+- Motus Battle League
+- MLove
+debut_date: '2014-04-11'
+year_joined: 2014
+titles:
+- Dos Por Dos 2017 Champion
+- Isabuhay 2020 Champion
+source_urls:
+- https://www.fliptop.com.ph/emcees/m-zhayt
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 42
+    verified_battles: 36
+    wins: 26
+    losses: 9
+    draws: 1
+    unknown: 0
+    win_percentage: 72.2
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 9
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 31
+      verified_battles: 31
+      wins: 21
+      losses: 9
+      draws: 1
+      unknown: 0
+      win_percentage: 67.7
+    2v2:
+      battles: 5
+      verified_battles: 5
+      wins: 5
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 11
+      verified_battles: 11
+      wins: 9
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 81.8
+    exhibition:
+      battles: 6
+      verified_battles: 6
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - second-sight-2-m-zhayt-vs-flip
+  - aspakan-2-m-zhayt-vs-pistolero
+  - zoning-quarter-finals-m-zhayt-vs-damsa
+  - zoning-semifinals-shernan-m-zhayt-vs-thike-g-clown
+  - ahon-5-day-2-m-zhayt-vs-asser
+  - grain-assault-6-m-zhayt-vs-romano
+  - gubat-3-m-zhayt-vs-kregga
+  - ahon-6-day-2-m-zhayt-vs-goriong-talas
+  - kataga-3-smugglaz-vs-m-zhayt
+  - second-sight-4-plazma-vs-m-zhayt
+  - unibersikulo-4-m-zhayt-vs-jonas
+  - ahon-7-day-1-m-zhayt-vs-ej-power
+  - unibersikulo-5-shernan-m-zhayt-vs-mikidee-wise-wunn
+  - zoning-a-shernan-m-zhayt-vs-crazymix-bassilyo
+  - zoning-b-shernan-m-zhayt-vs-damsa-flict-g
+  - ahon-8-day-2-sinio-tipsy-d-vs-shernan-m-zhayt
+  - pakusganay-4-sak-maestro-vs-m-zhayt
+  - unibersikulo-6-m-zhayt-vs-poison-13
+  - ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+  - second-sight-8-m-zhayt-vs-yuniko
+  - ahon-11-day-1-m-zhayt-vs-invictus
+  - grain-assault-11-m-zhayt-jonas-vs-one-lie-ace-slockone
+  - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+  - zoning-12-m-zhayt-vs-gl
+  - unibersikulo-9-m-zhayt-vs-luxuria
+  - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+  - ahon-12-day-2-m-zhayt-vs-lhipkram
+  - gubat-10-m-zhayt-vs-j-blaque
+  - zoning-15-m-zhayt-manda-baliw-vs-k-ram-slockone
+  - ahon-13-day-2-m-zhayt-vs-cripli
+  - ahon-14-day-2-m-zhayt-vs-marshall-bonifacio
+  - second-sight-12-m-zhayt-vs-emar-industriya
+  - won-minutes-2024-luzon-2-m-zhayt-vs-sayadd
+  - bwelta-balentong-11-m-zhayt-vs-zend-luke
+  - ahon-15-day-2-frooz-vs-m-zhayt
+  - ahon-15-day-2-m-zhayt-vs-tipsy-d
+  - bwelta-balentong-12-m-zhayt-vs-empithri
+  - ahon-16-day-1-m-zhayt-vs-ruffian
+  - second-sight-15-day-2-m-zhayt-vs-plaridhel
+  - write-off-way-day-2-m-zhayt-vs-article-clipted
+  - zoning-22-m-zhayt-vs-saint-ice
+  - ahon-17-day-2-m-zhayt-vs-diddle
+  opponents:
+  - arma
+  - article-clipted
+  - asser
+  - bagsik
+  - bassilyo
+  - c-quence
+  - crazymix
+  - cripli
+  - damsa
+  - diddle
+  - ej-power
+  - emar-industriya
+  - empithri
+  - flict-g
+  - flip
+  - frooz
+  - g-clown
+  - gl
+  - goriong-talas
+  - invictus
+  - j-blaque
+  - jonas
+  - k-ram
+  - kregga
+  - lhipkram
+  - luxuria
+  - manda-baliw
+  - marshall-bonifacio
+  - mikidee
+  - one-lie-ace
+  - pareng-elbiz
+  - pistolero
+  - plaridhel
+  - plazma
+  - poison-13
+  - romano
+  - ruffian
+  - saint-ice
+  - sak-maestro
+  - sayadd
+  - shernan
+  - sinio
+  - slockone
+  - smugglaz
+  - thike
+  - tipsy-d
+  - wise-wunn
+  - yuniko
+  - zaito
+  - zend-luke
+  events:
+  - ahon-10-day-2
+  - ahon-11-day-1
+  - ahon-12-day-2
+  - ahon-13-day-2
+  - ahon-14-day-2
+  - ahon-15-day-2
+  - ahon-16-day-1
+  - ahon-17-day-2
+  - ahon-5-day-2
+  - ahon-6-day-2
+  - ahon-7-day-1
+  - ahon-8-day-2
+  - aspakan-2
+  - bwelta-balentong-11
+  - bwelta-balentong-12
+  - grain-assault-11
+  - grain-assault-6
+  - gubat-10
+  - gubat-3
+  - kataga-3
+  - pakusganay-4
+  - second-sight-12
+  - second-sight-15-day-2
+  - second-sight-2
+  - second-sight-4
+  - second-sight-8
+  - unibersikulo-10
+  - unibersikulo-4
+  - unibersikulo-5
+  - unibersikulo-6
+  - unibersikulo-9
+  - won-minutes-2024-luzon-2
+  - write-off-way-day-2
+  - zoning-12
+  - zoning-15
+  - zoning-22
+  - zoning-a
+  - zoning-b
+  - zoning-quarter-finals
+  - zoning-semifinals
+  head_to_head:
+    flip:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-2-m-zhayt-vs-flip
+    pistolero:
+      battles: 3
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - aspakan-2-m-zhayt-vs-pistolero
+      - ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+    damsa:
+      battles: 3
+      wins: 2
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-quarter-finals-m-zhayt-vs-damsa
+      - zoning-b-shernan-m-zhayt-vs-damsa-flict-g
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    thike:
+      battles: 2
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-semifinals-shernan-m-zhayt-vs-thike-g-clown
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+    g-clown:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-semifinals-shernan-m-zhayt-vs-thike-g-clown
+    asser:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-5-day-2-m-zhayt-vs-asser
+    romano:
+      battles: 2
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-6-m-zhayt-vs-romano
+      - ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+    kregga:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 1
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-3-m-zhayt-vs-kregga
+    goriong-talas:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-6-day-2-m-zhayt-vs-goriong-talas
+    smugglaz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - kataga-3-smugglaz-vs-m-zhayt
+    plazma:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-4-plazma-vs-m-zhayt
+    jonas:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-4-m-zhayt-vs-jonas
+    ej-power:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-7-day-1-m-zhayt-vs-ej-power
+    mikidee:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-5-shernan-m-zhayt-vs-mikidee-wise-wunn
+    wise-wunn:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-5-shernan-m-zhayt-vs-mikidee-wise-wunn
+    crazymix:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-a-shernan-m-zhayt-vs-crazymix-bassilyo
+    bassilyo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-a-shernan-m-zhayt-vs-crazymix-bassilyo
+    flict-g:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-b-shernan-m-zhayt-vs-damsa-flict-g
+    sinio:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-8-day-2-sinio-tipsy-d-vs-shernan-m-zhayt
+    tipsy-d:
+      battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+      battle_ids:
+      - ahon-8-day-2-sinio-tipsy-d-vs-shernan-m-zhayt
+      - ahon-15-day-2-m-zhayt-vs-tipsy-d
+    sak-maestro:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-4-sak-maestro-vs-m-zhayt
+    poison-13:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-6-m-zhayt-vs-poison-13
+    shernan:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+    lhipkram:
+      battles: 2
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+      - ahon-12-day-2-m-zhayt-vs-lhipkram
+    yuniko:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-8-m-zhayt-vs-yuniko
+    invictus:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-11-day-1-m-zhayt-vs-invictus
+    one-lie-ace:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - grain-assault-11-m-zhayt-jonas-vs-one-lie-ace-slockone
+    slockone:
+      battles: 3
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - grain-assault-11-m-zhayt-jonas-vs-one-lie-ace-slockone
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+      - zoning-15-m-zhayt-manda-baliw-vs-k-ram-slockone
+    c-quence:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+    pareng-elbiz:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+    luxuria:
+      battles: 2
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+      - unibersikulo-9-m-zhayt-vs-luxuria
+    gl:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-12-m-zhayt-vs-gl
+    zaito:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    bagsik:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    arma:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    j-blaque:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-10-m-zhayt-vs-j-blaque
+    manda-baliw:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-15-m-zhayt-manda-baliw-vs-k-ram-slockone
+    k-ram:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-15-m-zhayt-manda-baliw-vs-k-ram-slockone
+    cripli:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-13-day-2-m-zhayt-vs-cripli
+    marshall-bonifacio:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-14-day-2-m-zhayt-vs-marshall-bonifacio
+    emar-industriya:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-12-m-zhayt-vs-emar-industriya
+    sayadd:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - won-minutes-2024-luzon-2-m-zhayt-vs-sayadd
+    zend-luke:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-11-m-zhayt-vs-zend-luke
+    frooz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-15-day-2-frooz-vs-m-zhayt
+    empithri:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-12-m-zhayt-vs-empithri
+    ruffian:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-16-day-1-m-zhayt-vs-ruffian
+    plaridhel:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-15-day-2-m-zhayt-vs-plaridhel
+    article-clipted:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - write-off-way-day-2-m-zhayt-vs-article-clipted
+    saint-ice:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-22-m-zhayt-vs-saint-ice
+    diddle:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-2-m-zhayt-vs-diddle
+  media:
+    total_views: 110747000
+    videos_with_views: 41
+    avg_duration_seconds: 1916
+    longest_battle_seconds: 3265
+previous_names: []
+alter_egos:
+- Eveready

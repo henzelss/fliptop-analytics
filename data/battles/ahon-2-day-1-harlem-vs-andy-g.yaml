@@ -1,0 +1,38 @@
+id: ahon-2-day-1-harlem-vs-andy-g
+rapper_a: harlem
+rapper_b: andy-g
+team_a:
+- harlem
+team_b:
+- andy-g
+participants:
+- harlem
+- andy-g
+event_id: ahon-2-day-1
+event_name: Ahon 2 (Day 1)
+event_date: '2011-07-01'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: andy-g
+loser: harlem
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: ls3udVloGN4
+  url: https://www.youtube.com/watch?v=ls3udVloGN4
+  title: FlipTop - Harlem vs Andy G
+  published_at: null
+  view_count: 559000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1253
+  duration_formatted: '20:53'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=ls3udVloGN4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

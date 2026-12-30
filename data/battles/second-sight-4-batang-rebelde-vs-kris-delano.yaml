@@ -1,0 +1,38 @@
+id: second-sight-4-batang-rebelde-vs-kris-delano
+rapper_a: batang-rebelde
+rapper_b: kris-delano
+team_a:
+- batang-rebelde
+team_b:
+- kris-delano
+participants:
+- batang-rebelde
+- kris-delano
+event_id: second-sight-4
+event_name: Second Sight 4
+event_date: '2016-05-07'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: kris-delano
+loser: batang-rebelde
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: KDo2sx4pnSU
+  url: https://www.youtube.com/watch?v=KDo2sx4pnSU
+  title: FlipTop - Batang Rebelde vs Kris Delano
+  published_at: null
+  view_count: 397000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1247
+  duration_formatted: '20:47'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=KDo2sx4pnSU
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

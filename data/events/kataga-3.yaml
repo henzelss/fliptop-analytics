@@ -1,0 +1,47 @@
+id: kataga-3
+name: Kataga 3
+event_date: '2016-02-20'
+year: 2016
+location: Rosario Elementary School, Marseilla St., Brgy. Poblacion, Rosario, Cavite,
+  Philippines
+division: null
+venue: Rosario Elementary School, Marseilla St., Brgy. Poblacion, Rosario, Cavite,
+  Philippines
+tournament: Isabuhay 2016
+tournament_results: null
+participating_rappers:
+- batang-rebelde
+- castyboy
+- damsa
+- dilim
+- emar-industriya
+- frooz
+- g-clown
+- hazky
+- icaruz
+- j2dp
+- left-eye-blind
+- m-zhayt
+- mhot
+- mikidee
+- onaks
+- sanctuz
+- smugglaz
+- tikboy
+- towpher
+- wise-wunn
+battle_ids:
+- kataga-3-batang-rebelde-vs-icaruz
+- kataga-3-smugglaz-vs-m-zhayt
+- kataga-3-frooz-vs-g-clown
+- kataga-3-damsa-vs-left-eye-blind
+- kataga-3-hazky-vs-onaks
+- kataga-3-mhot-vs-wise-wun
+- kataga-3-j2dp-vs-sanctuz
+- kataga-3-towpher-vs-tikboy
+- kataga-3-emar-industriya-vs-castyboy
+- kataga-3-mikidee-vs-dilim
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

@@ -1,0 +1,28 @@
+id: aspakan-frooz-vs-japormz
+rapper_a: frooz
+rapper_b: japormz
+team_a:
+- frooz
+team_b:
+- japormz
+participants:
+- frooz
+- japormz
+event_id: aspakan
+event_name: Aspakan
+event_date: '2012-10-06'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: frooz
+loser: japormz
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

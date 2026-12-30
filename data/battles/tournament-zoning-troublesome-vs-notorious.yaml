@@ -1,0 +1,38 @@
+id: tournament-zoning-troublesome-vs-notorious
+rapper_a: troublesome
+rapper_b: notorious
+team_a:
+- troublesome
+team_b:
+- notorious
+participants:
+- troublesome
+- notorious
+event_id: tournament-zoning
+event_name: Tournament Zoning
+event_date: '2013-05-17'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: troublesome
+loser: notorious
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: vX73SsaLdd0
+  url: https://www.youtube.com/watch?v=vX73SsaLdd0
+  title: FlipTop - Troublesome vs Notorious
+  published_at: null
+  view_count: 242000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1035
+  duration_formatted: '17:15'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=vX73SsaLdd0
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

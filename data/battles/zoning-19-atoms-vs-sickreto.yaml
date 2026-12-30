@@ -1,0 +1,38 @@
+id: zoning-19-atoms-vs-sickreto
+rapper_a: atoms
+rapper_b: sickreto
+team_a:
+- atoms
+team_b:
+- sickreto
+participants:
+- atoms
+- sickreto
+event_id: zoning-19
+event_name: Zoning 19
+event_date: '2025-05-31'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sickreto
+loser: atoms
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: NUtI2Kdfcts
+  url: https://www.youtube.com/watch?v=NUtI2Kdfcts
+  title: FlipTop - Atoms vs Sickreto
+  published_at: null
+  view_count: 195000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1961
+  duration_formatted: '32:41'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=NUtI2Kdfcts
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

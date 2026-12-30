@@ -1,0 +1,38 @@
+id: aspakan-2-kris-delano-vs-akt
+rapper_a: kris-delano
+rapper_b: akt
+team_a:
+- kris-delano
+team_b:
+- akt
+participants:
+- kris-delano
+- akt
+event_id: aspakan-2
+event_name: Aspakan 2
+event_date: '2014-07-19'
+battle_format: 1v1
+tournament: Isabuhay 2014
+tournament_round: null
+is_judged: true
+rounds: null
+winner: kris-delano
+loser: akt
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 2iPWsmUjyTI
+  url: https://www.youtube.com/watch?v=2iPWsmUjyTI
+  title: FlipTop - Kris Delano vs Nico @ Isabuhay Tournament 2
+  published_at: null
+  view_count: 340000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1377
+  duration_formatted: '22:57'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=2iPWsmUjyTI
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

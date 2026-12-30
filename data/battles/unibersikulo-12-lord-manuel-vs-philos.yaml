@@ -1,0 +1,38 @@
+id: unibersikulo-12-lord-manuel-vs-philos
+rapper_a: lord-manuel
+rapper_b: philos
+team_a:
+- lord-manuel
+team_b:
+- philos
+participants:
+- lord-manuel
+- philos
+event_id: unibersikulo-12
+event_name: Unibersikulo 12
+event_date: '2024-06-29'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: philos
+loser: lord-manuel
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: Zu0Jn6VhSWU
+  url: https://www.youtube.com/watch?v=Zu0Jn6VhSWU
+  title: FlipTop - Philos vs Lord Manuel
+  published_at: null
+  view_count: 326000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1981
+  duration_formatted: '33:01'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=Zu0Jn6VhSWU
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

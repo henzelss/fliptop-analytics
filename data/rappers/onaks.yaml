@@ -1,0 +1,189 @@
+id: onaks
+stage_name: Onaks
+real_name: null
+division: Calabarzon
+hometown: Cainta, Rizal
+reppin:
+- Yo Gang
+- Rihipmo
+- Eastoked
+- Timeless Classics
+debut_date: '2015-12-13'
+year_joined: 2015
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/onaks
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 9
+    verified_battles: 9
+    wins: 2
+    losses: 7
+    draws: 0
+    unknown: 0
+    win_percentage: 22.2
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 1
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 9
+      verified_battles: 9
+      wins: 2
+      losses: 7
+      draws: 0
+      unknown: 0
+      win_percentage: 22.2
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - ahon-6-day-3-jonas-vs-onaks
+  - kataga-3-hazky-vs-onaks
+  - bwelta-balentong-3-mhot-vs-onaks
+  - bwelta-balentong-7-day-1-onaks-vs-lil-weng
+  - second-sight-9-vitrum-vs-onaks
+  - zoning-12-onaks-vs-jdee
+  - second-sight-10-onaks-vs-one-lie-ace
+  - zoning-16-onaks-vs-karisma
+  - ahon-14-day-2-onaks-vs-kenzer
+  opponents:
+  - hazky
+  - jdee
+  - jonas
+  - karisma
+  - kenzer
+  - lil-weng
+  - mhot
+  - one-lie-ace
+  - vitrum
+  events:
+  - ahon-14-day-2
+  - ahon-6-day-3
+  - bwelta-balentong-3
+  - bwelta-balentong-7-day-1
+  - kataga-3
+  - second-sight-10
+  - second-sight-9
+  - zoning-12
+  - zoning-16
+  head_to_head:
+    jonas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-6-day-3-jonas-vs-onaks
+    hazky:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - kataga-3-hazky-vs-onaks
+    mhot:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-3-mhot-vs-onaks
+    lil-weng:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-7-day-1-onaks-vs-lil-weng
+    vitrum:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-9-vitrum-vs-onaks
+    jdee:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-12-onaks-vs-jdee
+    one-lie-ace:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-10-onaks-vs-one-lie-ace
+    karisma:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-16-onaks-vs-karisma
+    kenzer:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-14-day-2-onaks-vs-kenzer
+  media:
+    total_views: 7180000
+    videos_with_views: 9
+    avg_duration_seconds: 1465
+    longest_battle_seconds: 1910

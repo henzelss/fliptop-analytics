@@ -1,0 +1,39 @@
+id: ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+rapper_a: Shernan
+rapper_b: M Zhayt
+team_a: []
+team_b: []
+participants:
+- shernan
+- m-zhayt
+- pistolero
+- lhipkram
+- romano
+event_id: ahon-10-day-2
+event_name: Ahon 10 (Day 2)
+event_date: '2019-12-14'
+battle_format: exhibition
+tournament: null
+tournament_round: null
+is_judged: false
+rounds: null
+winner: null
+loser: null
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: bBxaQScK6Q0
+  url: https://www.youtube.com/watch?v=bBxaQScK6Q0
+  title: FlipTop - Shernan vs M Zhayt vs Pistolero vs Lhipkram vs Romano
+  published_at: null
+  view_count: 5800000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2657
+  duration_formatted: '44:17'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=bBxaQScK6Q0
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: Promo / unjudged exhibition battle

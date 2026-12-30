@@ -1,0 +1,38 @@
+id: unibersikulo-13-negho-gy-vs-crhyme
+rapper_a: negho-gy
+rapper_b: crhyme
+team_a:
+- negho-gy
+team_b:
+- crhyme
+participants:
+- negho-gy
+- crhyme
+event_id: unibersikulo-13
+event_name: Unibersikulo 13
+event_date: '2025-07-19'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: crhyme
+loser: negho-gy
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: Aptob6ytYqM
+  url: https://www.youtube.com/watch?v=Aptob6ytYqM
+  title: FlipTop - Negho Gy vs CRhyme
+  published_at: null
+  view_count: 427000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2150
+  duration_formatted: '35:50'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=Aptob6ytYqM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

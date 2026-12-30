@@ -1,0 +1,162 @@
+id: ejo
+stage_name: Ejo
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2012-07-28'
+year_joined: 2012
+titles: []
+source_urls:
+- https://battlerapph.com/battles/asser-vs-ejo
+- https://www.fliptop.com.ph/videos/battle/gubat
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 7
+    verified_battles: 7
+    wins: 3
+    losses: 4
+    draws: 0
+    unknown: 0
+    win_percentage: 42.9
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 2
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 7
+      verified_battles: 7
+      wins: 3
+      losses: 4
+      draws: 0
+      unknown: 0
+      win_percentage: 42.9
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - dagitay-ejo-vs-w-beat
+  - ahon-4-day-2-papew-vs-ejo
+  - grain-assault-5-thike-vs-ejo
+  - gubat-asser-vs-ejo
+  - ahon-5-day-2-nikki-vs-ejo
+  - gubat-7-ejo-vs-chris-ace
+  - ahon-9-day-2-cripli-vs-ejo
+  opponents:
+  - asser
+  - chris-ace
+  - cripli
+  - nikki
+  - papew
+  - thike
+  - w-beat
+  events:
+  - ahon-4-day-2
+  - ahon-5-day-2
+  - ahon-9-day-2
+  - dagitay
+  - grain-assault-5
+  - gubat
+  - gubat-7
+  head_to_head:
+    w-beat:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - dagitay-ejo-vs-w-beat
+    papew:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-4-day-2-papew-vs-ejo
+    thike:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-5-thike-vs-ejo
+    asser:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-asser-vs-ejo
+    nikki:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-5-day-2-nikki-vs-ejo
+    chris-ace:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-7-ejo-vs-chris-ace
+    cripli:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-9-day-2-cripli-vs-ejo
+  media:
+    total_views: 2584000
+    videos_with_views: 7
+    avg_duration_seconds: 1422
+    longest_battle_seconds: 1736

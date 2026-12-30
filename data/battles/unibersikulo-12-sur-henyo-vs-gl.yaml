@@ -1,0 +1,38 @@
+id: unibersikulo-12-sur-henyo-vs-gl
+rapper_a: sur-henyo
+rapper_b: gl
+team_a:
+- sur-henyo
+team_b:
+- gl
+participants:
+- sur-henyo
+- gl
+event_id: unibersikulo-12
+event_name: Unibersikulo 12
+event_date: '2024-06-29'
+battle_format: 1v1
+tournament: Isabuhay 2024
+tournament_round: null
+is_judged: true
+rounds: null
+winner: gl
+loser: sur-henyo
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: C9Kw0vX9TNE
+  url: https://www.youtube.com/watch?v=C9Kw0vX9TNE
+  title: FlipTop - Sur Henyo vs GL @ Isabuhay 2024
+  published_at: null
+  view_count: 3000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2643
+  duration_formatted: '44:03'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=C9Kw0vX9TNE
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

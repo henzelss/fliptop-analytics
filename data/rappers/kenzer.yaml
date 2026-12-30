@@ -1,0 +1,176 @@
+id: kenzer
+stage_name: Kenzer
+real_name: null
+division: Visayas
+hometown: Tacloban City
+reppin:
+- Extremophiles
+- Region808
+- Blessed Cartel
+- Blue Cheese
+- Ain’t Fake Clothing
+debut_date: '2023-04-15'
+year_joined: 2023
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/kenzer
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 7
+    verified_battles: 7
+    wins: 3
+    losses: 4
+    draws: 0
+    unknown: 0
+    win_percentage: 42.9
+    current_win_streak: 0
+    current_loss_streak: 4
+    longest_win_streak: 3
+    longest_loss_streak: 4
+  by_format:
+    1v1:
+      battles: 6
+      verified_battles: 6
+      wins: 3
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    2v2:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 2
+      verified_battles: 2
+      wins: 0
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-2023-visayas-kenzer-vs-chibi
+  - gubat-12-day-1-kenzer-vs-zero-mb
+  - ahon-14-day-2-onaks-vs-kenzer
+  - gubat-13-empithri-vs-kenzer
+  - bwelta-balentong-11-caspher-hespero-vs-kenzer-mimack
+  - gubat-14-ban-vs-kenzer
+  - second-sight-14-k-ram-vs-kenzer
+  opponents:
+  - ban
+  - caspher
+  - chibi
+  - empithri
+  - hespero
+  - k-ram
+  - onaks
+  - zero-mb
+  events:
+  - ahon-14-day-2
+  - bwelta-balentong-11
+  - gubat-12-day-1
+  - gubat-13
+  - gubat-14
+  - second-sight-14
+  - won-minutes-2023-visayas
+  head_to_head:
+    chibi:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-2023-visayas-kenzer-vs-chibi
+    zero-mb:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-12-day-1-kenzer-vs-zero-mb
+    onaks:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-14-day-2-onaks-vs-kenzer
+    empithri:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-13-empithri-vs-kenzer
+    caspher:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-11-caspher-hespero-vs-kenzer-mimack
+    hespero:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-11-caspher-hespero-vs-kenzer-mimack
+    ban:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-14-ban-vs-kenzer
+    k-ram:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-14-k-ram-vs-kenzer
+  media:
+    total_views: 4051000
+    videos_with_views: 7
+    avg_duration_seconds: 1893
+    longest_battle_seconds: 2580

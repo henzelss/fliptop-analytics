@@ -1,0 +1,410 @@
+id: blkd
+stage_name: BLKD
+real_name: null
+division: Calabarzon
+hometown: Cavite/Quezon City
+reppin:
+- Uprising
+- Batch 1
+- Outbox
+debut_date: '2010-09-25'
+year_joined: 2010
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/blkd
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 25
+    verified_battles: 24
+    wins: 15
+    losses: 9
+    draws: 0
+    unknown: 0
+    win_percentage: 62.5
+    current_win_streak: 0
+    current_loss_streak: 3
+    longest_win_streak: 4
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 23
+      verified_battles: 23
+      wins: 14
+      losses: 9
+      draws: 0
+      unknown: 0
+      win_percentage: 60.9
+    2v2:
+      battles: 1
+      verified_battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 8
+      verified_battles: 8
+      wins: 5
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 62.5
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - down-n-south-blkd-vs-sayadd
+  - gapo-de-gulat-blkd-vs-2khelle
+  - sabong-sumulong-blkd-vs-melchrist
+  - tectonics-shehyee-vs-blkd
+  - ahon-2-day-2-blkd-kahir-vs-harlem-juan-lazy
+  - ahon-3-dello-vs-blkd
+  - ahon-3-loonie-vs-blkd
+  - unibersikulo-blkd-vs-apekz
+  - grain-assault-4-blkd-vs-gin
+  - tournament-round-2-day-1-blkd-vs-goriong-talas
+  - tournament-semis-blkd-vs-flict-g
+  - unibersikulo-2-aklas-vs-blkd
+  - second-sight-3-blkd-vs-thike
+  - bwelta-balentong-2-blkd-vs-shernan
+  - ahon-6-day-1-blkd-vs-tipsy-d
+  - pakusganay-2-blkd-vs-zero-hour
+  - pakusganay-3-blkd-vs-kregga
+  - ahon-8-day-1-batas-vs-blkd-vs-apoc-vs-goriong-talas-vs-tweng
+  - zoning-2018-blkd-vs-lanzeta
+  - unibersikulo-6-blkd-vs-damsa
+  - ahon-9-day-2-blkd-vs-lil-john
+  - gubat-8-blkd-vs-marshall-bonifacio
+  - zoning-2019-blkd-vs-poison-13
+  - bwelta-balentong-6-blkd-vs-frooz
+  - ahon-10-day-2-blkd-vs-fukuda
+  opponents:
+  - 2khelle
+  - aklas
+  - apekz
+  - apoc
+  - batas
+  - damsa
+  - dello
+  - flict-g
+  - frooz
+  - fukuda
+  - gin
+  - goriong-talas
+  - harlem
+  - juan-lazy
+  - kregga
+  - lanzeta
+  - lil-john
+  - loonie
+  - marshall-bonifacio
+  - melchrist
+  - poison-13
+  - sayadd
+  - shehyee
+  - shernan
+  - thike
+  - tipsy-d
+  - tweng
+  - zero-hour
+  events:
+  - ahon-10-day-2
+  - ahon-2-day-2
+  - ahon-3
+  - ahon-6-day-1
+  - ahon-8-day-1
+  - ahon-9-day-2
+  - bwelta-balentong-2
+  - bwelta-balentong-6
+  - down-n-south
+  - gapo-de-gulat
+  - grain-assault-4
+  - gubat-8
+  - pakusganay-2
+  - pakusganay-3
+  - sabong-sumulong
+  - second-sight-3
+  - tectonics
+  - tournament-round-2-day-1
+  - tournament-semis
+  - unibersikulo
+  - unibersikulo-2
+  - unibersikulo-6
+  - zoning-2018
+  - zoning-2019
+  head_to_head:
+    sayadd:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - down-n-south-blkd-vs-sayadd
+    2khelle:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gapo-de-gulat-blkd-vs-2khelle
+    melchrist:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - sabong-sumulong-blkd-vs-melchrist
+    shehyee:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tectonics-shehyee-vs-blkd
+    harlem:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-2-day-2-blkd-kahir-vs-harlem-juan-lazy
+    juan-lazy:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-2-day-2-blkd-kahir-vs-harlem-juan-lazy
+    dello:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-3-dello-vs-blkd
+    loonie:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-3-loonie-vs-blkd
+    apekz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-blkd-vs-apekz
+    gin:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-4-blkd-vs-gin
+    goriong-talas:
+      battles: 2
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-round-2-day-1-blkd-vs-goriong-talas
+      - ahon-8-day-1-batas-vs-blkd-vs-apoc-vs-goriong-talas-vs-tweng
+    flict-g:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-semis-blkd-vs-flict-g
+    aklas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-2-aklas-vs-blkd
+    thike:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-3-blkd-vs-thike
+    shernan:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-2-blkd-vs-shernan
+    tipsy-d:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-6-day-1-blkd-vs-tipsy-d
+    zero-hour:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-2-blkd-vs-zero-hour
+    kregga:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-3-blkd-vs-kregga
+    batas:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-8-day-1-batas-vs-blkd-vs-apoc-vs-goriong-talas-vs-tweng
+    apoc:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-8-day-1-batas-vs-blkd-vs-apoc-vs-goriong-talas-vs-tweng
+    tweng:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-8-day-1-batas-vs-blkd-vs-apoc-vs-goriong-talas-vs-tweng
+    lanzeta:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-2018-blkd-vs-lanzeta
+    damsa:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-6-blkd-vs-damsa
+    lil-john:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-9-day-2-blkd-vs-lil-john
+    marshall-bonifacio:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-8-blkd-vs-marshall-bonifacio
+    poison-13:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-2019-blkd-vs-poison-13
+    frooz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-6-blkd-vs-frooz
+    fukuda:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-10-day-2-blkd-vs-fukuda
+  media:
+    total_views: 68414000
+    videos_with_views: 23
+    avg_duration_seconds: 1447
+    longest_battle_seconds: 2562

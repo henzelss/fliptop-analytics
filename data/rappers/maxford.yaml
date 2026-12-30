@@ -1,0 +1,346 @@
+id: maxford
+stage_name: Maxford
+real_name: null
+division: Mindanao
+hometown: Davao
+reppin:
+- K Records
+- P.I.C.
+- Mindanao Illest
+debut_date: '2011-05-28'
+year_joined: 2011
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/maxford
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 18
+    verified_battles: 16
+    wins: 11
+    losses: 5
+    draws: 0
+    unknown: 0
+    win_percentage: 68.8
+    current_win_streak: 2
+    current_loss_streak: 0
+    longest_win_streak: 4
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 12
+      verified_battles: 11
+      wins: 9
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 81.8
+    2v2:
+      battles: 5
+      verified_battles: 5
+      wins: 2
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 40.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 6
+      verified_battles: 6
+      wins: 1
+      losses: 5
+      draws: 0
+      unknown: 0
+      win_percentage: 16.7
+    exhibition:
+      battles: 1
+      verified_battles: 2
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - different-ways-maxford-vs-whitey-uno
+  - 082-magnitude-maxford-vs-snob
+  - ahon-3-sinio-vs-maxford
+  - grain-assault-3-aklas-sayadd-vs-maxford-g-spot
+  - different-ways-2-maxford-vs-dopee
+  - ahon-4-day-1-kjah-vs-maxford
+  - pakusganay-maxford-malupet-vs-icaruz-rapido
+  - 082-magnitude-ikaduha-pricetagg-vs-maxford
+  - second-sight-2-melchrist-vs-maxford
+  - oro-mata-maxford-cool-kidd-vs-onlison-kaream
+  - 082-magnitude-3-kregga-vs-maxford
+  - ahon-6-day-3-akt-vs-maxford
+  - pakusganay-2-rudic-vs-maxford
+  - pakusganay-3-zaito-andy-g-vs-maxford-snob
+  - bwelta-balentong-4-j-king-romano-vs-maxford-snob
+  - pakusganay-4-fukuda-vs-maxford
+  - won-minutes-davao-maxford-vs-stiff
+  - pakusganay-6-maxford-vs-n-flowinz
+  opponents:
+  - aklas
+  - akt
+  - andy-g
+  - dopee
+  - fukuda
+  - icaruz
+  - j-king
+  - kaream
+  - kjah
+  - kregga
+  - melchrist
+  - n-flowinz
+  - onlison
+  - pricetagg
+  - rapido
+  - romano
+  - rudic
+  - sayadd
+  - sinio
+  - snob
+  - stiff
+  - whitey-uno
+  - zaito
+  events:
+  - 082-magnitude
+  - 082-magnitude-3
+  - 082-magnitude-ikaduha
+  - ahon-3
+  - ahon-4-day-1
+  - ahon-6-day-3
+  - bwelta-balentong-4
+  - different-ways
+  - different-ways-2
+  - grain-assault-3
+  - oro-mata
+  - pakusganay
+  - pakusganay-2
+  - pakusganay-3
+  - pakusganay-4
+  - pakusganay-6
+  - second-sight-2
+  - won-minutes-davao
+  head_to_head:
+    whitey-uno:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - different-ways-maxford-vs-whitey-uno
+    snob:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - 082-magnitude-maxford-vs-snob
+    sinio:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-3-sinio-vs-maxford
+    aklas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-3-aklas-sayadd-vs-maxford-g-spot
+    sayadd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-3-aklas-sayadd-vs-maxford-g-spot
+    dopee:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - different-ways-2-maxford-vs-dopee
+    kjah:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-4-day-1-kjah-vs-maxford
+    icaruz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-maxford-malupet-vs-icaruz-rapido
+    rapido:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-maxford-malupet-vs-icaruz-rapido
+    pricetagg:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - 082-magnitude-ikaduha-pricetagg-vs-maxford
+    melchrist:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-2-melchrist-vs-maxford
+    onlison:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - oro-mata-maxford-cool-kidd-vs-onlison-kaream
+    kaream:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - oro-mata-maxford-cool-kidd-vs-onlison-kaream
+    kregga:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - 082-magnitude-3-kregga-vs-maxford
+    akt:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-6-day-3-akt-vs-maxford
+    rudic:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-2-rudic-vs-maxford
+    zaito:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-3-zaito-andy-g-vs-maxford-snob
+    andy-g:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-3-zaito-andy-g-vs-maxford-snob
+    j-king:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-4-j-king-romano-vs-maxford-snob
+    romano:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-4-j-king-romano-vs-maxford-snob
+    fukuda:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-4-fukuda-vs-maxford
+    stiff:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-davao-maxford-vs-stiff
+    n-flowinz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-6-maxford-vs-n-flowinz
+  media:
+    total_views: 10777000
+    videos_with_views: 17
+    avg_duration_seconds: 1355
+    longest_battle_seconds: 2231

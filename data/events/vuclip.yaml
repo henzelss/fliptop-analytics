@@ -1,0 +1,18 @@
+id: vuclip
+name: Vuclip
+event_date: '2011-07-21'
+year: 2011
+location: Kyss Bar, Makati City, Philippines
+division: null
+venue: Kyss Bar, Makati City, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- kjah
+- target
+battle_ids:
+- vuclip-target-vs-kjah
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

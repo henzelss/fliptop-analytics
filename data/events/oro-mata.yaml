@@ -1,0 +1,46 @@
+id: oro-mata
+name: Oro/Mata
+event_date: '2014-05-09'
+year: 2014
+location: Beat Club, Tiano Hayes St., Cagayan de Oro City, Misamis Oriental, Philippines
+division: null
+venue: Beat Club, Tiano Hayes St., Cagayan de Oro City, Misamis Oriental, Philippines
+tournament: Isabuhay 2014
+tournament_results: null
+participating_rappers:
+- apoc
+- batas
+- cool-kidd
+- don-busabos
+- dopee
+- fukuda
+- g-clown
+- g-spot
+- hizuka
+- kaream
+- kregga
+- malupet
+- maxford
+- nikki
+- onlison
+- rudic
+- sak-maestro
+- sayadd
+- silent-effect
+- sinio
+- stiff
+- zero-hour
+battle_ids:
+- oro-mata-sinio-vs-g-spot
+- oro-mata-batas-vs-dopee
+- oro-mata-sak-maestro-vs-sayadd
+- oro-mata-apoc-vs-zero-hour
+- oro-mata-rudic-vs-nikki
+- oro-mata-g-clown-vs-kregga
+- oro-mata-hizuka-vs-silent-effect
+- oro-mata-maxford-cool-kidd-vs-onlison-kaream
+- oro-mata-malupet-don-busabos-vs-stiff-fukuda
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

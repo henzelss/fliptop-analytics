@@ -1,0 +1,38 @@
+id: different-ways-2-maxford-vs-dopee
+rapper_a: maxford
+rapper_b: dopee
+team_a:
+- maxford
+team_b:
+- dopee
+participants:
+- maxford
+- dopee
+event_id: different-ways-2
+event_name: Different Ways 2
+event_date: '2012-05-19'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: maxford
+loser: dopee
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: F073b9QocBQ
+  url: https://www.youtube.com/watch?v=F073b9QocBQ
+  title: FlipTop - Maxford vs Dopee
+  published_at: null
+  view_count: 240000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1077
+  duration_formatted: '17:57'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=F073b9QocBQ
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

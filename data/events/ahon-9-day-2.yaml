@@ -1,0 +1,38 @@
+id: ahon-9-day-2
+name: Ahon 9 (Day 2)
+event_date: '2018-12-15'
+year: 2018
+location: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+division: null
+venue: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+tournament: Isabuhay 2018
+tournament_results: null
+participating_rappers:
+- asser
+- blkd
+- cripli
+- ejo
+- fukuda
+- goriong-talas
+- jonas
+- lhipkram
+- lil-john
+- marshall-bonifacio
+- martin
+- mhot
+- pistolero
+- shehyee
+- sur-henyo
+- towpher
+battle_ids:
+- ahon-9-day-2-shehyee-vs-pistolero
+- ahon-9-day-2-mhot-sur-henyo-vs-lhipkram-jonas
+- ahon-9-day-2-blkd-vs-lil-john
+- ahon-9-day-2-fukuda-vs-goriong-talas
+- ahon-9-day-2-asser-vs-towpher
+- ahon-9-day-2-marshall-bonifacio-vs-martin
+- ahon-9-day-2-cripli-vs-ejo
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

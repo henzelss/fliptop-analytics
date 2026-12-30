@@ -1,0 +1,38 @@
+id: unibersikulo-12-bisente-vs-jawz
+rapper_a: bisente
+rapper_b: jawz
+team_a:
+- bisente
+team_b:
+- jawz
+participants:
+- bisente
+- jawz
+event_id: unibersikulo-12
+event_name: Unibersikulo 12
+event_date: '2024-06-29'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: jawz
+loser: bisente
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: D-dMsNy3duk
+  url: https://www.youtube.com/watch?v=D-dMsNy3duk
+  title: FlipTop - Jawz vs Bisente
+  published_at: null
+  view_count: 304000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2084
+  duration_formatted: '34:44'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=D-dMsNy3duk
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

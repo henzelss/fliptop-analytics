@@ -1,0 +1,38 @@
+id: 082-magnitude-ikaduha-kregga-vs-jb
+rapper_a: kregga
+rapper_b: jb
+team_a:
+- kregga
+team_b:
+- jb
+participants:
+- kregga
+- jb
+event_id: 082-magnitude-ikaduha
+event_name: 082 Magnitude Ikaduha
+event_date: '2013-11-09'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: kregga
+loser: jb
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: PGpmhtUtyvc
+  url: https://www.youtube.com/watch?v=PGpmhtUtyvc
+  title: FlipTop - Kregga vs JB
+  published_at: null
+  view_count: 128000
+  like_count: null
+  comment_count: null
+  duration_seconds: 896
+  duration_formatted: '14:56'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=PGpmhtUtyvc
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

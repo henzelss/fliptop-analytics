@@ -1,0 +1,122 @@
+id: kaream
+stage_name: Kaream
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2011-09-24'
+year_joined: 2011
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 3
+    verified_battles: 3
+    wins: 1
+    losses: 2
+    draws: 0
+    unknown: 0
+    win_percentage: 33.3
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 1
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 2
+      verified_battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    2v2:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - 082-magnitude-antz-vs-kaream
+  - different-ways-2-mac-t-vs-kaream
+  - oro-mata-maxford-cool-kidd-vs-onlison-kaream
+  opponents:
+  - antz
+  - cool-kidd
+  - mac-t
+  - maxford
+  events:
+  - 082-magnitude
+  - different-ways-2
+  - oro-mata
+  head_to_head:
+    antz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - 082-magnitude-antz-vs-kaream
+    mac-t:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - different-ways-2-mac-t-vs-kaream
+    maxford:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - oro-mata-maxford-cool-kidd-vs-onlison-kaream
+    cool-kidd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - oro-mata-maxford-cool-kidd-vs-onlison-kaream
+  media:
+    total_views: 399000
+    videos_with_views: 3
+    avg_duration_seconds: 1206
+    longest_battle_seconds: 1826

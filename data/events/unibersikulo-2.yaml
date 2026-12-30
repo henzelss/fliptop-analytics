@@ -1,0 +1,40 @@
+id: unibersikulo-2
+name: Unibersikulo 2
+event_date: '2013-12-21'
+year: 2013
+location: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+division: null
+venue: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+tournament: Isabuhay 2013
+tournament_results: null
+participating_rappers:
+- aklas
+- andy-g
+- apekz
+- bassilyo
+- blkd
+- crazymix
+- frooz
+- harlem
+- hearty
+- juan-lazy
+- lil-sisa
+- melchrist
+- mocks-wun
+- negatibo
+- pareng-elbiz
+- rapido
+- righteous1
+- target
+battle_ids:
+- unibersikulo-2-aklas-vs-blkd
+- unibersikulo-2-frooz-pareng-elbiz-vs-crazymix-bassilyo
+- unibersikulo-2-apekz-vs-target
+- unibersikulo-2-andy-g-vs-righteous1
+- unibersikulo-2-rapido-mocks-wun-vs-lil-sisa-hearty
+- unibersikulo-2-negatibo-vs-melchrist
+- unibersikulo-2-harlem-vs-juan-lazy
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

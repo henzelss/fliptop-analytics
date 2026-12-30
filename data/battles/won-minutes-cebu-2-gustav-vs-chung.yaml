@@ -1,0 +1,38 @@
+id: won-minutes-cebu-2-gustav-vs-chung
+rapper_a: gustav
+rapper_b: chung
+team_a:
+- gustav
+team_b:
+- chung
+participants:
+- gustav
+- chung
+event_id: won-minutes-cebu-2
+event_name: Won Minutes (Cebu) 2
+event_date: '2019-09-27'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: gustav
+loser: chung
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: HP_Vg8x2PMw
+  url: https://www.youtube.com/watch?v=HP_Vg8x2PMw
+  title: FlipTop - GusTav vs Chung
+  published_at: null
+  view_count: 88000
+  like_count: null
+  comment_count: null
+  duration_seconds: 778
+  duration_formatted: '12:58'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=HP_Vg8x2PMw
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

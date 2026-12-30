@@ -1,0 +1,38 @@
+id: sabong-sumulong-daddy-joe-d-vs-negatibo
+rapper_a: daddy-joe-d
+rapper_b: negatibo
+team_a:
+- daddy-joe-d
+team_b:
+- negatibo
+participants:
+- daddy-joe-d
+- negatibo
+event_id: sabong-sumulong
+event_name: Sabong Sumulong
+event_date: '2010-11-12'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: negatibo
+loser: daddy-joe-d
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: IOBo4xjOFHc
+  url: https://www.youtube.com/watch?v=IOBo4xjOFHc
+  title: FlipTop - Daddie Joe D vs Negatibo
+  published_at: null
+  view_count: 617000
+  like_count: null
+  comment_count: null
+  duration_seconds: 714
+  duration_formatted: '11:54'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=IOBo4xjOFHc
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

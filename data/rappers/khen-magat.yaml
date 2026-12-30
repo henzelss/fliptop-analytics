@@ -1,0 +1,129 @@
+id: khen-magat
+stage_name: Khen Magat
+real_name: null
+division: Metro Manila
+hometown: Pasay & Bacoor
+reppin:
+- Dongalo Wreckords
+- Serpientes
+- All Star Production
+- Delubyo Ng Pasay
+debut_date: '2017-03-25'
+year_joined: 2017
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/khen-magat
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 4
+    verified_battles: 4
+    wins: 0
+    losses: 4
+    draws: 0
+    unknown: 0
+    win_percentage: 0.0
+    current_win_streak: 0
+    current_loss_streak: 4
+    longest_win_streak: 0
+    longest_loss_streak: 4
+  by_format:
+    1v1:
+      battles: 4
+      verified_battles: 4
+      wins: 0
+      losses: 4
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - unibersikulo-5-khen-magat-vs-abaddon
+  - zoning-b-lil-john-vs-khen-magat
+  - ahon-8-day-1-j-skeelz-vs-khen-magat
+  - zoning-2018-damsa-vs-khen-magat
+  opponents:
+  - abaddon
+  - damsa
+  - j-skeelz
+  - lil-john
+  events:
+  - ahon-8-day-1
+  - unibersikulo-5
+  - zoning-2018
+  - zoning-b
+  head_to_head:
+    abaddon:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-5-khen-magat-vs-abaddon
+    lil-john:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-b-lil-john-vs-khen-magat
+    j-skeelz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-8-day-1-j-skeelz-vs-khen-magat
+    damsa:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-2018-damsa-vs-khen-magat
+  media:
+    total_views: 5369000
+    videos_with_views: 4
+    avg_duration_seconds: 1484
+    longest_battle_seconds: 1721

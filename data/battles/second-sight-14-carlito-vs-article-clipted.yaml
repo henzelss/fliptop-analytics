@@ -1,0 +1,38 @@
+id: second-sight-14-carlito-vs-article-clipted
+rapper_a: sayadd
+rapper_b: article-clipted
+team_a:
+- sayadd
+team_b:
+- article-clipted
+participants:
+- sayadd
+- article-clipted
+event_id: second-sight-14
+event_name: Second Sight 14
+event_date: '2025-04-26'
+battle_format: 1v1
+tournament: Isabuhay 2025
+tournament_round: null
+is_judged: true
+rounds: null
+winner: null
+loser: null
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: KkenTjMu_VM
+  url: https://www.youtube.com/watch?v=KkenTjMu_VM
+  title: FlipTop - Carlito vs Article Clipted @ Isabuhay 2025
+  published_at: null
+  view_count: 589000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1789
+  duration_formatted: '29:49'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=KkenTjMu_VM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,144 @@
+id: yelshawn
+stage_name: Yelshawn
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2011-12-17'
+year_joined: 2011
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 4
+    verified_battles: 4
+    wins: 2
+    losses: 2
+    draws: 0
+    unknown: 0
+    win_percentage: 50.0
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 1
+    longest_loss_streak: 1
+  by_format:
+    1v1:
+      battles: 2
+      verified_battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    2v2:
+      battles: 2
+      verified_battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 2
+      verified_battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - bara-ko-barako-yelshawn-vs-krusa
+  - kataga-elias-vs-yelshawn
+  - grain-assault-4-bogchick-yelshawn-vs-2khelle-el-d-no
+  - tournament-zoning-frooz-pareng-elbiz-vs-yelshawn-bogchick
+  opponents:
+  - 2khelle
+  - el-d-no
+  - elias
+  - frooz
+  - krusa
+  - pareng-elbiz
+  events:
+  - bara-ko-barako
+  - grain-assault-4
+  - kataga
+  - tournament-zoning
+  head_to_head:
+    krusa:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bara-ko-barako-yelshawn-vs-krusa
+    elias:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - kataga-elias-vs-yelshawn
+    2khelle:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-4-bogchick-yelshawn-vs-2khelle-el-d-no
+    el-d-no:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-4-bogchick-yelshawn-vs-2khelle-el-d-no
+    frooz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tournament-zoning-frooz-pareng-elbiz-vs-yelshawn-bogchick
+    pareng-elbiz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tournament-zoning-frooz-pareng-elbiz-vs-yelshawn-bogchick
+  media:
+    total_views: 2122000
+    videos_with_views: 4
+    avg_duration_seconds: 1424
+    longest_battle_seconds: 2279

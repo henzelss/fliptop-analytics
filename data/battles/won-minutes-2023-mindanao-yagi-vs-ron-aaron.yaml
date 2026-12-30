@@ -1,0 +1,38 @@
+id: won-minutes-2023-mindanao-yagi-vs-ron-aaron
+rapper_a: yagi
+rapper_b: ron-aaron
+team_a:
+- yagi
+team_b:
+- ron-aaron
+participants:
+- yagi
+- ron-aaron
+event_id: won-minutes-2023-mindanao
+event_name: Won Minutes 2023 (Mindanao)
+event_date: '2023-06-04'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: yagi
+loser: ron-aaron
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: bi9MhjEqlUw
+  url: https://www.youtube.com/watch?v=bi9MhjEqlUw
+  title: FlipTop - Yagi vs Ron Aaron | Won Minutes Mindanao
+  published_at: null
+  view_count: 117000
+  like_count: null
+  comment_count: null
+  duration_seconds: 718
+  duration_formatted: '11:58'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=bi9MhjEqlUw
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

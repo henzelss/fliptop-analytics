@@ -1,0 +1,38 @@
+id: ahon-8-day-2-invictus-vs-tatz-maven
+rapper_a: invictus
+rapper_b: tatz-maven
+team_a:
+- invictus
+team_b:
+- tatz-maven
+participants:
+- invictus
+- tatz-maven
+event_id: ahon-8-day-2
+event_name: Ahon 8 (Day 2)
+event_date: '2017-12-09'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: tatz-maven
+loser: invictus
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: -VkCoPH4HMo
+  url: https://www.youtube.com/watch?v=-VkCoPH4HMo
+  title: FlipTop - Invictus vs Tatz Maven
+  published_at: null
+  view_count: 550000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1316
+  duration_formatted: '21:56'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=-VkCoPH4HMo
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

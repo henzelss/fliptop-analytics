@@ -1,0 +1,38 @@
+id: unibersikulo-13-zaito-vs-manda-baliw
+rapper_a: zaito
+rapper_b: manda-baliw
+team_a:
+- zaito
+team_b:
+- manda-baliw
+participants:
+- zaito
+- manda-baliw
+event_id: unibersikulo-13
+event_name: Unibersikulo 13
+event_date: '2025-07-19'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: manda-baliw
+loser: zaito
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: XyEZc9VZUmg
+  url: https://www.youtube.com/watch?v=XyEZc9VZUmg
+  title: FlipTop - Zaito vs Manda Baliw
+  published_at: null
+  view_count: 3300000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2286
+  duration_formatted: '38:06'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=XyEZc9VZUmg
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

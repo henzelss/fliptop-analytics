@@ -1,0 +1,38 @@
+id: kataga-3-frooz-vs-g-clown
+rapper_a: frooz
+rapper_b: g-clown
+team_a:
+- frooz
+team_b:
+- g-clown
+participants:
+- frooz
+- g-clown
+event_id: kataga-3
+event_name: Kataga 3
+event_date: '2016-02-20'
+battle_format: 1v1
+tournament: Isabuhay 2016
+tournament_round: null
+is_judged: true
+rounds: null
+winner: g-clown
+loser: frooz
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: MuwryF_LOOs
+  url: https://www.youtube.com/watch?v=MuwryF_LOOs
+  title: FlipTop - Frooz vs G-Clown @ Isabuhay 2016
+  published_at: null
+  view_count: 910000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1536
+  duration_formatted: '25:36'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=MuwryF_LOOs
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

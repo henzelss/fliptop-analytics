@@ -1,0 +1,183 @@
+id: pamoso
+stage_name: Pamoso
+real_name: null
+division: Metro Manila
+hometown: Valenzuela City
+reppin:
+- CPMM
+- Valuarte
+debut_date: '2024-05-04'
+year_joined: 2024
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/pamoso
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 7
+    verified_battles: 7
+    wins: 4
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 57.1
+    current_win_streak: 1
+    current_loss_streak: 0
+    longest_win_streak: 2
+    longest_loss_streak: 1
+  by_format:
+    1v1:
+      battles: 5
+      verified_battles: 5
+      wins: 3
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 60.0
+    2v2:
+      battles: 2
+      verified_battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 2
+      verified_battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-2024-luzon-2-jawz-vs-pamoso
+  - won-minutes-2024-luzon-3-fernie-vs-pamoso
+  - second-sight-13-negho-gy-pamoso-vs-deadline-rg
+  - gubat-14-negho-gy-pamoso-vs-atoms-cygnus
+  - zoning-18-pamoso-vs-caytriyu
+  - zoning-21-pamoso-vs-blzr
+  - write-off-way-2-day-2-luxuria-vs-pamoso
+  opponents:
+  - atoms
+  - blzr
+  - caytriyu
+  - cygnus
+  - deadline
+  - fernie
+  - jawz
+  - luxuria
+  - rg
+  events:
+  - gubat-14
+  - second-sight-13
+  - won-minutes-2024-luzon-2
+  - won-minutes-2024-luzon-3
+  - write-off-way-2-day-2
+  - zoning-18
+  - zoning-21
+  head_to_head:
+    jawz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - won-minutes-2024-luzon-2-jawz-vs-pamoso
+    fernie:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-2024-luzon-3-fernie-vs-pamoso
+    deadline:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-13-negho-gy-pamoso-vs-deadline-rg
+    rg:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-13-negho-gy-pamoso-vs-deadline-rg
+    atoms:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-14-negho-gy-pamoso-vs-atoms-cygnus
+    cygnus:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-14-negho-gy-pamoso-vs-atoms-cygnus
+    caytriyu:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-18-pamoso-vs-caytriyu
+    blzr:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-21-pamoso-vs-blzr
+    luxuria:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - write-off-way-2-day-2-luxuria-vs-pamoso
+  media:
+    total_views: 2284000
+    videos_with_views: 7
+    avg_duration_seconds: 1822
+    longest_battle_seconds: 2917

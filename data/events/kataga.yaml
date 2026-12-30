@@ -1,0 +1,42 @@
+id: kataga
+name: Kataga
+event_date: '2012-09-08'
+year: 2012
+location: ' Kamalig Bar, Pandawan Salinas, Rosario, Cavite, Philippines. '
+division: null
+venue: ' Kamalig Bar, Pandawan Salinas, Rosario, Cavite, Philippines. '
+tournament: null
+tournament_results: null
+participating_rappers:
+- andy-g
+- batang-rebelde
+- bogchick
+- crazymix
+- damsa
+- elias
+- g-clown
+- j-lem
+- krusa
+- melchrist
+- mizayld
+- papew
+- ranieboy
+- rapido
+- thike
+- troublesome
+- yelshawn
+- zaito
+battle_ids:
+- kataga-melchrist-vs-troublesome
+- kataga-crazymix-vs-rapido
+- kataga-andy-g-vs-papew
+- kataga-thike-vs-damsa
+- kataga-zaito-vs-batang-rebelde
+- kataga-elias-vs-yelshawn
+- kataga-krusa-vs-bogchick
+- kataga-g-clown-vs-j-lem
+- kataga-mizayld-vs-ranieboy
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

@@ -1,0 +1,437 @@
+id: akt
+stage_name: AKT
+real_name: null
+division: Central Luzon
+hometown: 2200, 2110
+reppin:
+- Indigo Friends
+- SKRMSHTRXXPZ
+debut_date: '2010-10-29'
+year_joined: 2010
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/akt
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 22
+    verified_battles: 20
+    wins: 10
+    losses: 10
+    draws: 0
+    unknown: 1
+    win_percentage: 50.0
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 3
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 18
+      verified_battles: 17
+      wins: 9
+      losses: 8
+      draws: 0
+      unknown: 0
+      win_percentage: 52.9
+    2v2:
+      battles: 3
+      verified_battles: 3
+      wins: 1
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 33.3
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 2
+      verified_battles: 2
+      wins: 0
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - gapo-de-gulat-sayadd-vs-akt
+  - grain-assault-2-akt-vs-damsa
+  - ahon-2-day-1-apoc-dhictah-vs-akt-toma-hawk
+  - gapo-de-gulat-2-jaffie-sayantipiko-vs-akt-lirikal
+  - ahon-3-g-spot-vs-akt
+  - fliptop-ilocos-norte-shehyee-vs-akt
+  - grain-assault-3-harlem-juan-lazy-vs-akt-kamandag
+  - the-homecoming-mastaplann-x-bambu-akt-vs-daddie-joe-d
+  - different-ways-2-akt-vs-blackleaf
+  - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+  - aspakan-akt-vs-2khelle
+  - ahon-4-day-1-crazymix-vs-akt
+  - grain-assault-5-aklas-vs-akt
+  - aspakan-2-kris-delano-vs-akt
+  - aspakan-3-thike-vs-akt
+  - ahon-6-day-3-akt-vs-maxford
+  - grain-assault-7-akt-vs-righteous1
+  - aspakan-4-akt-vs-romano
+  - zoning-10-batang-rebelde-vs-akt
+  - ahon-11-day-2-akt-vs-sirdeo
+  - zoning-13-akt-vs-mastafeat
+  - ahon-12-day-1-poison-13-vs-akt
+  opponents:
+  - 2khelle
+  - aklas
+  - apoc
+  - batang-rebelde
+  - blackleaf
+  - crazymix
+  - daddie-joe-d
+  - damsa
+  - dhictah
+  - g-spot
+  - harlem
+  - icaruz
+  - jaffie
+  - juan-lazy
+  - kamandag
+  - kris-delano
+  - mastafeat
+  - maxford
+  - mizayld
+  - poison-13
+  - rapido
+  - righteous1
+  - romano
+  - sayadd
+  - sayantipiko
+  - shehyee
+  - sirdeo
+  - thike
+  - third-d
+  - tipsy-d
+  - zaito
+  events:
+  - ahon-11-day-2
+  - ahon-12-day-1
+  - ahon-2-day-1
+  - ahon-3
+  - ahon-4-day-1
+  - ahon-6-day-3
+  - aspakan
+  - aspakan-2
+  - aspakan-3
+  - aspakan-4
+  - different-ways-2
+  - dos-por-dos-semis
+  - fliptop-ilocos-norte
+  - gapo-de-gulat
+  - gapo-de-gulat-2
+  - grain-assault-2
+  - grain-assault-3
+  - grain-assault-5
+  - grain-assault-7
+  - the-homecoming-mastaplann-x-bambu
+  - zoning-10
+  - zoning-13
+  head_to_head:
+    sayadd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gapo-de-gulat-sayadd-vs-akt
+    damsa:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-2-akt-vs-damsa
+    apoc:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-2-day-1-apoc-dhictah-vs-akt-toma-hawk
+    dhictah:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-2-day-1-apoc-dhictah-vs-akt-toma-hawk
+    jaffie:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gapo-de-gulat-2-jaffie-sayantipiko-vs-akt-lirikal
+    sayantipiko:
+      battles: 2
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: 100.0
+      battle_ids:
+      - gapo-de-gulat-2-jaffie-sayantipiko-vs-akt-lirikal
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    g-spot:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-3-g-spot-vs-akt
+    shehyee:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - fliptop-ilocos-norte-shehyee-vs-akt
+    harlem:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-3-harlem-juan-lazy-vs-akt-kamandag
+    juan-lazy:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-3-harlem-juan-lazy-vs-akt-kamandag
+    daddie-joe-d:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - the-homecoming-mastaplann-x-bambu-akt-vs-daddie-joe-d
+    blackleaf:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - different-ways-2-akt-vs-blackleaf
+    zaito:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    rapido:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    mizayld:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    icaruz:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    batang-rebelde:
+      battles: 2
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 1
+      win_percentage: 0.0
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+      - zoning-10-batang-rebelde-vs-akt
+    kamandag:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    tipsy-d:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    third-d:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    2khelle:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - aspakan-akt-vs-2khelle
+    crazymix:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-4-day-1-crazymix-vs-akt
+    aklas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-5-aklas-vs-akt
+    kris-delano:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-2-kris-delano-vs-akt
+    thike:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - aspakan-3-thike-vs-akt
+    maxford:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-6-day-3-akt-vs-maxford
+    righteous1:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-7-akt-vs-righteous1
+    romano:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - aspakan-4-akt-vs-romano
+    sirdeo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-11-day-2-akt-vs-sirdeo
+    mastafeat:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-13-akt-vs-mastafeat
+    poison-13:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-12-day-1-poison-13-vs-akt
+  media:
+    total_views: 17400000
+    videos_with_views: 20
+    avg_duration_seconds: 1532
+    longest_battle_seconds: 2598
+previous_names:
+- Nico

@@ -1,0 +1,38 @@
+id: ahon-3-jedli-vs-sincity
+rapper_a: jedli
+rapper_b: sincity
+team_a:
+- jedli
+team_b:
+- sincity
+participants:
+- jedli
+- sincity
+event_id: ahon-3
+event_name: Ahon 3
+event_date: '2011-12-10'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: jedli
+loser: sincity
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: sWZIAQgiS0k
+  url: https://www.youtube.com/watch?v=sWZIAQgiS0k
+  title: FlipTop - JedLi vs SinCity
+  published_at: null
+  view_count: 159000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1039
+  duration_formatted: '17:19'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=sWZIAQgiS0k
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,38 @@
+id: zoning-12-onaks-vs-jdee
+rapper_a: onaks
+rapper_b: jdee
+team_a:
+- onaks
+team_b:
+- jdee
+participants:
+- onaks
+- jdee
+event_id: zoning-12
+event_name: Zoning 12
+event_date: '2021-06-05'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: jdee
+loser: onaks
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: VGuE7a7Qj50
+  url: https://www.youtube.com/watch?v=VGuE7a7Qj50
+  title: FlipTop - Onaks vs JDee
+  published_at: null
+  view_count: 220000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1463
+  duration_formatted: '24:23'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=VGuE7a7Qj50
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

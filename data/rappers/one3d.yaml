@@ -1,0 +1,126 @@
+id: one3d
+stage_name: One3d
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2010-09-25'
+year_joined: 2010
+titles: []
+source_urls:
+- https://battlerapph.com/battles/apoc-vs-one3d
+- https://www.fliptop.com.ph/videos/battle/tectonics-2
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 4
+    verified_battles: 4
+    wins: 1
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 25.0
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 1
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 4
+      verified_battles: 4
+      wins: 1
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 25.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - down-n-south-one3d-vs-libs
+  - silat-one3d-vs-kris-delano
+  - grain-assault-3-saint-ice-vs-one3d
+  - tectonics-2-apoc-vs-one3d
+  opponents:
+  - apoc
+  - kris-delano
+  - libs
+  - saint-ice
+  events:
+  - down-n-south
+  - grain-assault-3
+  - silat
+  - tectonics-2
+  head_to_head:
+    libs:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - down-n-south-one3d-vs-libs
+    kris-delano:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - silat-one3d-vs-kris-delano
+    saint-ice:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-3-saint-ice-vs-one3d
+    apoc:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tectonics-2-apoc-vs-one3d
+  media:
+    total_views: 549000
+    videos_with_views: 4
+    avg_duration_seconds: 930
+    longest_battle_seconds: 1114

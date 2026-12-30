@@ -1,0 +1,45 @@
+id: won-minutes-2024-luzon-1
+name: Won Minutes 2024 (Luzon 1)
+event_date: '2024-02-24'
+year: 2024
+location: 88Fryer, Panay Avenue, corner Timog Avenue, Quezon City, Philippines
+division: null
+venue: 88Fryer, Panay Avenue, corner Timog Avenue, Quezon City, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- andros
+- antonym
+- caspher
+- crispy-fetus
+- daging
+- earth-j
+- fernie
+- freek
+- frinze
+- hespero
+- james-overman
+- katana
+- lax-hartis
+- lord-manuel
+- meraj
+- negho-gy
+- one-lie-ace
+- r-zone
+- saint-ice
+- tulala
+battle_ids:
+- won-minutes-2024-luzon-1-negho-gy-vs-frinze
+- won-minutes-2024-luzon-1-antonym-vs-james-overman
+- won-minutes-2024-luzon-1-katana-vs-crispy-fetus
+- won-minutes-2024-luzon-1-saint-ice-vs-hespero
+- won-minutes-2024-luzon-1-one-lie-ace-vs-lax-hartis
+- won-minutes-2024-luzon-1-freek-vs-fernie
+- won-minutes-2024-luzon-1-meraj-vs-lord-manuel
+- won-minutes-2024-luzon-1-caspher-vs-r-zone
+- won-minutes-2024-luzon-1-andros-vs-tulala
+- won-minutes-2024-luzon-1-daging-vs-earth-j
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

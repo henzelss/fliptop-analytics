@@ -1,0 +1,41 @@
+id: gubat-6
+name: Gubat 6
+event_date: '2017-05-06'
+year: 2017
+location: CAP Center, Osmena Blvd., Metro Cebu, Cebu, Philippines
+division: null
+venue: CAP Center, Osmena Blvd., Metro Cebu, Cebu, Philippines
+tournament: Dos Por Dos 2017
+tournament_results: null
+participating_rappers:
+- aelekz
+- chaliz
+- chris-ace
+- fangs
+- frooz
+- j-blaque
+- jamal
+- jecoy
+- makii
+- marshall-bonifacio
+- martin
+- munchito
+- raizen
+- range
+- sinio
+- tipsy-d
+- vampi
+- zeus
+battle_ids:
+- gubat-6-sinio-tipsy-d-vs-aelekz-fangs
+- gubat-6-frooz-vs-range
+- gubat-6-marshall-bonifacio-vs-chaliz
+- gubat-6-chris-ace-vs-munchito
+- gubat-6-j-blaque-vs-vampi
+- gubat-6-jecoy-vs-raizen
+- gubat-6-makii-vs-martin
+- gubat-6-jamal-vs-zeus
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

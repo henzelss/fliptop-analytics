@@ -1,0 +1,39 @@
+id: gubat-12-day-1
+name: Gubat 12 (Day 1)
+event_date: '2023-09-29'
+year: 2023
+location: Mariner`s Court, Legaspi Ext., Cebu City, Cebu. Philippines
+division: null
+venue: Mariner`s Court, Legaspi Ext., Cebu City, Cebu. Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- barbarian
+- castillo
+- climax
+- crypto
+- deadline
+- empithri
+- jonas
+- k-ram
+- kenzer
+- luxuria
+- mimack
+- murdz
+- nikki
+- rg
+- shernan
+- zero-mb
+battle_ids:
+- gubat-12-day-1-nikki-vs-k-ram
+- gubat-12-day-1-jonas-vs-castillo
+- gubat-12-day-1-empithri-vs-murdz
+- gubat-12-day-1-shernan-vs-luxuria
+- gubat-12-day-1-kenzer-vs-zero-mb
+- gubat-12-day-1-rg-vs-mimack
+- gubat-12-day-1-deadline-vs-crypto
+- gubat-12-day-1-climax-vs-barbarian
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

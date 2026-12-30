@@ -1,0 +1,42 @@
+id: ahon-6-day-1
+name: Ahon 6 (Day 1)
+event_date: '2015-12-11'
+year: 2015
+location: San Juan Gym, N. Domingo, San Juan City, Metro Manila, Philippines
+division: null
+venue: San Juan Gym, N. Domingo, San Juan City, Metro Manila, Philippines
+tournament: Isabuhay 2015
+tournament_results: null
+participating_rappers:
+- aelekz
+- apoc
+- batas
+- blkd
+- cerberus
+- j-king
+- kial
+- kregga
+- lanzeta
+- range
+- rapido
+- romano
+- sayadd
+- shernan
+- smugglaz
+- tipsy-d
+- tweng
+- zaito
+battle_ids:
+- ahon-6-day-1-batas-vs-romano
+- ahon-6-day-1-blkd-vs-tipsy-d
+- ahon-6-day-1-smugglaz-vs-apoc
+- ahon-6-day-1-zaito-vs-shernan
+- ahon-6-day-1-tweng-vs-kial
+- ahon-6-day-1-kregga-vs-cerberus
+- ahon-6-day-1-j-king-vs-aelekz
+- ahon-6-day-1-lanzeta-vs-range
+- ahon-6-day-1-rapido-vs-sayadd
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

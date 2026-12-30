@@ -1,0 +1,38 @@
+id: ahon-14-day-2-m-zhayt-vs-marshall-bonifacio
+rapper_a: m-zhayt
+rapper_b: marshall-bonifacio
+team_a:
+- m-zhayt
+team_b:
+- marshall-bonifacio
+participants:
+- m-zhayt
+- marshall-bonifacio
+event_id: ahon-14-day-2
+event_name: Ahon 14 (Day 2)
+event_date: '2023-12-15'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: m-zhayt
+loser: marshall-bonifacio
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: i-aPJqgRmWM
+  url: https://www.youtube.com/watch?v=i-aPJqgRmWM
+  title: FlipTop - M Zhayt vs Marshall Bonifacio
+  published_at: null
+  view_count: 1500000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2356
+  duration_formatted: '39:16'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=i-aPJqgRmWM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

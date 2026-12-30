@@ -1,0 +1,38 @@
+id: kataga-3-hazky-vs-onaks
+rapper_a: hazky
+rapper_b: onaks
+team_a:
+- hazky
+team_b:
+- onaks
+participants:
+- hazky
+- onaks
+event_id: kataga-3
+event_name: Kataga 3
+event_date: '2016-02-20'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: hazky
+loser: onaks
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: LJW7ya_Dxm0
+  url: https://www.youtube.com/watch?v=LJW7ya_Dxm0
+  title: FlipTop - Hazky vs Onaks
+  published_at: null
+  view_count: 269000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1397
+  duration_formatted: '23:17'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=LJW7ya_Dxm0
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,48 @@
+id: ahon-7-day-2
+name: Ahon 7 (Day 2)
+event_date: '2016-12-17'
+year: 2016
+location: San Juan Gym, N. Domingo, San Juan City, Metro Manila, Philippines
+division: null
+venue: San Juan Gym, N. Domingo, San Juan City, Metro Manila, Philippines
+tournament: Isabuhay 2016
+tournament_results: null
+participating_rappers:
+- abra
+- apekz
+- apoc
+- badang
+- damsa
+- fangs
+- j-king
+- jonas
+- lhipkram
+- lil-sisa
+- loonie
+- marshall-bonifacio
+- melchrist
+- mhot
+- mikidee
+- pistolero
+- plazma
+- range
+- rapido
+- romano
+- shernan
+- sixth-threat
+battle_ids:
+- ahon-7-day-2-loonie-vs-plazma
+- ahon-7-day-2-abra-vs-damsa
+- ahon-7-day-2-shernan-vs-lil-sisa
+- ahon-7-day-2-apoc-vs-apekz
+- ahon-7-day-2-mhot-vs-fangs
+- ahon-7-day-2-j-king-vs-jonas
+- ahon-7-day-2-melchrist-vs-romano
+- ahon-7-day-2-rapido-vs-badang
+- ahon-7-day-2-mikidee-vs-sixth-threat
+- ahon-7-day-2-lhipkram-vs-marshall-bonifacio
+- ahon-7-day-2-pistolero-vs-range
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

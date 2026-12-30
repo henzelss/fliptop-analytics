@@ -1,0 +1,146 @@
+id: rg
+stage_name: RG
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2023-04-15'
+year_joined: 2023
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 5
+    verified_battles: 5
+    wins: 3
+    losses: 2
+    draws: 0
+    unknown: 0
+    win_percentage: 60.0
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 2
+    longest_loss_streak: 1
+  by_format:
+    1v1:
+      battles: 4
+      verified_battles: 4
+      wins: 3
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 75.0
+    2v2:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-2023-visayas-zero-mb-vs-rg
+  - gubat-12-day-1-rg-vs-mimack
+  - ahon-14-day-2-empithri-vs-rg
+  - won-minutes-2024-visayas-pen-pluma-vs-rg
+  - second-sight-13-negho-gy-pamoso-vs-deadline-rg
+  opponents:
+  - empithri
+  - mimack
+  - negho-gy
+  - pamoso
+  - pen-pluma
+  - zero-mb
+  events:
+  - ahon-14-day-2
+  - gubat-12-day-1
+  - second-sight-13
+  - won-minutes-2023-visayas
+  - won-minutes-2024-visayas
+  head_to_head:
+    zero-mb:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-2023-visayas-zero-mb-vs-rg
+    mimack:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-12-day-1-rg-vs-mimack
+    empithri:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-14-day-2-empithri-vs-rg
+    pen-pluma:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-2024-visayas-pen-pluma-vs-rg
+    negho-gy:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-13-negho-gy-pamoso-vs-deadline-rg
+    pamoso:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-13-negho-gy-pamoso-vs-deadline-rg
+  media:
+    total_views: 863000
+    videos_with_views: 5
+    avg_duration_seconds: 1372
+    longest_battle_seconds: 2374

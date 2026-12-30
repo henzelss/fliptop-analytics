@@ -1,0 +1,38 @@
+id: unibersikulo-blkd-vs-apekz
+rapper_a: blkd
+rapper_b: apekz
+team_a:
+- blkd
+team_b:
+- apekz
+participants:
+- blkd
+- apekz
+event_id: unibersikulo
+event_name: Unibersikulo
+event_date: '2012-07-31'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: blkd
+loser: apekz
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: u3RqpqLiLo8
+  url: https://www.youtube.com/watch?v=u3RqpqLiLo8
+  title: FlipTop - BLKD vs Apekz
+  published_at: '2012-10-05T19:04:09-07:00'
+  view_count: 5200000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1333
+  duration_formatted: '22:13'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=u3RqpqLiLo8
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

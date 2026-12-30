@@ -1,0 +1,50 @@
+id: ahon-13-day-2
+name: Ahon 13 (Day 2)
+event_date: '2022-12-17'
+year: 2022
+location: FlipTop Warehouse, Maclang corner P. Guevarra, San Juan City. Philippines
+division: null
+venue: FlipTop Warehouse, Maclang corner P. Guevarra, San Juan City. Philippines
+tournament: Isabuhay 2022
+tournament_results: null
+participating_rappers:
+- apekz
+- bagsik
+- batang-rebelde
+- cripli
+- fukuda
+- g-clown
+- harlem
+- illtimate
+- invictus
+- j-blaque
+- j-king
+- jdee
+- jonas
+- jr-zero
+- k-ram
+- kregga
+- lil-strocks
+- luxuria
+- m-zhayt
+- pistolero
+- sinio
+- slockone
+- sur-henyo
+- tweng
+- vitrum
+battle_ids:
+- ahon-13-day-2-sinio-vs-apekz
+- ahon-13-day-2-pistolero-vs-luxuria
+- ahon-13-day-2-m-zhayt-vs-cripli
+- ahon-13-day-2-fukuda-vs-invictus
+- ahon-13-day-2-k-ram-slockone-vs-vitrum-illtimate
+- ahon-13-day-2-g-clown-vs-jr-zero
+- ahon-13-day-2-j-king-vs-jdee
+- ahon-13-day-2-sur-henyo-vs-kregga-vs-batang-rebelde-vs-lil-strocks-vs-bagsik
+- ahon-13-day-2-harlem-vs-j-blaque
+- ahon-13-day-2-jonas-vs-tweng
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

@@ -1,0 +1,38 @@
+id: unibersikulo-12-tipsy-d-vs-batang-rebelde
+rapper_a: tipsy-d
+rapper_b: batang-rebelde
+team_a:
+- tipsy-d
+team_b:
+- batang-rebelde
+participants:
+- tipsy-d
+- batang-rebelde
+event_id: unibersikulo-12
+event_name: Unibersikulo 12
+event_date: '2024-06-29'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: tipsy-d
+loser: batang-rebelde
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: _twV2LsxMYA
+  url: https://www.youtube.com/watch?v=_twV2LsxMYA
+  title: FlipTop - Tipsy D vs Batang Rebelde
+  published_at: '2024-08-29T06:03:44-07:00'
+  view_count: 3700000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2428
+  duration_formatted: '40:28'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=_twV2LsxMYA
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,38 @@
+id: bwelta-balentong-3-j-skeelz-vs-juan-lazy
+rapper_a: j-skeelz
+rapper_b: juan-lazy
+team_a:
+- j-skeelz
+team_b:
+- juan-lazy
+participants:
+- j-skeelz
+- juan-lazy
+event_id: bwelta-balentong-3
+event_name: Bwelta Balentong 3
+event_date: '2016-09-17'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: j-skeelz
+loser: juan-lazy
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: ZDqJh4mLcn4
+  url: https://www.youtube.com/watch?v=ZDqJh4mLcn4
+  title: FlipTop - J-Skeelz vs Juan Lazy
+  published_at: null
+  view_count: 1800000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1668
+  duration_formatted: '27:48'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=ZDqJh4mLcn4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

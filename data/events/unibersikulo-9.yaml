@@ -1,0 +1,33 @@
+id: unibersikulo-9
+name: Unibersikulo 9
+event_date: '2021-06-06'
+year: 2021
+location: Quarantine Battle
+division: null
+venue: Quarantine Battle
+tournament: Isabuhay 2021
+tournament_results: null
+participating_rappers:
+- apekz
+- bagsik
+- cnine
+- duma
+- goriong-talas
+- illtimate
+- j-blaque
+- jonas
+- lhipkram
+- luxuria
+- m-zhayt
+- zend-luke
+battle_ids:
+- unibersikulo-9-apekz-vs-goriong-talas
+- unibersikulo-9-zend-luke-vs-j-blaque
+- unibersikulo-9-lhipkram-vs-jonas
+- unibersikulo-9-m-zhayt-vs-luxuria
+- unibersikulo-9-cnine-vs-bagsik
+- unibersikulo-9-illtimate-vs-duma
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

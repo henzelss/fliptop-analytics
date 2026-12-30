@@ -1,0 +1,39 @@
+id: gubat-12-day-2
+name: Gubat 12 (Day 2)
+event_date: '2023-09-30'
+year: 2023
+location: Mariner`s Court, Legaspi Ext., Cebu City, Cebu. Philippines
+division: null
+venue: Mariner`s Court, Legaspi Ext., Cebu City, Cebu. Philippines
+tournament: Isabuhay 2023
+tournament_results: null
+participating_rappers:
+- asser
+- ban
+- drop-d
+- invictus
+- jdee
+- keji
+- lil-strocks
+- linax
+- marshall-bonifacio
+- mastafeat
+- nadnad
+- nathan
+- pen-pluma
+- pistolero
+- step-g
+- zend-luke
+battle_ids:
+- gubat-12-day-2-pistolero-vs-zend-luke
+- gubat-12-day-2-invictus-vs-jdee
+- gubat-12-day-2-asser-vs-marshall-bonifacio
+- gubat-12-day-2-mastafeat-vs-lil-strocks
+- gubat-12-day-2-pen-pluma-vs-nadnad
+- gubat-12-day-2-ban-vs-nathan
+- gubat-12-day-2-step-g-vs-drop-d
+- gubat-12-day-2-linax-vs-keji
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

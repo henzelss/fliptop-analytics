@@ -1,0 +1,129 @@
+id: nathan
+stage_name: Nathan
+real_name: null
+division: Visayas
+hometown: Sipalay City / Las Pinas City
+reppin:
+- SNK
+- PBlock
+- Sipalay Rap Republic
+- Motus Battle League
+debut_date: '2023-04-15'
+year_joined: 2023
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/nathan
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 4
+    verified_battles: 3
+    wins: 1
+    losses: 2
+    draws: 0
+    unknown: 1
+    win_percentage: 33.3
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 1
+    longest_loss_streak: 1
+  by_format:
+    1v1:
+      battles: 4
+      verified_battles: 3
+      wins: 1
+      losses: 2
+      draws: 0
+      unknown: 1
+      win_percentage: 33.3
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-2023-visayas-nathan-vs-nadnad
+  - gubat-12-day-2-ban-vs-nathan
+  - gubat-13-murdz-vs-nathan
+  - zoning-18-philos-vs-nathan
+  opponents:
+  - ban
+  - murdz
+  - nadnad
+  - philos
+  events:
+  - gubat-12-day-2
+  - gubat-13
+  - won-minutes-2023-visayas
+  - zoning-18
+  head_to_head:
+    nadnad:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - won-minutes-2023-visayas-nathan-vs-nadnad
+    ban:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-12-day-2-ban-vs-nathan
+    murdz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-13-murdz-vs-nathan
+    philos:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-18-philos-vs-nathan
+  media:
+    total_views: 882000
+    videos_with_views: 4
+    avg_duration_seconds: 1661
+    longest_battle_seconds: 2109

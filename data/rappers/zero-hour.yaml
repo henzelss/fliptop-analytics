@@ -1,0 +1,186 @@
+id: zero-hour
+stage_name: Zero Hour
+real_name: null
+division: Mindanao
+hometown: Davao City
+reppin:
+- Down Loud Crew
+debut_date: '2012-05-19'
+year_joined: 2012
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/zero-hour
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 9
+    verified_battles: 9
+    wins: 5
+    losses: 4
+    draws: 0
+    unknown: 0
+    win_percentage: 55.6
+    current_win_streak: 0
+    current_loss_streak: 3
+    longest_win_streak: 5
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 9
+      verified_battles: 9
+      wins: 5
+      losses: 4
+      draws: 0
+      unknown: 0
+      win_percentage: 55.6
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - different-ways-2-aklas-vs-zero-hour
+  - ahon-4-day-1-tweng-vs-zero-hour
+  - pakusganay-zero-hour-vs-sak-maestro
+  - 082-magnitude-ikaduha-harlem-vs-zero-hour
+  - grain-assault-5-sayadd-vs-zero-hour
+  - oro-mata-apoc-vs-zero-hour
+  - grain-assault-6-target-vs-zero-hour
+  - pakusganay-2-blkd-vs-zero-hour
+  - pakusganay-5-zero-hour-vs-emar-industriya
+  opponents:
+  - aklas
+  - apoc
+  - blkd
+  - emar-industriya
+  - harlem
+  - sak-maestro
+  - sayadd
+  - target
+  - tweng
+  events:
+  - 082-magnitude-ikaduha
+  - ahon-4-day-1
+  - different-ways-2
+  - grain-assault-5
+  - grain-assault-6
+  - oro-mata
+  - pakusganay
+  - pakusganay-2
+  - pakusganay-5
+  head_to_head:
+    aklas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - different-ways-2-aklas-vs-zero-hour
+    tweng:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-4-day-1-tweng-vs-zero-hour
+    sak-maestro:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-zero-hour-vs-sak-maestro
+    harlem:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - 082-magnitude-ikaduha-harlem-vs-zero-hour
+    sayadd:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-5-sayadd-vs-zero-hour
+    apoc:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - oro-mata-apoc-vs-zero-hour
+    target:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-6-target-vs-zero-hour
+    blkd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-2-blkd-vs-zero-hour
+    emar-industriya:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-5-zero-hour-vs-emar-industriya
+  media:
+    total_views: 5543000
+    videos_with_views: 9
+    avg_duration_seconds: 1553
+    longest_battle_seconds: 1921

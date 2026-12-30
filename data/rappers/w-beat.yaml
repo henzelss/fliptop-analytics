@@ -1,0 +1,134 @@
+id: w-beat
+stage_name: W-Beat
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2012-07-28'
+year_joined: 2012
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 4
+    verified_battles: 4
+    wins: 0
+    losses: 4
+    draws: 0
+    unknown: 0
+    win_percentage: 0.0
+    current_win_streak: 0
+    current_loss_streak: 4
+    longest_win_streak: 0
+    longest_loss_streak: 4
+  by_format:
+    1v1:
+      battles: 3
+      verified_battles: 3
+      wins: 0
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    2v2:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - dagitay-ejo-vs-w-beat
+  - ahon-4-day-2-mac-t-vs-w-beat
+  - pakusganay-fongger-w-beat-vs-snob-dopee
+  - gubat-mackata-vs-w-beat
+  opponents:
+  - dopee
+  - ejo
+  - mac-t
+  - mackata
+  - snob
+  events:
+  - ahon-4-day-2
+  - dagitay
+  - gubat
+  - pakusganay
+  head_to_head:
+    ejo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - dagitay-ejo-vs-w-beat
+    mac-t:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-4-day-2-mac-t-vs-w-beat
+    snob:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-fongger-w-beat-vs-snob-dopee
+    dopee:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-fongger-w-beat-vs-snob-dopee
+    mackata:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-mackata-vs-w-beat
+  media:
+    total_views: 1071000
+    videos_with_views: 4
+    avg_duration_seconds: 1311
+    longest_battle_seconds: 2168

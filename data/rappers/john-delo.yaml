@@ -1,0 +1,112 @@
+id: john-delo
+stage_name: John Delo
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2026-03-21'
+year_joined: 2026
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 3
+    verified_battles: 3
+    wins: 1
+    losses: 2
+    draws: 0
+    unknown: 0
+    win_percentage: 33.3
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 1
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 3
+      verified_battles: 3
+      wins: 1
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 33.3
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 2
+      verified_battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - grain-assault-17-john-delo-vs-ru
+  - write-off-way-day-1-blitzen-vs-john-delo
+  - gubat-16-john-delo-vs-heinskill
+  opponents:
+  - blitzen
+  - heinskill
+  - ru
+  events:
+  - grain-assault-17
+  - gubat-16
+  - write-off-way-day-1
+  head_to_head:
+    ru:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-17-john-delo-vs-ru
+    blitzen:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - write-off-way-day-1-blitzen-vs-john-delo
+    heinskill:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-16-john-delo-vs-heinskill
+  media:
+    total_views: 1190000
+    videos_with_views: 3
+    avg_duration_seconds: 2160
+    longest_battle_seconds: 2378

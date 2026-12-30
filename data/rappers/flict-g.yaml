@@ -1,0 +1,303 @@
+id: flict-g
+stage_name: Flict-G
+real_name: null
+division: Metro Manila
+hometown: Quezon City/Mandaluyong
+reppin:
+- Republikan Syndicate
+- Shockra
+- Crazy Family
+debut_date: '2010-09-25'
+year_joined: 2010
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/flict-g
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 16
+    verified_battles: 16
+    wins: 7
+    losses: 9
+    draws: 0
+    unknown: 0
+    win_percentage: 43.8
+    current_win_streak: 0
+    current_loss_streak: 3
+    longest_win_streak: 3
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 12
+      verified_battles: 12
+      wins: 5
+      losses: 7
+      draws: 0
+      unknown: 0
+      win_percentage: 41.7
+    2v2:
+      battles: 4
+      verified_battles: 4
+      wins: 2
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 7
+      verified_battles: 7
+      wins: 4
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 57.1
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - down-n-south-juan-lazy-vs-flict-g
+  - ahon-2-day-2-damsa-flict-g-vs-aklas-sayadd
+  - wall-lords-philippines-flict-g-vs-daddy-joe-d
+  - tournament-zoning-flict-g-vs-asero
+  - tournament-round-2-day-2-flict-g-vs-rudic
+  - tournament-semis-blkd-vs-flict-g
+  - grain-assault-5-flict-g-vs-sak-maestro
+  - ahon-5-day-1-flict-g-vs-badang
+  - unibersikulo-3-sinio-vs-flict-g
+  - grain-assault-7-tipsy-d-vs-flict-g
+  - gubat-5-flict-g-vs-damsa
+  - kabanata-damsa-flict-g-vs-invictus-lanzeta
+  - bwelta-balentong-4-damsa-flict-g-vs-dilim-sibil
+  - zoning-b-shernan-m-zhayt-vs-damsa-flict-g
+  - unibersikulo-6-zaito-vs-flict-g
+  - ahon-9-day-1-sayadd-vs-flict-g
+  opponents:
+  - aklas
+  - asero
+  - badang
+  - blkd
+  - daddy-joe-d
+  - damsa
+  - dilim
+  - invictus
+  - juan-lazy
+  - lanzeta
+  - m-zhayt
+  - rudic
+  - sak-maestro
+  - sayadd
+  - shernan
+  - sibil
+  - sinio
+  - tipsy-d
+  - zaito
+  events:
+  - ahon-2-day-2
+  - ahon-5-day-1
+  - ahon-9-day-1
+  - bwelta-balentong-4
+  - down-n-south
+  - grain-assault-5
+  - grain-assault-7
+  - gubat-5
+  - kabanata
+  - tournament-round-2-day-2
+  - tournament-semis
+  - tournament-zoning
+  - unibersikulo-3
+  - unibersikulo-6
+  - wall-lords-philippines
+  - zoning-b
+  head_to_head:
+    juan-lazy:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - down-n-south-juan-lazy-vs-flict-g
+    aklas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-2-day-2-damsa-flict-g-vs-aklas-sayadd
+    sayadd:
+      battles: 2
+      wins: 0
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-2-day-2-damsa-flict-g-vs-aklas-sayadd
+      - ahon-9-day-1-sayadd-vs-flict-g
+    daddy-joe-d:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - wall-lords-philippines-flict-g-vs-daddy-joe-d
+    asero:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-zoning-flict-g-vs-asero
+    rudic:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-round-2-day-2-flict-g-vs-rudic
+    blkd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tournament-semis-blkd-vs-flict-g
+    sak-maestro:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-5-flict-g-vs-sak-maestro
+    badang:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-5-day-1-flict-g-vs-badang
+    sinio:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-3-sinio-vs-flict-g
+    tipsy-d:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-7-tipsy-d-vs-flict-g
+    damsa:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-5-flict-g-vs-damsa
+    invictus:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - kabanata-damsa-flict-g-vs-invictus-lanzeta
+    lanzeta:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - kabanata-damsa-flict-g-vs-invictus-lanzeta
+    dilim:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-4-damsa-flict-g-vs-dilim-sibil
+    sibil:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-4-damsa-flict-g-vs-dilim-sibil
+    shernan:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-b-shernan-m-zhayt-vs-damsa-flict-g
+    m-zhayt:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-b-shernan-m-zhayt-vs-damsa-flict-g
+    zaito:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-6-zaito-vs-flict-g
+  media:
+    total_views: 75218817
+    videos_with_views: 16
+    avg_duration_seconds: 1552
+    longest_battle_seconds: 2156

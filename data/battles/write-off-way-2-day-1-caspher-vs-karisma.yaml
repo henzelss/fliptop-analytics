@@ -1,0 +1,38 @@
+id: write-off-way-2-day-1-caspher-vs-karisma
+rapper_a: caspher
+rapper_b: karisma
+team_a:
+- caspher
+team_b:
+- karisma
+participants:
+- caspher
+- karisma
+event_id: write-off-way-2-day-1
+event_name: Write Off Way 2 (Day 1)
+event_date: '2026-08-01'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: caspher
+loser: karisma
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 5Jm6EJKg7r8
+  url: https://www.youtube.com/watch?v=5Jm6EJKg7r8
+  title: FlipTop - Caspher vs Karisma
+  published_at: null
+  view_count: 735000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2571
+  duration_formatted: '42:51'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=5Jm6EJKg7r8
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

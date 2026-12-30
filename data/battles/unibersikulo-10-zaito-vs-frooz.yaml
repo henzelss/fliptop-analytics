@@ -1,0 +1,38 @@
+id: unibersikulo-10-zaito-vs-frooz
+rapper_a: zaito
+rapper_b: frooz
+team_a:
+- zaito
+team_b:
+- frooz
+participants:
+- zaito
+- frooz
+event_id: unibersikulo-10
+event_name: Unibersikulo 10
+event_date: '2021-06-08'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: frooz
+loser: zaito
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: vZBSh_qnYFw
+  url: https://www.youtube.com/watch?v=vZBSh_qnYFw
+  title: FlipTop - Zaito vs Frooz
+  published_at: null
+  view_count: 1300000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1717
+  duration_formatted: '28:37'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=vZBSh_qnYFw
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

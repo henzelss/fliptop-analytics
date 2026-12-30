@@ -1,0 +1,217 @@
+id: sayantipiko
+stage_name: Sayantipiko
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2011-11-05'
+year_joined: 2011
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 5
+    verified_battles: 4
+    wins: 1
+    losses: 3
+    draws: 0
+    unknown: 1
+    win_percentage: 25.0
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 1
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 3
+      verified_battles: 3
+      wins: 1
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 33.3
+    2v2:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - gapo-de-gulat-2-jaffie-sayantipiko-vs-akt-lirikal
+  - hukuman-sayantipiko-vs-2khelle
+  - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+  - aspakan-apoc-vs-sayantipiko
+  - aspakan-2-cerberus-vs-sayantipiko
+  opponents:
+  - 2khelle
+  - akt
+  - apoc
+  - batang-rebelde
+  - cerberus
+  - icaruz
+  - kamandag
+  - lirikal
+  - mizayld
+  - rapido
+  - third-d
+  - tipsy-d
+  - zaito
+  events:
+  - aspakan
+  - aspakan-2
+  - dos-por-dos-semis
+  - gapo-de-gulat-2
+  - hukuman
+  head_to_head:
+    akt:
+      battles: 2
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 1
+      win_percentage: 0.0
+      battle_ids:
+      - gapo-de-gulat-2-jaffie-sayantipiko-vs-akt-lirikal
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    lirikal:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gapo-de-gulat-2-jaffie-sayantipiko-vs-akt-lirikal
+    2khelle:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - hukuman-sayantipiko-vs-2khelle
+    zaito:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    rapido:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    mizayld:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    icaruz:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    batang-rebelde:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    kamandag:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    tipsy-d:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    third-d:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    apoc:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-apoc-vs-sayantipiko
+    cerberus:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-2-cerberus-vs-sayantipiko
+  media:
+    total_views: 1296000
+    videos_with_views: 4
+    avg_duration_seconds: 1054
+    longest_battle_seconds: 1206

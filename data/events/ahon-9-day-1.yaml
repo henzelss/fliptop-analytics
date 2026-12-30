@@ -1,0 +1,39 @@
+id: ahon-9-day-1
+name: Ahon 9 (Day 1)
+event_date: '2018-12-14'
+year: 2018
+location: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+division: null
+venue: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- damsa
+- flict-g
+- hazky
+- invictus
+- j-king
+- kregga
+- lanzeta
+- poison-13
+- range
+- sak-maestro
+- sayadd
+- shernan
+- tatz-maven
+- tipsy-d
+- tweng
+- zaito
+battle_ids:
+- ahon-9-day-1-tipsy-d-vs-sak-maestro
+- ahon-9-day-1-shernan-vs-lanzeta
+- ahon-9-day-1-tweng-vs-poison-13
+- ahon-9-day-1-zaito-vs-hazky
+- ahon-9-day-1-kregga-vs-invictus
+- ahon-9-day-1-damsa-vs-range
+- ahon-9-day-1-sayadd-vs-flict-g
+- ahon-9-day-1-j-king-vs-tatz-maven
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

@@ -1,0 +1,38 @@
+id: kataga-3-towpher-vs-tikboy
+rapper_a: towpher
+rapper_b: tikboy
+team_a:
+- towpher
+team_b:
+- tikboy
+participants:
+- towpher
+- tikboy
+event_id: kataga-3
+event_name: Kataga 3
+event_date: '2016-02-20'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: towpher
+loser: tikboy
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: sYsHMEeVNf0
+  url: https://www.youtube.com/watch?v=sYsHMEeVNf0
+  title: FlipTop - Towpher vs Tikboy
+  published_at: null
+  view_count: 161000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1103
+  duration_formatted: '18:23'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=sYsHMEeVNf0
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

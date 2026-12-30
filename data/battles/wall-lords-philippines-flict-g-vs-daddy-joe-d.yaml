@@ -1,0 +1,38 @@
+id: wall-lords-philippines-flict-g-vs-daddy-joe-d
+rapper_a: flict-g
+rapper_b: daddy-joe-d
+team_a:
+- flict-g
+team_b:
+- daddy-joe-d
+participants:
+- flict-g
+- daddy-joe-d
+event_id: wall-lords-philippines
+event_name: Wall Lords Philippines
+event_date: '2012-10-13'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: flict-g
+loser: daddy-joe-d
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: els9-KmLE98
+  url: https://www.youtube.com/watch?v=els9-KmLE98
+  title: FlipTop - Flict-G vs Daddie Joe D
+  published_at: null
+  view_count: 622000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1416
+  duration_formatted: '23:36'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=els9-KmLE98
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

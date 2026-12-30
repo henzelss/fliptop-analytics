@@ -1,0 +1,39 @@
+id: zoning-17
+name: Zoning 17
+event_date: '2024-06-01'
+year: 2024
+location: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+division: null
+venue: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+tournament: Isabuhay 2024
+tournament_results: null
+participating_rappers:
+- andros
+- antonym
+- caspher
+- frinze
+- g-clown
+- hespero
+- katana
+- lhipkram
+- meraj
+- negho-gy
+- ruffian
+- saint-ice
+- sirdeo
+- slockone
+- vitrum
+- yuniko
+battle_ids:
+- zoning-17-lhipkram-vs-sirdeo
+- zoning-17-g-clown-vs-vitrum
+- zoning-17-slockone-vs-ruffian
+- zoning-17-yuniko-vs-saint-ice
+- zoning-17-katana-vs-meraj
+- zoning-17-negho-gy-vs-antonym
+- zoning-17-frinze-vs-hespero
+- zoning-17-caspher-vs-andros
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

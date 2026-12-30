@@ -1,0 +1,38 @@
+id: grain-assault-7-plazma-vs-kjap
+rapper_a: plazma
+rapper_b: kjap
+team_a:
+- plazma
+team_b:
+- kjap
+participants:
+- plazma
+- kjap
+event_id: grain-assault-7
+event_name: Grain Assault 7
+event_date: '2016-02-06'
+battle_format: 1v1
+tournament: Isabuhay 2016
+tournament_round: null
+is_judged: true
+rounds: null
+winner: plazma
+loser: kjap
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: MPLaQWJdYGM
+  url: https://www.youtube.com/watch?v=MPLaQWJdYGM
+  title: FlipTop - Plazma vs KJap @ Isabuhay 2016
+  published_at: null
+  view_count: 196000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1064
+  duration_formatted: '17:44'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=MPLaQWJdYGM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

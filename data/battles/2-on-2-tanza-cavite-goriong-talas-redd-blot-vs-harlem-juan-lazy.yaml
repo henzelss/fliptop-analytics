@@ -1,0 +1,32 @@
+id: 2-on-2-tanza-cavite-goriong-talas-redd-blot-vs-harlem-juan-lazy
+rapper_a: Goriong Talas / Redd Blot
+rapper_b: Harlem / Juan Lazy
+team_a:
+- goriong-talas
+- redd-blot
+team_b:
+- harlem
+- juan-lazy
+participants:
+- goriong-talas
+- redd-blot
+- harlem
+- juan-lazy
+event_id: 2-on-2-tanza-cavite
+event_name: 2 on 2 (Tanza, Cavite)
+event_date: '2010-10-16'
+battle_format: exhibition
+tournament: null
+tournament_round: null
+is_judged: false
+rounds: null
+winner: null
+loser: null
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: Promo / unjudged exhibition battle

@@ -1,0 +1,38 @@
+id: gapo-de-gulat-2-third-d-vs-mocks-wun
+rapper_a: third-d
+rapper_b: mocks-wun
+team_a:
+- third-d
+team_b:
+- mocks-wun
+participants:
+- third-d
+- mocks-wun
+event_id: gapo-de-gulat-2
+event_name: Gapo de Gulat 2
+event_date: '2011-11-05'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: mocks-wun
+loser: third-d
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: txpYhgz9GkY
+  url: https://www.youtube.com/watch?v=txpYhgz9GkY
+  title: FlipTop - Third D vs Mocks Wun
+  published_at: null
+  view_count: 219000
+  like_count: null
+  comment_count: null
+  duration_seconds: 694
+  duration_formatted: '11:34'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=txpYhgz9GkY
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

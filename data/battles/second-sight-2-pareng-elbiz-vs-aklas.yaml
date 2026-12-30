@@ -1,0 +1,38 @@
+id: second-sight-2-pareng-elbiz-vs-aklas
+rapper_a: pareng-elbiz
+rapper_b: aklas
+team_a:
+- pareng-elbiz
+team_b:
+- aklas
+participants:
+- pareng-elbiz
+- aklas
+event_id: second-sight-2
+event_name: Second Sight 2
+event_date: '2014-04-11'
+battle_format: 1v1
+tournament: Isabuhay 2014
+tournament_round: null
+is_judged: true
+rounds: null
+winner: pareng-elbiz
+loser: aklas
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: xnrV0vKx9Lw
+  url: https://www.youtube.com/watch?v=xnrV0vKx9Lw
+  title: FlipTop - Elbiz vs Aklas @ Isabuhay Tournament 2 *10 DAYS PREP*
+  published_at: null
+  view_count: 1000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1420
+  duration_formatted: '23:40'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=xnrV0vKx9Lw
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

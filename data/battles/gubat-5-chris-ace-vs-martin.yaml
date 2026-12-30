@@ -1,0 +1,38 @@
+id: gubat-5-chris-ace-vs-martin
+rapper_a: chris-ace
+rapper_b: martin
+team_a:
+- chris-ace
+team_b:
+- martin
+participants:
+- chris-ace
+- martin
+event_id: gubat-5
+event_name: Gubat 5
+event_date: '2016-09-24'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: chris-ace
+loser: martin
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: mWtIt0xNGq0
+  url: https://www.youtube.com/watch?v=mWtIt0xNGq0
+  title: FlipTop - Chris Ace vs Martin
+  published_at: null
+  view_count: 269000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1400
+  duration_formatted: '23:20'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=mWtIt0xNGq0
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

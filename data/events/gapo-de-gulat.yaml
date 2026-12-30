@@ -1,0 +1,36 @@
+id: gapo-de-gulat
+name: Gapo de Gulat
+event_date: '2010-10-29'
+year: 2010
+location: Music Jam, Olongapo City, Philippines
+division: null
+venue: Music Jam, Olongapo City, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- 2khelle
+- aklas
+- akt
+- asero
+- blkd
+- daddy-joe-d
+- kahir
+- kamandag
+- kjah
+- libs
+- lirikal
+- nellyboy
+- sayadd
+- toma-hawk
+battle_ids:
+- gapo-de-gulat-kjah-vs-kamandag
+- gapo-de-gulat-aklas-vs-lirikal
+- gapo-de-gulat-kahir-vs-toma-hawk
+- gapo-de-gulat-libs-vs-nellyboy
+- gapo-de-gulat-daddy-joe-d-vs-asero
+- gapo-de-gulat-sayadd-vs-akt
+- gapo-de-gulat-blkd-vs-2khelle
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

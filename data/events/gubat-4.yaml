@@ -1,0 +1,39 @@
+id: gubat-4
+name: Gubat 4
+event_date: '2016-03-12'
+year: 2016
+location: CAP Center, Osmena Blvd., Metro Cebu, Cebu, Philippines
+division: null
+venue: CAP Center, Osmena Blvd., Metro Cebu, Cebu, Philippines
+tournament: Isabuhay 2016
+tournament_results: null
+participating_rappers:
+- aelekz
+- aklas
+- asser
+- badang
+- fangs
+- ice-bergg
+- lil-john
+- loonie
+- mackata
+- makii
+- nikki
+- onlison
+- range
+- shernan
+- tweng
+- zeus
+battle_ids:
+- gubat-4-loonie-vs-badang
+- gubat-4-aklas-vs-asser
+- gubat-4-range-vs-makii
+- gubat-4-shernan-vs-tweng
+- gubat-4-lil-john-vs-zeus
+- gubat-4-fangs-vs-onlison
+- gubat-4-aelekz-vs-mackata
+- gubat-4-nikki-vs-ice-bergg
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

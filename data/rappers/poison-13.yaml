@@ -1,0 +1,571 @@
+id: poison-13
+stage_name: Poison 13
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2015-10-10'
+year_joined: 2015
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 41
+    verified_battles: 39
+    wins: 31
+    losses: 8
+    draws: 0
+    unknown: 0
+    win_percentage: 79.5
+    current_win_streak: 8
+    current_loss_streak: 0
+    longest_win_streak: 8
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 39
+      verified_battles: 39
+      wins: 31
+      losses: 8
+      draws: 0
+      unknown: 0
+      win_percentage: 79.5
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 14
+      verified_battles: 14
+      wins: 9
+      losses: 5
+      draws: 0
+      unknown: 0
+      win_percentage: 64.3
+    exhibition:
+      battles: 2
+      verified_battles: 2
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - aspakan-3-poison-13-vs-rentao
+  - ahon-6-day-3-poison-13-vs-crazy3ck
+  - second-sight-4-poison-13-vs-towpher
+  - aspakan-4-invictus-vs-poison-13
+  - ahon-7-day-1-poison-13-vs-tatz-maven
+  - second-sight-5-poison-13-vs-kjap
+  - kabanata-poison-13-vs-mocks-wun
+  - aspakan-5-lanzeta-vs-poison-13
+  - ahon-8-day-1-j-king-vs-poison-13
+  - second-sight-6-abra-vs-poison-13
+  - zoning-2018-romano-vs-poison-13
+  - unibersikulo-6-m-zhayt-vs-poison-13
+  - ahon-9-day-1-tweng-vs-poison-13
+  - pakusganay-5-poison-13-vs-dosage
+  - zoning-2019-blkd-vs-poison-13
+  - bwelta-balentong-6-sixth-threat-vs-poison-13
+  - ahon-10-day-1-g-clown-vs-poison-13
+  - the-fliptop-festival-day-2-shernan-vs-poison-13
+  - second-sight-8-hazky-vs-poison-13
+  - bwelta-balentong-7-day-1-damsa-vs-poison-13
+  - ahon-11-day-2-poison-13-vs-plazma
+  - zoning-11-tipsy-d-vs-poison-13
+  - zoning-12-apoc-vs-poison-13
+  - ahon-12-day-1-poison-13-vs-akt
+  - second-sight-10-poison-13-vs-slockone
+  - bwelta-balentong-9-poison-13-vs-pareng-elbiz
+  - unibersikulo-11-poison-13-vs-luxuria
+  - ahon-13-day-1-poison-13-vs-zend-luke
+  - gubat-11-poison-13-vs-prince-rhyme
+  - zoning-16-poison-13-vs-plaridhel
+  - ahon-14-day-1-poison-13-vs-asser
+  - gubat-13-poison-13-vs-ej-power
+  - second-sight-13-poison-13-vs-emar-industriya
+  - ahon-15-day-2-poison-13-vs-goriong-talas
+  - ahon-15-day-3-sinio-vs-poison-13
+  - unibersikulo-13-poison-13-vs-batang-rebelde
+  - ahon-16-day-2-gl-vs-poison-13
+  - second-sight-15-day-2-poison-13-vs-sensei
+  - zoning-22-poison-13-vs-yuniko
+  - bwelta-balentong-13-poison-13-vs-manda-baliw
+  - ahon-17-day-2-poison-13-vs-keelan
+  opponents:
+  - abra
+  - akt
+  - apoc
+  - asser
+  - batang-rebelde
+  - blkd
+  - crazy3ck
+  - damsa
+  - dosage
+  - ej-power
+  - emar-industriya
+  - g-clown
+  - gl
+  - goriong-talas
+  - hazky
+  - invictus
+  - j-king
+  - keelan
+  - kjap
+  - lanzeta
+  - luxuria
+  - m-zhayt
+  - manda-baliw
+  - mocks-wun
+  - pareng-elbiz
+  - plaridhel
+  - plazma
+  - prince-rhyme
+  - rentao
+  - romano
+  - sensei
+  - shernan
+  - sinio
+  - sixth-threat
+  - slockone
+  - tatz-maven
+  - tipsy-d
+  - towpher
+  - tweng
+  - yuniko
+  - zend-luke
+  events:
+  - ahon-10-day-1
+  - ahon-11-day-2
+  - ahon-12-day-1
+  - ahon-13-day-1
+  - ahon-14-day-1
+  - ahon-15-day-2
+  - ahon-15-day-3
+  - ahon-16-day-2
+  - ahon-17-day-2
+  - ahon-6-day-3
+  - ahon-7-day-1
+  - ahon-8-day-1
+  - ahon-9-day-1
+  - aspakan-3
+  - aspakan-4
+  - aspakan-5
+  - bwelta-balentong-13
+  - bwelta-balentong-6
+  - bwelta-balentong-7-day-1
+  - bwelta-balentong-9
+  - gubat-11
+  - gubat-13
+  - kabanata
+  - pakusganay-5
+  - second-sight-10
+  - second-sight-13
+  - second-sight-15-day-2
+  - second-sight-4
+  - second-sight-5
+  - second-sight-6
+  - second-sight-8
+  - the-fliptop-festival-day-2
+  - unibersikulo-11
+  - unibersikulo-13
+  - unibersikulo-6
+  - zoning-11
+  - zoning-12
+  - zoning-16
+  - zoning-2018
+  - zoning-2019
+  - zoning-22
+  head_to_head:
+    rentao:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - aspakan-3-poison-13-vs-rentao
+    crazy3ck:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-6-day-3-poison-13-vs-crazy3ck
+    towpher:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-4-poison-13-vs-towpher
+    invictus:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-4-invictus-vs-poison-13
+    tatz-maven:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-7-day-1-poison-13-vs-tatz-maven
+    kjap:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-5-poison-13-vs-kjap
+    mocks-wun:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - kabanata-poison-13-vs-mocks-wun
+    lanzeta:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - aspakan-5-lanzeta-vs-poison-13
+    j-king:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-8-day-1-j-king-vs-poison-13
+    abra:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-6-abra-vs-poison-13
+    romano:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-2018-romano-vs-poison-13
+    m-zhayt:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-6-m-zhayt-vs-poison-13
+    tweng:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-9-day-1-tweng-vs-poison-13
+    dosage:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-5-poison-13-vs-dosage
+    blkd:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-2019-blkd-vs-poison-13
+    sixth-threat:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-6-sixth-threat-vs-poison-13
+    g-clown:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-10-day-1-g-clown-vs-poison-13
+    shernan:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - the-fliptop-festival-day-2-shernan-vs-poison-13
+    hazky:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-8-hazky-vs-poison-13
+    damsa:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-7-day-1-damsa-vs-poison-13
+    plazma:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-11-day-2-poison-13-vs-plazma
+    tipsy-d:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-11-tipsy-d-vs-poison-13
+    apoc:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-12-apoc-vs-poison-13
+    akt:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-12-day-1-poison-13-vs-akt
+    slockone:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-10-poison-13-vs-slockone
+    pareng-elbiz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-9-poison-13-vs-pareng-elbiz
+    luxuria:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-11-poison-13-vs-luxuria
+    zend-luke:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-13-day-1-poison-13-vs-zend-luke
+    prince-rhyme:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-11-poison-13-vs-prince-rhyme
+    plaridhel:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-16-poison-13-vs-plaridhel
+    asser:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-14-day-1-poison-13-vs-asser
+    ej-power:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-13-poison-13-vs-ej-power
+    emar-industriya:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - second-sight-13-poison-13-vs-emar-industriya
+    goriong-talas:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-15-day-2-poison-13-vs-goriong-talas
+    sinio:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-15-day-3-sinio-vs-poison-13
+    batang-rebelde:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-13-poison-13-vs-batang-rebelde
+    gl:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-16-day-2-gl-vs-poison-13
+    sensei:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-15-day-2-poison-13-vs-sensei
+    yuniko:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-22-poison-13-vs-yuniko
+    manda-baliw:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-13-poison-13-vs-manda-baliw
+    keelan:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-17-day-2-poison-13-vs-keelan
+  media:
+    total_views: 109689000
+    videos_with_views: 41
+    avg_duration_seconds: 1735
+    longest_battle_seconds: 2598
+previous_names: []
+alter_egos:
+- Markong Bungo

@@ -1,0 +1,28 @@
+id: hukuman-frooz-pareng-elbiz-vs-supreme-flip
+rapper_a: Frooz / Pareng Elbiz
+rapper_b: Supreme / Flip
+team_a: []
+team_b: []
+participants:
+- frooz
+- pareng-elbiz
+event_id: hukuman
+event_name: Hukuman
+event_date: '2012-03-17'
+battle_format: 2v2
+tournament: Dos Por Dos 2012
+tournament_round: null
+is_judged: true
+rounds: null
+winner:
+- frooz
+- pareng-elbiz
+loser: null
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,38 @@
+id: gubat-9-doc-pau-vs-gl
+rapper_a: doc-pau
+rapper_b: gl
+team_a:
+- doc-pau
+team_b:
+- gl
+participants:
+- doc-pau
+- gl
+event_id: gubat-9
+event_name: Gubat 9
+event_date: '2019-09-08'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: gl
+loser: doc-pau
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: hHaNPvxp1Ws
+  url: https://www.youtube.com/watch?v=hHaNPvxp1Ws
+  title: FlipTop - Doc Pau vs GL
+  published_at: null
+  view_count: 569000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1519
+  duration_formatted: '25:19'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=hHaNPvxp1Ws
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,43 @@
+id: ahon-16-day-1-gl-vs-keelan-vs-3rdy-vs-bagsik-vs-atoms
+rapper_a: GL
+rapper_b: Keelan
+team_a: []
+team_b: []
+participants:
+- gl
+- keelan
+- 3rdy
+- bagsik
+- atoms
+event_id: ahon-16-day-1
+event_name: Ahon 16 (Day 1)
+event_date: '2025-12-13'
+battle_format: royal_rumble
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: 3rdy
+loser:
+- gl
+- keelan
+- bagsik
+- atoms
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: NAf9uKFltjE
+  url: https://www.youtube.com/watch?v=NAf9uKFltjE
+  title: FlipTop - GL vs 3rdy vs Bagsik vs Keelan vs Atoms
+  published_at: null
+  view_count: 1900000
+  like_count: null
+  comment_count: null
+  duration_seconds: 3788
+  duration_formatted: '1:03:08'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=NAf9uKFltjE
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

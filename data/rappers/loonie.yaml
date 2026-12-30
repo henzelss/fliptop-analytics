@@ -1,0 +1,272 @@
+id: loonie
+stage_name: Loonie
+real_name: null
+division: Metro Manila
+hometown: Pasig/Cebu
+reppin:
+- Stick Figgas
+- Brgy. Tibay
+- Konektado
+debut_date: '2010-03-20'
+year_joined: 2010
+titles:
+- Isabuhay 2016 Champion
+source_urls:
+- https://www.fliptop.com.ph/emcees/loonie
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 15
+    verified_battles: 13
+    wins: 11
+    losses: 2
+    draws: 0
+    unknown: 0
+    win_percentage: 84.6
+    current_win_streak: 5
+    current_loss_streak: 0
+    longest_win_streak: 6
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 10
+      verified_battles: 10
+      wins: 9
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 90.0
+    2v2:
+      battles: 3
+      verified_battles: 3
+      wins: 2
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 66.7
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 7
+      verified_battles: 7
+      wins: 6
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 85.7
+    exhibition:
+      battles: 2
+      verified_battles: 2
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - second-sight-loonie-vs-gap
+  - ahon-loonie-vs-zaito
+  - ahon-3-dello-vs-loonie
+  - ahon-3-loonie-vs-blkd
+  - hukuman-loonie-abra-vs-tipsy-d-third-d
+  - dos-por-dos-zoning-crazymix-bassilyo-vs-loonie-abra
+  - dos-por-dos-semis-loonie-abra-vs-shehyee-smugglaz
+  - ahon-5-day-2-loonie-vs-aklas
+  - ahon-6-day-2-loonie-vs-shehyee
+  - gubat-4-loonie-vs-badang
+  - pakusganay-2-loonie-vs-g-clown
+  - bwelta-balentong-3-loonie-vs-tipsy-d
+  - unibersikulo-4-loonie-vs-mark-grist
+  - ahon-7-day-2-loonie-vs-plazma
+  - ahon-17-day-2-loonie-vs-mhot
+  opponents:
+  - aklas
+  - badang
+  - bassilyo
+  - blkd
+  - crazymix
+  - dello
+  - g-clown
+  - gap
+  - mark-grist
+  - mhot
+  - plazma
+  - shehyee
+  - smugglaz
+  - third-d
+  - tipsy-d
+  - zaito
+  events:
+  - ahon
+  - ahon-17-day-2
+  - ahon-3
+  - ahon-5-day-2
+  - ahon-6-day-2
+  - ahon-7-day-2
+  - bwelta-balentong-3
+  - dos-por-dos-semis
+  - dos-por-dos-zoning
+  - gubat-4
+  - hukuman
+  - pakusganay-2
+  - second-sight
+  - unibersikulo-4
+  head_to_head:
+    gap:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-loonie-vs-gap
+    zaito:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-loonie-vs-zaito
+    dello:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-3-dello-vs-loonie
+    blkd:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-3-loonie-vs-blkd
+    tipsy-d:
+      battles: 2
+      wins: 2
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - hukuman-loonie-abra-vs-tipsy-d-third-d
+      - bwelta-balentong-3-loonie-vs-tipsy-d
+    third-d:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - hukuman-loonie-abra-vs-tipsy-d-third-d
+    crazymix:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - dos-por-dos-zoning-crazymix-bassilyo-vs-loonie-abra
+    bassilyo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - dos-por-dos-zoning-crazymix-bassilyo-vs-loonie-abra
+    shehyee:
+      battles: 2
+      wins: 0
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - dos-por-dos-semis-loonie-abra-vs-shehyee-smugglaz
+      - ahon-6-day-2-loonie-vs-shehyee
+    smugglaz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - dos-por-dos-semis-loonie-abra-vs-shehyee-smugglaz
+    aklas:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-5-day-2-loonie-vs-aklas
+    badang:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-4-loonie-vs-badang
+    g-clown:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-2-loonie-vs-g-clown
+    mark-grist:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-4-loonie-vs-mark-grist
+    plazma:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-7-day-2-loonie-vs-plazma
+    mhot:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-17-day-2-loonie-vs-mhot
+  media:
+    total_views: 269000000
+    videos_with_views: 14
+    avg_duration_seconds: 1600
+    longest_battle_seconds: 2593

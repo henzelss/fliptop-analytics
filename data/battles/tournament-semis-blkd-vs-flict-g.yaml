@@ -1,0 +1,38 @@
+id: tournament-semis-blkd-vs-flict-g
+rapper_a: blkd
+rapper_b: flict-g
+team_a:
+- blkd
+team_b:
+- flict-g
+participants:
+- blkd
+- flict-g
+event_id: tournament-semis
+event_name: Tournament Semis
+event_date: '2013-09-27'
+battle_format: 1v1
+tournament: Isabuhay 2013
+tournament_round: null
+is_judged: true
+rounds: null
+winner: blkd
+loser: flict-g
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: c-0BJdx3QMk
+  url: https://www.youtube.com/watch?v=c-0BJdx3QMk
+  title: FlipTop - BLKD vs Flict-G @ Isabuhay Tournament
+  published_at: null
+  view_count: 4300000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1889
+  duration_formatted: '31:29'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=c-0BJdx3QMk
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

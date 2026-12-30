@@ -1,0 +1,38 @@
+id: bwelta-balentong-12
+name: Bwelta Balentong 12
+event_date: '2025-09-20'
+year: 2025
+location: MetroTent, Metrowalk, Pasig City, Metro Manila, Philippines
+division: null
+venue: MetroTent, Metrowalk, Pasig City, Metro Manila, Philippines
+tournament: Isabuhay 2025
+tournament_results: null
+participating_rappers:
+- ban
+- empithri
+- frooz
+- gl
+- hazky
+- invictus
+- j-blaque
+- jonas
+- katana
+- lhipkram
+- m-zhayt
+- pistolero
+- ruffian
+- saint-ice
+- slockone
+battle_ids:
+- bwelta-balentong-12-gl-vs-hazky
+- bwelta-balentong-12-gl-vs-ruffian
+- bwelta-balentong-12-lhipkram-vs-ban
+- bwelta-balentong-12-katana-vs-saint-ice
+- bwelta-balentong-12-m-zhayt-vs-empithri
+- bwelta-balentong-12-pistolero-vs-invictus
+- bwelta-balentong-12-j-blaque-vs-slockone
+- bwelta-balentong-12-jonas-vs-frooz
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

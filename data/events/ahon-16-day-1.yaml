@@ -1,0 +1,42 @@
+id: ahon-16-day-1
+name: Ahon 16 (Day 1)
+event_date: '2025-12-13'
+year: 2025
+location: The Tent, Las Pinas City, Metro Manila, Philippines
+division: null
+venue: The Tent, Las Pinas City, Metro Manila, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- 3rdy
+- atoms
+- bagsik
+- bisente
+- blizzard
+- dodong-saypa
+- emar-industriya
+- gl
+- harlem
+- jamy-sykes
+- jonas
+- keelan
+- m-zhayt
+- manda-baliw
+- mhot
+- pistolero
+- ruffian
+- slockone
+- tipsy-d
+battle_ids:
+- ahon-16-day-1-tipsy-d-vs-mhot
+- ahon-16-day-1-m-zhayt-vs-ruffian
+- ahon-16-day-1-pistolero-vs-harlem
+- ahon-16-day-1-jonas-vs-emar-industriya
+- ahon-16-day-1-manda-baliw-vs-slockone
+- ahon-16-day-1-bisente-vs-jamy-sykes
+- ahon-16-day-1-dodong-saypa-vs-blizzard
+- ahon-16-day-1-gl-vs-keelan-vs-3rdy-vs-bagsik-vs-atoms
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

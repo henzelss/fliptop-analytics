@@ -1,0 +1,38 @@
+id: won-minutes-2023-visayas-chimax-vs-drop-d
+rapper_a: chimax
+rapper_b: drop-d
+team_a:
+- chimax
+team_b:
+- drop-d
+participants:
+- chimax
+- drop-d
+event_id: won-minutes-2023-visayas
+event_name: Won Minutes 2023 (Visayas)
+event_date: '2023-04-15'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: null
+loser: null
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: Tpa9ARGVim8
+  url: https://www.youtube.com/watch?v=Tpa9ARGVim8
+  title: FlipTop - Climax vs Drop D | Won Minutes Visayas
+  published_at: null
+  view_count: 74000
+  like_count: null
+  comment_count: null
+  duration_seconds: 683
+  duration_formatted: '11:23'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=Tpa9ARGVim8
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

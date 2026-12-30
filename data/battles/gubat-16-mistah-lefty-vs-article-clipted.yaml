@@ -1,0 +1,38 @@
+id: gubat-16-mistah-lefty-vs-article-clipted
+rapper_a: mistah-lefty
+rapper_b: article-clipted
+team_a:
+- mistah-lefty
+team_b:
+- article-clipted
+participants:
+- mistah-lefty
+- article-clipted
+event_id: gubat-16
+event_name: Gubat 16
+event_date: '2026-08-29'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: mistah-lefty
+loser: article-clipted
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: SyqzRpnYtEg
+  url: https://www.youtube.com/watch?v=SyqzRpnYtEg
+  title: FlipTop - Mistah Lefty vs Article Clipted | Bisaya Battle (Subtitled)
+  published_at: null
+  view_count: 543000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2378
+  duration_formatted: '39:38'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=SyqzRpnYtEg
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

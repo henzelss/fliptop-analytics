@@ -1,0 +1,38 @@
+id: silat-one3d-vs-kris-delano
+rapper_a: one3d
+rapper_b: kris-delano
+team_a:
+- one3d
+team_b:
+- kris-delano
+participants:
+- one3d
+- kris-delano
+event_id: silat
+event_name: Silat
+event_date: '2011-04-09'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: one3d
+loser: kris-delano
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: RGRRZp_D5Ww
+  url: https://www.youtube.com/watch?v=RGRRZp_D5Ww
+  title: FlipTop - One3D vs Hallucinate (One Week Preparation)
+  published_at: null
+  view_count: 60000
+  like_count: null
+  comment_count: null
+  duration_seconds: 742
+  duration_formatted: '12:22'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=RGRRZp_D5Ww
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

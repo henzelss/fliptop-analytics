@@ -1,0 +1,38 @@
+id: aspakan-primethugz-vs-verse1
+rapper_a: primethugz
+rapper_b: verse1
+team_a:
+- primethugz
+team_b:
+- verse1
+participants:
+- primethugz
+- verse1
+event_id: aspakan
+event_name: Aspakan
+event_date: '2012-10-06'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: primethugz
+loser: verse1
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: xOz3Ju-Oq_c
+  url: https://www.youtube.com/watch?v=xOz3Ju-Oq_c
+  title: FlipTop - Primethugz vs Verse1
+  published_at: null
+  view_count: 205000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1214
+  duration_formatted: '20:14'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=xOz3Ju-Oq_c
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

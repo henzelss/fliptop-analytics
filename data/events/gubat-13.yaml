@@ -1,0 +1,39 @@
+id: gubat-13
+name: Gubat 13
+event_date: '2024-04-20'
+year: 2024
+location: Mariner`s Court, Legaspi Ext., Cebu City, Cebu. Philippines
+division: null
+venue: Mariner`s Court, Legaspi Ext., Cebu City, Cebu. Philippines
+tournament: Isabuhay 2024
+tournament_results: null
+participating_rappers:
+- asser
+- ban
+- deadline
+- ej-power
+- empithri
+- gl
+- hazky
+- jdee
+- kenzer
+- kregga
+- mimack
+- mistah-lefty
+- murdz
+- nadnad
+- nathan
+- poison-13
+battle_ids:
+- gubat-13-hazky-vs-asser
+- gubat-13-poison-13-vs-ej-power
+- gubat-13-gl-vs-jdee
+- gubat-13-kregga-vs-mistah-lefty
+- gubat-13-empithri-vs-kenzer
+- gubat-13-ban-vs-nadnad
+- gubat-13-mimack-vs-deadline
+- gubat-13-murdz-vs-nathan
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

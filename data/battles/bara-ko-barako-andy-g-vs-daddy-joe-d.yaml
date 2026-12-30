@@ -1,0 +1,38 @@
+id: bara-ko-barako-andy-g-vs-daddy-joe-d
+rapper_a: andy-g
+rapper_b: daddy-joe-d
+team_a:
+- andy-g
+team_b:
+- daddy-joe-d
+participants:
+- andy-g
+- daddy-joe-d
+event_id: bara-ko-barako
+event_name: Bara Ko, Barako
+event_date: '2011-12-17'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: andy-g
+loser: daddy-joe-d
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: nxOnN-J7CTM
+  url: https://www.youtube.com/watch?v=nxOnN-J7CTM
+  title: FlipTop - Andy G vs Daddie Joe D
+  published_at: null
+  view_count: 359000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1276
+  duration_formatted: '21:16'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=nxOnN-J7CTM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

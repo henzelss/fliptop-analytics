@@ -1,0 +1,38 @@
+id: zoning-a-mhot-vs-goriong-talas
+rapper_a: mhot
+rapper_b: goriong-talas
+team_a:
+- mhot
+team_b:
+- goriong-talas
+participants:
+- mhot
+- goriong-talas
+event_id: zoning-a
+event_name: Zoning (A)
+event_date: '2017-06-16'
+battle_format: 1v1
+tournament: Isabuhay 2017
+tournament_round: null
+is_judged: true
+rounds: null
+winner: mhot
+loser: goriong-talas
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: Dj6Y0PKFOtM
+  url: https://www.youtube.com/watch?v=Dj6Y0PKFOtM
+  title: FlipTop - Mhot vs Spade @ Isabuhay 2017
+  published_at: null
+  view_count: 2800000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1368
+  duration_formatted: '22:48'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=Dj6Y0PKFOtM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

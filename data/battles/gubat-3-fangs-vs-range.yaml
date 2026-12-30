@@ -1,0 +1,38 @@
+id: gubat-3-fangs-vs-range
+rapper_a: fangs
+rapper_b: range
+team_a:
+- fangs
+team_b:
+- range
+participants:
+- fangs
+- range
+event_id: gubat-3
+event_name: Gubat 3
+event_date: '2015-07-04'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: fangs
+loser: range
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: OxS28uUWZrM
+  url: https://www.youtube.com/watch?v=OxS28uUWZrM
+  title: FlipTop - Fangs vs Range
+  published_at: null
+  view_count: 1700000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1839
+  duration_formatted: '30:39'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=OxS28uUWZrM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,45 @@
+id: ahon-17-day-1
+name: Ahon 17 (Day 1)
+event_date: '2026-12-19'
+year: 2026
+location: Aseana City Event Grounds, Paranaque City, Metro Manila, Philippines
+division: null
+venue: Aseana City Event Grounds, Paranaque City, Metro Manila, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- ban
+- batang-rebelde
+- bisente
+- cripli
+- empithri
+- gl
+- hazky
+- jabo
+- jonas
+- katana
+- lhipkram
+- manda-baliw
+- marshall-bonifacio
+- pistolero
+- saint-ice
+- sak-maestro
+- shernan
+- tulala
+- vitrum
+- zaito
+- zend-luke
+battle_ids:
+- ahon-17-day-1-gl-vs-shernan
+- ahon-17-day-1-katana-vs-cripli
+- ahon-17-day-1-zaito-vs-jonas
+- ahon-17-day-1-hazky-vs-manda-baliw
+- ahon-17-day-1-sak-maestro-vs-saint-ice
+- ahon-17-day-1-lhipkram-vs-zend-luke
+- ahon-17-day-1-pistolero-vs-ban
+- ahon-17-day-1-vitrum-vs-empithri
+- ahon-17-day-1-batang-rebelde-vs-marshall-bonifacio-vs-tulala-vs-jabo-vs-bisente
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

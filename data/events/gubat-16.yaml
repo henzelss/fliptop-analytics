@@ -1,0 +1,39 @@
+id: gubat-16
+name: Gubat 16
+event_date: '2026-08-29'
+year: 2026
+location: Mariner's Court, Cebu City, Philippines
+division: null
+venue: Mariner's Court, Cebu City, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- article-clipted
+- ban
+- bisente
+- heinskill
+- ivar
+- j-blaque
+- john-delo
+- jonas
+- katana
+- lhipkram
+- mistah-lefty
+- nadnad
+- pen-pluma
+- ryl
+- saint-ice
+- shaboy
+battle_ids:
+- gubat-16-katana-vs-j-blaque
+- gubat-16-lhipkram-vs-saint-ice
+- gubat-16-jonas-vs-ban
+- gubat-16-shaboy-vs-ivar
+- gubat-16-mistah-lefty-vs-article-clipted
+- gubat-16-bisente-vs-nadnad
+- gubat-16-john-delo-vs-heinskill
+- gubat-16-pen-pluma-vs-ryl
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

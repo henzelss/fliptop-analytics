@@ -1,0 +1,38 @@
+id: ahon-ghandi-vs-sev
+rapper_a: ghandi
+rapper_b: sev
+team_a:
+- ghandi
+team_b:
+- sev
+participants:
+- ghandi
+- sev
+event_id: ahon
+event_name: Ahon
+event_date: '2010-05-15'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: ghandi
+loser: sev
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: EynkMnr4pfc
+  url: https://www.youtube.com/watch?v=EynkMnr4pfc
+  title: FlipTop - Ghandi vs Sev
+  published_at: null
+  view_count: 343000
+  like_count: null
+  comment_count: null
+  duration_seconds: 503
+  duration_formatted: '8:23'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=EynkMnr4pfc
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

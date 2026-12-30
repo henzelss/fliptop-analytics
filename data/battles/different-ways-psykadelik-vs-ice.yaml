@@ -1,0 +1,38 @@
+id: different-ways-psykadelik-vs-ice
+rapper_a: psykadelik
+rapper_b: ice
+team_a:
+- psykadelik
+team_b:
+- ice
+participants:
+- psykadelik
+- ice
+event_id: different-ways
+event_name: Different Ways
+event_date: '2011-05-28'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: null
+loser: null
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: eMIIdftRy1c
+  url: https://www.youtube.com/watch?v=eMIIdftRy1c
+  title: FlipTop - Psycho vs Ice
+  published_at: null
+  view_count: 108000
+  like_count: null
+  comment_count: null
+  duration_seconds: 708
+  duration_formatted: '11:48'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=eMIIdftRy1c
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

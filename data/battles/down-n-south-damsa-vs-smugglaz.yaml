@@ -1,0 +1,38 @@
+id: down-n-south-damsa-vs-smugglaz
+rapper_a: damsa
+rapper_b: smugglaz
+team_a:
+- damsa
+team_b:
+- smugglaz
+participants:
+- damsa
+- smugglaz
+event_id: down-n-south
+event_name: Down N South
+event_date: '2010-09-25'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: smugglaz
+loser: damsa
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: p6K3R-siWNQ
+  url: https://www.youtube.com/watch?v=p6K3R-siWNQ
+  title: FlipTop - Damsa vs Smugglaz (Holiday Release)
+  published_at: null
+  view_count: 3000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 885
+  duration_formatted: '14:45'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=p6K3R-siWNQ
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

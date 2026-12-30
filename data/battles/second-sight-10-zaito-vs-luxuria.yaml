@@ -1,0 +1,38 @@
+id: second-sight-10-zaito-vs-luxuria
+rapper_a: zaito
+rapper_b: luxuria
+team_a:
+- zaito
+team_b:
+- luxuria
+participants:
+- zaito
+- luxuria
+event_id: second-sight-10
+event_name: Second Sight 10
+event_date: '2022-04-23'
+battle_format: 1v1
+tournament: Isabuhay 2022
+tournament_round: null
+is_judged: true
+rounds: null
+winner: luxuria
+loser: zaito
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: yDD8HiqzEdI
+  url: https://www.youtube.com/watch?v=yDD8HiqzEdI
+  title: FlipTop - Zaito vs Luxuria @ Isabuhay 2022
+  published_at: '2022-05-11T06:04:14-07:00'
+  view_count: 4100000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2157
+  duration_formatted: '35:57'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=yDD8HiqzEdI
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

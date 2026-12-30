@@ -1,0 +1,33 @@
+id: won-minutes-davao
+name: Won Minutes (Davao)
+event_date: '2019-03-29'
+year: 2019
+location: 082 Lokal, Torres, Metro Davao, Philippines
+division: null
+venue: 082 Lokal, Torres, Metro Davao, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- classico
+- gameboy
+- jr-zero
+- maxford
+- placz
+- plaridhel
+- resiak
+- sael
+- scars
+- stiff
+- supremo
+- zucchetto
+battle_ids:
+- won-minutes-davao-gameboy-vs-sael
+- won-minutes-davao-supremo-vs-scars
+- won-minutes-davao-resiak-vs-placz
+- won-minutes-davao-plaridhel-vs-jr-zero
+- won-minutes-davao-classico-vs-zucchetto
+- won-minutes-davao-maxford-vs-stiff
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

@@ -1,0 +1,36 @@
+id: won-minutes-cebu
+name: Won Minutes (Cebu)
+event_date: '2019-04-12'
+year: 2019
+location: Azul Tuslob Buwa, Gorordo Ave, Metro Cebu, Philippines
+division: null
+venue: Azul Tuslob Buwa, Gorordo Ave, Metro Cebu, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- acid
+- aelekz
+- ares
+- arma
+- castillo
+- climax
+- cloud9
+- gustav
+- jamhen-j
+- jorer
+- lil-strocks
+- makii
+- paktisoy
+- renzaurus
+battle_ids:
+- won-minutes-cebu-makii-vs-aelekz
+- won-minutes-cebu-lil-strocks-vs-jorer
+- won-minutes-cebu-cloud9-vs-paktisoy
+- won-minutes-cebu-arma-vs-renzaurus
+- won-minutes-cebu-climax-vs-gustav
+- won-minutes-cebu-castillo-vs-jamhen-j
+- won-minutes-cebu-ares-vs-acid
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

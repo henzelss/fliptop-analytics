@@ -1,0 +1,138 @@
+id: jamy-sykes
+stage_name: Jamy Sykes
+real_name: null
+division: Metro Manila
+hometown: Olongapo, Subic
+reppin:
+- '2200'
+debut_date: '2024-08-03'
+year_joined: 2024
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/jamy-sykes
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 5
+    verified_battles: 5
+    wins: 1
+    losses: 4
+    draws: 0
+    unknown: 0
+    win_percentage: 20.0
+    current_win_streak: 0
+    current_loss_streak: 3
+    longest_win_streak: 1
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 5
+      verified_battles: 5
+      wins: 1
+      losses: 4
+      draws: 0
+      unknown: 0
+      win_percentage: 20.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-2024-luzon-3-cygnus-vs-jamy-sykes
+  - zoning-18-fernie-vs-jamy-sykes
+  - zoning-20-article-clipted-vs-jamy-sykes
+  - ahon-16-day-1-bisente-vs-jamy-sykes
+  - zoning-22-dave-denver-vs-jamy-sykes
+  opponents:
+  - article-clipted
+  - bisente
+  - cygnus
+  - dave-denver
+  - fernie
+  events:
+  - ahon-16-day-1
+  - won-minutes-2024-luzon-3
+  - zoning-18
+  - zoning-20
+  - zoning-22
+  head_to_head:
+    cygnus:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - won-minutes-2024-luzon-3-cygnus-vs-jamy-sykes
+    fernie:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-18-fernie-vs-jamy-sykes
+    article-clipted:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-20-article-clipted-vs-jamy-sykes
+    bisente:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-1-bisente-vs-jamy-sykes
+    dave-denver:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-22-dave-denver-vs-jamy-sykes
+  media:
+    total_views: 1554000
+    videos_with_views: 5
+    avg_duration_seconds: 1689
+    longest_battle_seconds: 2123

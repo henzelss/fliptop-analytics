@@ -1,0 +1,112 @@
+id: kial
+stage_name: Kial
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2010-12-04'
+year_joined: 2010
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 3
+    verified_battles: 3
+    wins: 1
+    losses: 2
+    draws: 0
+    unknown: 0
+    win_percentage: 33.3
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 1
+    longest_loss_streak: 1
+  by_format:
+    1v1:
+      battles: 3
+      verified_battles: 3
+      wins: 1
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 33.3
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - tectonics-dello-vs-kial
+  - second-sight-3-ilaya-vs-kial
+  - ahon-6-day-1-tweng-vs-kial
+  opponents:
+  - dello
+  - ilaya
+  - tweng
+  events:
+  - ahon-6-day-1
+  - second-sight-3
+  - tectonics
+  head_to_head:
+    dello:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tectonics-dello-vs-kial
+    ilaya:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-3-ilaya-vs-kial
+    tweng:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-6-day-1-tweng-vs-kial
+  media:
+    total_views: 6081000
+    videos_with_views: 3
+    avg_duration_seconds: 1185
+    longest_battle_seconds: 1361

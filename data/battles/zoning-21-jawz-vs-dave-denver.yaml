@@ -1,0 +1,38 @@
+id: zoning-21-jawz-vs-dave-denver
+rapper_a: jawz
+rapper_b: dave-denver
+team_a:
+- jawz
+team_b:
+- dave-denver
+participants:
+- jawz
+- dave-denver
+event_id: zoning-21
+event_name: Zoning 21
+event_date: '2025-10-25'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: dave-denver
+loser: jawz
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 4PHwmSSthyo
+  url: https://www.youtube.com/watch?v=4PHwmSSthyo
+  title: FlipTop - Jawz vs Dave Denver
+  published_at: null
+  view_count: 428000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2546
+  duration_formatted: '42:26'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=4PHwmSSthyo
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

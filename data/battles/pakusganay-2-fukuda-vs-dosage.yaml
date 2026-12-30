@@ -1,0 +1,38 @@
+id: pakusganay-2-fukuda-vs-dosage
+rapper_a: fukuda
+rapper_b: dosage
+team_a:
+- fukuda
+team_b:
+- dosage
+participants:
+- fukuda
+- dosage
+event_id: pakusganay-2
+event_name: Pakusganay 2
+event_date: '2016-07-16'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: fukuda
+loser: dosage
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: Mx95efchRkU
+  url: https://www.youtube.com/watch?v=Mx95efchRkU
+  title: FlipTop - Fukuda vs Dosage
+  published_at: null
+  view_count: 159000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1014
+  duration_formatted: '16:54'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=Mx95efchRkU
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

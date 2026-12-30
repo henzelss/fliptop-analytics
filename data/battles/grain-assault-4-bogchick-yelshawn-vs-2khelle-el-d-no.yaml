@@ -1,0 +1,42 @@
+id: grain-assault-4-bogchick-yelshawn-vs-2khelle-el-d-no
+rapper_a: Bogchick / Yelshawn
+rapper_b: 2khelle / El D`no
+team_a: &id001
+- bogchick
+- yelshawn
+team_b: &id002
+- 2khelle
+- el-d-no
+participants:
+- bogchick
+- yelshawn
+- 2khelle
+- el-d-no
+event_id: grain-assault-4
+event_name: Grain Assault 4
+event_date: '2013-02-08'
+battle_format: 2v2
+tournament: Dos Por Dos 2013
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: tl_nDwthYLk
+  url: https://www.youtube.com/watch?v=tl_nDwthYLk
+  title: FlipTop - Bogchick/Yelshawn vs 2khelle/El D'no @ Dos Por Dos 2 Tournament
+  published_at: null
+  view_count: 396000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2279
+  duration_formatted: '37:59'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=tl_nDwthYLk
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,38 @@
+id: won-minutes-manila-sirdeo-vs-youngone
+rapper_a: sirdeo
+rapper_b: youngone
+team_a:
+- sirdeo
+team_b:
+- youngone
+participants:
+- sirdeo
+- youngone
+event_id: won-minutes-manila
+event_name: Won Minutes (Manila)
+event_date: '2019-03-22'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: youngone
+loser: sirdeo
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: N9qfacxt93c
+  url: https://www.youtube.com/watch?v=N9qfacxt93c
+  title: FlipTop - SirDeo vs Young One
+  published_at: null
+  view_count: 1000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 705
+  duration_formatted: '11:45'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=N9qfacxt93c
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

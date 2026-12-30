@@ -1,0 +1,38 @@
+id: zoning-2019-lanzeta-vs-sixth-threat
+rapper_a: lanzeta
+rapper_b: sixth-threat
+team_a:
+- lanzeta
+team_b:
+- sixth-threat
+participants:
+- lanzeta
+- sixth-threat
+event_id: zoning-2019
+event_name: Zoning 2019
+event_date: '2019-06-29'
+battle_format: 1v1
+tournament: Isabuhay 2019
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sixth-threat
+loser: lanzeta
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 4yAuym4jGLU
+  url: https://www.youtube.com/watch?v=4yAuym4jGLU
+  title: FlipTop - Lanzeta vs Sixth Threat @ Isabuhay 2019
+  published_at: null
+  view_count: 6700000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1704
+  duration_formatted: '28:24'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=4yAuym4jGLU
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

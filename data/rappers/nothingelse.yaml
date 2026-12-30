@@ -1,0 +1,126 @@
+id: nothingelse
+stage_name: NothingElse
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2010-02-06'
+year_joined: 2010
+titles: []
+source_urls:
+- https://battlerapph.com/battles/big-sick-vs-nothingelse
+- https://www.fliptop.com.ph/videos/battle/082-magnitude
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 4
+    verified_battles: 4
+    wins: 3
+    losses: 1
+    draws: 0
+    unknown: 0
+    win_percentage: 75.0
+    current_win_streak: 1
+    current_loss_streak: 0
+    longest_win_streak: 2
+    longest_loss_streak: 1
+  by_format:
+    1v1:
+      battles: 4
+      verified_battles: 4
+      wins: 3
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 75.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - grain-assault-nothingelse-vs-rbto
+  - ahon-nothingelse-vs-abra
+  - tectonics-sincity-vs-nothingelse
+  - 082-magnitude-big-sick-vs-nothingelse
+  opponents:
+  - abra
+  - big-sick
+  - rbto
+  - sincity
+  events:
+  - 082-magnitude
+  - ahon
+  - grain-assault
+  - tectonics
+  head_to_head:
+    rbto:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-nothingelse-vs-rbto
+    abra:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-nothingelse-vs-abra
+    sincity:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tectonics-sincity-vs-nothingelse
+    big-sick:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - 082-magnitude-big-sick-vs-nothingelse
+  media:
+    total_views: 4495000
+    videos_with_views: 3
+    avg_duration_seconds: 817
+    longest_battle_seconds: 1155

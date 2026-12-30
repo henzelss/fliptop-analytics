@@ -1,0 +1,38 @@
+id: second-sight-target-vs-luke
+rapper_a: target
+rapper_b: luke
+team_a:
+- target
+team_b:
+- luke
+participants:
+- target
+- luke
+event_id: second-sight
+event_name: Second Sight
+event_date: '2010-03-20'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: target
+loser: luke
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: Y4l-HpCaHmQ
+  url: https://www.youtube.com/watch?v=Y4l-HpCaHmQ
+  title: FlipTop - Target vs Luke
+  published_at: null
+  view_count: 3000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 553
+  duration_formatted: '9:13'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=Y4l-HpCaHmQ
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

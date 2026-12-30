@@ -1,0 +1,38 @@
+id: fliptop-ilocos-norte-goriong-talas-vs-aklas
+rapper_a: goriong-talas
+rapper_b: aklas
+team_a:
+- goriong-talas
+team_b:
+- aklas
+participants:
+- goriong-talas
+- aklas
+event_id: fliptop-ilocos-norte
+event_name: FlipTop @ Ilocos Norte
+event_date: '2011-12-28'
+battle_format: exhibition
+tournament: null
+tournament_round: null
+is_judged: false
+rounds: null
+winner: null
+loser: null
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: VnD4mz2QUGs
+  url: https://www.youtube.com/watch?v=VnD4mz2QUGs
+  title: FlipTop - Spade vs Aklas @ Ilocos Norte
+  published_at: null
+  view_count: 218000
+  like_count: null
+  comment_count: null
+  duration_seconds: 737
+  duration_formatted: '12:17'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=VnD4mz2QUGs
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: Promo / unjudged exhibition battle

@@ -1,0 +1,130 @@
+id: twister
+stage_name: Twister
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2015-10-10'
+year_joined: 2015
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 2
+    verified_battles: 2
+    wins: 0
+    losses: 2
+    draws: 0
+    unknown: 0
+    win_percentage: 0.0
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 0
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - aspakan-3-el-quiel-vs-twister
+  - aspakan-4-mocks-wun-vs-kamandag-vs-sur-henyo-vs-twsiter-vs-rich-flo
+  opponents:
+  - el-quiel
+  - kamandag
+  - mocks-wun
+  - rich-flo
+  - sur-henyo
+  events:
+  - aspakan-3
+  - aspakan-4
+  head_to_head:
+    el-quiel:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-3-el-quiel-vs-twister
+    mocks-wun:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-4-mocks-wun-vs-kamandag-vs-sur-henyo-vs-twsiter-vs-rich-flo
+    kamandag:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-4-mocks-wun-vs-kamandag-vs-sur-henyo-vs-twsiter-vs-rich-flo
+    sur-henyo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-4-mocks-wun-vs-kamandag-vs-sur-henyo-vs-twsiter-vs-rich-flo
+    rich-flo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-4-mocks-wun-vs-kamandag-vs-sur-henyo-vs-twsiter-vs-rich-flo
+  media:
+    total_views: 723000
+    videos_with_views: 2
+    avg_duration_seconds: 1806
+    longest_battle_seconds: 2086

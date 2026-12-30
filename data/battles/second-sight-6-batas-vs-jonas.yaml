@@ -1,0 +1,38 @@
+id: second-sight-6-batas-vs-jonas
+rapper_a: batas
+rapper_b: jonas
+team_a:
+- batas
+team_b:
+- jonas
+participants:
+- batas
+- jonas
+event_id: second-sight-6
+event_name: Second Sight 6
+event_date: '2018-03-16'
+battle_format: 1v1
+tournament: Isabuhay 2018
+tournament_round: null
+is_judged: true
+rounds: null
+winner: batas
+loser: jonas
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: X_IkGInw_lE
+  url: https://www.youtube.com/watch?v=X_IkGInw_lE
+  title: FlipTop - Batas vs Jonas @ Isabuhay 2018
+  published_at: null
+  view_count: 1700000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1322
+  duration_formatted: '22:02'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=X_IkGInw_lE
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

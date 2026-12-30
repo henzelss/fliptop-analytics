@@ -1,0 +1,38 @@
+id: write-off-way-day-2-tuz-vs-mjc
+rapper_a: tuz
+rapper_b: mjc
+team_a:
+- tuz
+team_b:
+- mjc
+participants:
+- tuz
+- mjc
+event_id: write-off-way-day-2
+event_name: Write Off Way (Day 2)
+event_date: '2026-05-24'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: mjc
+loser: tuz
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: vcO8ILj81S4
+  url: https://www.youtube.com/watch?v=vcO8ILj81S4
+  title: FlipTop - Tuz vs MJC
+  published_at: null
+  view_count: 286000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2092
+  duration_formatted: '34:52'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=vcO8ILj81S4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

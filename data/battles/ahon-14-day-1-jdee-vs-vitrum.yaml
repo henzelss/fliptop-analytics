@@ -1,0 +1,38 @@
+id: ahon-14-day-1-jdee-vs-vitrum
+rapper_a: jdee
+rapper_b: vitrum
+team_a:
+- jdee
+team_b:
+- vitrum
+participants:
+- jdee
+- vitrum
+event_id: ahon-14-day-1
+event_name: Ahon 14 (Day 1)
+event_date: '2023-12-16'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: vitrum
+loser: jdee
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 71p-Kd-duyY
+  url: https://www.youtube.com/watch?v=71p-Kd-duyY
+  title: FlipTop - JDee vs Vitrum
+  published_at: null
+  view_count: 570000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2003
+  duration_formatted: '33:23'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=71p-Kd-duyY
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

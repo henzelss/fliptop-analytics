@@ -1,0 +1,54 @@
+id: ahon-12-day-2
+name: Ahon 12 (Day 2)
+event_date: '2021-12-02'
+year: 2021
+location: Quarantine Battle
+division: null
+venue: Quarantine Battle
+tournament: Isabuhay 2020
+tournament_results: null
+participating_rappers:
+- arma
+- bagsik
+- c-quence
+- castillo
+- cnine
+- frooz
+- gameboy
+- goriong-talas
+- illtimate
+- j-blaque
+- jonas
+- lhipkram
+- lil-strocks
+- m-zhayt
+- mhot
+- onlison
+- pen-pluma
+- plaridhel
+- prince-rhyme
+- sayadd
+- shernan
+- slockone
+- thike
+- tweng
+- vitrum
+- zaito
+battle_ids:
+- ahon-12-day-2-m-zhayt-vs-lhipkram
+- ahon-12-day-2-goriong-talas-vs-j-blaque
+- ahon-12-day-2-mhot-vs-zaito
+- ahon-12-day-2-shernan-vs-jonas
+- ahon-12-day-2-sayadd-vs-tweng
+- ahon-12-day-2-bagsik-vs-castillo
+- ahon-12-day-2-slockone-vs-plaridhel
+- ahon-12-day-2-lil-strocks-vs-gameboy
+- ahon-12-day-2-frooz-vs-thike
+- ahon-12-day-2-cnine-vs-c-quence
+- ahon-12-day-2-prince-rhyme-vs-arma
+- ahon-12-day-2-vitrum-vs-pen-pluma
+- ahon-12-day-2-illtimate-vs-onlison
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

@@ -1,0 +1,38 @@
+id: rapollo-mindfields-2025-loon-vs-lawrence
+rapper_a: loon
+rapper_b: lawrence
+team_a:
+- loon
+team_b:
+- lawrence
+participants:
+- loon
+- lawrence
+event_id: rapollo-mindfields-2025
+event_name: Rapollo Mindfields 2025
+event_date: '2025-06-27'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: loon
+loser: lawrence
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: zCqaLb7A9mw
+  url: https://www.youtube.com/watch?v=zCqaLb7A9mw
+  title: FlipTop - Loon vs Lawrence
+  published_at: null
+  view_count: 58000
+  like_count: null
+  comment_count: null
+  duration_seconds: 832
+  duration_formatted: '13:52'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=zCqaLb7A9mw
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

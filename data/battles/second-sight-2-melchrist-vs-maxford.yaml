@@ -1,0 +1,38 @@
+id: second-sight-2-melchrist-vs-maxford
+rapper_a: melchrist
+rapper_b: maxford
+team_a:
+- melchrist
+team_b:
+- maxford
+participants:
+- melchrist
+- maxford
+event_id: second-sight-2
+event_name: Second Sight 2
+event_date: '2014-04-11'
+battle_format: 1v1
+tournament: Isabuhay 2014
+tournament_round: null
+is_judged: true
+rounds: null
+winner: melchrist
+loser: maxford
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 9rjJ6MPp10w
+  url: https://www.youtube.com/watch?v=9rjJ6MPp10w
+  title: FlipTop - Melchrist vs Maxford @ Isabuhay Tournament 2
+  published_at: null
+  view_count: 212000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1179
+  duration_formatted: '19:39'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=9rjJ6MPp10w
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

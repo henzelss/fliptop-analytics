@@ -1,0 +1,28 @@
+id: 082-magnitude-ikaduha-andy-g-vs-malupet
+rapper_a: andy-g
+rapper_b: malupet
+team_a:
+- andy-g
+team_b:
+- malupet
+participants:
+- andy-g
+- malupet
+event_id: 082-magnitude-ikaduha
+event_name: 082 Magnitude Ikaduha
+event_date: '2013-11-09'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: andy-g
+loser: malupet
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

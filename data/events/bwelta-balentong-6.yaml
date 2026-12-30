@@ -1,0 +1,37 @@
+id: bwelta-balentong-6
+name: Bwelta Balentong 6
+event_date: '2019-10-12'
+year: 2019
+location: TIU Theater, Mezzanine, Makati Cinema Square, Makati City, Metro Manila,
+  Philippines
+division: null
+venue: TIU Theater, Mezzanine, Makati Cinema Square, Makati City, Metro Manila, Philippines
+tournament: Isabuhay 2019
+tournament_results: null
+participating_rappers:
+- apekz
+- apoc
+- blkd
+- cripli
+- frooz
+- g-clown
+- hazky
+- invictus
+- lil-john
+- poison-13
+- shernan
+- sixth-threat
+- thike
+- zaito
+battle_ids:
+- bwelta-balentong-6-lil-john-vs-cripli
+- bwelta-balentong-6-sixth-threat-vs-poison-13
+- bwelta-balentong-6-apekz-vs-g-clown
+- bwelta-balentong-6-shernan-vs-hazky
+- bwelta-balentong-6-zaito-vs-thike
+- bwelta-balentong-6-blkd-vs-frooz
+- bwelta-balentong-6-apoc-vs-invictus
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

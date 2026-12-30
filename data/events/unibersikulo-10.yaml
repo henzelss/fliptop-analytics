@@ -1,0 +1,33 @@
+id: unibersikulo-10
+name: Unibersikulo 10
+event_date: '2021-06-08'
+year: 2021
+location: Quarantine Battle
+division: null
+venue: Quarantine Battle
+tournament: null
+tournament_results: null
+participating_rappers:
+- arma
+- bagsik
+- c-quence
+- castillo
+- damsa
+- frooz
+- illtimate
+- m-zhayt
+- prince-rhyme
+- slockone
+- tipsy-d
+- vitrum
+- zaito
+battle_ids:
+- unibersikulo-10-tipsy-d-vs-c-quence
+- unibersikulo-10-zaito-vs-frooz
+- unibersikulo-10-vitrum-illtimate-vs-arma-castillo
+- unibersikulo-10-slockone-vs-prince-rhyme
+- unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

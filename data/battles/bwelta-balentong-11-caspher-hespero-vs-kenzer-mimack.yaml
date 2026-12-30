@@ -1,0 +1,42 @@
+id: bwelta-balentong-11-caspher-hespero-vs-kenzer-mimack
+rapper_a: Caspher / Hespero
+rapper_b: Kenzer / Mimack
+team_a: &id001
+- caspher
+- hespero
+team_b: &id002
+- kenzer
+- mimack
+participants:
+- caspher
+- hespero
+- kenzer
+- mimack
+event_id: bwelta-balentong-11
+event_name: Bwelta Balentong 11
+event_date: '2024-09-21'
+battle_format: 2v2
+tournament: Dos Por Dos 2024
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: QBxwWuD4fI8
+  url: https://www.youtube.com/watch?v=QBxwWuD4fI8
+  title: FlipTop - Caspher / Hespero vs Kenzer / Mimack @ DosPorDos 2024
+  published_at: null
+  view_count: 710000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2580
+  duration_formatted: '43:00'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=QBxwWuD4fI8
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,38 @@
+id: bwelta-balentong-11-m-zhayt-vs-zend-luke
+rapper_a: m-zhayt
+rapper_b: zend-luke
+team_a:
+- m-zhayt
+team_b:
+- zend-luke
+participants:
+- m-zhayt
+- zend-luke
+event_id: bwelta-balentong-11
+event_name: Bwelta Balentong 11
+event_date: '2024-09-21'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: zend-luke
+loser: m-zhayt
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: vOUfWU-L6d4
+  url: https://www.youtube.com/watch?v=vOUfWU-L6d4
+  title: FlipTop - M Zhayt vs Zend Luke
+  published_at: null
+  view_count: 1300000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2078
+  duration_formatted: '34:38'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=vOUfWU-L6d4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

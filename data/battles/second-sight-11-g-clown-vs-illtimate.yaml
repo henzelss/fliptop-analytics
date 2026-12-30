@@ -1,0 +1,38 @@
+id: second-sight-11-g-clown-vs-illtimate
+rapper_a: g-clown
+rapper_b: illtimate
+team_a:
+- g-clown
+team_b:
+- illtimate
+participants:
+- g-clown
+- illtimate
+event_id: second-sight-11
+event_name: Second Sight 11
+event_date: '2023-03-18'
+battle_format: 1v1
+tournament: Isabuhay 2023
+tournament_round: null
+is_judged: true
+rounds: null
+winner: illtimate
+loser: g-clown
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: OP9opb1T1Hw
+  url: https://www.youtube.com/watch?v=OP9opb1T1Hw
+  title: FlipTop - G-Clown vs Illtimate @ Isabuhay 2023
+  published_at: null
+  view_count: 570000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1671
+  duration_formatted: '27:51'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=OP9opb1T1Hw
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

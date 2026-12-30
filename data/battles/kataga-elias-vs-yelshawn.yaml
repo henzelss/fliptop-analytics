@@ -1,0 +1,38 @@
+id: kataga-elias-vs-yelshawn
+rapper_a: elias
+rapper_b: yelshawn
+team_a:
+- elias
+team_b:
+- yelshawn
+participants:
+- elias
+- yelshawn
+event_id: kataga
+event_name: Kataga
+event_date: '2012-09-08'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: elias
+loser: yelshawn
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: AOPqiG31__M
+  url: https://www.youtube.com/watch?v=AOPqiG31__M
+  title: FlipTop - Elias vs Yelshawn
+  published_at: null
+  view_count: 334000
+  like_count: null
+  comment_count: null
+  duration_seconds: 846
+  duration_formatted: '14:06'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=AOPqiG31__M
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

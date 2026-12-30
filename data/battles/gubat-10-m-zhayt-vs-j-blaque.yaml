@@ -1,0 +1,38 @@
+id: gubat-10-m-zhayt-vs-j-blaque
+rapper_a: m-zhayt
+rapper_b: j-blaque
+team_a:
+- m-zhayt
+team_b:
+- j-blaque
+participants:
+- m-zhayt
+- j-blaque
+event_id: gubat-10
+event_name: Gubat 10
+event_date: '2022-05-14'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: m-zhayt
+loser: j-blaque
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 8CtAfkytUgQ
+  url: https://www.youtube.com/watch?v=8CtAfkytUgQ
+  title: FlipTop - M Zhayt vs J-Blaque
+  published_at: null
+  view_count: 1700000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2171
+  duration_formatted: '36:11'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=8CtAfkytUgQ
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

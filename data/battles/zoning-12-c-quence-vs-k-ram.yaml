@@ -1,0 +1,38 @@
+id: zoning-12-c-quence-vs-k-ram
+rapper_a: c-quence
+rapper_b: k-ram
+team_a:
+- c-quence
+team_b:
+- k-ram
+participants:
+- c-quence
+- k-ram
+event_id: zoning-12
+event_name: Zoning 12
+event_date: '2021-06-05'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: c-quence
+loser: k-ram
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: WVMP0piBeT4
+  url: https://www.youtube.com/watch?v=WVMP0piBeT4
+  title: FlipTop - C-Quence vs K-Ram
+  published_at: null
+  view_count: 721000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1687
+  duration_formatted: '28:07'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=WVMP0piBeT4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

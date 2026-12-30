@@ -1,0 +1,38 @@
+id: down-n-south-harlem-vs-caliber
+rapper_a: harlem
+rapper_b: caliber
+team_a:
+- harlem
+team_b:
+- caliber
+participants:
+- harlem
+- caliber
+event_id: down-n-south
+event_name: Down N South
+event_date: '2010-09-25'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: harlem
+loser: caliber
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: KcUSJTR-SsA
+  url: https://www.youtube.com/watch?v=KcUSJTR-SsA
+  title: FlipTop - Harlem vs Caliber
+  published_at: null
+  view_count: 213000
+  like_count: null
+  comment_count: null
+  duration_seconds: 686
+  duration_formatted: '11:26'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=KcUSJTR-SsA
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

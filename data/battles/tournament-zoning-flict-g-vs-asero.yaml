@@ -1,0 +1,35 @@
+id: tournament-zoning-flict-g-vs-asero
+rapper_a: flict-g
+rapper_b: asero
+team_a:
+- flict-g
+team_b:
+- asero
+participants:
+- flict-g
+- asero
+event_id: tournament-zoning
+event_name: Tournament Zoning
+event_date: '2013-05-17'
+battle_format: 1v1
+tournament: Isabuhay 2013
+tournament_round: null
+is_judged: true
+rounds: null
+winner: flict-g
+loser: asero
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: L63Ulrd6I_U
+  url: https://www.youtube.com/watch?v=L63Ulrd6I_U
+  title: FlipTop - Flict-G vs Asero - Isabuhay Tournament
+  published_at: '2013-07-03T05:01:12-07:00'
+  view_count: 552666
+  like_count: null
+  comment_count: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

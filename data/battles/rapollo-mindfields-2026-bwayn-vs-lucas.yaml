@@ -1,0 +1,38 @@
+id: rapollo-mindfields-2026-bwayn-vs-lucas
+rapper_a: bwayn
+rapper_b: lucas
+team_a:
+- bwayn
+team_b:
+- lucas
+participants:
+- bwayn
+- lucas
+event_id: rapollo-mindfields-2026
+event_name: Rapollo Mindfields 2026
+event_date: '2026-08-28'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: lucas
+loser: bwayn
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: GASkVueyiJ0
+  url: https://www.youtube.com/watch?v=GASkVueyiJ0
+  title: FlipTop - Bwayn vs Lucas
+  published_at: null
+  view_count: 262000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1507
+  duration_formatted: '25:07'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=GASkVueyiJ0
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

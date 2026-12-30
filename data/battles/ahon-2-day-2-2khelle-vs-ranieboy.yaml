@@ -1,0 +1,38 @@
+id: ahon-2-day-2-2khelle-vs-ranieboy
+rapper_a: 2khelle
+rapper_b: ranieboy
+team_a:
+- 2khelle
+team_b:
+- ranieboy
+participants:
+- 2khelle
+- ranieboy
+event_id: ahon-2-day-2
+event_name: Ahon 2 (Day 2)
+event_date: '2011-07-02'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: ranieboy
+loser: 2khelle
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: DalmfzeuLOY
+  url: https://www.youtube.com/watch?v=DalmfzeuLOY
+  title: FlipTop - 2khelle vs Ranieboy
+  published_at: null
+  view_count: 263000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1591
+  duration_formatted: '26:31'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=DalmfzeuLOY
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

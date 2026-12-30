@@ -1,0 +1,33 @@
+id: bwelta-balentong-7-day-1
+name: Bwelta Balentong 7 (Day 1)
+event_date: '2020-10-01'
+year: 2020
+location: Quarantine Battle
+division: null
+venue: Quarantine Battle
+tournament: null
+tournament_results: null
+participating_rappers:
+- bagsik
+- damsa
+- k-ram
+- lil-weng
+- luxuria
+- mastafeat
+- onaks
+- one-lie-ace
+- pareng-elbiz
+- poison-13
+- righteous1
+- romano
+battle_ids:
+- bwelta-balentong-7-day-1-damsa-vs-poison-13
+- bwelta-balentong-7-day-1-righteous1-vs-mastafeat
+- bwelta-balentong-7-day-1-k-ram-vs-luxuria
+- bwelta-balentong-7-day-1-romano-vs-pareng-elbiz
+- bwelta-balentong-7-day-1-bagsik-vs-one-lie-ace
+- bwelta-balentong-7-day-1-onaks-vs-lil-weng
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

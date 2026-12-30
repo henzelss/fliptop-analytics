@@ -1,0 +1,38 @@
+id: ahon-daddy-joe-d-vs-shehyee
+rapper_a: daddy-joe-d
+rapper_b: shehyee
+team_a:
+- daddy-joe-d
+team_b:
+- shehyee
+participants:
+- daddy-joe-d
+- shehyee
+event_id: ahon
+event_name: Ahon
+event_date: '2010-05-15'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: daddy-joe-d
+loser: shehyee
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 643fEjk8ApA
+  url: https://www.youtube.com/watch?v=643fEjk8ApA
+  title: FlipTop - DaddyJoe D vs Shehyee
+  published_at: null
+  view_count: 1000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 713
+  duration_formatted: '11:53'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=643fEjk8ApA
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

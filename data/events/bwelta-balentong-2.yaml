@@ -1,0 +1,30 @@
+id: bwelta-balentong-2
+name: Bwelta Balentong 2
+event_date: '2015-05-30'
+year: 2015
+location: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+division: null
+venue: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+tournament: Isabuhay 2015
+tournament_results: null
+participating_rappers:
+- batas
+- blkd
+- dello
+- frooz
+- pistolero
+- romano
+- sak-maestro
+- sayadd
+- shernan
+- sinio
+battle_ids:
+- bwelta-balentong-2-batas-vs-sayadd
+- bwelta-balentong-2-blkd-vs-shernan
+- bwelta-balentong-2-dello-vs-sak-maestro
+- bwelta-balentong-2-pistolero-vs-romano
+- bwelta-balentong-2-sinio-vs-frooz
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

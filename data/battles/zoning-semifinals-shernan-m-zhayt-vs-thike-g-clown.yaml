@@ -1,0 +1,42 @@
+id: zoning-semifinals-shernan-m-zhayt-vs-thike-g-clown
+rapper_a: Shernan / M Zhayt
+rapper_b: Thike / G-Clown
+team_a: &id001
+- shernan
+- m-zhayt
+team_b: &id002
+- thike
+- g-clown
+participants:
+- shernan
+- m-zhayt
+- thike
+- g-clown
+event_id: zoning-semifinals
+event_name: Zoning Semifinals
+event_date: '2014-11-09'
+battle_format: 2v2
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: KiUJbfmqWjg
+  url: https://www.youtube.com/watch?v=KiUJbfmqWjg
+  title: FlipTop - M Zhayt/Shernan vs Thike/G-Clown
+  published_at: null
+  view_count: 3400000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2955
+  duration_formatted: '49:15'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=KiUJbfmqWjg
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,302 @@
+id: tweng
+stage_name: Tweng
+real_name: null
+division: Visayas
+hometown: Cagayan de Oro/Bohol
+reppin:
+- Uprising
+- Kuris Kuris
+- Bohol Bee Farm
+debut_date: '2012-07-28'
+year_joined: 2012
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/tweng
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 16
+    verified_battles: 15
+    wins: 3
+    losses: 12
+    draws: 0
+    unknown: 0
+    win_percentage: 20.0
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 2
+    longest_loss_streak: 7
+  by_format:
+    1v1:
+      battles: 15
+      verified_battles: 15
+      wins: 3
+      losses: 12
+      draws: 0
+      unknown: 0
+      win_percentage: 20.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - dagitay-tweng-vs-fongger
+  - ahon-4-day-1-tweng-vs-zero-hour
+  - gubat-tweng-vs-batang-x
+  - gubat-2-aklas-vs-tweng
+  - ahon-6-day-1-tweng-vs-kial
+  - gubat-4-shernan-vs-tweng
+  - ahon-7-day-1-frooz-vs-tweng
+  - ahon-8-day-1-batas-vs-blkd-vs-apoc-vs-goriong-talas-vs-tweng
+  - gubat-7-lil-john-vs-tweng
+  - ahon-9-day-1-tweng-vs-poison-13
+  - gubat-9-tweng-vs-asser
+  - ahon-10-day-1-zaito-vs-tweng
+  - ahon-12-day-2-sayadd-vs-tweng
+  - gubat-10-range-vs-tweng
+  - ahon-13-day-2-jonas-vs-tweng
+  - gubat-11-tweng-vs-lil-strocks
+  opponents:
+  - aklas
+  - apoc
+  - asser
+  - batang-x
+  - batas
+  - blkd
+  - fongger
+  - frooz
+  - goriong-talas
+  - jonas
+  - kial
+  - lil-john
+  - lil-strocks
+  - poison-13
+  - range
+  - sayadd
+  - shernan
+  - zaito
+  - zero-hour
+  events:
+  - ahon-10-day-1
+  - ahon-12-day-2
+  - ahon-13-day-2
+  - ahon-4-day-1
+  - ahon-6-day-1
+  - ahon-7-day-1
+  - ahon-8-day-1
+  - ahon-9-day-1
+  - dagitay
+  - gubat
+  - gubat-10
+  - gubat-11
+  - gubat-2
+  - gubat-4
+  - gubat-7
+  - gubat-9
+  head_to_head:
+    fongger:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - dagitay-tweng-vs-fongger
+    zero-hour:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-4-day-1-tweng-vs-zero-hour
+    batang-x:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-tweng-vs-batang-x
+    aklas:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-2-aklas-vs-tweng
+    kial:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-6-day-1-tweng-vs-kial
+    shernan:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-4-shernan-vs-tweng
+    frooz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-7-day-1-frooz-vs-tweng
+    batas:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-8-day-1-batas-vs-blkd-vs-apoc-vs-goriong-talas-vs-tweng
+    blkd:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-8-day-1-batas-vs-blkd-vs-apoc-vs-goriong-talas-vs-tweng
+    apoc:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-8-day-1-batas-vs-blkd-vs-apoc-vs-goriong-talas-vs-tweng
+    goriong-talas:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-8-day-1-batas-vs-blkd-vs-apoc-vs-goriong-talas-vs-tweng
+    lil-john:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-7-lil-john-vs-tweng
+    poison-13:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-9-day-1-tweng-vs-poison-13
+    asser:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-9-tweng-vs-asser
+    zaito:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-10-day-1-zaito-vs-tweng
+    sayadd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-12-day-2-sayadd-vs-tweng
+    range:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-10-range-vs-tweng
+    jonas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-2-jonas-vs-tweng
+    lil-strocks:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-11-tweng-vs-lil-strocks
+  media:
+    total_views: 36181000
+    videos_with_views: 16
+    avg_duration_seconds: 1740
+    longest_battle_seconds: 2360

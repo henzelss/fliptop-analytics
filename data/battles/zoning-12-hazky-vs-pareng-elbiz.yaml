@@ -1,0 +1,38 @@
+id: zoning-12-hazky-vs-pareng-elbiz
+rapper_a: hazky
+rapper_b: pareng-elbiz
+team_a:
+- hazky
+team_b:
+- pareng-elbiz
+participants:
+- hazky
+- pareng-elbiz
+event_id: zoning-12
+event_name: Zoning 12
+event_date: '2021-06-05'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: pareng-elbiz
+loser: hazky
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: hcjaNF15Xuo
+  url: https://www.youtube.com/watch?v=hcjaNF15Xuo
+  title: FlipTop - Hazky vs Elbiz
+  published_at: null
+  view_count: 1200000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1653
+  duration_formatted: '27:33'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=hcjaNF15Xuo
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

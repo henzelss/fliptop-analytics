@@ -1,0 +1,38 @@
+id: pakusganay-3
+name: Pakusganay 3
+event_date: '2017-05-13'
+year: 2017
+location: CAP Auditorium, Davao City, Philippines
+division: null
+venue: CAP Auditorium, Davao City, Philippines
+tournament: Dos Por Dos 2017
+tournament_results: null
+participating_rappers:
+- andy-g
+- asser
+- blkd
+- cedie
+- fukuda
+- kregga
+- lil-john
+- mardszen
+- marshall-bonifacio
+- maxford
+- nikki
+- rudic
+- sixth-threat
+- snob
+- tatz-maven
+- zaito
+battle_ids:
+- pakusganay-3-zaito-andy-g-vs-maxford-snob
+- pakusganay-3-asser-vs-rudic
+- pakusganay-3-fukuda-vs-sixth-threat
+- pakusganay-3-lil-john-vs-nikki
+- pakusganay-3-blkd-vs-kregga
+- pakusganay-3-tatz-maven-vs-marshall-bonifacio
+- pakusganay-3-cedie-vs-mardszen
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

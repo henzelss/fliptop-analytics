@@ -1,0 +1,205 @@
+id: keelan
+stage_name: Keelan
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2024-05-04'
+year_joined: 2024
+titles: []
+source_urls:
+- https://battlerapph.com/battles/poison13-vs-keelan
+- https://www.fliptop.com.ph/tournaments/isabuhay-2026
+- https://www.fliptop.com.ph/videos/battle/ahon-17-day-2
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 8
+    verified_battles: 8
+    wins: 5
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 62.5
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 3
+    longest_loss_streak: 1
+  by_format:
+    1v1:
+      battles: 7
+      verified_battles: 7
+      wins: 5
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 71.4
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    tournament:
+      battles: 3
+      verified_battles: 3
+      wins: 2
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 66.7
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-2024-luzon-2-keelan-vs-dave-denver
+  - bwelta-balentong-11-don-rafael-vs-keelan
+  - gubat-15-keelan-vs-castillo
+  - ahon-16-day-1-gl-vs-keelan-vs-3rdy-vs-bagsik-vs-atoms
+  - second-sight-15-day-2-frooz-vs-keelan
+  - zoning-22-ruffian-vs-keelan
+  - bwelta-balentong-13-shehyee-vs-keelan
+  - ahon-17-day-2-poison-13-vs-keelan
+  opponents:
+  - 3rdy
+  - atoms
+  - bagsik
+  - castillo
+  - dave-denver
+  - don-rafael
+  - frooz
+  - gl
+  - poison-13
+  - ruffian
+  - shehyee
+  events:
+  - ahon-16-day-1
+  - ahon-17-day-2
+  - bwelta-balentong-11
+  - bwelta-balentong-13
+  - gubat-15
+  - second-sight-15-day-2
+  - won-minutes-2024-luzon-2
+  - zoning-22
+  head_to_head:
+    dave-denver:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-2024-luzon-2-keelan-vs-dave-denver
+    don-rafael:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-11-don-rafael-vs-keelan
+    castillo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-15-keelan-vs-castillo
+    gl:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-1-gl-vs-keelan-vs-3rdy-vs-bagsik-vs-atoms
+    3rdy:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-1-gl-vs-keelan-vs-3rdy-vs-bagsik-vs-atoms
+    bagsik:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-1-gl-vs-keelan-vs-3rdy-vs-bagsik-vs-atoms
+    atoms:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-1-gl-vs-keelan-vs-3rdy-vs-bagsik-vs-atoms
+    frooz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-15-day-2-frooz-vs-keelan
+    ruffian:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-22-ruffian-vs-keelan
+    shehyee:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-13-shehyee-vs-keelan
+    poison-13:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-2-poison-13-vs-keelan
+  media:
+    total_views: 15433000
+    videos_with_views: 8
+    avg_duration_seconds: 2229
+    longest_battle_seconds: 3788

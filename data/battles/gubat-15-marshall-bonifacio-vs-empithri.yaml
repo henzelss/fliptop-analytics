@@ -1,0 +1,38 @@
+id: gubat-15-marshall-bonifacio-vs-empithri
+rapper_a: marshall-bonifacio
+rapper_b: empithri
+team_a:
+- marshall-bonifacio
+team_b:
+- empithri
+participants:
+- marshall-bonifacio
+- empithri
+event_id: gubat-15
+event_name: Gubat 15
+event_date: '2025-06-28'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: empithri
+loser: marshall-bonifacio
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: GToUffwF78A
+  url: https://www.youtube.com/watch?v=GToUffwF78A
+  title: FlipTop - Marshall Bonifacio vs Empithri
+  published_at: null
+  view_count: 447000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1986
+  duration_formatted: '33:06'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=GToUffwF78A
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

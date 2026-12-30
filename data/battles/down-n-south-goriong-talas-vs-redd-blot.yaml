@@ -1,0 +1,38 @@
+id: down-n-south-goriong-talas-vs-redd-blot
+rapper_a: goriong-talas
+rapper_b: redd-blot
+team_a:
+- goriong-talas
+team_b:
+- redd-blot
+participants:
+- goriong-talas
+- redd-blot
+event_id: down-n-south
+event_name: Down N South
+event_date: '2010-09-25'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: goriong-talas
+loser: redd-blot
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: CZiwp4MdXZI
+  url: https://www.youtube.com/watch?v=CZiwp4MdXZI
+  title: FlipTop - Spade vs Redd Blot
+  published_at: null
+  view_count: 212000
+  like_count: null
+  comment_count: null
+  duration_seconds: 763
+  duration_formatted: '12:43'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=CZiwp4MdXZI
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

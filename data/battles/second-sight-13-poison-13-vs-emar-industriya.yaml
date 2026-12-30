@@ -1,0 +1,38 @@
+id: second-sight-13-poison-13-vs-emar-industriya
+rapper_a: poison-13
+rapper_b: emar-industriya
+team_a:
+- poison-13
+team_b:
+- emar-industriya
+participants:
+- poison-13
+- emar-industriya
+event_id: second-sight-13
+event_name: Second Sight 13
+event_date: '2024-10-05'
+battle_format: exhibition
+tournament: null
+tournament_round: null
+is_judged: false
+rounds: null
+winner: null
+loser: null
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: UfFT7TbtRy0
+  url: https://www.youtube.com/watch?v=UfFT7TbtRy0
+  title: FlipTop - No. 144 vs Markong Bungo
+  published_at: null
+  view_count: 820000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1560
+  duration_formatted: '26:00'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=UfFT7TbtRy0
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: Promo / unjudged exhibition battle

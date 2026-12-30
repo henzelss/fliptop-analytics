@@ -1,0 +1,54 @@
+id: down-n-south-skarm-vs-sincity
+rapper_a: skarm
+rapper_b: sincity
+team_a:
+- skarm
+team_b:
+- sincity
+participants:
+- skarm
+- sincity
+event_id: down-n-south
+event_name: Down N South
+event_date: '2010-09-25'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sincity
+loser: skarm
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: eZ12YeQQrWY
+  url: https://www.youtube.com/watch?v=eZ12YeQQrWY
+  title: FlipTop - sKarm vs SinCity pt. 1
+  published_at: null
+  view_count: 635000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1003
+  duration_formatted: '16:43'
+  parts:
+  - label: Part 1
+    video_id: eZ12YeQQrWY
+    url: https://www.youtube.com/watch?v=eZ12YeQQrWY
+    title: FlipTop - sKarm vs SinCity pt. 1
+    view_count: 389000
+    duration_seconds: 455
+    duration_formatted: '7:35'
+  - label: Part 2
+    video_id: FGD1CrRbZdU
+    url: https://www.youtube.com/watch?v=FGD1CrRbZdU
+    title: FlipTop - sKarm vs SinCity pt. 2
+    view_count: 246000
+    duration_seconds: 548
+    duration_formatted: '9:08'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=FGD1CrRbZdU
+- https://www.youtube.com/watch?v=eZ12YeQQrWY
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,32 @@
+id: tournament-semis-crazymix-bassilyo-vs-tipsy-d-third-d
+rapper_a: Crazymix / Bassilyo
+rapper_b: Tipsy D / Third D
+team_a: &id001
+- crazymix
+- bassilyo
+team_b: &id002
+- tipsy-d
+- third-d
+participants:
+- crazymix
+- bassilyo
+- tipsy-d
+- third-d
+event_id: tournament-semis
+event_name: Tournament Semis
+event_date: '2013-09-27'
+battle_format: 2v2
+tournament: Dos Por Dos 2013
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

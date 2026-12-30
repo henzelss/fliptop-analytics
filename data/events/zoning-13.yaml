@@ -1,0 +1,36 @@
+id: zoning-13
+name: Zoning 13
+event_date: '2021-06-07'
+year: 2021
+location: Quarantine Battle
+division: null
+venue: Quarantine Battle
+tournament: null
+tournament_results: null
+participating_rappers:
+- akt
+- cnine
+- harlem
+- jdee
+- jr-zero
+- k-ram
+- makii
+- marshall-bonifacio
+- mastafeat
+- plazma
+- prince-rhyme
+- range
+- sirdeo
+- vitrum
+battle_ids:
+- zoning-13-range-vs-harlem
+- zoning-13-akt-vs-mastafeat
+- zoning-13-jr-zero-vs-cnine
+- zoning-13-k-ram-vs-jdee
+- zoning-13-sirdeo-vs-vitrum
+- zoning-13-plazma-vs-marshall-bonifacio
+- zoning-13-prince-rhyme-vs-makii
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

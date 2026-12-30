@@ -1,0 +1,41 @@
+id: pakusganay-9
+name: Pakusganay 9
+event_date: '2026-10-03'
+year: 2026
+location: The Tent, Azuela Cove, R. Castillo Street corner J.P. Laurel Avenue, Lanang,
+  Metro Davao, Philippines
+division: null
+venue: The Tent, Azuela Cove, R. Castillo Street corner J.P. Laurel Avenue, Lanang,
+  Metro Davao, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- 3rdy
+- article-clipted
+- boy-sleuth
+- diddle
+- empithri
+- gl
+- jr-zero
+- marshall-bonifacio
+- nikki
+- plaridhel
+- sak-maestro
+- shernan
+- siege
+- yagi
+- zaki
+- zend-luke
+battle_ids:
+- pakusganay-9-gl-vs-zaki
+- pakusganay-9-sak-maestro-vs-zend-luke
+- pakusganay-9-shernan-vs-nikki
+- pakusganay-9-marshall-bonifacio-vs-3rdy
+- pakusganay-9-jr-zero-vs-article-clipted
+- pakusganay-9-plaridhel-vs-empithri
+- pakusganay-9-yagi-vs-boy-sleuth
+- pakusganay-9-diddle-vs-siege
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

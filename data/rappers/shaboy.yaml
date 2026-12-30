@@ -1,0 +1,205 @@
+id: shaboy
+stage_name: Shaboy
+real_name: null
+division: Metro Manila
+hometown: Siniloan, Laguna | Las Pinas City
+reppin:
+- BheBheBoyz
+- Batang Salubungan
+debut_date: '2024-05-04'
+year_joined: 2024
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/shaboy
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 8
+    verified_battles: 8
+    wins: 6
+    losses: 2
+    draws: 0
+    unknown: 0
+    win_percentage: 75.0
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 6
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 7
+      verified_battles: 7
+      wins: 5
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 71.4
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 1
+      verified_battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+    tournament:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-2024-luzon-2-shaboy-vs-marichu
+  - unibersikulo-12-shaboy-vs-dodong-saypa
+  - ahon-15-day-3-shaboy-vs-meraj
+  - zoning-19-shaboy-vs-bisente
+  - unibersikulo-13-sirdeo-vs-shaboy
+  - ahon-16-day-2-shaboy-vs-yuniko-vs-article-clipted-vs-crhyme-vs-jawz
+  - second-sight-15-day-1-sak-maestro-vs-shaboy
+  - gubat-16-shaboy-vs-ivar
+  opponents:
+  - article-clipted
+  - bisente
+  - crhyme
+  - dodong-saypa
+  - ivar
+  - jawz
+  - marichu
+  - meraj
+  - sak-maestro
+  - sirdeo
+  - yuniko
+  events:
+  - ahon-15-day-3
+  - ahon-16-day-2
+  - gubat-16
+  - second-sight-15-day-1
+  - unibersikulo-12
+  - unibersikulo-13
+  - won-minutes-2024-luzon-2
+  - zoning-19
+  head_to_head:
+    marichu:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-2024-luzon-2-shaboy-vs-marichu
+    dodong-saypa:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-12-shaboy-vs-dodong-saypa
+    meraj:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-15-day-3-shaboy-vs-meraj
+    bisente:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-19-shaboy-vs-bisente
+    sirdeo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-13-sirdeo-vs-shaboy
+    yuniko:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-16-day-2-shaboy-vs-yuniko-vs-article-clipted-vs-crhyme-vs-jawz
+    article-clipted:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-16-day-2-shaboy-vs-yuniko-vs-article-clipted-vs-crhyme-vs-jawz
+    crhyme:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-16-day-2-shaboy-vs-yuniko-vs-article-clipted-vs-crhyme-vs-jawz
+    jawz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-16-day-2-shaboy-vs-yuniko-vs-article-clipted-vs-crhyme-vs-jawz
+    sak-maestro:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-15-day-1-sak-maestro-vs-shaboy
+    ivar:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-16-shaboy-vs-ivar
+  media:
+    total_views: 5365000
+    videos_with_views: 8
+    avg_duration_seconds: 2306
+    longest_battle_seconds: 3925

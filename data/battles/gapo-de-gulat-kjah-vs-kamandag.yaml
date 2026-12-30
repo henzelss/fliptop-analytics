@@ -1,0 +1,38 @@
+id: gapo-de-gulat-kjah-vs-kamandag
+rapper_a: kjah
+rapper_b: kamandag
+team_a:
+- kjah
+team_b:
+- kamandag
+participants:
+- kjah
+- kamandag
+event_id: gapo-de-gulat
+event_name: Gapo de Gulat
+event_date: '2010-10-29'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: kjah
+loser: kamandag
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: tugQ1MVgIco
+  url: https://www.youtube.com/watch?v=tugQ1MVgIco
+  title: FlipTop - KJah vs Kamandag
+  published_at: '2011-04-15T03:57:49-07:00'
+  view_count: 418000
+  like_count: null
+  comment_count: null
+  duration_seconds: 639
+  duration_formatted: '10:39'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=tugQ1MVgIco
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

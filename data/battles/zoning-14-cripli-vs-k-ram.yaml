@@ -1,0 +1,38 @@
+id: zoning-14-cripli-vs-k-ram
+rapper_a: cripli
+rapper_b: k-ram
+team_a:
+- cripli
+team_b:
+- k-ram
+participants:
+- cripli
+- k-ram
+event_id: zoning-14
+event_name: Zoning 14
+event_date: '2022-07-16'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: cripli
+loser: k-ram
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: smRpLQWu59M
+  url: https://www.youtube.com/watch?v=smRpLQWu59M
+  title: FlipTop - CripLi vs K-Ram
+  published_at: null
+  view_count: 3400000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1715
+  duration_formatted: '28:35'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=smRpLQWu59M
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

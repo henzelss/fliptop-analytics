@@ -1,0 +1,36 @@
+id: zoning-18
+name: Zoning 18
+event_date: '2025-05-24'
+year: 2025
+location: The TakeOver Lounge, Pop Up, Katipunan, Quezon City, Philippines
+division: null
+venue: The TakeOver Lounge, Pop Up, Katipunan, Quezon City, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- blizzard
+- caspher
+- caytriyu
+- crhyme
+- fernie
+- hespero
+- jamy-sykes
+- jdee
+- marichu
+- nathan
+- negho-gy
+- pamoso
+- philos
+- ruffian
+battle_ids:
+- zoning-18-ruffian-vs-jdee
+- zoning-18-negho-gy-vs-hespero
+- zoning-18-caspher-vs-crhyme
+- zoning-18-pamoso-vs-caytriyu
+- zoning-18-fernie-vs-jamy-sykes
+- zoning-18-marichu-vs-blizzard
+- zoning-18-philos-vs-nathan
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

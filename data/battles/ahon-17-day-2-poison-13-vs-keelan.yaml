@@ -1,0 +1,38 @@
+id: ahon-17-day-2-poison-13-vs-keelan
+rapper_a: poison-13
+rapper_b: keelan
+team_a:
+- poison-13
+team_b:
+- keelan
+participants:
+- poison-13
+- keelan
+event_id: ahon-17-day-2
+event_name: Ahon 17 (Day 2)
+event_date: '2026-12-20'
+battle_format: 1v1
+tournament: Isabuhay 2026
+tournament_round: null
+is_judged: true
+rounds: null
+winner: poison-13
+loser: keelan
+decision_type: split_decision
+judge_votes: 6-1
+youtube:
+  video_id: qTxu9t8edV8
+  url: https://www.youtube.com/watch?v=qTxu9t8edV8
+  title: FlipTop - Poison13 vs Keelan | Isabuhay 2026 Finals
+  published_at: null
+  view_count: 6600000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2126
+  duration_formatted: '35:26'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=qTxu9t8edV8
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

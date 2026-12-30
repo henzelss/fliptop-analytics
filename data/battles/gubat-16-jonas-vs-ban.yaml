@@ -1,0 +1,38 @@
+id: gubat-16-jonas-vs-ban
+rapper_a: jonas
+rapper_b: ban
+team_a:
+- jonas
+team_b:
+- ban
+participants:
+- jonas
+- ban
+event_id: gubat-16
+event_name: Gubat 16
+event_date: '2026-08-29'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: jonas
+loser: ban
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: xkuHU5mPOEk
+  url: https://www.youtube.com/watch?v=xkuHU5mPOEk
+  title: FlipTop - Jonas vs Ban
+  published_at: null
+  view_count: 3200000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2670
+  duration_formatted: '44:30'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=xkuHU5mPOEk
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

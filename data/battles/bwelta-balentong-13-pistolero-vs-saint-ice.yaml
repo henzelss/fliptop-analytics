@@ -1,0 +1,28 @@
+id: bwelta-balentong-13-pistolero-vs-saint-ice
+rapper_a: pistolero
+rapper_b: saint-ice
+team_a:
+- pistolero
+team_b:
+- saint-ice
+participants:
+- pistolero
+- saint-ice
+event_id: bwelta-balentong-13
+event_name: Bwelta Balentong 13
+event_date: '2026-10-10'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: saint-ice
+loser: pistolero
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

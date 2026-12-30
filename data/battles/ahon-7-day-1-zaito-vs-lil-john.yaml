@@ -1,0 +1,38 @@
+id: ahon-7-day-1-zaito-vs-lil-john
+rapper_a: zaito
+rapper_b: lil-john
+team_a:
+- zaito
+team_b:
+- lil-john
+participants:
+- zaito
+- lil-john
+event_id: ahon-7-day-1
+event_name: Ahon 7 (Day 1)
+event_date: '2016-12-16'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: lil-john
+loser: zaito
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: fEOuvQA4IFc
+  url: https://www.youtube.com/watch?v=fEOuvQA4IFc
+  title: FlipTop - Zaito vs LilJohn
+  published_at: null
+  view_count: 3800000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1247
+  duration_formatted: '20:47'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=fEOuvQA4IFc
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

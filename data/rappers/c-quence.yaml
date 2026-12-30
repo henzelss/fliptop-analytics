@@ -1,0 +1,295 @@
+id: c-quence
+stage_name: C-Quence
+real_name: null
+division: Calabarzon
+hometown: Dasmarinas, Cavite
+reppin:
+- Manipesto
+- Poetic Mafia
+debut_date: '2019-03-22'
+year_joined: 2019
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/c-quence
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 13
+    verified_battles: 12
+    wins: 7
+    losses: 5
+    draws: 0
+    unknown: 0
+    win_percentage: 58.3
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 6
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 11
+      verified_battles: 11
+      wins: 7
+      losses: 4
+      draws: 0
+      unknown: 0
+      win_percentage: 63.6
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    tournament:
+      battles: 2
+      verified_battles: 2
+      wins: 0
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-manila-lemi-vs-c-quence
+  - second-sight-8-illtimate-vs-c-quence
+  - bwelta-balentong-7-day-2-c-quence-vs-supremo
+  - ahon-11-day-2-bagsik-vs-c-quence
+  - zoning-11-sirdeo-vs-c-quence
+  - zoning-12-c-quence-vs-k-ram
+  - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+  - unibersikulo-10-tipsy-d-vs-c-quence
+  - ahon-12-day-2-cnine-vs-c-quence
+  - second-sight-10-harlem-vs-c-quence
+  - unibersikulo-11-yuniko-vs-c-quence
+  - ahon-13-day-1-zaito-vs-c-quence-vs-cnine-vs-prince-rhyme-vs-castillo
+  - gubat-11-hazky-vs-c-quence
+  opponents:
+  - bagsik
+  - castillo
+  - cnine
+  - harlem
+  - hazky
+  - illtimate
+  - k-ram
+  - lemi
+  - luxuria
+  - m-zhayt
+  - pareng-elbiz
+  - pistolero
+  - prince-rhyme
+  - sirdeo
+  - supremo
+  - thike
+  - tipsy-d
+  - yuniko
+  - zaito
+  events:
+  - ahon-11-day-2
+  - ahon-12-day-2
+  - ahon-13-day-1
+  - bwelta-balentong-7-day-2
+  - gubat-11
+  - second-sight-10
+  - second-sight-8
+  - unibersikulo-10
+  - unibersikulo-11
+  - won-minutes-manila
+  - zoning-11
+  - zoning-12
+  head_to_head:
+    lemi:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-manila-lemi-vs-c-quence
+    illtimate:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-8-illtimate-vs-c-quence
+    supremo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-7-day-2-c-quence-vs-supremo
+    bagsik:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-11-day-2-bagsik-vs-c-quence
+    sirdeo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-11-sirdeo-vs-c-quence
+    k-ram:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-12-c-quence-vs-k-ram
+    m-zhayt:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+    thike:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+    pistolero:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+    pareng-elbiz:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+    luxuria:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+    tipsy-d:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-10-tipsy-d-vs-c-quence
+    cnine:
+      battles: 2
+      wins: 0
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-12-day-2-cnine-vs-c-quence
+      - ahon-13-day-1-zaito-vs-c-quence-vs-cnine-vs-prince-rhyme-vs-castillo
+    harlem:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-10-harlem-vs-c-quence
+    yuniko:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-11-yuniko-vs-c-quence
+    zaito:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-1-zaito-vs-c-quence-vs-cnine-vs-prince-rhyme-vs-castillo
+    prince-rhyme:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-1-zaito-vs-c-quence-vs-cnine-vs-prince-rhyme-vs-castillo
+    castillo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-1-zaito-vs-c-quence-vs-cnine-vs-prince-rhyme-vs-castillo
+    hazky:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-11-hazky-vs-c-quence
+  media:
+    total_views: 14386000
+    videos_with_views: 13
+    avg_duration_seconds: 1714
+    longest_battle_seconds: 3070

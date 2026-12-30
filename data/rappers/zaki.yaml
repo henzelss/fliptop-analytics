@@ -1,0 +1,223 @@
+id: zaki
+stage_name: Zaki
+real_name: null
+division: Metro Manila
+hometown: Pasig
+reppin:
+- Morobeats
+- Explicit
+debut_date: '2021-12-01'
+year_joined: 2021
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/zaki
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 12
+    verified_battles: 12
+    wins: 5
+    losses: 7
+    draws: 0
+    unknown: 0
+    win_percentage: 41.7
+    current_win_streak: 1
+    current_loss_streak: 0
+    longest_win_streak: 3
+    longest_loss_streak: 4
+  by_format:
+    1v1:
+      battles: 12
+      verified_battles: 12
+      wins: 5
+      losses: 7
+      draws: 0
+      unknown: 0
+      win_percentage: 41.7
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 3
+      verified_battles: 3
+      wins: 1
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 33.3
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - ahon-12-day-1-don-pao-vs-zaki
+  - second-sight-10-jdee-vs-zaki
+  - ahon-13-day-1-zaki-vs-plaridhel
+  - zoning-16-k-ram-vs-zaki
+  - ahon-14-day-1-zaki-vs-manda-baliw
+  - ahon-15-day-1-zaki-vs-3rdy
+  - second-sight-14-zend-luke-vs-zaki
+  - unibersikulo-13-zaki-vs-saint-ice
+  - ahon-16-day-2-cripli-vs-zaki
+  - second-sight-15-day-2-zaki-vs-ban
+  - pakusganay-9-gl-vs-zaki
+  - ahon-17-day-2-sayadd-vs-zaki
+  opponents:
+  - 3rdy
+  - ban
+  - cripli
+  - don-pao
+  - gl
+  - jdee
+  - k-ram
+  - manda-baliw
+  - plaridhel
+  - saint-ice
+  - sayadd
+  - zend-luke
+  events:
+  - ahon-12-day-1
+  - ahon-13-day-1
+  - ahon-14-day-1
+  - ahon-15-day-1
+  - ahon-16-day-2
+  - ahon-17-day-2
+  - pakusganay-9
+  - second-sight-10
+  - second-sight-14
+  - second-sight-15-day-2
+  - unibersikulo-13
+  - zoning-16
+  head_to_head:
+    don-pao:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-12-day-1-don-pao-vs-zaki
+    jdee:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-10-jdee-vs-zaki
+    plaridhel:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-13-day-1-zaki-vs-plaridhel
+    k-ram:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-16-k-ram-vs-zaki
+    manda-baliw:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-14-day-1-zaki-vs-manda-baliw
+    3rdy:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-15-day-1-zaki-vs-3rdy
+    zend-luke:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-14-zend-luke-vs-zaki
+    saint-ice:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-13-zaki-vs-saint-ice
+    cripli:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-2-cripli-vs-zaki
+    ban:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-15-day-2-zaki-vs-ban
+    gl:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-9-gl-vs-zaki
+    sayadd:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-17-day-2-sayadd-vs-zaki
+  media:
+    total_views: 23254000
+    videos_with_views: 11
+    avg_duration_seconds: 2366
+    longest_battle_seconds: 2799

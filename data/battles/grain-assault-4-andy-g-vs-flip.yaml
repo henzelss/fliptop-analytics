@@ -1,0 +1,28 @@
+id: grain-assault-4-andy-g-vs-flip
+rapper_a: andy-g
+rapper_b: flip
+team_a:
+- andy-g
+team_b:
+- flip
+participants:
+- andy-g
+- flip
+event_id: grain-assault-4
+event_name: Grain Assault 4
+event_date: '2013-02-08'
+battle_format: 1v1
+tournament: Isabuhay 2013
+tournament_round: null
+is_judged: true
+rounds: null
+winner: andy-g
+loser: flip
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

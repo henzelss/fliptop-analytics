@@ -1,0 +1,38 @@
+id: ahon-5-day-2-loonie-vs-aklas
+rapper_a: loonie
+rapper_b: aklas
+team_a:
+- loonie
+team_b:
+- aklas
+participants:
+- loonie
+- aklas
+event_id: ahon-5-day-2
+event_name: Ahon 5 (Day 2)
+event_date: '2014-12-20'
+battle_format: exhibition
+tournament: null
+tournament_round: null
+is_judged: false
+rounds: null
+winner: null
+loser: null
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: x0fnpDyVm9s
+  url: https://www.youtube.com/watch?v=x0fnpDyVm9s
+  title: FlipTop - Loonie vs Aklas
+  published_at: '2015-02-15T00:27:56-08:00'
+  view_count: 50000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1419
+  duration_formatted: '23:39'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=x0fnpDyVm9s
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: Promo / unjudged exhibition battle

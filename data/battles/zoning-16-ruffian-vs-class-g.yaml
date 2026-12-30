@@ -1,0 +1,38 @@
+id: zoning-16-ruffian-vs-class-g
+rapper_a: ruffian
+rapper_b: class-g
+team_a:
+- ruffian
+team_b:
+- class-g
+participants:
+- ruffian
+- class-g
+event_id: zoning-16
+event_name: Zoning 16
+event_date: '2023-07-22'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: class-g
+loser: ruffian
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: D6nGngMGQ0o
+  url: https://www.youtube.com/watch?v=D6nGngMGQ0o
+  title: FlipTop - Ruffian vs Class G
+  published_at: null
+  view_count: 830000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1811
+  duration_formatted: '30:11'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=D6nGngMGQ0o
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

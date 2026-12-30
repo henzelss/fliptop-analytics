@@ -1,0 +1,38 @@
+id: zoning-a-apekz-vs-sayadd
+rapper_a: apekz
+rapper_b: sayadd
+team_a:
+- apekz
+team_b:
+- sayadd
+participants:
+- apekz
+- sayadd
+event_id: zoning-a
+event_name: Zoning (A)
+event_date: '2017-06-16'
+battle_format: 1v1
+tournament: Isabuhay 2017
+tournament_round: null
+is_judged: true
+rounds: null
+winner: apekz
+loser: sayadd
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: NUUgm_EqOig
+  url: https://www.youtube.com/watch?v=NUUgm_EqOig
+  title: FlipTop - Apekz vs Sayadd @ Isabuhay 2017
+  published_at: null
+  view_count: 3000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1303
+  duration_formatted: '21:43'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=NUUgm_EqOig
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,39 @@
+id: bwelta-balentong-5-lhipkram-vs-jonas
+rapper_a: lhipkram
+rapper_b: jonas
+team_a:
+- lhipkram
+team_b:
+- jonas
+participants:
+- lhipkram
+- jonas
+event_id: bwelta-balentong-5
+event_name: Bwelta Balentong 5
+event_date: '2018-09-08'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: jonas
+loser: lhipkram
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: Tr0WgKjvQOM
+  url: https://www.youtube.com/watch?v=Tr0WgKjvQOM
+  title: FlipTop - Lhipkram vs Jonas 2 @ Isabuhay 2020
+  published_at: null
+  view_count: 3800000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2328
+  duration_formatted: '38:48'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=ZmJhgW1ZxVc
+- https://www.youtube.com/watch?v=Tr0WgKjvQOM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

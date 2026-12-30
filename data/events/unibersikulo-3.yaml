@@ -1,0 +1,36 @@
+id: unibersikulo-3
+name: Unibersikulo 3
+event_date: '2015-09-12'
+year: 2015
+location: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+division: null
+venue: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+tournament: Isabuhay 2015
+tournament_results: null
+participating_rappers:
+- abra
+- apoc
+- batas
+- dello
+- flict-g
+- omar-baliw
+- pareng-elbiz
+- plazma
+- pricetagg
+- romano
+- shernan
+- sinio
+- target
+- zaito
+battle_ids:
+- unibersikulo-3-batas-vs-shernan
+- unibersikulo-3-abra-vs-pricetagg
+- unibersikulo-3-sinio-vs-flict-g
+- unibersikulo-3-zaito-vs-pareng-elbiz
+- unibersikulo-3-dello-vs-romano
+- unibersikulo-3-target-vs-apoc
+- unibersikulo-3-plazma-vs-omar-baliw
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

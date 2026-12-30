@@ -1,0 +1,38 @@
+id: oro-mata-g-clown-vs-kregga
+rapper_a: g-clown
+rapper_b: kregga
+team_a:
+- g-clown
+team_b:
+- kregga
+participants:
+- g-clown
+- kregga
+event_id: oro-mata
+event_name: Oro/Mata
+event_date: '2014-05-09'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: kregga
+loser: g-clown
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: eG96pPRwD2Y
+  url: https://www.youtube.com/watch?v=eG96pPRwD2Y
+  title: FlipTop - G-Clown vs Kregga
+  published_at: null
+  view_count: 418000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1037
+  duration_formatted: '17:17'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=eG96pPRwD2Y
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

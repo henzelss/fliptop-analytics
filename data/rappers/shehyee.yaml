@@ -1,0 +1,387 @@
+id: shehyee
+stage_name: Shehyee
+real_name: null
+division: Metro Manila
+hometown: Quezon City
+reppin:
+- Himself
+debut_date: '2010-05-15'
+year_joined: 2010
+titles:
+- Dos Por Dos 2012 Champion
+- Isabuhay 2018 Champion
+source_urls:
+- https://www.fliptop.com.ph/emcees/shehyee
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 25
+    verified_battles: 24
+    wins: 13
+    losses: 11
+    draws: 0
+    unknown: 0
+    win_percentage: 54.2
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 4
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 20
+      verified_battles: 20
+      wins: 9
+      losses: 11
+      draws: 0
+      unknown: 0
+      win_percentage: 45.0
+    2v2:
+      battles: 4
+      verified_battles: 4
+      wins: 4
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 12
+      verified_battles: 12
+      wins: 10
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 83.3
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - ahon-daddy-joe-d-vs-shehyee
+  - bwelta-balentong-shehyee-vs-juan-lazy
+  - sabong-sumulong-shehyee-vs-andy-g
+  - tectonics-shehyee-vs-blkd
+  - grain-assault-2-dello-vs-shehyee
+  - dutdutan-xi-shehyee-vs-abra
+  - gapo-de-gulat-2-kamandag-vs-shehyee
+  - ahon-3-shehyee-vs-silencer
+  - fliptop-ilocos-norte-shehyee-vs-akt
+  - hukuman-shehyee-smugglaz-vs-stielo-jaytee
+  - dos-por-dos-zoning-shehyee-smugglaz-vs-frooz-pareng-elbiz
+  - dos-por-dos-semis-loonie-abra-vs-shehyee-smugglaz
+  - unibersikulo-shehyee-smugglaz-vs-harlem-juan-lazy
+  - second-sight-3-shehyee-vs-pistolero
+  - ahon-6-day-2-loonie-vs-shehyee
+  - ahon-7-day-1-shehyee-vs-sinio
+  - second-sight-6-shehyee-vs-lhipkram
+  - bwelta-balentong-5-shehyee-vs-j-king
+  - unibersikulo-6-shehyee-vs-fukuda
+  - ahon-9-day-2-shehyee-vs-pistolero
+  - ahon-15-day-1-shehyee-vs-ej-power
+  - zoning-21-deadpan-vs-miasonin
+  - second-sight-15-day-2-shehyee-vs-bagsik
+  - zoning-22-shehyee-vs-slockone
+  - bwelta-balentong-13-shehyee-vs-keelan
+  opponents:
+  - abra
+  - akt
+  - andy-g
+  - bagsik
+  - batang-rebelde
+  - blkd
+  - daddy-joe-d
+  - dello
+  - ej-power
+  - frooz
+  - fukuda
+  - harlem
+  - j-king
+  - jaytee
+  - juan-lazy
+  - kamandag
+  - keelan
+  - lhipkram
+  - loonie
+  - pareng-elbiz
+  - pistolero
+  - silencer
+  - sinio
+  - slockone
+  - stielo
+  events:
+  - ahon
+  - ahon-15-day-1
+  - ahon-3
+  - ahon-6-day-2
+  - ahon-7-day-1
+  - ahon-9-day-2
+  - bwelta-balentong
+  - bwelta-balentong-13
+  - bwelta-balentong-5
+  - dos-por-dos-semis
+  - dos-por-dos-zoning
+  - dutdutan-xi
+  - fliptop-ilocos-norte
+  - gapo-de-gulat-2
+  - grain-assault-2
+  - hukuman
+  - sabong-sumulong
+  - second-sight-15-day-2
+  - second-sight-3
+  - second-sight-6
+  - tectonics
+  - unibersikulo
+  - unibersikulo-6
+  - zoning-21
+  - zoning-22
+  head_to_head:
+    daddy-joe-d:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-daddy-joe-d-vs-shehyee
+    juan-lazy:
+      battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+      battle_ids:
+      - bwelta-balentong-shehyee-vs-juan-lazy
+      - unibersikulo-shehyee-smugglaz-vs-harlem-juan-lazy
+    andy-g:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - sabong-sumulong-shehyee-vs-andy-g
+    blkd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tectonics-shehyee-vs-blkd
+    dello:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-2-dello-vs-shehyee
+    abra:
+      battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+      battle_ids:
+      - dutdutan-xi-shehyee-vs-abra
+      - dos-por-dos-semis-loonie-abra-vs-shehyee-smugglaz
+    kamandag:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gapo-de-gulat-2-kamandag-vs-shehyee
+    silencer:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-3-shehyee-vs-silencer
+    akt:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - fliptop-ilocos-norte-shehyee-vs-akt
+    stielo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - hukuman-shehyee-smugglaz-vs-stielo-jaytee
+    jaytee:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - hukuman-shehyee-smugglaz-vs-stielo-jaytee
+    frooz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - dos-por-dos-zoning-shehyee-smugglaz-vs-frooz-pareng-elbiz
+    pareng-elbiz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - dos-por-dos-zoning-shehyee-smugglaz-vs-frooz-pareng-elbiz
+    loonie:
+      battles: 2
+      wins: 2
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - dos-por-dos-semis-loonie-abra-vs-shehyee-smugglaz
+      - ahon-6-day-2-loonie-vs-shehyee
+    harlem:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-shehyee-smugglaz-vs-harlem-juan-lazy
+    pistolero:
+      battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+      battle_ids:
+      - second-sight-3-shehyee-vs-pistolero
+      - ahon-9-day-2-shehyee-vs-pistolero
+    sinio:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-7-day-1-shehyee-vs-sinio
+    lhipkram:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-6-shehyee-vs-lhipkram
+    j-king:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-5-shehyee-vs-j-king
+    fukuda:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-6-shehyee-vs-fukuda
+    ej-power:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-15-day-1-shehyee-vs-ej-power
+    batang-rebelde:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-21-deadpan-vs-miasonin
+    bagsik:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-15-day-2-shehyee-vs-bagsik
+    slockone:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-22-shehyee-vs-slockone
+    keelan:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-13-shehyee-vs-keelan
+  media:
+    total_views: 211894000
+    videos_with_views: 25
+    avg_duration_seconds: 1895
+    longest_battle_seconds: 3352
+previous_names: []
+alter_egos:
+- Deadpan

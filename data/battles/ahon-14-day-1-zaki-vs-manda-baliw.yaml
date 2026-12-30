@@ -1,0 +1,38 @@
+id: ahon-14-day-1-zaki-vs-manda-baliw
+rapper_a: zaki
+rapper_b: manda-baliw
+team_a:
+- zaki
+team_b:
+- manda-baliw
+participants:
+- zaki
+- manda-baliw
+event_id: ahon-14-day-1
+event_name: Ahon 14 (Day 1)
+event_date: '2023-12-16'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: zaki
+loser: manda-baliw
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: flu9KofsnfU
+  url: https://www.youtube.com/watch?v=flu9KofsnfU
+  title: FlipTop - Zaki vs Manda Baliw
+  published_at: null
+  view_count: 1700000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2493
+  duration_formatted: '41:33'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=flu9KofsnfU
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

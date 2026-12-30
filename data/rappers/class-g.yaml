@@ -1,0 +1,164 @@
+id: class-g
+stage_name: Class G
+real_name: null
+division: Metro Manila
+hometown: Silang, Cavite
+reppin:
+- Motus Battle League
+- Imperyalismo
+- 4118 Music
+debut_date: '2023-03-18'
+year_joined: 2023
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/class-g
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 7
+    verified_battles: 7
+    wins: 4
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 57.1
+    current_win_streak: 1
+    current_loss_streak: 0
+    longest_win_streak: 3
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 7
+      verified_battles: 7
+      wins: 4
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 57.1
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - second-sight-11-class-g-vs-lax-hartis
+  - zoning-16-ruffian-vs-class-g
+  - bwelta-balentong-10-emar-industriya-vs-class-g
+  - ahon-14-day-2-class-g-vs-3rdy
+  - second-sight-12-slockone-vs-class-g
+  - ahon-15-day-3-karisma-vs-class-g
+  - zoning-21-atoms-vs-class-g
+  opponents:
+  - 3rdy
+  - atoms
+  - emar-industriya
+  - karisma
+  - lax-hartis
+  - ruffian
+  - slockone
+  events:
+  - ahon-14-day-2
+  - ahon-15-day-3
+  - bwelta-balentong-10
+  - second-sight-11
+  - second-sight-12
+  - zoning-16
+  - zoning-21
+  head_to_head:
+    lax-hartis:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-11-class-g-vs-lax-hartis
+    ruffian:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-16-ruffian-vs-class-g
+    emar-industriya:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-10-emar-industriya-vs-class-g
+    3rdy:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-14-day-2-class-g-vs-3rdy
+    slockone:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-12-slockone-vs-class-g
+    karisma:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-15-day-3-karisma-vs-class-g
+    atoms:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-21-atoms-vs-class-g
+  media:
+    total_views: 5021000
+    videos_with_views: 7
+    avg_duration_seconds: 2009
+    longest_battle_seconds: 2371

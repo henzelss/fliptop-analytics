@@ -1,0 +1,38 @@
+id: ahon-12-day-1-pistolero-vs-marshall-bonifacio
+rapper_a: pistolero
+rapper_b: marshall-bonifacio
+team_a:
+- pistolero
+team_b:
+- marshall-bonifacio
+participants:
+- pistolero
+- marshall-bonifacio
+event_id: ahon-12-day-1
+event_name: Ahon 12 (Day 1)
+event_date: '2021-12-01'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: pistolero
+loser: marshall-bonifacio
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: hjwKvZoFPOo
+  url: https://www.youtube.com/watch?v=hjwKvZoFPOo
+  title: FlipTop - Pistolero vs Marshall Bonifacio
+  published_at: null
+  view_count: 1000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1941
+  duration_formatted: '32:21'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=hjwKvZoFPOo
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

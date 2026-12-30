@@ -1,0 +1,45 @@
+id: tournament-zoning
+name: Tournament Zoning
+event_date: '2013-05-17'
+year: 2013
+location: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+division: null
+venue: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+tournament: Isabuhay 2013
+tournament_results: null
+participating_rappers:
+- abra
+- aklas
+- apekz
+- asero
+- bassilyo
+- batang-rebelde
+- bogchick
+- crazymix
+- flict-g
+- frooz
+- j-lem
+- j-skeelz
+- mocks-wun
+- negatibo
+- notorious
+- pareng-elbiz
+- righteous1
+- sinio
+- target
+- troublesome
+- verse1
+- yelshawn
+battle_ids:
+- tournament-zoning-flict-g-vs-asero
+- tournament-zoning-abra-apekz-vs-saint-ice-kris-delano
+- tournament-zoning-sinio-vs-batang-rebelde
+- tournament-zoning-target-j-skeelz-vs-negatibo-righteous1
+- tournament-zoning-aklas-vs-j-lem
+- tournament-zoning-crazymix-bassilyo-vs-mocks-wun-verse1
+- tournament-zoning-frooz-pareng-elbiz-vs-yelshawn-bogchick
+- tournament-zoning-troublesome-vs-notorious
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

@@ -1,0 +1,175 @@
+id: sincity
+stage_name: SinCity
+real_name: null
+division: Metro Manila
+hometown: Quezon City & Las Vegas
+reppin:
+- Hi:Fan
+- '702'
+debut_date: '2010-09-25'
+year_joined: 2010
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/sincity
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 8
+    verified_battles: 8
+    wins: 5
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 62.5
+    current_win_streak: 2
+    current_loss_streak: 0
+    longest_win_streak: 3
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 8
+      verified_battles: 8
+      wins: 5
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 62.5
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - down-n-south-skarm-vs-sincity
+  - sabong-sumulong-sincity-vs-cleave-heckler
+  - tectonics-sincity-vs-nothingelse
+  - silat-sincity-vs-prot-g
+  - zoning-plazma-vs-sincity
+  - ahon-3-jedli-vs-sincity
+  - tectonics-2-sincity-vs-twizzie
+  - gubat-3-sincity-vs-ice-bergg
+  opponents:
+  - cleave-heckler
+  - ice-bergg
+  - jedli
+  - nothingelse
+  - plazma
+  - prot-g
+  - skarm
+  - twizzie
+  events:
+  - ahon-3
+  - down-n-south
+  - gubat-3
+  - sabong-sumulong
+  - silat
+  - tectonics
+  - tectonics-2
+  - zoning
+  head_to_head:
+    skarm:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - down-n-south-skarm-vs-sincity
+    cleave-heckler:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - sabong-sumulong-sincity-vs-cleave-heckler
+    nothingelse:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tectonics-sincity-vs-nothingelse
+    prot-g:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - silat-sincity-vs-prot-g
+    plazma:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-plazma-vs-sincity
+    jedli:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-3-jedli-vs-sincity
+    twizzie:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tectonics-2-sincity-vs-twizzie
+    ice-bergg:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-3-sincity-vs-ice-bergg
+  media:
+    total_views: 2322000
+    videos_with_views: 8
+    avg_duration_seconds: 1031
+    longest_battle_seconds: 1526

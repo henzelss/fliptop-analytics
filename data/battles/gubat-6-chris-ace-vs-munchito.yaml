@@ -1,0 +1,38 @@
+id: gubat-6-chris-ace-vs-munchito
+rapper_a: chris-ace
+rapper_b: munchito
+team_a:
+- chris-ace
+team_b:
+- munchito
+participants:
+- chris-ace
+- munchito
+event_id: gubat-6
+event_name: Gubat 6
+event_date: '2017-05-06'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: chris-ace
+loser: munchito
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: EG2K9X2j_gQ
+  url: https://www.youtube.com/watch?v=EG2K9X2j_gQ
+  title: FlipTop - Chris Ace vs Munchito
+  published_at: null
+  view_count: 298000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1442
+  duration_formatted: '24:02'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=EG2K9X2j_gQ
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

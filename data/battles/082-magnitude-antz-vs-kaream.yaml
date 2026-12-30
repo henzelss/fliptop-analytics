@@ -1,0 +1,38 @@
+id: 082-magnitude-antz-vs-kaream
+rapper_a: antz
+rapper_b: kaream
+team_a:
+- antz
+team_b:
+- kaream
+participants:
+- antz
+- kaream
+event_id: 082-magnitude
+event_name: 082 Magnitude
+event_date: '2011-09-24'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: kaream
+loser: antz
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: fZYvA6wGOAI
+  url: https://www.youtube.com/watch?v=fZYvA6wGOAI
+  title: FlipTop - Antz vs Kaream
+  published_at: null
+  view_count: 127000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1017
+  duration_formatted: '16:57'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=fZYvA6wGOAI
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

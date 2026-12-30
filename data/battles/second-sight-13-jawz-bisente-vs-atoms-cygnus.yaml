@@ -1,0 +1,42 @@
+id: second-sight-13-jawz-bisente-vs-atoms-cygnus
+rapper_a: Jawz / Bisente
+rapper_b: Atoms / Cygnus
+team_a: &id002
+- jawz
+- bisente
+team_b: &id001
+- atoms
+- cygnus
+participants:
+- jawz
+- bisente
+- atoms
+- cygnus
+event_id: second-sight-13
+event_name: Second Sight 13
+event_date: '2024-10-05'
+battle_format: 2v2
+tournament: Dos Por Dos 2024
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: _FRopR4FYQA
+  url: https://www.youtube.com/watch?v=_FRopR4FYQA
+  title: FlipTop - Bisente / Jawz vs Atoms / Cygnus @ DosPorDos 2024
+  published_at: null
+  view_count: 357000
+  like_count: null
+  comment_count: null
+  duration_seconds: 3317
+  duration_formatted: '55:17'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=_FRopR4FYQA
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

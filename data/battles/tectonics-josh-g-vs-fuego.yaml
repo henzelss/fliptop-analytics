@@ -1,0 +1,38 @@
+id: tectonics-josh-g-vs-fuego
+rapper_a: josh-g
+rapper_b: fuego
+team_a:
+- josh-g
+team_b:
+- fuego
+participants:
+- josh-g
+- fuego
+event_id: tectonics
+event_name: Tectonics
+event_date: '2010-12-04'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: josh-g
+loser: fuego
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: aoOpkS5TxOQ
+  url: https://www.youtube.com/watch?v=aoOpkS5TxOQ
+  title: FlipTop - Josh G vs Fuego
+  published_at: null
+  view_count: 230000
+  like_count: null
+  comment_count: null
+  duration_seconds: 996
+  duration_formatted: '16:36'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=aoOpkS5TxOQ
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

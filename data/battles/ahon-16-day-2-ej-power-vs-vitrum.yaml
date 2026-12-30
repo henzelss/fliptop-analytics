@@ -1,0 +1,38 @@
+id: ahon-16-day-2-ej-power-vs-vitrum
+rapper_a: ej-power
+rapper_b: vitrum
+team_a:
+- ej-power
+team_b:
+- vitrum
+participants:
+- ej-power
+- vitrum
+event_id: ahon-16-day-2
+event_name: Ahon 16 (Day 2)
+event_date: '2025-12-14'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: ej-power
+loser: vitrum
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: MVCJ6hz4er4
+  url: https://www.youtube.com/watch?v=MVCJ6hz4er4
+  title: FlipTop - EJ Power vs Vitrum
+  published_at: null
+  view_count: 6000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 3300
+  duration_formatted: '55:00'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=MVCJ6hz4er4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

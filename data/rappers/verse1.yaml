@@ -1,0 +1,110 @@
+id: verse1
+stage_name: Verse1
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2012-10-06'
+year_joined: 2012
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 2
+    verified_battles: 2
+    wins: 0
+    losses: 2
+    draws: 0
+    unknown: 0
+    win_percentage: 0.0
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 0
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    2v2:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - aspakan-primethugz-vs-verse1
+  - tournament-zoning-crazymix-bassilyo-vs-mocks-wun-verse1
+  opponents:
+  - bassilyo
+  - crazymix
+  - primethugz
+  events:
+  - aspakan
+  - tournament-zoning
+  head_to_head:
+    primethugz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-primethugz-vs-verse1
+    crazymix:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tournament-zoning-crazymix-bassilyo-vs-mocks-wun-verse1
+    bassilyo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tournament-zoning-crazymix-bassilyo-vs-mocks-wun-verse1
+  media:
+    total_views: 205000
+    videos_with_views: 1
+    avg_duration_seconds: 1214
+    longest_battle_seconds: 1214

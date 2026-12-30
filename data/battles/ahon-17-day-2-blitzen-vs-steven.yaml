@@ -1,0 +1,28 @@
+id: ahon-17-day-2-blitzen-vs-steven
+rapper_a: blitzen
+rapper_b: steven
+team_a:
+- blitzen
+team_b:
+- steven
+participants:
+- blitzen
+- steven
+event_id: ahon-17-day-2
+event_name: Ahon 17 (Day 2)
+event_date: '2026-12-20'
+battle_format: 1v1
+tournament: Langit Lupa 2026
+tournament_round: null
+is_judged: true
+rounds: null
+winner: steven
+loser: blitzen
+decision_type: split_decision
+judge_votes: 5-2
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: 5-2 recorded score

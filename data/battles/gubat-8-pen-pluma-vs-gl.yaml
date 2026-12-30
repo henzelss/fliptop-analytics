@@ -1,0 +1,38 @@
+id: gubat-8-pen-pluma-vs-gl
+rapper_a: pen-pluma
+rapper_b: gl
+team_a:
+- pen-pluma
+team_b:
+- gl
+participants:
+- pen-pluma
+- gl
+event_id: gubat-8
+event_name: Gubat 8
+event_date: '2019-04-13'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: pen-pluma
+loser: gl
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: GHPeRWceuic
+  url: https://www.youtube.com/watch?v=GHPeRWceuic
+  title: FlipTop - Pen Pluma vs GL
+  published_at: null
+  view_count: 490000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1653
+  duration_formatted: '27:33'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=GHPeRWceuic
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

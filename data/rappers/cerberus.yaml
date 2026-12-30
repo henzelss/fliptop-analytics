@@ -1,0 +1,128 @@
+id: cerberus
+stage_name: Cerberus
+real_name: null
+division: Central Luzon
+hometown: Pampanga
+reppin:
+- Arma Letra
+- Devoured
+- T.G.K.
+debut_date: '2014-07-19'
+year_joined: 2014
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/cerberus
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 4
+    verified_battles: 4
+    wins: 2
+    losses: 2
+    draws: 0
+    unknown: 0
+    win_percentage: 50.0
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 1
+    longest_loss_streak: 1
+  by_format:
+    1v1:
+      battles: 4
+      verified_battles: 4
+      wins: 2
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - aspakan-2-cerberus-vs-sayantipiko
+  - zoning-semifinals-romano-vs-cerberus
+  - aspakan-3-cerberus-vs-lanzeta
+  - ahon-6-day-1-kregga-vs-cerberus
+  opponents:
+  - kregga
+  - lanzeta
+  - romano
+  - sayantipiko
+  events:
+  - ahon-6-day-1
+  - aspakan-2
+  - aspakan-3
+  - zoning-semifinals
+  head_to_head:
+    sayantipiko:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - aspakan-2-cerberus-vs-sayantipiko
+    romano:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-semifinals-romano-vs-cerberus
+    lanzeta:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - aspakan-3-cerberus-vs-lanzeta
+    kregga:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-6-day-1-kregga-vs-cerberus
+  media:
+    total_views: 2419000
+    videos_with_views: 4
+    avg_duration_seconds: 1218
+    longest_battle_seconds: 1384

@@ -1,0 +1,38 @@
+id: 082-magnitude-ikaduha-don-busabos-vs-dave-ill
+rapper_a: don-busabos
+rapper_b: dave-ill
+team_a:
+- don-busabos
+team_b:
+- dave-ill
+participants:
+- don-busabos
+- dave-ill
+event_id: 082-magnitude-ikaduha
+event_name: 082 Magnitude Ikaduha
+event_date: '2013-11-09'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: don-busabos
+loser: dave-ill
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: btNyYRFMeyQ
+  url: https://www.youtube.com/watch?v=btNyYRFMeyQ
+  title: FlipTop - Don Busabos vs Dave Ill
+  published_at: null
+  view_count: 96000
+  like_count: null
+  comment_count: null
+  duration_seconds: 983
+  duration_formatted: '16:23'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=btNyYRFMeyQ
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

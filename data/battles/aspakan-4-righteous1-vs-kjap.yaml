@@ -1,0 +1,38 @@
+id: aspakan-4-righteous1-vs-kjap
+rapper_a: righteous1
+rapper_b: kjap
+team_a:
+- righteous1
+team_b:
+- kjap
+participants:
+- righteous1
+- kjap
+event_id: aspakan-4
+event_name: Aspakan 4
+event_date: '2016-06-11'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: kjap
+loser: righteous1
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: kXwLP5IP1zM
+  url: https://www.youtube.com/watch?v=kXwLP5IP1zM
+  title: FlipTop - Righteous1 vs KJap
+  published_at: null
+  view_count: 340000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1325
+  duration_formatted: '22:05'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=kXwLP5IP1zM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

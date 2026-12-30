@@ -1,0 +1,38 @@
+id: 082-magnitude-ikaduha-apoc-vs-sak-maestro
+rapper_a: apoc
+rapper_b: sak-maestro
+team_a:
+- apoc
+team_b:
+- sak-maestro
+participants:
+- apoc
+- sak-maestro
+event_id: 082-magnitude-ikaduha
+event_name: 082 Magnitude Ikaduha
+event_date: '2013-11-09'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: apoc
+loser: sak-maestro
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: LZF0v6ZGFcE
+  url: https://www.youtube.com/watch?v=LZF0v6ZGFcE
+  title: FlipTop - Apoc vs Sak Maestro
+  published_at: '2013-12-15T04:04:36-08:00'
+  view_count: 773000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1418
+  duration_formatted: '23:38'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=LZF0v6ZGFcE
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

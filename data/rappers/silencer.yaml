@@ -1,0 +1,150 @@
+id: silencer
+stage_name: Silencer
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2010-05-15'
+year_joined: 2010
+titles: []
+source_urls:
+- https://battlerapph.com/battles/zaito-vs-silencer
+- https://www.fliptop.com.ph/videos/battle/bwelta-balentong
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 6
+    verified_battles: 6
+    wins: 3
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 50.0
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 2
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 6
+      verified_battles: 6
+      wins: 3
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - ahon-juan-lazy-vs-silencer
+  - bwelta-balentong-zaito-vs-silencer
+  - ahon-3-shehyee-vs-silencer
+  - hukuman-silencer-vs-asero
+  - unibersikulo-silencer-vs-frooz
+  - second-sight-2-silencer-vs-lil-john
+  opponents:
+  - asero
+  - frooz
+  - juan-lazy
+  - lil-john
+  - shehyee
+  - zaito
+  events:
+  - ahon
+  - ahon-3
+  - bwelta-balentong
+  - hukuman
+  - second-sight-2
+  - unibersikulo
+  head_to_head:
+    juan-lazy:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-juan-lazy-vs-silencer
+    zaito:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-zaito-vs-silencer
+    shehyee:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-3-shehyee-vs-silencer
+    asero:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - hukuman-silencer-vs-asero
+    frooz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-silencer-vs-frooz
+    lil-john:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-2-silencer-vs-lil-john
+  media:
+    total_views: 13925000
+    videos_with_views: 6
+    avg_duration_seconds: 979
+    longest_battle_seconds: 1471

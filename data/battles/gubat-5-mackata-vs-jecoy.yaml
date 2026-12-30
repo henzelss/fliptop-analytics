@@ -1,0 +1,38 @@
+id: gubat-5-mackata-vs-jecoy
+rapper_a: mackata
+rapper_b: jecoy
+team_a:
+- mackata
+team_b:
+- jecoy
+participants:
+- mackata
+- jecoy
+event_id: gubat-5
+event_name: Gubat 5
+event_date: '2016-09-24'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: mackata
+loser: jecoy
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: b4oPKYahBow
+  url: https://www.youtube.com/watch?v=b4oPKYahBow
+  title: FlipTop - Mackata vs Jecoy
+  published_at: null
+  view_count: 240000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1479
+  duration_formatted: '24:39'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=b4oPKYahBow
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

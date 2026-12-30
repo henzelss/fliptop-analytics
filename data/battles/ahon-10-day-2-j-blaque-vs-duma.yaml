@@ -1,0 +1,38 @@
+id: ahon-10-day-2-j-blaque-vs-duma
+rapper_a: j-blaque
+rapper_b: duma
+team_a:
+- j-blaque
+team_b:
+- duma
+participants:
+- j-blaque
+- duma
+event_id: ahon-10-day-2
+event_name: Ahon 10 (Day 2)
+event_date: '2019-12-14'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: j-blaque
+loser: duma
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: P3dNb2njEMc
+  url: https://www.youtube.com/watch?v=P3dNb2njEMc
+  title: FlipTop - J-Blaque vs Duma
+  published_at: null
+  view_count: 581000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1561
+  duration_formatted: '26:01'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=P3dNb2njEMc
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

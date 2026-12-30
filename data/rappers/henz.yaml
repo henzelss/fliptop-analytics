@@ -1,0 +1,88 @@
+id: henz
+stage_name: Henz
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2023-06-04'
+year_joined: 2023
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 1
+    verified_battles: 0
+    wins: 0
+    losses: 0
+    draws: 0
+    unknown: 0
+    win_percentage: null
+    current_win_streak: 0
+    current_loss_streak: 0
+    longest_win_streak: 0
+    longest_loss_streak: 0
+  by_format:
+    1v1:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-2023-mindanao-henz-vs-davera
+  opponents:
+  - davera
+  events:
+  - won-minutes-2023-mindanao
+  head_to_head:
+    davera:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - won-minutes-2023-mindanao-henz-vs-davera
+  media:
+    total_views: 64000
+    videos_with_views: 1
+    avg_duration_seconds: 792
+    longest_battle_seconds: 792

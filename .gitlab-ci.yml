@@ -1,0 +1,51 @@
+stages:
+  - validate
+  - build
+  - refresh
+
+validate_data:
+  stage: validate
+  image: python:3.12-slim
+  rules:
+    - if: '$CI_PIPELINE_SOURCE != "schedule"'
+  script:
+    - pip install --no-cache-dir pyyaml jsonschema
+    - python scripts/validate.py
+
+build_site:
+  stage: build
+  image: node:20-slim
+  rules:
+    - if: '$CI_PIPELINE_SOURCE != "schedule"'
+  script:
+    - npm ci
+    - npm run build
+  artifacts:
+    paths:
+      - dist/
+    expire_in: 1 week
+
+# Optional scheduled pipeline in GitLab (CI/CD -> Schedules) to refresh YouTube views
+# Requires a Project Access Token stored in CI/CD Variable: GITLAB_PUSH_TOKEN
+refresh_youtube_views:
+  stage: refresh
+  image: python:3.12-slim
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "schedule"'
+  script:
+    - apt-get update && apt-get install -y --no-install-recommends git && rm -rf /var/lib/apt/lists/*
+    - pip install --no-cache-dir pyyaml requests beautifulsoup4 jsonschema yt-dlp
+    - yt-dlp --flat-playlist --dump-json "https://www.youtube.com/@fliptopbattles/videos" > data/statistics/youtube_channel_cache.jsonl
+    - python scripts/match_youtube.py
+    - python scripts/validate.py
+    - python scripts/generate_stats.py
+    - |
+      git config user.name "FlipTop Analytics Bot"
+      git config user.email "ci-bot@users.noreply.gitlab.com"
+      git add data/ src/data/database.json
+      if git diff --cached --quiet; then
+        echo "No changes to commit."
+      else
+        git commit -m "chore(data): refresh YouTube view counts and battle metadata"
+        git push "https://oauth2:${GITLAB_PUSH_TOKEN}@${CI_SERVER_HOST}/${CI_PROJECT_PATH}.git" "HEAD:${CI_COMMIT_REF_NAME}"
+      fi

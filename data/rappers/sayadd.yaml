@@ -1,0 +1,547 @@
+id: sayadd
+stage_name: Sayadd
+real_name: null
+division: Metro Manila
+hometown: Quezon City
+reppin:
+- Illustrado
+- Uprising
+debut_date: '2010-09-25'
+year_joined: 2010
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/sayadd
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 37
+    verified_battles: 35
+    wins: 14
+    losses: 21
+    draws: 0
+    unknown: 1
+    win_percentage: 40.0
+    current_win_streak: 0
+    current_loss_streak: 9
+    longest_win_streak: 5
+    longest_loss_streak: 9
+  by_format:
+    1v1:
+      battles: 33
+      verified_battles: 32
+      wins: 12
+      losses: 20
+      draws: 0
+      unknown: 1
+      win_percentage: 37.5
+    2v2:
+      battles: 3
+      verified_battles: 3
+      wins: 2
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 66.7
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 11
+      verified_battles: 10
+      wins: 3
+      losses: 7
+      draws: 0
+      unknown: 1
+      win_percentage: 30.0
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - down-n-south-blkd-vs-sayadd
+  - gapo-de-gulat-sayadd-vs-akt
+  - ahon-2-day-2-damsa-flict-g-vs-aklas-sayadd
+  - gapo-de-gulat-2-sayadd-vs-japormz
+  - fliptop-ilocos-norte-zaito-vs-sayadd
+  - grain-assault-3-aklas-sayadd-vs-maxford-g-spot
+  - dos-por-dos-zoning-aklas-sayadd-vs-melchrist-papew
+  - ahon-4-day-1-frooz-vs-sayadd
+  - grain-assault-5-sayadd-vs-zero-hour
+  - oro-mata-sak-maestro-vs-sayadd
+  - second-sight-3-sayadd-vs-kregga
+  - bwelta-balentong-2-batas-vs-sayadd
+  - aspakan-3-tipsy-d-vs-sayadd
+  - ahon-6-day-1-rapido-vs-sayadd
+  - second-sight-4-sayadd-vs-pistolero
+  - second-sight-5-sayadd-vs-omar-baliw
+  - zoning-a-apekz-vs-sayadd
+  - ahon-8-day-1-lil-john-vs-sayadd
+  - second-sight-6-sayadd-vs-j-king
+  - pakusganay-4-sayadd-vs-nikki
+  - ahon-9-day-1-sayadd-vs-flict-g
+  - second-sight-7-sayadd-vs-lanzeta
+  - pakusganay-6-sayadd-vs-fukuda
+  - ahon-10-day-1-sayadd-vs-ilaya
+  - bwelta-balentong-7-day-2-jonas-vs-sayadd
+  - ahon-12-day-2-sayadd-vs-tweng
+  - unibersikulo-11-sayadd-vs-gl
+  - pakusganay-7-sayadd-vs-invictus
+  - ahon-14-day-2-mhot-vs-sayadd
+  - won-minutes-2024-luzon-2-m-zhayt-vs-sayadd
+  - ahon-15-day-1-lhipkram-vs-sayadd
+  - second-sight-14-carlito-vs-article-clipted
+  - unibersikulo-13-carlito-vs-katana
+  - ahon-16-day-2-sayadd-vs-zend-luke
+  - second-sight-15-day-2-sayadd-vs-marshall-bonifacio
+  - bwelta-balentong-13-cripli-vs-sayadd
+  - ahon-17-day-2-sayadd-vs-zaki
+  opponents:
+  - akt
+  - apekz
+  - article-clipted
+  - batas
+  - blkd
+  - cripli
+  - damsa
+  - flict-g
+  - frooz
+  - fukuda
+  - g-spot
+  - gl
+  - ilaya
+  - invictus
+  - j-king
+  - japormz
+  - jonas
+  - katana
+  - kregga
+  - lanzeta
+  - lhipkram
+  - lil-john
+  - m-zhayt
+  - marshall-bonifacio
+  - maxford
+  - melchrist
+  - mhot
+  - nikki
+  - omar-baliw
+  - papew
+  - pistolero
+  - rapido
+  - sak-maestro
+  - tipsy-d
+  - tweng
+  - zaito
+  - zaki
+  - zend-luke
+  - zero-hour
+  events:
+  - ahon-10-day-1
+  - ahon-12-day-2
+  - ahon-14-day-2
+  - ahon-15-day-1
+  - ahon-16-day-2
+  - ahon-17-day-2
+  - ahon-2-day-2
+  - ahon-4-day-1
+  - ahon-6-day-1
+  - ahon-8-day-1
+  - ahon-9-day-1
+  - aspakan-3
+  - bwelta-balentong-13
+  - bwelta-balentong-2
+  - bwelta-balentong-7-day-2
+  - dos-por-dos-zoning
+  - down-n-south
+  - fliptop-ilocos-norte
+  - gapo-de-gulat
+  - gapo-de-gulat-2
+  - grain-assault-3
+  - grain-assault-5
+  - oro-mata
+  - pakusganay-4
+  - pakusganay-6
+  - pakusganay-7
+  - second-sight-14
+  - second-sight-15-day-2
+  - second-sight-3
+  - second-sight-4
+  - second-sight-5
+  - second-sight-6
+  - second-sight-7
+  - unibersikulo-11
+  - unibersikulo-13
+  - won-minutes-2024-luzon-2
+  - zoning-a
+  head_to_head:
+    blkd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - down-n-south-blkd-vs-sayadd
+    akt:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gapo-de-gulat-sayadd-vs-akt
+    damsa:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-2-day-2-damsa-flict-g-vs-aklas-sayadd
+    flict-g:
+      battles: 2
+      wins: 2
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-2-day-2-damsa-flict-g-vs-aklas-sayadd
+      - ahon-9-day-1-sayadd-vs-flict-g
+    japormz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gapo-de-gulat-2-sayadd-vs-japormz
+    zaito:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - fliptop-ilocos-norte-zaito-vs-sayadd
+    maxford:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-3-aklas-sayadd-vs-maxford-g-spot
+    g-spot:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-3-aklas-sayadd-vs-maxford-g-spot
+    melchrist:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - dos-por-dos-zoning-aklas-sayadd-vs-melchrist-papew
+    papew:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - dos-por-dos-zoning-aklas-sayadd-vs-melchrist-papew
+    frooz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-4-day-1-frooz-vs-sayadd
+    zero-hour:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-5-sayadd-vs-zero-hour
+    sak-maestro:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - oro-mata-sak-maestro-vs-sayadd
+    kregga:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-3-sayadd-vs-kregga
+    batas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-2-batas-vs-sayadd
+    tipsy-d:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-3-tipsy-d-vs-sayadd
+    rapido:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-6-day-1-rapido-vs-sayadd
+    pistolero:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-4-sayadd-vs-pistolero
+    omar-baliw:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-5-sayadd-vs-omar-baliw
+    apekz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-a-apekz-vs-sayadd
+    lil-john:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-8-day-1-lil-john-vs-sayadd
+    j-king:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-6-sayadd-vs-j-king
+    nikki:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-4-sayadd-vs-nikki
+    lanzeta:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-7-sayadd-vs-lanzeta
+    fukuda:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-6-sayadd-vs-fukuda
+    ilaya:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-10-day-1-sayadd-vs-ilaya
+    jonas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-7-day-2-jonas-vs-sayadd
+    tweng:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-12-day-2-sayadd-vs-tweng
+    gl:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-11-sayadd-vs-gl
+    invictus:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-7-sayadd-vs-invictus
+    mhot:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-14-day-2-mhot-vs-sayadd
+    m-zhayt:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - won-minutes-2024-luzon-2-m-zhayt-vs-sayadd
+    lhipkram:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-15-day-1-lhipkram-vs-sayadd
+    article-clipted:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - second-sight-14-carlito-vs-article-clipted
+    katana:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-13-carlito-vs-katana
+    zend-luke:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-2-sayadd-vs-zend-luke
+    marshall-bonifacio:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-15-day-2-sayadd-vs-marshall-bonifacio
+    cripli:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-13-cripli-vs-sayadd
+    zaki:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-2-sayadd-vs-zaki
+  media:
+    total_views: 46948000
+    videos_with_views: 36
+    avg_duration_seconds: 1466
+    longest_battle_seconds: 2161
+previous_names: []
+alter_egos:
+- Carlito

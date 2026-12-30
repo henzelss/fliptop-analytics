@@ -1,0 +1,159 @@
+id: rich-flo
+stage_name: Rich Flo
+real_name: null
+division: Central Luzon
+hometown: Villasis, Pangasinan
+reppin:
+- Haftway House
+- One Voice Pro
+- Rep The Hood Ent.
+- Buhangin Fam
+debut_date: '2015-10-10'
+year_joined: 2015
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/rich-flo
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 4
+    verified_battles: 4
+    wins: 0
+    losses: 4
+    draws: 0
+    unknown: 0
+    win_percentage: 0.0
+    current_win_streak: 0
+    current_loss_streak: 4
+    longest_win_streak: 0
+    longest_loss_streak: 4
+  by_format:
+    1v1:
+      battles: 3
+      verified_battles: 3
+      wins: 0
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - aspakan-3-ej-power-vs-rich-flo
+  - aspakan-4-mocks-wun-vs-kamandag-vs-sur-henyo-vs-twsiter-vs-rich-flo
+  - kabanata-wrathsol-vs-rich-flo
+  - aspakan-5-dhuski-vs-rich-flo
+  opponents:
+  - dhuski
+  - ej-power
+  - kamandag
+  - mocks-wun
+  - sur-henyo
+  - twister
+  - wrathsol
+  events:
+  - aspakan-3
+  - aspakan-4
+  - aspakan-5
+  - kabanata
+  head_to_head:
+    ej-power:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-3-ej-power-vs-rich-flo
+    mocks-wun:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-4-mocks-wun-vs-kamandag-vs-sur-henyo-vs-twsiter-vs-rich-flo
+    kamandag:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-4-mocks-wun-vs-kamandag-vs-sur-henyo-vs-twsiter-vs-rich-flo
+    sur-henyo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-4-mocks-wun-vs-kamandag-vs-sur-henyo-vs-twsiter-vs-rich-flo
+    twister:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-4-mocks-wun-vs-kamandag-vs-sur-henyo-vs-twsiter-vs-rich-flo
+    wrathsol:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - kabanata-wrathsol-vs-rich-flo
+    dhuski:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-5-dhuski-vs-rich-flo
+  media:
+    total_views: 2430000
+    videos_with_views: 4
+    avg_duration_seconds: 1574
+    longest_battle_seconds: 2086

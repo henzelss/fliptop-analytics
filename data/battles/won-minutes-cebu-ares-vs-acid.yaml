@@ -1,0 +1,38 @@
+id: won-minutes-cebu-ares-vs-acid
+rapper_a: ares
+rapper_b: acid
+team_a:
+- ares
+team_b:
+- acid
+participants:
+- ares
+- acid
+event_id: won-minutes-cebu
+event_name: Won Minutes (Cebu)
+event_date: '2019-04-12'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: ares
+loser: acid
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: JxSYhkGGvrM
+  url: https://www.youtube.com/watch?v=JxSYhkGGvrM
+  title: FlipTop - Ares vs Acid
+  published_at: null
+  view_count: 45000
+  like_count: null
+  comment_count: null
+  duration_seconds: 576
+  duration_formatted: '9:36'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=JxSYhkGGvrM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

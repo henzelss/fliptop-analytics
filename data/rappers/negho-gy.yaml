@@ -1,0 +1,197 @@
+id: negho-gy
+stage_name: Negho Gy
+real_name: null
+division: Metro Manila
+hometown: Valenzuela City
+reppin:
+- Jackpot Music
+- Valuarte
+- Acetown
+- Isla Ang Lugar
+debut_date: '2024-02-24'
+year_joined: 2024
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/negho-gy
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 8
+    verified_battles: 8
+    wins: 5
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 62.5
+    current_win_streak: 1
+    current_loss_streak: 0
+    longest_win_streak: 3
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 6
+      verified_battles: 6
+      wins: 4
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 66.7
+    2v2:
+      battles: 2
+      verified_battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 2
+      verified_battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-2024-luzon-1-negho-gy-vs-frinze
+  - zoning-17-negho-gy-vs-antonym
+  - second-sight-13-negho-gy-pamoso-vs-deadline-rg
+  - gubat-14-negho-gy-pamoso-vs-atoms-cygnus
+  - zoning-18-negho-gy-vs-hespero
+  - unibersikulo-13-negho-gy-vs-crhyme
+  - zoning-20-negho-gy-vs-dodong-saypa
+  - write-off-way-2-day-2-sirdeo-vs-negho-gy
+  opponents:
+  - antonym
+  - atoms
+  - crhyme
+  - cygnus
+  - deadline
+  - dodong-saypa
+  - frinze
+  - hespero
+  - rg
+  - sirdeo
+  events:
+  - gubat-14
+  - second-sight-13
+  - unibersikulo-13
+  - won-minutes-2024-luzon-1
+  - write-off-way-2-day-2
+  - zoning-17
+  - zoning-18
+  - zoning-20
+  head_to_head:
+    frinze:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-2024-luzon-1-negho-gy-vs-frinze
+    antonym:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-17-negho-gy-vs-antonym
+    deadline:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-13-negho-gy-pamoso-vs-deadline-rg
+    rg:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-13-negho-gy-pamoso-vs-deadline-rg
+    atoms:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-14-negho-gy-pamoso-vs-atoms-cygnus
+    cygnus:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-14-negho-gy-pamoso-vs-atoms-cygnus
+    hespero:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-18-negho-gy-vs-hespero
+    crhyme:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-13-negho-gy-vs-crhyme
+    dodong-saypa:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-20-negho-gy-vs-dodong-saypa
+    sirdeo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - write-off-way-2-day-2-sirdeo-vs-negho-gy
+  media:
+    total_views: 3684000
+    videos_with_views: 8
+    avg_duration_seconds: 2058
+    longest_battle_seconds: 2917

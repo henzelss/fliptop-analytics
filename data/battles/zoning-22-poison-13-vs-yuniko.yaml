@@ -1,0 +1,38 @@
+id: zoning-22-poison-13-vs-yuniko
+rapper_a: poison-13
+rapper_b: yuniko
+team_a:
+- poison-13
+team_b:
+- yuniko
+participants:
+- poison-13
+- yuniko
+event_id: zoning-22
+event_name: Zoning 22
+event_date: '2026-07-04'
+battle_format: 1v1
+tournament: Isabuhay 2026
+tournament_round: null
+is_judged: true
+rounds: null
+winner: poison-13
+loser: yuniko
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: iP63klsqWeI
+  url: https://www.youtube.com/watch?v=iP63klsqWeI
+  title: FlipTop - Poison13 vs Yuniko @ Isabuhay 2026
+  published_at: null
+  view_count: 2300000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2432
+  duration_formatted: '40:32'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=iP63klsqWeI
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

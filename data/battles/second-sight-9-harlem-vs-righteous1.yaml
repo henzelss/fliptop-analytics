@@ -1,0 +1,38 @@
+id: second-sight-9-harlem-vs-righteous1
+rapper_a: harlem
+rapper_b: righteous1
+team_a:
+- harlem
+team_b:
+- righteous1
+participants:
+- harlem
+- righteous1
+event_id: second-sight-9
+event_name: Second Sight 9
+event_date: '2021-06-02'
+battle_format: 1v1
+tournament: Isabuhay 2021
+tournament_round: null
+is_judged: true
+rounds: null
+winner: harlem
+loser: righteous1
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 6bZCmerU6EU
+  url: https://www.youtube.com/watch?v=6bZCmerU6EU
+  title: FlipTop - Harlem vs Righteous1 @ Isabuhay 2021
+  published_at: null
+  view_count: 491000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1571
+  duration_formatted: '26:11'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=6bZCmerU6EU
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

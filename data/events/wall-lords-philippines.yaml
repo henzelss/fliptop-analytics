@@ -1,0 +1,21 @@
+id: wall-lords-philippines
+name: Wall Lords Philippines
+event_date: '2012-10-13'
+year: 2012
+location: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+division: null
+venue: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- daddy-joe-d
+- flict-g
+- flip
+- goriong-talas
+battle_ids:
+- wall-lords-philippines-goriong-talas-vs-flip
+- wall-lords-philippines-flict-g-vs-daddy-joe-d
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

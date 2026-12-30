@@ -1,0 +1,38 @@
+id: zoning-19-sensei-vs-andros
+rapper_a: sensei
+rapper_b: andros
+team_a:
+- sensei
+team_b:
+- andros
+participants:
+- sensei
+- andros
+event_id: zoning-19
+event_name: Zoning 19
+event_date: '2025-05-31'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sensei
+loser: andros
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: yJtQH7TFGgA
+  url: https://www.youtube.com/watch?v=yJtQH7TFGgA
+  title: FlipTop - Sensei vs Andros
+  published_at: null
+  view_count: 144000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1834
+  duration_formatted: '30:34'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=yJtQH7TFGgA
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

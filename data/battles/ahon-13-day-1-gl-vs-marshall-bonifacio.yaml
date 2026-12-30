@@ -1,0 +1,38 @@
+id: ahon-13-day-1-gl-vs-marshall-bonifacio
+rapper_a: gl
+rapper_b: marshall-bonifacio
+team_a:
+- gl
+team_b:
+- marshall-bonifacio
+participants:
+- gl
+- marshall-bonifacio
+event_id: ahon-13-day-1
+event_name: Ahon 13 (Day 1)
+event_date: '2022-12-16'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: gl
+loser: marshall-bonifacio
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 3_zsDmT7iJ4
+  url: https://www.youtube.com/watch?v=3_zsDmT7iJ4
+  title: FlipTop - GL vs Marshall Bonifacio
+  published_at: null
+  view_count: 2400000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1940
+  duration_formatted: '32:20'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=3_zsDmT7iJ4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

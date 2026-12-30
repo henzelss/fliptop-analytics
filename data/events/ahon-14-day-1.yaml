@@ -1,0 +1,51 @@
+id: ahon-14-day-1
+name: Ahon 14 (Day 1)
+event_date: '2023-12-16'
+year: 2023
+location: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+division: null
+venue: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- asser
+- bagsik
+- charron
+- cnine
+- gl
+- j-blaque
+- jdee
+- jonas
+- k-ram
+- karisma
+- manda-baliw
+- mastafeat
+- pistolero
+- plaridhel
+- poison-13
+- prince-rhyme
+- ruffian
+- sak-maestro
+- shernan
+- sirdeo
+- slockone
+- smugglaz
+- vitrum
+- zaki
+battle_ids:
+- ahon-14-day-1-smugglaz-vs-charron
+- ahon-14-day-1-shernan-vs-sak-maestro
+- ahon-14-day-1-pistolero-vs-j-blaque
+- ahon-14-day-1-gl-vs-plaridhel
+- ahon-14-day-1-jonas-vs-k-ram
+- ahon-14-day-1-poison-13-vs-asser
+- ahon-14-day-1-zaki-vs-manda-baliw
+- ahon-14-day-1-jdee-vs-vitrum
+- ahon-14-day-1-slockone-vs-mastafeat
+- ahon-14-day-1-sirdeo-vs-bagsik
+- ahon-14-day-1-prince-rhyme-vs-ruffian
+- ahon-14-day-1-cnine-vs-karisma
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

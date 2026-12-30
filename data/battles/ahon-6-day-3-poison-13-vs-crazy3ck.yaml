@@ -1,0 +1,38 @@
+id: ahon-6-day-3-poison-13-vs-crazy3ck
+rapper_a: poison-13
+rapper_b: crazy3ck
+team_a:
+- poison-13
+team_b:
+- crazy3ck
+participants:
+- poison-13
+- crazy3ck
+event_id: ahon-6-day-3
+event_name: Ahon 6 (Day 3)
+event_date: '2015-12-13'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: poison-13
+loser: crazy3ck
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 5QMvZIAmVZA
+  url: https://www.youtube.com/watch?v=5QMvZIAmVZA
+  title: FlipTop - Poison 13 vs Crazy3ck
+  published_at: null
+  view_count: 186000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1117
+  duration_formatted: '18:37'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=5QMvZIAmVZA
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,48 @@
+id: won-minutes-manila
+name: Won Minutes (Manila)
+event_date: '2019-03-22'
+year: 2019
+location: Arkipelago, Bagtikan Street, Makati City, Metro Manila, Philippines
+division: null
+venue: Arkipelago, Bagtikan Street, Makati City, Metro Manila, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- bagsik
+- bonet
+- c-quence
+- cnine
+- cricket
+- crispy-fetus
+- duma
+- illtimate
+- jdee
+- k-ram
+- lemi
+- lil-weng
+- luxuria
+- mastafeat
+- numerhus
+- og-ulo
+- one-lie-ace
+- sirdeo
+- slockone
+- vitrum
+- youngone
+- yuniko
+battle_ids:
+- won-minutes-manila-yuniko-vs-lil-weng
+- won-minutes-manila-luxuria-vs-bagsik
+- won-minutes-manila-numerhus-vs-mastafeat
+- won-minutes-manila-illtimate-vs-vitrum
+- won-minutes-manila-duma-vs-slockone
+- won-minutes-manila-sirdeo-vs-youngone
+- won-minutes-manila-og-ulo-vs-crispy-fetus
+- won-minutes-manila-cricket-vs-bonet
+- won-minutes-manila-k-ram-vs-one-lie-ace
+- won-minutes-manila-lemi-vs-c-quence
+- won-minutes-manila-cnine-vs-jdee
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

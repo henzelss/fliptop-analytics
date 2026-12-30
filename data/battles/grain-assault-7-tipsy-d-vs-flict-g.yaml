@@ -1,0 +1,38 @@
+id: grain-assault-7-tipsy-d-vs-flict-g
+rapper_a: tipsy-d
+rapper_b: flict-g
+team_a:
+- tipsy-d
+team_b:
+- flict-g
+participants:
+- tipsy-d
+- flict-g
+event_id: grain-assault-7
+event_name: Grain Assault 7
+event_date: '2016-02-06'
+battle_format: 1v1
+tournament: Isabuhay 2016
+tournament_round: null
+is_judged: true
+rounds: null
+winner: tipsy-d
+loser: flict-g
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: NfmuIt_IvXk
+  url: https://www.youtube.com/watch?v=NfmuIt_IvXk
+  title: FlipTop - Tipsy D vs Flict-G @ Isabuhay 2016
+  published_at: '2016-04-25T05:06:29-07:00'
+  view_count: 6400000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1702
+  duration_formatted: '28:22'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=NfmuIt_IvXk
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

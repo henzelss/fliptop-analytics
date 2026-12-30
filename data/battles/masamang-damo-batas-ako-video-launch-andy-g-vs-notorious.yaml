@@ -1,0 +1,38 @@
+id: masamang-damo-batas-ako-video-launch-andy-g-vs-notorious
+rapper_a: andy-g
+rapper_b: notorious
+team_a:
+- andy-g
+team_b:
+- notorious
+participants:
+- andy-g
+- notorious
+event_id: masamang-damo-batas-ako-video-launch
+event_name: Masamang Damo (Batas - Ako Video Launch)
+event_date: '2011-08-20'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: notorious
+loser: andy-g
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: ihF7XVmS1tg
+  url: https://www.youtube.com/watch?v=ihF7XVmS1tg
+  title: FlipTop - Andy G vs Notorious
+  published_at: '2011-11-15T07:13:53-08:00'
+  view_count: 194000
+  like_count: null
+  comment_count: null
+  duration_seconds: 765
+  duration_formatted: '12:45'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=ihF7XVmS1tg
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

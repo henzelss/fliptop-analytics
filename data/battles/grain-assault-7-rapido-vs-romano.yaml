@@ -1,0 +1,28 @@
+id: grain-assault-7-rapido-vs-romano
+rapper_a: rapido
+rapper_b: romano
+team_a:
+- rapido
+team_b:
+- romano
+participants:
+- rapido
+- romano
+event_id: grain-assault-7
+event_name: Grain Assault 7
+event_date: '2016-02-06'
+battle_format: 1v1
+tournament: Isabuhay 2016
+tournament_round: null
+is_judged: false
+rounds: null
+winner: null
+loser: null
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: No show

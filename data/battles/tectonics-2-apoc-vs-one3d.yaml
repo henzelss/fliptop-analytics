@@ -1,0 +1,38 @@
+id: tectonics-2-apoc-vs-one3d
+rapper_a: apoc
+rapper_b: one3d
+team_a:
+- apoc
+team_b:
+- one3d
+participants:
+- apoc
+- one3d
+event_id: tectonics-2
+event_name: Tectonics 2
+event_date: '2013-04-27'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: apoc
+loser: one3d
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: TiK1WVN9vJA
+  url: https://www.youtube.com/watch?v=TiK1WVN9vJA
+  title: FlipTop - Apoc vs One3d
+  published_at: '2013-06-01T22:05:24-07:00'
+  view_count: 224000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1114
+  duration_formatted: '18:34'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=TiK1WVN9vJA
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

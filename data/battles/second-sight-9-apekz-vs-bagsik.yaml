@@ -1,0 +1,38 @@
+id: second-sight-9-apekz-vs-bagsik
+rapper_a: apekz
+rapper_b: bagsik
+team_a:
+- apekz
+team_b:
+- bagsik
+participants:
+- apekz
+- bagsik
+event_id: second-sight-9
+event_name: Second Sight 9
+event_date: '2021-06-02'
+battle_format: 1v1
+tournament: Isabuhay 2021
+tournament_round: null
+is_judged: true
+rounds: null
+winner: apekz
+loser: bagsik
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: DKMZCA0QDew
+  url: https://www.youtube.com/watch?v=DKMZCA0QDew
+  title: FlipTop - Apekz vs Bagsik @ Isabuhay 2021
+  published_at: '2021-03-27T05:44:48-07:00'
+  view_count: 2700000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2093
+  duration_formatted: '34:53'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=DKMZCA0QDew
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

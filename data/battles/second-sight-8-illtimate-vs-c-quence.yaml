@@ -1,0 +1,38 @@
+id: second-sight-8-illtimate-vs-c-quence
+rapper_a: illtimate
+rapper_b: c-quence
+team_a:
+- illtimate
+team_b:
+- c-quence
+participants:
+- illtimate
+- c-quence
+event_id: second-sight-8
+event_name: Second Sight 8
+event_date: '2020-07-01'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: c-quence
+loser: illtimate
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 1f75SGY2CHQ
+  url: https://www.youtube.com/watch?v=1f75SGY2CHQ
+  title: FlipTop - Illtimate vs C-Quence | Quarantine Battles
+  published_at: null
+  view_count: 207000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1470
+  duration_formatted: '24:30'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=1f75SGY2CHQ
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

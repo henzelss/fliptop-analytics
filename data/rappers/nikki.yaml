@@ -1,0 +1,261 @@
+id: nikki
+stage_name: Nikki
+real_name: null
+division: Mindanao
+hometown: Digos
+reppin:
+- Heneral Luna
+- Supremebloodz
+- Binigwasay
+- Erlan aka Teddymon
+debut_date: '2013-11-09'
+year_joined: 2013
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/nikki
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 15
+    verified_battles: 14
+    wins: 6
+    losses: 8
+    draws: 0
+    unknown: 0
+    win_percentage: 42.9
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 4
+    longest_loss_streak: 4
+  by_format:
+    1v1:
+      battles: 14
+      verified_battles: 14
+      wins: 6
+      losses: 8
+      draws: 0
+      unknown: 0
+      win_percentage: 42.9
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - 082-magnitude-ikaduha-cool-kidd-vs-nikki
+  - oro-mata-rudic-vs-nikki
+  - uprising-in-davao-kregga-vs-nikki
+  - ahon-5-day-2-nikki-vs-ejo
+  - 082-magnitude-3-pistolero-vs-nikki
+  - gubat-4-nikki-vs-ice-bergg
+  - pakusganay-2-nikki-vs-silent-effect
+  - pakusganay-3-lil-john-vs-nikki
+  - ahon-8-day-1-zaito-vs-nikki
+  - pakusganay-4-sayadd-vs-nikki
+  - pakusganay-5-sinio-vs-nikki
+  - ahon-10-day-1-hazky-vs-nikki
+  - pakusganay-7-plazma-vs-nikki
+  - gubat-12-day-1-nikki-vs-k-ram
+  - pakusganay-9-shernan-vs-nikki
+  opponents:
+  - cool-kidd
+  - ejo
+  - hazky
+  - ice-bergg
+  - k-ram
+  - kregga
+  - lil-john
+  - pistolero
+  - plazma
+  - rudic
+  - sayadd
+  - shernan
+  - silent-effect
+  - sinio
+  - zaito
+  events:
+  - 082-magnitude-3
+  - 082-magnitude-ikaduha
+  - ahon-10-day-1
+  - ahon-5-day-2
+  - ahon-8-day-1
+  - gubat-12-day-1
+  - gubat-4
+  - oro-mata
+  - pakusganay-2
+  - pakusganay-3
+  - pakusganay-4
+  - pakusganay-5
+  - pakusganay-7
+  - pakusganay-9
+  - uprising-in-davao
+  head_to_head:
+    cool-kidd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - 082-magnitude-ikaduha-cool-kidd-vs-nikki
+    rudic:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - oro-mata-rudic-vs-nikki
+    kregga:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - uprising-in-davao-kregga-vs-nikki
+    ejo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-5-day-2-nikki-vs-ejo
+    pistolero:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - 082-magnitude-3-pistolero-vs-nikki
+    ice-bergg:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-4-nikki-vs-ice-bergg
+    silent-effect:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-2-nikki-vs-silent-effect
+    lil-john:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-3-lil-john-vs-nikki
+    zaito:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-8-day-1-zaito-vs-nikki
+    sayadd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-4-sayadd-vs-nikki
+    sinio:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-5-sinio-vs-nikki
+    hazky:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-10-day-1-hazky-vs-nikki
+    plazma:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-7-plazma-vs-nikki
+    k-ram:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-12-day-1-nikki-vs-k-ram
+    shernan:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-9-shernan-vs-nikki
+  media:
+    total_views: 53220000
+    videos_with_views: 15
+    avg_duration_seconds: 1945
+    longest_battle_seconds: 2909

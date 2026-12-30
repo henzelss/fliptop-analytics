@@ -1,0 +1,28 @@
+id: kataga-thike-vs-damsa
+rapper_a: thike
+rapper_b: damsa
+team_a:
+- thike
+team_b:
+- damsa
+participants:
+- thike
+- damsa
+event_id: kataga
+event_name: Kataga
+event_date: '2012-09-08'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: thike
+loser: damsa
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

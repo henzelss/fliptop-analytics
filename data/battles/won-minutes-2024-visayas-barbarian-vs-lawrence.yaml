@@ -1,0 +1,38 @@
+id: won-minutes-2024-visayas-barbarian-vs-lawrence
+rapper_a: barbarian
+rapper_b: lawrence
+team_a:
+- barbarian
+team_b:
+- lawrence
+participants:
+- barbarian
+- lawrence
+event_id: won-minutes-2024-visayas
+event_name: Won Minutes 2024 (Visayas)
+event_date: '2024-04-19'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: lawrence
+loser: barbarian
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 4IKJS0fuIKA
+  url: https://www.youtube.com/watch?v=4IKJS0fuIKA
+  title: FlipTop - Barbarian vs Lawrence | Bisaya Battle
+  published_at: null
+  view_count: 38000
+  like_count: null
+  comment_count: null
+  duration_seconds: 607
+  duration_formatted: '10:07'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=4IKJS0fuIKA
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

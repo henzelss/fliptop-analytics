@@ -1,0 +1,38 @@
+id: pakusganay-6-dopee-vs-gameboy
+rapper_a: dopee
+rapper_b: gameboy
+team_a:
+- dopee
+team_b:
+- gameboy
+participants:
+- dopee
+- gameboy
+event_id: pakusganay-6
+event_name: Pakusganay 6
+event_date: '2019-08-24'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: gameboy
+loser: dopee
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: FWogoAPtH44
+  url: https://www.youtube.com/watch?v=FWogoAPtH44
+  title: FlipTop - Dopee vs Gameboy
+  published_at: null
+  view_count: 613000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1446
+  duration_formatted: '24:06'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=FWogoAPtH44
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

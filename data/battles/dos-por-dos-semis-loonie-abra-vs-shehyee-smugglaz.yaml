@@ -1,0 +1,42 @@
+id: dos-por-dos-semis-loonie-abra-vs-shehyee-smugglaz
+rapper_a: Loonie / Abra
+rapper_b: Shehyee / Smugglaz
+team_a: &id002
+- loonie
+- abra
+team_b: &id001
+- shehyee
+- smugglaz
+participants:
+- loonie
+- abra
+- shehyee
+- smugglaz
+event_id: dos-por-dos-semis
+event_name: Dos Por Dos Semis
+event_date: '2012-07-06'
+battle_format: 2v2
+tournament: Dos Por Dos 2012
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: gyIxD5K4lUo
+  url: https://www.youtube.com/watch?v=gyIxD5K4lUo
+  title: FlipTop - Loonie/Abra vs Shehyee/Smugglaz @ Dos Por Dos Tournament
+  published_at: null
+  view_count: 64000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2593
+  duration_formatted: '43:13'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=gyIxD5K4lUo
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

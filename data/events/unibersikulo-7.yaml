@@ -1,0 +1,36 @@
+id: unibersikulo-7
+name: Unibersikulo 7
+event_date: '2019-08-10'
+year: 2019
+location: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+division: null
+venue: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- batas
+- cripli
+- damsa
+- emar-industriya
+- j-king
+- k-ram
+- mhot
+- numerhus
+- papew
+- pistolero
+- romano
+- sur-henyo
+- towpher
+- youngone
+battle_ids:
+- unibersikulo-7-batas-vs-mhot
+- unibersikulo-7-sur-henyo-vs-j-king
+- unibersikulo-7-pistolero-vs-emar-industriya
+- unibersikulo-7-damsa-vs-towpher
+- unibersikulo-7-cripli-vs-numerhus
+- unibersikulo-7-romano-vs-papew
+- unibersikulo-7-youngone-vs-k-ram
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

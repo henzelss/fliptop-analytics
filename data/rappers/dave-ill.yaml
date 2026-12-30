@@ -1,0 +1,122 @@
+id: dave-ill
+stage_name: Dave Ill
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2013-11-09'
+year_joined: 2013
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 3
+    verified_battles: 3
+    wins: 0
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 0.0
+    current_win_streak: 0
+    current_loss_streak: 3
+    longest_win_streak: 0
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 2
+      verified_battles: 2
+      wins: 0
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - 082-magnitude-ikaduha-don-busabos-vs-dave-ill
+  - 082-magnitude-3-hizuka-vs-dave-ill
+  - pakusganay-2-stiff-vs-dave-ill-vs-mardszen
+  opponents:
+  - don-busabos
+  - hizuka
+  - mardszen
+  - stiff
+  events:
+  - 082-magnitude-3
+  - 082-magnitude-ikaduha
+  - pakusganay-2
+  head_to_head:
+    don-busabos:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - 082-magnitude-ikaduha-don-busabos-vs-dave-ill
+    hizuka:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - 082-magnitude-3-hizuka-vs-dave-ill
+    stiff:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-2-stiff-vs-dave-ill-vs-mardszen
+    mardszen:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-2-stiff-vs-dave-ill-vs-mardszen
+  media:
+    total_views: 461000
+    videos_with_views: 3
+    avg_duration_seconds: 1321
+    longest_battle_seconds: 1716

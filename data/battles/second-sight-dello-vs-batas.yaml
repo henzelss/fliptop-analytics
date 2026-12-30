@@ -1,0 +1,54 @@
+id: second-sight-dello-vs-batas
+rapper_a: dello
+rapper_b: batas
+team_a:
+- dello
+team_b:
+- batas
+participants:
+- dello
+- batas
+event_id: second-sight
+event_name: Second Sight
+event_date: '2010-03-20'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: batas
+loser: dello
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: uBPRuWTbphw
+  url: https://www.youtube.com/watch?v=uBPRuWTbphw
+  title: FlipTop - Dello vs Batas pt. 1
+  published_at: null
+  view_count: 8400000
+  like_count: null
+  comment_count: null
+  duration_seconds: 789
+  duration_formatted: '13:09'
+  parts:
+  - label: Part 1
+    video_id: uBPRuWTbphw
+    url: https://www.youtube.com/watch?v=uBPRuWTbphw
+    title: FlipTop - Dello vs Batas pt. 1
+    view_count: 5700000
+    duration_seconds: 429
+    duration_formatted: '7:09'
+  - label: Part 2
+    video_id: GSpqxOLbchY
+    url: https://www.youtube.com/watch?v=GSpqxOLbchY
+    title: FlipTop - Dello vs Batas pt. 2
+    view_count: 2700000
+    duration_seconds: 360
+    duration_formatted: '6:00'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=GSpqxOLbchY
+- https://www.youtube.com/watch?v=uBPRuWTbphw
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

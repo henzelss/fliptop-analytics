@@ -1,0 +1,38 @@
+id: ahon-5-day-2-hearty-vs-righteous1
+rapper_a: hearty
+rapper_b: righteous1
+team_a:
+- hearty
+team_b:
+- righteous1
+participants:
+- hearty
+- righteous1
+event_id: ahon-5-day-2
+event_name: Ahon 5 (Day 2)
+event_date: '2014-12-20'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: hearty
+loser: righteous1
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: akxTbU1qwRs
+  url: https://www.youtube.com/watch?v=akxTbU1qwRs
+  title: FlipTop - Hearty vs Righteous1
+  published_at: null
+  view_count: 2300000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1610
+  duration_formatted: '26:50'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=akxTbU1qwRs
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

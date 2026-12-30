@@ -1,0 +1,38 @@
+id: gubat-12-day-2-invictus-vs-jdee
+rapper_a: invictus
+rapper_b: jdee
+team_a:
+- invictus
+team_b:
+- jdee
+participants:
+- invictus
+- jdee
+event_id: gubat-12-day-2
+event_name: Gubat 12 (Day 2)
+event_date: '2023-09-30'
+battle_format: 1v1
+tournament: Isabuhay 2023
+tournament_round: null
+is_judged: true
+rounds: null
+winner: invictus
+loser: jdee
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: Mx5lYX_-j4U
+  url: https://www.youtube.com/watch?v=Mx5lYX_-j4U
+  title: FlipTop - Invictus vs JDee @ Isabuhay Semis 2023
+  published_at: null
+  view_count: 641000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2500
+  duration_formatted: '41:40'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=Mx5lYX_-j4U
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

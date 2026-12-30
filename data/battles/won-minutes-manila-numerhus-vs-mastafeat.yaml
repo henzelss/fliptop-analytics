@@ -1,0 +1,38 @@
+id: won-minutes-manila-numerhus-vs-mastafeat
+rapper_a: numerhus
+rapper_b: mastafeat
+team_a:
+- numerhus
+team_b:
+- mastafeat
+participants:
+- numerhus
+- mastafeat
+event_id: won-minutes-manila
+event_name: Won Minutes (Manila)
+event_date: '2019-03-22'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: numerhus
+loser: mastafeat
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: H6Dnak4fN90
+  url: https://www.youtube.com/watch?v=H6Dnak4fN90
+  title: FlipTop - Numerhus vs Mastafeat
+  published_at: null
+  view_count: 518000
+  like_count: null
+  comment_count: null
+  duration_seconds: 814
+  duration_formatted: '13:34'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=H6Dnak4fN90
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

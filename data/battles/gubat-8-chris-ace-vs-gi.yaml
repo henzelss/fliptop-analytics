@@ -1,0 +1,38 @@
+id: gubat-8-chris-ace-vs-gi
+rapper_a: chris-ace
+rapper_b: gi
+team_a:
+- chris-ace
+team_b:
+- gi
+participants:
+- chris-ace
+- gi
+event_id: gubat-8
+event_name: Gubat 8
+event_date: '2019-04-13'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: chris-ace
+loser: gi
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: Sg966fl5_V4
+  url: https://www.youtube.com/watch?v=Sg966fl5_V4
+  title: FlipTop - Chris Ace vs GI
+  published_at: null
+  view_count: 756000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1646
+  duration_formatted: '27:26'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=Sg966fl5_V4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,39 @@
+id: aspakan-2
+name: Aspakan 2
+event_date: '2014-07-19'
+year: 2014
+location: Amphigarden/Mars Garden, St. Balibago, Angeles, Pampanga, Philippines
+division: null
+venue: Amphigarden/Mars Garden, St. Balibago, Angeles, Pampanga, Philippines
+tournament: Isabuhay 2014
+tournament_results: null
+participating_rappers:
+- akt
+- asero
+- cerberus
+- frooz
+- harvey
+- jaffie
+- kris-delano
+- m-zhayt
+- mocks-wun
+- pistolero
+- romano
+- sayantipiko
+- shernan
+- sinio
+- third-d
+- tipsy-d
+battle_ids:
+- aspakan-2-tipsy-d-vs-sinio
+- aspakan-2-m-zhayt-vs-pistolero
+- aspakan-2-frooz-vs-third-d
+- aspakan-2-kris-delano-vs-akt
+- aspakan-2-shernan-vs-mocks-wun
+- aspakan-2-cerberus-vs-sayantipiko
+- aspakan-2-asero-vs-jaffie
+- aspakan-2-romano-vs-harvey
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

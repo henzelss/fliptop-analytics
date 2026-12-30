@@ -1,0 +1,28 @@
+id: ahon-17-day-2-sur-henyo-vs-mastafeat
+rapper_a: sur-henyo
+rapper_b: mastafeat
+team_a:
+- sur-henyo
+team_b:
+- mastafeat
+participants:
+- sur-henyo
+- mastafeat
+event_id: ahon-17-day-2
+event_name: Ahon 17 (Day 2)
+event_date: '2026-12-20'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sur-henyo
+loser: mastafeat
+decision_type: unanimous_decision
+judge_votes: 5-0
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: Video not yet uploaded to YouTube

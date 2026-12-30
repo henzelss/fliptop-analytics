@@ -1,0 +1,38 @@
+id: 082-magnitude-3-tatz-maven-vs-dosage
+rapper_a: tatz-maven
+rapper_b: dosage
+team_a:
+- tatz-maven
+team_b:
+- dosage
+participants:
+- tatz-maven
+- dosage
+event_id: 082-magnitude-3
+event_name: 082 Magnitude 3
+event_date: '2015-11-27'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: tatz-maven
+loser: dosage
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: lbO4KibzgVk
+  url: https://www.youtube.com/watch?v=lbO4KibzgVk
+  title: FlipTop - Tatz Maven vs Dosage
+  published_at: null
+  view_count: 171000
+  like_count: null
+  comment_count: null
+  duration_seconds: 922
+  duration_formatted: '15:22'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=lbO4KibzgVk
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

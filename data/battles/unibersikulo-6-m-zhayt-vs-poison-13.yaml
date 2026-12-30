@@ -1,0 +1,38 @@
+id: unibersikulo-6-m-zhayt-vs-poison-13
+rapper_a: m-zhayt
+rapper_b: poison-13
+team_a:
+- m-zhayt
+team_b:
+- poison-13
+participants:
+- m-zhayt
+- poison-13
+event_id: unibersikulo-6
+event_name: Unibersikulo 6
+event_date: '2018-10-20'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: poison-13
+loser: m-zhayt
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: FJYcuxb7Exc
+  url: https://www.youtube.com/watch?v=FJYcuxb7Exc
+  title: FlipTop - M Zhayt vs Poison13
+  published_at: null
+  view_count: 2200000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1548
+  duration_formatted: '25:48'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=FJYcuxb7Exc
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

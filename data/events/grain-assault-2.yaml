@@ -1,0 +1,30 @@
+id: grain-assault-2
+name: Grain Assault 2
+event_date: '2011-02-05'
+year: 2011
+location: Quantum Cafe, Kamagong Street, Makati City, Philippines
+division: null
+venue: Quantum Cafe, Kamagong Street, Makati City, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- akt
+- badang
+- daddy-joe-d
+- damsa
+- dello
+- goriong-talas
+- harlem
+- juan-lazy
+- shehyee
+- toma-hawk
+battle_ids:
+- grain-assault-2-akt-vs-damsa
+- grain-assault-2-toma-hawk-vs-goriong-talas
+- grain-assault-2-harlem-vs-badang
+- grain-assault-2-daddy-joe-d-vs-juan-lazy
+- grain-assault-2-dello-vs-shehyee
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

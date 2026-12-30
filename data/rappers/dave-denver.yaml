@@ -1,0 +1,150 @@
+id: dave-denver
+stage_name: Dave Denver
+real_name: null
+division: Metro Manila
+hometown: Baras, Rizal
+reppin:
+- RNP PRODUCTIONS
+debut_date: '2024-05-04'
+year_joined: 2024
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/dave-denver
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 6
+    verified_battles: 6
+    wins: 4
+    losses: 2
+    draws: 0
+    unknown: 0
+    win_percentage: 66.7
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 4
+    longest_loss_streak: 1
+  by_format:
+    1v1:
+      battles: 6
+      verified_battles: 6
+      wins: 4
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 66.7
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-2024-luzon-2-keelan-vs-dave-denver
+  - second-sight-13-dave-denver-vs-kalixs
+  - zoning-19-dave-denver-vs-supremo
+  - zoning-21-jawz-vs-dave-denver
+  - zoning-22-dave-denver-vs-jamy-sykes
+  - ahon-17-day-2-article-clipted-vs-dave-denver
+  opponents:
+  - article-clipted
+  - jamy-sykes
+  - jawz
+  - kalixs
+  - keelan
+  - supremo
+  events:
+  - ahon-17-day-2
+  - second-sight-13
+  - won-minutes-2024-luzon-2
+  - zoning-19
+  - zoning-21
+  - zoning-22
+  head_to_head:
+    keelan:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - won-minutes-2024-luzon-2-keelan-vs-dave-denver
+    kalixs:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-13-dave-denver-vs-kalixs
+    supremo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-19-dave-denver-vs-supremo
+    jawz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-21-jawz-vs-dave-denver
+    jamy-sykes:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-22-dave-denver-vs-jamy-sykes
+    article-clipted:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-2-article-clipted-vs-dave-denver
+  media:
+    total_views: 1851000
+    videos_with_views: 5
+    avg_duration_seconds: 1965
+    longest_battle_seconds: 2546

@@ -1,0 +1,38 @@
+id: ahon-11-day-2-harlem-vs-pareng-elbiz
+rapper_a: harlem
+rapper_b: pareng-elbiz
+team_a:
+- harlem
+team_b:
+- pareng-elbiz
+participants:
+- harlem
+- pareng-elbiz
+event_id: ahon-11-day-2
+event_name: Ahon 11 (Day 2)
+event_date: '2020-12-02'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: harlem
+loser: pareng-elbiz
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: md0V3-ACZz8
+  url: https://www.youtube.com/watch?v=md0V3-ACZz8
+  title: FlipTop - Harlem vs Pareng Elbiz
+  published_at: null
+  view_count: 669000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1694
+  duration_formatted: '28:14'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=md0V3-ACZz8
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

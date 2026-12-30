@@ -1,0 +1,38 @@
+id: ahon-11-day-2-poison-13-vs-plazma
+rapper_a: poison-13
+rapper_b: plazma
+team_a:
+- poison-13
+team_b:
+- plazma
+participants:
+- poison-13
+- plazma
+event_id: ahon-11-day-2
+event_name: Ahon 11 (Day 2)
+event_date: '2020-12-02'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: poison-13
+loser: plazma
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: GyNmOiuTxDM
+  url: https://www.youtube.com/watch?v=GyNmOiuTxDM
+  title: FlipTop - Poison13 vs Plazma
+  published_at: null
+  view_count: 794000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1639
+  duration_formatted: '27:19'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=GyNmOiuTxDM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

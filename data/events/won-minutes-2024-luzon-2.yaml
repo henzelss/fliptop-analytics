@@ -1,0 +1,45 @@
+id: won-minutes-2024-luzon-2
+name: Won Minutes 2024 (Luzon 2)
+event_date: '2024-05-04'
+year: 2024
+location: 88Fryer, Panay Avenue, corner Timog Avenue, Quezon City, Philippines
+division: null
+venue: 88Fryer, Panay Avenue, corner Timog Avenue, Quezon City, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- aubrey
+- bisente
+- blzr
+- crhyme
+- dave-denver
+- dodong-saypa
+- don-rafael
+- ets
+- hempphil
+- jawz
+- kalixs
+- keelan
+- m-zhayt
+- marichu
+- pamoso
+- philos
+- razick
+- sayadd
+- shaboy
+- supremo
+battle_ids:
+- won-minutes-2024-luzon-2-m-zhayt-vs-sayadd
+- won-minutes-2024-luzon-2-bisente-vs-blzr
+- won-minutes-2024-luzon-2-supremo-vs-philos
+- won-minutes-2024-luzon-2-keelan-vs-dave-denver
+- won-minutes-2024-luzon-2-dodong-saypa-vs-crhyme
+- won-minutes-2024-luzon-2-kalixs-vs-razick
+- won-minutes-2024-luzon-2-don-rafael-vs-ets
+- won-minutes-2024-luzon-2-jawz-vs-pamoso
+- won-minutes-2024-luzon-2-shaboy-vs-marichu
+- won-minutes-2024-luzon-2-aubrey-vs-hempphil
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

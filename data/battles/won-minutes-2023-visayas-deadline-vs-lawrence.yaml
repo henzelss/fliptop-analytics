@@ -1,0 +1,38 @@
+id: won-minutes-2023-visayas-deadline-vs-lawrence
+rapper_a: deadline
+rapper_b: lawrence
+team_a:
+- deadline
+team_b:
+- lawrence
+participants:
+- deadline
+- lawrence
+event_id: won-minutes-2023-visayas
+event_name: Won Minutes 2023 (Visayas)
+event_date: '2023-04-15'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: deadline
+loser: lawrence
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: W8b4cNAoALo
+  url: https://www.youtube.com/watch?v=W8b4cNAoALo
+  title: FlipTop - Deadline vs Lawrence | Won Minutes Visayas
+  published_at: null
+  view_count: 79000
+  like_count: null
+  comment_count: null
+  duration_seconds: 806
+  duration_formatted: '13:26'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=W8b4cNAoALo
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

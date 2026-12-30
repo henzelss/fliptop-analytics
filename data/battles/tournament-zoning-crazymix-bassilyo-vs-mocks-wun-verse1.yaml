@@ -1,0 +1,32 @@
+id: tournament-zoning-crazymix-bassilyo-vs-mocks-wun-verse1
+rapper_a: Crazymix / Bassilyo
+rapper_b: Mocks Wun / Verse1
+team_a: &id001
+- crazymix
+- bassilyo
+team_b: &id002
+- mocks-wun
+- verse1
+participants:
+- crazymix
+- bassilyo
+- mocks-wun
+- verse1
+event_id: tournament-zoning
+event_name: Tournament Zoning
+event_date: '2013-05-17'
+battle_format: 2v2
+tournament: Dos Por Dos 2013
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

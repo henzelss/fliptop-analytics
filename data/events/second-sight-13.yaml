@@ -1,0 +1,45 @@
+id: second-sight-13
+name: Second Sight 13
+event_date: '2024-10-05'
+year: 2024
+location: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+division: null
+venue: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+tournament: Dos Por Dos 2024
+tournament_results: null
+participating_rappers:
+- article-clipted
+- atoms
+- aubrey
+- bisente
+- caytriyu
+- crhyme
+- cygnus
+- dave-denver
+- deadline
+- emar-industriya
+- hempphil
+- jawz
+- kalixs
+- marichu
+- negho-gy
+- pamoso
+- poison-13
+- razick
+- rg
+- sickreto
+- supremo
+- tulala
+battle_ids:
+- second-sight-13-poison-13-vs-emar-industriya
+- second-sight-13-negho-gy-pamoso-vs-deadline-rg
+- second-sight-13-jawz-bisente-vs-atoms-cygnus
+- second-sight-13-aubrey-marichu-vs-sickreto-article-clipted
+- second-sight-13-tulala-vs-caytriyu
+- second-sight-13-razick-vs-hempphil
+- second-sight-13-supremo-vs-crhyme
+- second-sight-13-dave-denver-vs-kalixs
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

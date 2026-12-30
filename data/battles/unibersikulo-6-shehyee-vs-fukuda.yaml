@@ -1,0 +1,38 @@
+id: unibersikulo-6-shehyee-vs-fukuda
+rapper_a: shehyee
+rapper_b: fukuda
+team_a:
+- shehyee
+team_b:
+- fukuda
+participants:
+- shehyee
+- fukuda
+event_id: unibersikulo-6
+event_name: Unibersikulo 6
+event_date: '2018-10-20'
+battle_format: 1v1
+tournament: Isabuhay 2018
+tournament_round: null
+is_judged: true
+rounds: null
+winner: shehyee
+loser: fukuda
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: v4KV_nhJjLY
+  url: https://www.youtube.com/watch?v=v4KV_nhJjLY
+  title: FlipTop - Shehyee vs Fukuda @ Isabuhay 2018 Semi-Finals
+  published_at: '2018-11-17T02:29:42-08:00'
+  view_count: 2800000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1917
+  duration_formatted: '31:57'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=v4KV_nhJjLY
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

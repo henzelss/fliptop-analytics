@@ -1,0 +1,222 @@
+id: onlison
+stage_name: OnliSon
+real_name: null
+division: Mindanao
+hometown: Tagum City & Davao City
+reppin:
+- Myself
+debut_date: '2013-11-09'
+year_joined: 2013
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/onlison
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 11
+    verified_battles: 10
+    wins: 5
+    losses: 5
+    draws: 0
+    unknown: 1
+    win_percentage: 50.0
+    current_win_streak: 2
+    current_loss_streak: 0
+    longest_win_streak: 3
+    longest_loss_streak: 4
+  by_format:
+    1v1:
+      battles: 10
+      verified_battles: 9
+      wins: 5
+      losses: 4
+      draws: 0
+      unknown: 1
+      win_percentage: 55.6
+    2v2:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 2
+      verified_battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - 082-magnitude-ikaduha-stiff-vs-ran
+  - oro-mata-maxford-cool-kidd-vs-onlison-kaream
+  - 082-magnitude-3-dopee-vs-onlison
+  - gubat-4-fangs-vs-onlison
+  - pakusganay-2-onlison-vs-hizuka
+  - pakusganay-5-onlison-vs-mardszen
+  - pakusganay-6-rudic-vs-onlison
+  - zoning-11-gameboy-vs-onlison
+  - zoning-12-jonas-vs-onlison
+  - ahon-12-day-2-illtimate-vs-onlison
+  - zoning-15-onlison-vs-arma
+  opponents:
+  - arma
+  - cool-kidd
+  - dopee
+  - fangs
+  - gameboy
+  - hizuka
+  - illtimate
+  - jonas
+  - mardszen
+  - maxford
+  - rudic
+  - stiff
+  events:
+  - 082-magnitude-3
+  - 082-magnitude-ikaduha
+  - ahon-12-day-2
+  - gubat-4
+  - oro-mata
+  - pakusganay-2
+  - pakusganay-5
+  - pakusganay-6
+  - zoning-11
+  - zoning-12
+  - zoning-15
+  head_to_head:
+    stiff:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - 082-magnitude-ikaduha-stiff-vs-ran
+    maxford:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - oro-mata-maxford-cool-kidd-vs-onlison-kaream
+    cool-kidd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - oro-mata-maxford-cool-kidd-vs-onlison-kaream
+    dopee:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - 082-magnitude-3-dopee-vs-onlison
+    fangs:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-4-fangs-vs-onlison
+    hizuka:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-2-onlison-vs-hizuka
+    mardszen:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - pakusganay-5-onlison-vs-mardszen
+    rudic:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-6-rudic-vs-onlison
+    gameboy:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-11-gameboy-vs-onlison
+    jonas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-12-jonas-vs-onlison
+    illtimate:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-12-day-2-illtimate-vs-onlison
+    arma:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-15-onlison-vs-arma
+  media:
+    total_views: 3279000
+    videos_with_views: 11
+    avg_duration_seconds: 1627
+    longest_battle_seconds: 2185
+previous_names:
+- Ran

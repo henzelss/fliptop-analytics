@@ -1,0 +1,112 @@
+id: hempphil
+stage_name: Hempphil
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2024-05-04'
+year_joined: 2024
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 3
+    verified_battles: 3
+    wins: 1
+    losses: 2
+    draws: 0
+    unknown: 0
+    win_percentage: 33.3
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 1
+    longest_loss_streak: 1
+  by_format:
+    1v1:
+      battles: 3
+      verified_battles: 3
+      wins: 1
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 33.3
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-2024-luzon-2-aubrey-vs-hempphil
+  - won-minutes-2024-luzon-3-earth-j-vs-hempphil
+  - second-sight-13-razick-vs-hempphil
+  opponents:
+  - aubrey
+  - earth-j
+  - razick
+  events:
+  - second-sight-13
+  - won-minutes-2024-luzon-2
+  - won-minutes-2024-luzon-3
+  head_to_head:
+    aubrey:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - won-minutes-2024-luzon-2-aubrey-vs-hempphil
+    earth-j:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-2024-luzon-3-earth-j-vs-hempphil
+    razick:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-13-razick-vs-hempphil
+  media:
+    total_views: 517000
+    videos_with_views: 3
+    avg_duration_seconds: 892
+    longest_battle_seconds: 1123

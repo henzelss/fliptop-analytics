@@ -1,0 +1,38 @@
+id: ahon-16-day-1-bisente-vs-jamy-sykes
+rapper_a: bisente
+rapper_b: jamy-sykes
+team_a:
+- bisente
+team_b:
+- jamy-sykes
+participants:
+- bisente
+- jamy-sykes
+event_id: ahon-16-day-1
+event_name: Ahon 16 (Day 1)
+event_date: '2025-12-13'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: bisente
+loser: jamy-sykes
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: AGvrtaQPb3c
+  url: https://www.youtube.com/watch?v=AGvrtaQPb3c
+  title: FlipTop - Bisente vs Jamy Sykes
+  published_at: null
+  view_count: 286000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2022
+  duration_formatted: '33:42'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=AGvrtaQPb3c
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

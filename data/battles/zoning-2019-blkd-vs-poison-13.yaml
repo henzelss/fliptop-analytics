@@ -1,0 +1,38 @@
+id: zoning-2019-blkd-vs-poison-13
+rapper_a: blkd
+rapper_b: poison-13
+team_a:
+- blkd
+team_b:
+- poison-13
+participants:
+- blkd
+- poison-13
+event_id: zoning-2019
+event_name: Zoning 2019
+event_date: '2019-06-29'
+battle_format: 1v1
+tournament: Isabuhay 2019
+tournament_round: null
+is_judged: true
+rounds: null
+winner: poison-13
+loser: blkd
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 5uEyb6iA3Gw
+  url: https://www.youtube.com/watch?v=5uEyb6iA3Gw
+  title: FlipTop - BLKD vs Poison13 @ Isabuhay 2019
+  published_at: null
+  view_count: 2700000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1304
+  duration_formatted: '21:44'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=5uEyb6iA3Gw
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

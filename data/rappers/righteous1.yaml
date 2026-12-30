@@ -1,0 +1,271 @@
+id: righteous1
+stage_name: Righteous1
+real_name: null
+division: Metro Manila
+hometown: Bulacan/Caloocan/Paranaque
+reppin:
+- Project Stealth
+- Konektado
+- Arezo
+- FMCC Souljahs
+debut_date: '2010-11-12'
+year_joined: 2010
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/righteous1
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 15
+    verified_battles: 14
+    wins: 2
+    losses: 12
+    draws: 0
+    unknown: 0
+    win_percentage: 14.3
+    current_win_streak: 0
+    current_loss_streak: 10
+    longest_win_streak: 1
+    longest_loss_streak: 10
+  by_format:
+    1v1:
+      battles: 13
+      verified_battles: 13
+      wins: 2
+      losses: 11
+      draws: 0
+      unknown: 0
+      win_percentage: 15.4
+    2v2:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 2
+      verified_battles: 2
+      wins: 0
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - sabong-sumulong-kahir-vs-righteous1
+  - ahon-2-day-1-batas-vs-righteous1
+  - unibersikulo-dello-vs-righteous1
+  - aspakan-righteous1-vs-asero
+  - tournament-zoning-target-j-skeelz-vs-negatibo-righteous1
+  - unibersikulo-2-andy-g-vs-righteous1
+  - ahon-5-day-2-hearty-vs-righteous1
+  - grain-assault-6-pricetagg-vs-righteous1
+  - ahon-6-day-2-apekz-vs-righteous1
+  - grain-assault-7-akt-vs-righteous1
+  - aspakan-4-righteous1-vs-kjap
+  - ahon-7-day-1-ilaya-vs-righteous1
+  - kabanata-frooz-vs-righteous1
+  - bwelta-balentong-7-day-1-righteous1-vs-mastafeat
+  - second-sight-9-harlem-vs-righteous1
+  opponents:
+  - akt
+  - andy-g
+  - apekz
+  - asero
+  - batas
+  - dello
+  - frooz
+  - harlem
+  - hearty
+  - ilaya
+  - j-skeelz
+  - kahir
+  - kjap
+  - mastafeat
+  - pricetagg
+  - target
+  events:
+  - ahon-2-day-1
+  - ahon-5-day-2
+  - ahon-6-day-2
+  - ahon-7-day-1
+  - aspakan
+  - aspakan-4
+  - bwelta-balentong-7-day-1
+  - grain-assault-6
+  - grain-assault-7
+  - kabanata
+  - sabong-sumulong
+  - second-sight-9
+  - tournament-zoning
+  - unibersikulo
+  - unibersikulo-2
+  head_to_head:
+    kahir:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - sabong-sumulong-kahir-vs-righteous1
+    batas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-2-day-1-batas-vs-righteous1
+    dello:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-dello-vs-righteous1
+    asero:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - aspakan-righteous1-vs-asero
+    target:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tournament-zoning-target-j-skeelz-vs-negatibo-righteous1
+    j-skeelz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tournament-zoning-target-j-skeelz-vs-negatibo-righteous1
+    andy-g:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-2-andy-g-vs-righteous1
+    hearty:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-5-day-2-hearty-vs-righteous1
+    pricetagg:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - grain-assault-6-pricetagg-vs-righteous1
+    apekz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-6-day-2-apekz-vs-righteous1
+    akt:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-7-akt-vs-righteous1
+    kjap:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-4-righteous1-vs-kjap
+    ilaya:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-7-day-1-ilaya-vs-righteous1
+    frooz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - kabanata-frooz-vs-righteous1
+    mastafeat:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-7-day-1-righteous1-vs-mastafeat
+    harlem:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-9-harlem-vs-righteous1
+  media:
+    total_views: 23582000
+    videos_with_views: 14
+    avg_duration_seconds: 1584
+    longest_battle_seconds: 2786

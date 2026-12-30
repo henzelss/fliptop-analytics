@@ -1,0 +1,38 @@
+id: zoning-21-caspher-vs-sensei
+rapper_a: caspher
+rapper_b: sensei
+team_a:
+- caspher
+team_b:
+- sensei
+participants:
+- caspher
+- sensei
+event_id: zoning-21
+event_name: Zoning 21
+event_date: '2025-10-25'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sensei
+loser: caspher
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: Q6uJcXkHFTk
+  url: https://www.youtube.com/watch?v=Q6uJcXkHFTk
+  title: FlipTop - Caspher vs Sensei
+  published_at: null
+  view_count: 270000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1909
+  duration_formatted: '31:49'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=Q6uJcXkHFTk
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

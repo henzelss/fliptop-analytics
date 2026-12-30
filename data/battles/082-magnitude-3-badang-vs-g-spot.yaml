@@ -1,0 +1,38 @@
+id: 082-magnitude-3-badang-vs-g-spot
+rapper_a: badang
+rapper_b: g-spot
+team_a:
+- badang
+team_b:
+- g-spot
+participants:
+- badang
+- g-spot
+event_id: 082-magnitude-3
+event_name: 082 Magnitude 3
+event_date: '2015-11-27'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: badang
+loser: g-spot
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 8-Pder4GRd4
+  url: https://www.youtube.com/watch?v=8-Pder4GRd4
+  title: FlipTop - Badang vs G-Spot
+  published_at: '2016-01-18T02:06:36-08:00'
+  view_count: 463000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1413
+  duration_formatted: '23:33'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=8-Pder4GRd4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

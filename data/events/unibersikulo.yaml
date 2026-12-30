@@ -1,0 +1,44 @@
+id: unibersikulo
+name: Unibersikulo
+event_date: '2012-07-31'
+year: 2012
+location: B-Side, The Collective, Malugay Street, Makati City, Metro Manila, Philippines
+division: null
+venue: B-Side, The Collective, Malugay Street, Makati City, Metro Manila, Philippines
+tournament: Dos Por Dos 2012
+tournament_results: null
+participating_rappers:
+- apekz
+- badang
+- bassilyo
+- batas
+- blkd
+- caliber
+- dello
+- frooz
+- harlem
+- j-skeelz
+- juan-lazy
+- negatibo
+- notorious
+- righteous1
+- shehyee
+- silencer
+- smugglaz
+- target
+- tipsy-d
+- zaito
+battle_ids:
+- unibersikulo-blkd-vs-apekz
+- unibersikulo-target-vs-badang
+- unibersikulo-zaito-vs-bassilyo
+- unibersikulo-j-skeelz-vs-batas
+- unibersikulo-tipsy-d-vs-notorious
+- unibersikulo-silencer-vs-frooz
+- unibersikulo-negatibo-vs-caliber
+- unibersikulo-dello-vs-righteous1
+- unibersikulo-shehyee-smugglaz-vs-harlem-juan-lazy
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

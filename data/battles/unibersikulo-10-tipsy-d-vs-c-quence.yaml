@@ -1,0 +1,38 @@
+id: unibersikulo-10-tipsy-d-vs-c-quence
+rapper_a: tipsy-d
+rapper_b: c-quence
+team_a:
+- tipsy-d
+team_b:
+- c-quence
+participants:
+- tipsy-d
+- c-quence
+event_id: unibersikulo-10
+event_name: Unibersikulo 10
+event_date: '2021-06-08'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: tipsy-d
+loser: c-quence
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: fZri3c9KBnU
+  url: https://www.youtube.com/watch?v=fZri3c9KBnU
+  title: FlipTop - Tipsy D vs C-Quence
+  published_at: '2021-11-20T04:45:22-08:00'
+  view_count: 3400000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1708
+  duration_formatted: '28:28'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=fZri3c9KBnU
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

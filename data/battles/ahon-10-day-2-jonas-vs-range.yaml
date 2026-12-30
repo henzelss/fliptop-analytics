@@ -1,0 +1,38 @@
+id: ahon-10-day-2-jonas-vs-range
+rapper_a: jonas
+rapper_b: range
+team_a:
+- jonas
+team_b:
+- range
+participants:
+- jonas
+- range
+event_id: ahon-10-day-2
+event_name: Ahon 10 (Day 2)
+event_date: '2019-12-14'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: jonas
+loser: range
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 3kRMC1okjsQ
+  url: https://www.youtube.com/watch?v=3kRMC1okjsQ
+  title: FlipTop - Jonas vs Range
+  published_at: null
+  view_count: 5700000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1747
+  duration_formatted: '29:07'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=3kRMC1okjsQ
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

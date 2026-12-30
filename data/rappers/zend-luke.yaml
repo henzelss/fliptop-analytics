@@ -1,0 +1,345 @@
+id: zend-luke
+stage_name: Zend Luke
+real_name: null
+division: Mindanao
+hometown: Cagayan de Oro City
+reppin:
+- Alas Kwatro
+- Silangan
+- Trono sa Oro
+- BDYBG
+debut_date: '2019-03-30'
+year_joined: 2019
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/zend-luke
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 22
+    verified_battles: 21
+    wins: 10
+    losses: 11
+    draws: 0
+    unknown: 0
+    win_percentage: 47.6
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 3
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 21
+      verified_battles: 21
+      wins: 10
+      losses: 11
+      draws: 0
+      unknown: 0
+      win_percentage: 47.6
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 5
+      verified_battles: 5
+      wins: 2
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 40.0
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - pakusganay-5-zend-luke-vs-n-flowinz
+  - pakusganay-6-dosage-vs-zend-luke
+  - ahon-10-day-1-zend-luke-vs-gl
+  - zoning-11-zend-luke-vs-jr-zero
+  - zoning-12-harlem-vs-zend-luke
+  - unibersikulo-9-zend-luke-vs-j-blaque
+  - ahon-12-day-1-apoc-vs-zend-luke
+  - zoning-14-pareng-elbiz-vs-zend-luke
+  - unibersikulo-11-plazma-vs-zend-luke
+  - ahon-13-day-1-poison-13-vs-zend-luke
+  - pakusganay-7-zend-luke-vs-gameboy
+  - gubat-12-day-2-pistolero-vs-zend-luke
+  - ahon-14-day-2-zend-luke-vs-emar-industriya
+  - bwelta-balentong-11-m-zhayt-vs-zend-luke
+  - gubat-14-zend-luke-vs-mistah-lefty
+  - ahon-15-day-2-jonas-vs-zend-luke
+  - second-sight-14-zend-luke-vs-zaki
+  - zoning-21-zend-luke-vs-yuniko
+  - ahon-16-day-2-sayadd-vs-zend-luke
+  - second-sight-15-day-1-vitrum-vs-zend-luke
+  - pakusganay-9-sak-maestro-vs-zend-luke
+  - ahon-17-day-1-lhipkram-vs-zend-luke
+  opponents:
+  - apoc
+  - dosage
+  - emar-industriya
+  - gameboy
+  - gl
+  - harlem
+  - j-blaque
+  - jonas
+  - jr-zero
+  - lhipkram
+  - m-zhayt
+  - mistah-lefty
+  - n-flowinz
+  - pareng-elbiz
+  - pistolero
+  - plazma
+  - poison-13
+  - sak-maestro
+  - sayadd
+  - vitrum
+  - yuniko
+  - zaki
+  events:
+  - ahon-10-day-1
+  - ahon-12-day-1
+  - ahon-13-day-1
+  - ahon-14-day-2
+  - ahon-15-day-2
+  - ahon-16-day-2
+  - ahon-17-day-1
+  - bwelta-balentong-11
+  - gubat-12-day-2
+  - gubat-14
+  - pakusganay-5
+  - pakusganay-6
+  - pakusganay-7
+  - pakusganay-9
+  - second-sight-14
+  - second-sight-15-day-1
+  - unibersikulo-11
+  - unibersikulo-9
+  - zoning-11
+  - zoning-12
+  - zoning-14
+  - zoning-21
+  head_to_head:
+    n-flowinz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-5-zend-luke-vs-n-flowinz
+    dosage:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-6-dosage-vs-zend-luke
+    gl:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-10-day-1-zend-luke-vs-gl
+    jr-zero:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-11-zend-luke-vs-jr-zero
+    harlem:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-12-harlem-vs-zend-luke
+    j-blaque:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-9-zend-luke-vs-j-blaque
+    apoc:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-12-day-1-apoc-vs-zend-luke
+    pareng-elbiz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-14-pareng-elbiz-vs-zend-luke
+    plazma:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-11-plazma-vs-zend-luke
+    poison-13:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-1-poison-13-vs-zend-luke
+    gameboy:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-7-zend-luke-vs-gameboy
+    pistolero:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-12-day-2-pistolero-vs-zend-luke
+    emar-industriya:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-14-day-2-zend-luke-vs-emar-industriya
+    m-zhayt:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-11-m-zhayt-vs-zend-luke
+    mistah-lefty:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-14-zend-luke-vs-mistah-lefty
+    jonas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-15-day-2-jonas-vs-zend-luke
+    zaki:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-14-zend-luke-vs-zaki
+    yuniko:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-21-zend-luke-vs-yuniko
+    sayadd:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-16-day-2-sayadd-vs-zend-luke
+    vitrum:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-15-day-1-vitrum-vs-zend-luke
+    sak-maestro:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - pakusganay-9-sak-maestro-vs-zend-luke
+    lhipkram:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-1-lhipkram-vs-zend-luke
+  media:
+    total_views: 26194000
+    videos_with_views: 21
+    avg_duration_seconds: 1874
+    longest_battle_seconds: 2908

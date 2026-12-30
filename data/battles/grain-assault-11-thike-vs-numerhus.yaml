@@ -1,0 +1,38 @@
+id: grain-assault-11-thike-vs-numerhus
+rapper_a: thike
+rapper_b: numerhus
+team_a:
+- thike
+team_b:
+- numerhus
+participants:
+- thike
+- numerhus
+event_id: grain-assault-11
+event_name: Grain Assault 11
+event_date: '2021-06-01'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: thike
+loser: numerhus
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: ClpoBSSJpcg
+  url: https://www.youtube.com/watch?v=ClpoBSSJpcg
+  title: FlipTop - Thike vs Numerhus
+  published_at: null
+  view_count: 411000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1792
+  duration_formatted: '29:52'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=ClpoBSSJpcg
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

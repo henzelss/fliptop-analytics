@@ -1,0 +1,38 @@
+id: aspakan-3-thike-vs-akt
+rapper_a: thike
+rapper_b: akt
+team_a:
+- thike
+team_b:
+- akt
+participants:
+- thike
+- akt
+event_id: aspakan-3
+event_name: Aspakan 3
+event_date: '2015-10-10'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: akt
+loser: thike
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 2qp3PpMBv-o
+  url: https://www.youtube.com/watch?v=2qp3PpMBv-o
+  title: FlipTop - Thike vs Nico
+  published_at: null
+  view_count: 317000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1494
+  duration_formatted: '24:54'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=2qp3PpMBv-o
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

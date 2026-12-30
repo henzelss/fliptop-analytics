@@ -1,0 +1,38 @@
+id: ahon-12-day-1-kregga-vs-batang-rebelde
+rapper_a: kregga
+rapper_b: batang-rebelde
+team_a:
+- kregga
+team_b:
+- batang-rebelde
+participants:
+- kregga
+- batang-rebelde
+event_id: ahon-12-day-1
+event_name: Ahon 12 (Day 1)
+event_date: '2021-12-01'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: batang-rebelde
+loser: kregga
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: nXJqEOv6SE0
+  url: https://www.youtube.com/watch?v=nXJqEOv6SE0
+  title: FlipTop - Kregga vs Batang Rebelde
+  published_at: null
+  view_count: 622000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1873
+  duration_formatted: '31:13'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=nXJqEOv6SE0
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

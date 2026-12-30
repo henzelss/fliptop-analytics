@@ -1,0 +1,354 @@
+id: sak-maestro
+stage_name: Sak Maestro
+real_name: null
+division: Mindanao
+hometown: Davao/Gensan
+reppin:
+- Uprising/Pakyu Lima Budots Crew
+debut_date: '2013-03-02'
+year_joined: 2013
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/sak-maestro
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 23
+    verified_battles: 20
+    wins: 9
+    losses: 11
+    draws: 0
+    unknown: 0
+    win_percentage: 45.0
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 4
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 21
+      verified_battles: 20
+      wins: 9
+      losses: 11
+      draws: 0
+      unknown: 0
+      win_percentage: 45.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 6
+      verified_battles: 5
+      wins: 2
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 40.0
+    exhibition:
+      battles: 2
+      verified_battles: 3
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - pakusganay-zero-hour-vs-sak-maestro
+  - 082-magnitude-ikaduha-apoc-vs-sak-maestro
+  - grain-assault-5-flict-g-vs-sak-maestro
+  - oro-mata-sak-maestro-vs-sayadd
+  - gubat-2-sak-maestro-vs-ice-bergg
+  - ahon-5-day-2-sinio-vs-sak-maestro
+  - second-sight-3-fongger-vs-sak-maestro
+  - bwelta-balentong-2-dello-vs-sak-maestro
+  - pakusganay-2-kregga-vs-sak-maestro
+  - pakusganay-4-sak-maestro-vs-m-zhayt
+  - ahon-9-day-1-tipsy-d-vs-sak-maestro
+  - second-sight-7-batas-vs-sak-maestro
+  - pakusganay-6-sak-maestro-vs-lanzeta
+  - ahon-10-day-1-sak-maestro-vs-invictus
+  - the-fliptop-festival-day-2-zaito-vs-sak-maestro
+  - gubat-11-sak-maestro-vs-asser
+  - zoning-16-sak-maestro-vs-hazky
+  - ahon-14-day-1-shernan-vs-sak-maestro
+  - pakusganay-8-sak-maestro-vs-lhipkram
+  - second-sight-15-day-1-sak-maestro-vs-shaboy
+  - zoning-22-sak-maestro-vs-manda-baliw
+  - pakusganay-9-sak-maestro-vs-zend-luke
+  - ahon-17-day-1-sak-maestro-vs-saint-ice
+  opponents:
+  - apoc
+  - asser
+  - batas
+  - dello
+  - flict-g
+  - fongger
+  - hazky
+  - ice-bergg
+  - invictus
+  - kregga
+  - lanzeta
+  - lhipkram
+  - m-zhayt
+  - manda-baliw
+  - saint-ice
+  - sayadd
+  - shaboy
+  - shernan
+  - sinio
+  - tipsy-d
+  - zaito
+  - zend-luke
+  - zero-hour
+  events:
+  - 082-magnitude-ikaduha
+  - ahon-10-day-1
+  - ahon-14-day-1
+  - ahon-17-day-1
+  - ahon-5-day-2
+  - ahon-9-day-1
+  - bwelta-balentong-2
+  - grain-assault-5
+  - gubat-11
+  - gubat-2
+  - oro-mata
+  - pakusganay
+  - pakusganay-2
+  - pakusganay-4
+  - pakusganay-6
+  - pakusganay-8
+  - pakusganay-9
+  - second-sight-15-day-1
+  - second-sight-3
+  - second-sight-7
+  - the-fliptop-festival-day-2
+  - zoning-16
+  - zoning-22
+  head_to_head:
+    zero-hour:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-zero-hour-vs-sak-maestro
+    apoc:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - 082-magnitude-ikaduha-apoc-vs-sak-maestro
+    flict-g:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-5-flict-g-vs-sak-maestro
+    sayadd:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - oro-mata-sak-maestro-vs-sayadd
+    ice-bergg:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-2-sak-maestro-vs-ice-bergg
+    sinio:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-5-day-2-sinio-vs-sak-maestro
+    fongger:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - second-sight-3-fongger-vs-sak-maestro
+    dello:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-2-dello-vs-sak-maestro
+    kregga:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-2-kregga-vs-sak-maestro
+    m-zhayt:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-4-sak-maestro-vs-m-zhayt
+    tipsy-d:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-9-day-1-tipsy-d-vs-sak-maestro
+    batas:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-7-batas-vs-sak-maestro
+    lanzeta:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-6-sak-maestro-vs-lanzeta
+    invictus:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-10-day-1-sak-maestro-vs-invictus
+    zaito:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - the-fliptop-festival-day-2-zaito-vs-sak-maestro
+    asser:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-11-sak-maestro-vs-asser
+    hazky:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-16-sak-maestro-vs-hazky
+    shernan:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-14-day-1-shernan-vs-sak-maestro
+    lhipkram:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-8-sak-maestro-vs-lhipkram
+    shaboy:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-15-day-1-sak-maestro-vs-shaboy
+    manda-baliw:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-22-sak-maestro-vs-manda-baliw
+    zend-luke:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - pakusganay-9-sak-maestro-vs-zend-luke
+    saint-ice:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-1-sak-maestro-vs-saint-ice
+  media:
+    total_views: 104773000
+    videos_with_views: 21
+    avg_duration_seconds: 1997
+    longest_battle_seconds: 3092

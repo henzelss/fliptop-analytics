@@ -1,0 +1,38 @@
+id: tectonics-jedli-vs-blasian
+rapper_a: jedli
+rapper_b: blasian
+team_a:
+- jedli
+team_b:
+- blasian
+participants:
+- jedli
+- blasian
+event_id: tectonics
+event_name: Tectonics
+event_date: '2010-12-04'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: jedli
+loser: blasian
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: m4ma55OJfPA
+  url: https://www.youtube.com/watch?v=m4ma55OJfPA
+  title: FlipTop - JedLi vs Blasian
+  published_at: null
+  view_count: 103000
+  like_count: null
+  comment_count: null
+  duration_seconds: 764
+  duration_formatted: '12:44'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=m4ma55OJfPA
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

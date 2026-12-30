@@ -1,0 +1,38 @@
+id: bwelta-balentong-5-abra-vs-invictus
+rapper_a: abra
+rapper_b: invictus
+team_a:
+- abra
+team_b:
+- invictus
+participants:
+- abra
+- invictus
+event_id: bwelta-balentong-5
+event_name: Bwelta Balentong 5
+event_date: '2018-09-08'
+battle_format: 1v1
+tournament: Isabuhay 2018
+tournament_round: null
+is_judged: true
+rounds: null
+winner: abra
+loser: invictus
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: ZXavy6Bo8t4
+  url: https://www.youtube.com/watch?v=ZXavy6Bo8t4
+  title: FlipTop - Abra vs Invictus @ Isabuhay 2018
+  published_at: null
+  view_count: 2900000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1498
+  duration_formatted: '24:58'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=ZXavy6Bo8t4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

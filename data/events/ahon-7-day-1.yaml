@@ -1,0 +1,50 @@
+id: ahon-7-day-1
+name: Ahon 7 (Day 1)
+event_date: '2016-12-16'
+year: 2016
+location: San Juan Gym, N. Domingo, San Juan City, Metro Manila, Philippines
+division: null
+venue: San Juan Gym, N. Domingo, San Juan City, Metro Manila, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- asser
+- batas
+- cripli
+- dello
+- ej-power
+- frooz
+- g-clown
+- ilaya
+- invictus
+- kregga
+- lanzeta
+- lil-john
+- m-zhayt
+- poison-13
+- pricetagg
+- righteous1
+- shehyee
+- sinio
+- smugglaz
+- tatz-maven
+- thike
+- towpher
+- tweng
+- zaito
+battle_ids:
+- ahon-7-day-1-batas-vs-pricetagg
+- ahon-7-day-1-shehyee-vs-sinio
+- ahon-7-day-1-smugglaz-vs-g-clown
+- ahon-7-day-1-zaito-vs-lil-john
+- ahon-7-day-1-dello-vs-thike
+- ahon-7-day-1-invictus-lanzeta-vs-cripli-towpher
+- ahon-7-day-1-frooz-vs-tweng
+- ahon-7-day-1-kregga-vs-asser
+- ahon-7-day-1-m-zhayt-vs-ej-power
+- ahon-7-day-1-ilaya-vs-righteous1
+- ahon-7-day-1-poison-13-vs-tatz-maven
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

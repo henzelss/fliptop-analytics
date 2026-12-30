@@ -1,0 +1,234 @@
+id: makii
+stage_name: Makii
+real_name: null
+division: Visayas
+hometown: Mandaue City & Escalante, Negros Occidental
+reppin:
+- 032 Souldierz
+- 999 Squad
+- Island Boy$
+- 3GS
+debut_date: '2014-04-25'
+year_joined: 2014
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/makii
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 11
+    verified_battles: 11
+    wins: 5
+    losses: 6
+    draws: 0
+    unknown: 0
+    win_percentage: 45.5
+    current_win_streak: 1
+    current_loss_streak: 0
+    longest_win_streak: 2
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 10
+      verified_battles: 10
+      wins: 5
+      losses: 5
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - gubat-thike-vs-makii
+  - gubat-2-blackleaf-vs-makii
+  - ahon-5-day-2-romano-vs-makii
+  - gubat-4-range-vs-makii
+  - gubat-5-makii-vs-zeus-vs-munchito-vs-vampi-vs-raizen
+  - gubat-6-makii-vs-martin
+  - gubat-7-j-blaque-vs-makii
+  - won-minutes-cebu-makii-vs-aelekz
+  - won-minutes-cebu-2-makii-vs-vampi
+  - zoning-13-prince-rhyme-vs-makii
+  - gubat-10-makii-vs-gi
+  opponents:
+  - aelekz
+  - blackleaf
+  - gi
+  - j-blaque
+  - martin
+  - munchito
+  - prince-rhyme
+  - raizen
+  - range
+  - romano
+  - thike
+  - vampi
+  - zeus
+  events:
+  - ahon-5-day-2
+  - gubat
+  - gubat-10
+  - gubat-2
+  - gubat-4
+  - gubat-5
+  - gubat-6
+  - gubat-7
+  - won-minutes-cebu
+  - won-minutes-cebu-2
+  - zoning-13
+  head_to_head:
+    thike:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-thike-vs-makii
+    blackleaf:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-2-blackleaf-vs-makii
+    romano:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-5-day-2-romano-vs-makii
+    range:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-4-range-vs-makii
+    zeus:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-5-makii-vs-zeus-vs-munchito-vs-vampi-vs-raizen
+    munchito:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-5-makii-vs-zeus-vs-munchito-vs-vampi-vs-raizen
+    vampi:
+      battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+      battle_ids:
+      - gubat-5-makii-vs-zeus-vs-munchito-vs-vampi-vs-raizen
+      - won-minutes-cebu-2-makii-vs-vampi
+    raizen:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-5-makii-vs-zeus-vs-munchito-vs-vampi-vs-raizen
+    martin:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-6-makii-vs-martin
+    j-blaque:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-7-j-blaque-vs-makii
+    aelekz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-cebu-makii-vs-aelekz
+    prince-rhyme:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-13-prince-rhyme-vs-makii
+    gi:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-10-makii-vs-gi
+  media:
+    total_views: 4193000
+    videos_with_views: 11
+    avg_duration_seconds: 1518
+    longest_battle_seconds: 2227

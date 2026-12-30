@@ -1,0 +1,39 @@
+id: write-off-way-2-day-1
+name: Write Off Way 2 (Day 1)
+event_date: '2026-08-01'
+year: 2026
+location: Matchpoint, Mandaluyong City, Metro Manila, Philippines
+division: null
+venue: Matchpoint, Mandaluyong City, Metro Manila, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- andros
+- antonym
+- aubrey
+- baltz
+- boy-sleuth
+- caspher
+- crhyme
+- hespero
+- ivar
+- jabo
+- karisma
+- mison
+- pistolero
+- ru
+- tulala
+- vld
+battle_ids:
+- write-off-way-2-day-1-pistolero-vs-jabo
+- write-off-way-2-day-1-boy-sleuth-vs-ivar
+- write-off-way-2-day-1-tulala-vs-antonym
+- write-off-way-2-day-1-caspher-vs-karisma
+- write-off-way-2-day-1-baltz-vs-mison
+- write-off-way-2-day-1-crhyme-vs-aubrey
+- write-off-way-2-day-1-hespero-vs-andros
+- write-off-way-2-day-1-vld-vs-ru
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

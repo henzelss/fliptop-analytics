@@ -1,0 +1,42 @@
+id: tournament-round-2-day-2-frooz-pareng-elbiz-vs-abra-apekz
+rapper_a: Frooz / Pareng Elbiz
+rapper_b: Abra / Apekz
+team_a: &id001
+- frooz
+- pareng-elbiz
+team_b: &id002
+- abra
+- apekz
+participants:
+- frooz
+- pareng-elbiz
+- abra
+- apekz
+event_id: tournament-round-2-day-2
+event_name: Tournament Round 2 (Day 2)
+event_date: '2013-07-20'
+battle_format: 2v2
+tournament: Dos Por Dos 2013
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: _15Ox1DflUo
+  url: https://www.youtube.com/watch?v=_15Ox1DflUo
+  title: FlipTop - Frooz/Elbiz vs Abra/Apekz @ Dos Por Dos 2
+  published_at: null
+  view_count: 6200000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2279
+  duration_formatted: '37:59'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=_15Ox1DflUo
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

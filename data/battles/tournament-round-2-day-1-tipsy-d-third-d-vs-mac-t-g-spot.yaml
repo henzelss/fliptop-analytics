@@ -1,0 +1,42 @@
+id: tournament-round-2-day-1-tipsy-d-third-d-vs-mac-t-g-spot
+rapper_a: Tipsy D / Third D
+rapper_b: Mac T / G-Spot
+team_a: &id001
+- tipsy-d
+- third-d
+team_b: &id002
+- mac-t
+- g-spot
+participants:
+- tipsy-d
+- third-d
+- mac-t
+- g-spot
+event_id: tournament-round-2-day-1
+event_name: Tournament Round 2 (Day 1)
+event_date: '2013-07-19'
+battle_format: 2v2
+tournament: Dos Por Dos 2013
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: f_n6U6uUi98
+  url: https://www.youtube.com/watch?v=f_n6U6uUi98
+  title: FlipTop - Tipsy D/Third D vs G-Spot/Mac T @ Dos Por Dos 2
+  published_at: '2013-08-17T05:32:13-07:00'
+  view_count: 2200000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2226
+  duration_formatted: '37:06'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=f_n6U6uUi98
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

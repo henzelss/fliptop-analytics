@@ -1,0 +1,28 @@
+id: tournament-zoning-aklas-vs-j-lem
+rapper_a: aklas
+rapper_b: j-lem
+team_a:
+- aklas
+team_b:
+- j-lem
+participants:
+- aklas
+- j-lem
+event_id: tournament-zoning
+event_name: Tournament Zoning
+event_date: '2013-05-17'
+battle_format: 1v1
+tournament: Isabuhay 2013
+tournament_round: null
+is_judged: true
+rounds: null
+winner: aklas
+loser: j-lem
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

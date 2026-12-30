@@ -1,0 +1,38 @@
+id: zoning-18-caspher-vs-crhyme
+rapper_a: caspher
+rapper_b: crhyme
+team_a:
+- caspher
+team_b:
+- crhyme
+participants:
+- caspher
+- crhyme
+event_id: zoning-18
+event_name: Zoning 18
+event_date: '2025-05-24'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: caspher
+loser: crhyme
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: NCElL6MbZ_g
+  url: https://www.youtube.com/watch?v=NCElL6MbZ_g
+  title: FlipTop - Caspher vs CRhyme
+  published_at: null
+  view_count: 418000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1952
+  duration_formatted: '32:32'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=NCElL6MbZ_g
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

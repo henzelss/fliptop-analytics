@@ -1,0 +1,42 @@
+id: ahon-5-day-1-harlem-juan-lazy-vs-mac-t-g-spot
+rapper_a: Harlem / Juan Lazy
+rapper_b: Mac T / G-Spot
+team_a: &id001
+- harlem
+- juan-lazy
+team_b: &id002
+- mac-t
+- g-spot
+participants:
+- harlem
+- juan-lazy
+- mac-t
+- g-spot
+event_id: ahon-5-day-1
+event_name: Ahon 5 (Day 1)
+event_date: '2014-12-09'
+battle_format: 2v2
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: ik7LBCNqAaI
+  url: https://www.youtube.com/watch?v=ik7LBCNqAaI
+  title: FlipTop - Harlem/Juan Lazy vs G-Spot/Mac T
+  published_at: null
+  view_count: 810000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2101
+  duration_formatted: '35:01'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=ik7LBCNqAaI
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

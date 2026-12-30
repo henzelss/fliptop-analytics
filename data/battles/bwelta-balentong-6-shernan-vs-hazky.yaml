@@ -1,0 +1,38 @@
+id: bwelta-balentong-6-shernan-vs-hazky
+rapper_a: shernan
+rapper_b: hazky
+team_a:
+- shernan
+team_b:
+- hazky
+participants:
+- shernan
+- hazky
+event_id: bwelta-balentong-6
+event_name: Bwelta Balentong 6
+event_date: '2019-10-12'
+battle_format: exhibition
+tournament: null
+tournament_round: null
+is_judged: false
+rounds: null
+winner: null
+loser: null
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 4DLJ60CgDp8
+  url: https://www.youtube.com/watch?v=4DLJ60CgDp8
+  title: FlipTop - Shernan vs Hazky
+  published_at: null
+  view_count: 49000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1871
+  duration_formatted: '31:11'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=4DLJ60CgDp8
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: Promo / unjudged exhibition battle

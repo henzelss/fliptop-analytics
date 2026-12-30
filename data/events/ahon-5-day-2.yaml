@@ -1,0 +1,42 @@
+id: ahon-5-day-2
+name: Ahon 5 (Day 2)
+event_date: '2014-12-20'
+year: 2014
+location: San Juan Gym, N. Domingo, San Juan City, Metro Manila, Philippines
+division: null
+venue: San Juan Gym, N. Domingo, San Juan City, Metro Manila, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- aklas
+- asser
+- cool-kidd
+- crazymix
+- damsa
+- ejo
+- hearty
+- j-skeelz
+- loonie
+- m-zhayt
+- makii
+- nikki
+- omar-baliw
+- righteous1
+- romano
+- sak-maestro
+- sinio
+- tipsy-d
+battle_ids:
+- ahon-5-day-2-loonie-vs-aklas
+- ahon-5-day-2-sinio-vs-sak-maestro
+- ahon-5-day-2-tipsy-d-vs-j-skeelz
+- ahon-5-day-2-m-zhayt-vs-asser
+- ahon-5-day-2-hearty-vs-righteous1
+- ahon-5-day-2-crazymix-vs-damsa
+- ahon-5-day-2-romano-vs-makii
+- ahon-5-day-2-omar-baliw-vs-cool-kidd
+- ahon-5-day-2-nikki-vs-ejo
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

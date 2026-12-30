@@ -1,0 +1,38 @@
+id: ahon-12-day-2-frooz-vs-thike
+rapper_a: frooz
+rapper_b: thike
+team_a:
+- frooz
+team_b:
+- thike
+participants:
+- frooz
+- thike
+event_id: ahon-12-day-2
+event_name: Ahon 12 (Day 2)
+event_date: '2021-12-02'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: thike
+loser: frooz
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 14t3uPL08vU
+  url: https://www.youtube.com/watch?v=14t3uPL08vU
+  title: FlipTop - Frooz vs Thike
+  published_at: null
+  view_count: 669000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2278
+  duration_formatted: '37:58'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=14t3uPL08vU
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

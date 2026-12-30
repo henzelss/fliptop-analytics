@@ -1,0 +1,202 @@
+id: sixth-threat
+stage_name: Sixth Threat
+real_name: null
+division: Mindanao
+hometown: Davao
+reppin:
+- 3 Digitz
+- Dongalo Wreckords
+- Fatal Sign
+- High Production
+debut_date: '2016-07-16'
+year_joined: 2016
+titles:
+- Isabuhay 2019 Champion
+source_urls:
+- https://www.fliptop.com.ph/emcees/sixth-threat
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 10
+    verified_battles: 10
+    wins: 9
+    losses: 1
+    draws: 0
+    unknown: 0
+    win_percentage: 90.0
+    current_win_streak: 7
+    current_loss_streak: 0
+    longest_win_streak: 7
+    longest_loss_streak: 1
+  by_format:
+    1v1:
+      battles: 10
+      verified_battles: 10
+      wins: 9
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 90.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 5
+      verified_battles: 5
+      wins: 4
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 80.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - pakusganay-2-sixth-threat-vs-cedie
+  - ahon-7-day-2-mikidee-vs-sixth-threat
+  - pakusganay-3-fukuda-vs-sixth-threat
+  - ahon-8-day-2-lhipkram-vs-sixth-threat
+  - pakusganay-4-sixth-threat-vs-tatz-maven
+  - pakusganay-5-sixth-threat-vs-rudic
+  - zoning-2019-lanzeta-vs-sixth-threat
+  - bwelta-balentong-6-sixth-threat-vs-poison-13
+  - ahon-10-day-2-sixth-threat-vs-apekz
+  - pakusganay-7-sixth-threat-vs-shernan
+  opponents:
+  - apekz
+  - cedie
+  - fukuda
+  - lanzeta
+  - lhipkram
+  - mikidee
+  - poison-13
+  - rudic
+  - shernan
+  - tatz-maven
+  events:
+  - ahon-10-day-2
+  - ahon-7-day-2
+  - ahon-8-day-2
+  - bwelta-balentong-6
+  - pakusganay-2
+  - pakusganay-3
+  - pakusganay-4
+  - pakusganay-5
+  - pakusganay-7
+  - zoning-2019
+  head_to_head:
+    cedie:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-2-sixth-threat-vs-cedie
+    mikidee:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-7-day-2-mikidee-vs-sixth-threat
+    fukuda:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-3-fukuda-vs-sixth-threat
+    lhipkram:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-8-day-2-lhipkram-vs-sixth-threat
+    tatz-maven:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-4-sixth-threat-vs-tatz-maven
+    rudic:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-5-sixth-threat-vs-rudic
+    lanzeta:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-2019-lanzeta-vs-sixth-threat
+    poison-13:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-6-sixth-threat-vs-poison-13
+    apekz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-10-day-2-sixth-threat-vs-apekz
+    shernan:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-7-sixth-threat-vs-shernan
+  media:
+    total_views: 50901000
+    videos_with_views: 10
+    avg_duration_seconds: 1671
+    longest_battle_seconds: 2469

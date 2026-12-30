@@ -1,0 +1,38 @@
+id: ahon-13-day-2-g-clown-vs-jr-zero
+rapper_a: g-clown
+rapper_b: jr-zero
+team_a:
+- g-clown
+team_b:
+- jr-zero
+participants:
+- g-clown
+- jr-zero
+event_id: ahon-13-day-2
+event_name: Ahon 13 (Day 2)
+event_date: '2022-12-17'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: g-clown
+loser: jr-zero
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 6G5yQvjWv1I
+  url: https://www.youtube.com/watch?v=6G5yQvjWv1I
+  title: FlipTop - G-Clown vs JR Zero
+  published_at: null
+  view_count: 643000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1539
+  duration_formatted: '25:39'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=6G5yQvjWv1I
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,38 @@
+id: ahon-11-day-1-batas-vs-pistolero
+rapper_a: batas
+rapper_b: pistolero
+team_a:
+- batas
+team_b:
+- pistolero
+participants:
+- batas
+- pistolero
+event_id: ahon-11-day-1
+event_name: Ahon 11 (Day 1)
+event_date: '2020-12-01'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: batas
+loser: pistolero
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: qgSI0jeFbww
+  url: https://www.youtube.com/watch?v=qgSI0jeFbww
+  title: FlipTop - Batas vs Pistolero | HAPPY NEW YEAR!
+  published_at: '2020-12-31T05:39:59-08:00'
+  view_count: 2000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1987
+  duration_formatted: '33:07'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=qgSI0jeFbww
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

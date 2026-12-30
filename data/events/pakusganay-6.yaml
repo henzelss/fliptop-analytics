@@ -1,0 +1,38 @@
+id: pakusganay-6
+name: Pakusganay 6
+event_date: '2019-08-24'
+year: 2019
+location: Venue Na May Garapal na Manager, Prime Square, Torres St., Poblacion District,
+  Metro Davao, Philippines
+division: null
+venue: Venue Na May Garapal na Manager, Prime Square, Torres St., Poblacion District,
+  Metro Davao, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- dopee
+- dosage
+- fukuda
+- gameboy
+- jonas
+- kregga
+- lanzeta
+- maxford
+- n-flowinz
+- onlison
+- rudic
+- sak-maestro
+- sayadd
+- zend-luke
+battle_ids:
+- pakusganay-6-sak-maestro-vs-lanzeta
+- pakusganay-6-kregga-vs-jonas
+- pakusganay-6-sayadd-vs-fukuda
+- pakusganay-6-dosage-vs-zend-luke
+- pakusganay-6-dopee-vs-gameboy
+- pakusganay-6-rudic-vs-onlison
+- pakusganay-6-maxford-vs-n-flowinz
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

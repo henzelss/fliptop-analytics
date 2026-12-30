@@ -1,0 +1,38 @@
+id: second-sight-3-blkd-vs-thike
+rapper_a: blkd
+rapper_b: thike
+team_a:
+- blkd
+team_b:
+- thike
+participants:
+- blkd
+- thike
+event_id: second-sight-3
+event_name: Second Sight 3
+event_date: '2015-03-13'
+battle_format: 1v1
+tournament: Isabuhay 2015
+tournament_round: null
+is_judged: true
+rounds: null
+winner: blkd
+loser: thike
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: PwTaeH0V--4
+  url: https://www.youtube.com/watch?v=PwTaeH0V--4
+  title: FlipTop - BLKD vs Thike @ Isabuhay 2015
+  published_at: '2015-05-22T03:38:37-07:00'
+  view_count: 1400000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1490
+  duration_formatted: '24:50'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=PwTaeH0V--4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

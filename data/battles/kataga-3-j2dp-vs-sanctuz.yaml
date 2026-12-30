@@ -1,0 +1,38 @@
+id: kataga-3-j2dp-vs-sanctuz
+rapper_a: j2dp
+rapper_b: sanctuz
+team_a:
+- j2dp
+team_b:
+- sanctuz
+participants:
+- j2dp
+- sanctuz
+event_id: kataga-3
+event_name: Kataga 3
+event_date: '2016-02-20'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sanctuz
+loser: j2dp
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: AqDHenZCnHM
+  url: https://www.youtube.com/watch?v=AqDHenZCnHM
+  title: FlipTop - J2DP vs Sanctuz
+  published_at: null
+  view_count: 120000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1077
+  duration_formatted: '17:57'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=AqDHenZCnHM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

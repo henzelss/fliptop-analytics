@@ -1,0 +1,54 @@
+id: ahon-batas-vs-fuego
+rapper_a: batas
+rapper_b: fuego
+team_a:
+- batas
+team_b:
+- fuego
+participants:
+- batas
+- fuego
+event_id: ahon
+event_name: Ahon
+event_date: '2010-05-15'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: batas
+loser: fuego
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: Tycr21-NO5s
+  url: https://www.youtube.com/watch?v=Tycr21-NO5s
+  title: FlipTop - Batas vs Fuego pt.1
+  published_at: null
+  view_count: 7600000
+  like_count: null
+  comment_count: null
+  duration_seconds: 924
+  duration_formatted: '15:24'
+  parts:
+  - label: Part 1
+    video_id: Tycr21-NO5s
+    url: https://www.youtube.com/watch?v=Tycr21-NO5s
+    title: FlipTop - Batas vs Fuego pt.1
+    view_count: 4900000
+    duration_seconds: 457
+    duration_formatted: '7:37'
+  - label: Part 2
+    video_id: c4W2A3GdtzM
+    url: https://www.youtube.com/watch?v=c4W2A3GdtzM
+    title: FlipTop - Batas vs Fuego pt.2
+    view_count: 2700000
+    duration_seconds: 467
+    duration_formatted: '7:47'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=c4W2A3GdtzM
+- https://www.youtube.com/watch?v=Tycr21-NO5s
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

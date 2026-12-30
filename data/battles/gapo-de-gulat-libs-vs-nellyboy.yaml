@@ -1,0 +1,38 @@
+id: gapo-de-gulat-libs-vs-nellyboy
+rapper_a: libs
+rapper_b: nellyboy
+team_a:
+- libs
+team_b:
+- nellyboy
+participants:
+- libs
+- nellyboy
+event_id: gapo-de-gulat
+event_name: Gapo de Gulat
+event_date: '2010-10-29'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: libs
+loser: nellyboy
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 14J2y8M6khE
+  url: https://www.youtube.com/watch?v=14J2y8M6khE
+  title: FlipTop - Libs vs NellyBoy
+  published_at: null
+  view_count: 81000
+  like_count: null
+  comment_count: null
+  duration_seconds: 833
+  duration_formatted: '13:53'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=14J2y8M6khE
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

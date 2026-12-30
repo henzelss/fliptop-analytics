@@ -1,0 +1,35 @@
+id: aspakan-5
+name: Aspakan 5
+event_date: '2017-10-20'
+year: 2017
+location: GPP, Mabiga, Mabalacat City, Pampanga, Philippines
+division: null
+venue: GPP, Mabiga, Mabalacat City, Pampanga, Philippines
+tournament: Dos Por Dos 2017
+tournament_results: null
+participating_rappers:
+- dhuski
+- frooz
+- harlem
+- j-king
+- kjap
+- lanzeta
+- lhipkram
+- mocks-wun
+- poison-13
+- rich-flo
+- romano
+- sinio
+- tipsy-d
+- wrathsol
+battle_ids:
+- aspakan-5-sinio-tipsy-d-vs-j-king-romano
+- aspakan-5-frooz-vs-harlem
+- aspakan-5-lanzeta-vs-poison-13
+- aspakan-5-lhipkram-vs-mocks-wun
+- aspakan-5-kjap-vs-wrathsol
+- aspakan-5-dhuski-vs-rich-flo
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

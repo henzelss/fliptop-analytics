@@ -1,0 +1,152 @@
+id: duma
+stage_name: Duma
+real_name: null
+division: Central Luzon
+hometown: Bulacan & Valenzuela
+reppin:
+- Spit2Kill
+- VRAC
+- KLP
+debut_date: '2019-03-22'
+year_joined: 2019
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/duma
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 6
+    verified_battles: 6
+    wins: 2
+    losses: 4
+    draws: 0
+    unknown: 0
+    win_percentage: 33.3
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 1
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 6
+      verified_battles: 6
+      wins: 2
+      losses: 4
+      draws: 0
+      unknown: 0
+      win_percentage: 33.3
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-manila-duma-vs-slockone
+  - second-sight-7-duma-vs-yuniko
+  - ahon-10-day-2-j-blaque-vs-duma
+  - zoning-10-duma-vs-jdee
+  - ahon-11-day-1-duma-vs-supremo
+  - unibersikulo-9-illtimate-vs-duma
+  opponents:
+  - illtimate
+  - j-blaque
+  - jdee
+  - slockone
+  - supremo
+  - yuniko
+  events:
+  - ahon-10-day-2
+  - ahon-11-day-1
+  - second-sight-7
+  - unibersikulo-9
+  - won-minutes-manila
+  - zoning-10
+  head_to_head:
+    slockone:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-manila-duma-vs-slockone
+    yuniko:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-7-duma-vs-yuniko
+    j-blaque:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-10-day-2-j-blaque-vs-duma
+    jdee:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-10-duma-vs-jdee
+    supremo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-11-day-1-duma-vs-supremo
+    illtimate:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-9-illtimate-vs-duma
+  media:
+    total_views: 2176000
+    videos_with_views: 6
+    avg_duration_seconds: 1387
+    longest_battle_seconds: 1580

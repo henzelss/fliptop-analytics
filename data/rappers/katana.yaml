@@ -1,0 +1,215 @@
+id: katana
+stage_name: Katana
+real_name: null
+division: Metro Manila
+hometown: Las Pinas City
+reppin:
+- 7 Heads
+- Notoryus
+- M-Unit
+- Kage
+- LP Thugs
+debut_date: '2024-02-24'
+year_joined: 2024
+titles:
+- Isabuhay 2025 Champion
+source_urls:
+- https://www.fliptop.com.ph/emcees/katana
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 11
+    verified_battles: 11
+    wins: 10
+    losses: 1
+    draws: 0
+    unknown: 0
+    win_percentage: 90.9
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 10
+    longest_loss_streak: 1
+  by_format:
+    1v1:
+      battles: 11
+      verified_battles: 11
+      wins: 10
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 90.9
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 4
+      verified_battles: 4
+      wins: 4
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-2024-luzon-1-katana-vs-crispy-fetus
+  - zoning-17-katana-vs-meraj
+  - bwelta-balentong-11-manda-baliw-vs-katana
+  - ahon-15-day-2-harlem-vs-katana
+  - second-sight-14-katana-vs-3rdy
+  - unibersikulo-13-carlito-vs-katana
+  - bwelta-balentong-12-katana-vs-saint-ice
+  - ahon-16-day-2-lhipkram-vs-katana
+  - second-sight-15-day-2-katana-vs-invictus
+  - gubat-16-katana-vs-j-blaque
+  - ahon-17-day-1-katana-vs-cripli
+  opponents:
+  - 3rdy
+  - cripli
+  - crispy-fetus
+  - harlem
+  - invictus
+  - j-blaque
+  - lhipkram
+  - manda-baliw
+  - meraj
+  - saint-ice
+  - sayadd
+  events:
+  - ahon-15-day-2
+  - ahon-16-day-2
+  - ahon-17-day-1
+  - bwelta-balentong-11
+  - bwelta-balentong-12
+  - gubat-16
+  - second-sight-14
+  - second-sight-15-day-2
+  - unibersikulo-13
+  - won-minutes-2024-luzon-1
+  - zoning-17
+  head_to_head:
+    crispy-fetus:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-2024-luzon-1-katana-vs-crispy-fetus
+    meraj:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-17-katana-vs-meraj
+    manda-baliw:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-11-manda-baliw-vs-katana
+    harlem:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-15-day-2-harlem-vs-katana
+    3rdy:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-14-katana-vs-3rdy
+    sayadd:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-13-carlito-vs-katana
+    saint-ice:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-12-katana-vs-saint-ice
+    lhipkram:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-16-day-2-lhipkram-vs-katana
+    invictus:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-15-day-2-katana-vs-invictus
+    j-blaque:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-16-katana-vs-j-blaque
+    cripli:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-1-katana-vs-cripli
+  media:
+    total_views: 15441000
+    videos_with_views: 10
+    avg_duration_seconds: 2304
+    longest_battle_seconds: 3239

@@ -1,0 +1,38 @@
+id: unibersikulo-dello-vs-righteous1
+rapper_a: dello
+rapper_b: righteous1
+team_a:
+- dello
+team_b:
+- righteous1
+participants:
+- dello
+- righteous1
+event_id: unibersikulo
+event_name: Unibersikulo
+event_date: '2012-07-31'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: dello
+loser: righteous1
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: PORH660oHFA
+  url: https://www.youtube.com/watch?v=PORH660oHFA
+  title: FlipTop - Dello vs Righteous1
+  published_at: null
+  view_count: 10000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1387
+  duration_formatted: '23:07'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=PORH660oHFA
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

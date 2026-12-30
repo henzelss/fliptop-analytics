@@ -1,0 +1,38 @@
+id: kataga-3-damsa-vs-left-eye-blind
+rapper_a: damsa
+rapper_b: left-eye-blind
+team_a:
+- damsa
+team_b:
+- left-eye-blind
+participants:
+- damsa
+- left-eye-blind
+event_id: kataga-3
+event_name: Kataga 3
+event_date: '2016-02-20'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: left-eye-blind
+loser: damsa
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: uQsh1UgnI6Q
+  url: https://www.youtube.com/watch?v=uQsh1UgnI6Q
+  title: FlipTop - Damsa vs Left Eye Blind
+  published_at: null
+  view_count: 277000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1439
+  duration_formatted: '23:59'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=uQsh1UgnI6Q
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

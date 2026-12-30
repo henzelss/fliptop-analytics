@@ -1,0 +1,54 @@
+id: grain-assault-prot-g-vs-fuego
+rapper_a: prot-g
+rapper_b: fuego
+team_a:
+- prot-g
+team_b:
+- fuego
+participants:
+- prot-g
+- fuego
+event_id: grain-assault
+event_name: Grain Assault
+event_date: '2010-02-06'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: prot-g
+loser: fuego
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: DFiv3v33Be8
+  url: https://www.youtube.com/watch?v=DFiv3v33Be8
+  title: FlipTop - Fuego vs Protege pt. 1
+  published_at: null
+  view_count: 2349000
+  like_count: null
+  comment_count: null
+  duration_seconds: 794
+  duration_formatted: '13:14'
+  parts:
+  - label: Part 1
+    video_id: DFiv3v33Be8
+    url: https://www.youtube.com/watch?v=DFiv3v33Be8
+    title: FlipTop - Fuego vs Protege pt. 1
+    view_count: 1600000
+    duration_seconds: 353
+    duration_formatted: '5:53'
+  - label: Part 2
+    video_id: kNdpJws4YkE
+    url: https://www.youtube.com/watch?v=kNdpJws4YkE
+    title: FlipTop - Fuego vs Protege pt. 2
+    view_count: 749000
+    duration_seconds: 441
+    duration_formatted: '7:21'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=kNdpJws4YkE
+- https://www.youtube.com/watch?v=DFiv3v33Be8
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

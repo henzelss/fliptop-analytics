@@ -1,0 +1,38 @@
+id: second-sight-6-abra-vs-poison-13
+rapper_a: abra
+rapper_b: poison-13
+team_a:
+- abra
+team_b:
+- poison-13
+participants:
+- abra
+- poison-13
+event_id: second-sight-6
+event_name: Second Sight 6
+event_date: '2018-03-16'
+battle_format: 1v1
+tournament: Isabuhay 2018
+tournament_round: null
+is_judged: true
+rounds: null
+winner: abra
+loser: poison-13
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 8ojejswb3Lw
+  url: https://www.youtube.com/watch?v=8ojejswb3Lw
+  title: FlipTop - Abra vs Poison13 @ Isabuhay 2018
+  published_at: null
+  view_count: 6800000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1576
+  duration_formatted: '26:16'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=8ojejswb3Lw
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

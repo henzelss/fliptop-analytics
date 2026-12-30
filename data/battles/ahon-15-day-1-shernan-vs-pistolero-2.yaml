@@ -1,0 +1,38 @@
+id: ahon-15-day-1-shernan-vs-pistolero-2
+rapper_a: shernan
+rapper_b: pistolero
+team_a:
+- shernan
+team_b:
+- pistolero
+participants:
+- shernan
+- pistolero
+event_id: ahon-15-day-1
+event_name: Ahon 15 (Day 1)
+event_date: '2024-12-20'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: pistolero
+loser: shernan
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: q9iupo8MrQE
+  url: https://www.youtube.com/watch?v=q9iupo8MrQE
+  title: FlipTop - Shernan vs Pistolero
+  published_at: null
+  view_count: 2600000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2422
+  duration_formatted: '40:22'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=q9iupo8MrQE
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

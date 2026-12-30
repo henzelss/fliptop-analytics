@@ -1,0 +1,35 @@
+id: rapollo-mindfields-2025
+name: Rapollo Mindfields 2025
+event_date: '2025-06-27'
+year: 2025
+location: Apollo Sports Bar, Insular Square, Tabok, Mandaue City, Metro Cebu, Philippines
+division: null
+venue: Apollo Sports Bar, Insular Square, Tabok, Mandaue City, Metro Cebu, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- asjo
+- bwayn
+- chris-ace
+- dee
+- gl
+- heinskill
+- ivar
+- j-blaque
+- lawrence
+- lil-strocks
+- loco
+- loon
+- omerta
+- shydo
+battle_ids:
+- rapollo-mindfields-2025-sinagtala-vs-1ce-water
+- rapollo-mindfields-2025-bwayn-shydo-vs-heinskill-omerta
+- rapollo-mindfields-2025-loco-vs-dee
+- rapollo-mindfields-2025-lil-strocks-vs-chris-ace
+- rapollo-mindfields-2025-ivar-vs-asjo
+- rapollo-mindfields-2025-loon-vs-lawrence
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

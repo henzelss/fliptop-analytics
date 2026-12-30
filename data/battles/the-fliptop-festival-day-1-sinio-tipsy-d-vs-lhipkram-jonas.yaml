@@ -1,0 +1,42 @@
+id: the-fliptop-festival-day-1-sinio-tipsy-d-vs-lhipkram-jonas
+rapper_a: Sinio / Tipsy D
+rapper_b: Lhipkram / Jonas
+team_a: &id002
+- sinio
+- tipsy-d
+team_b: &id001
+- lhipkram
+- jonas
+participants:
+- sinio
+- tipsy-d
+- lhipkram
+- jonas
+event_id: the-fliptop-festival-day-1
+event_name: The FlipTop Festival (Day 1)
+event_date: '2020-02-07'
+battle_format: 2v2
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: PDcdQ2Ct3XA
+  url: https://www.youtube.com/watch?v=PDcdQ2Ct3XA
+  title: FlipTop - Sinio/Tipsy D vs Jonas/Lhipkram @ The FlipTop Festival
+  published_at: '2020-04-18T05:51:05-07:00'
+  view_count: 8000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2574
+  duration_formatted: '42:54'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=PDcdQ2Ct3XA
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

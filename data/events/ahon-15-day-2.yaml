@@ -1,0 +1,40 @@
+id: ahon-15-day-2
+name: Ahon 15 (Day 2)
+event_date: '2024-12-21'
+year: 2024
+location: The Tent, Gatchalian Drive, Las Pinas City, Metro Manila, Philippines
+division: null
+venue: The Tent, Gatchalian Drive, Las Pinas City, Metro Manila, Philippines
+tournament: Isabuhay 2024
+tournament_results: null
+participating_rappers:
+- atoms
+- batang-rebelde
+- caspher
+- cygnus
+- frooz
+- gl
+- goriong-talas
+- harlem
+- hazky
+- hespero
+- jonas
+- katana
+- m-zhayt
+- poison-13
+- tipsy-d
+- vitrum
+- zend-luke
+battle_ids:
+- ahon-15-day-2-gl-vs-vitrum
+- ahon-15-day-2-m-zhayt-vs-tipsy-d
+- ahon-15-day-2-frooz-vs-m-zhayt
+- ahon-15-day-2-hazky-vs-batang-rebelde
+- ahon-15-day-2-caspher-hespero-vs-atoms-cygnus
+- ahon-15-day-2-jonas-vs-zend-luke
+- ahon-15-day-2-poison-13-vs-goriong-talas
+- ahon-15-day-2-harlem-vs-katana
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

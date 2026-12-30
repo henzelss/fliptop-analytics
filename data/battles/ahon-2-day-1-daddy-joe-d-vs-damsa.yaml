@@ -1,0 +1,28 @@
+id: ahon-2-day-1-daddy-joe-d-vs-damsa
+rapper_a: daddy-joe-d
+rapper_b: damsa
+team_a:
+- daddy-joe-d
+team_b:
+- damsa
+participants:
+- daddy-joe-d
+- damsa
+event_id: ahon-2-day-1
+event_name: Ahon 2 (Day 1)
+event_date: '2011-07-01'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: daddy-joe-d
+loser: damsa
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

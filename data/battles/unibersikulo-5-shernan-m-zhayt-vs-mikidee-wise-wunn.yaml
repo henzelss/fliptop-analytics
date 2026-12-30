@@ -1,0 +1,42 @@
+id: unibersikulo-5-shernan-m-zhayt-vs-mikidee-wise-wunn
+rapper_a: Shernan / M Zhayt
+rapper_b: Mikidee / Wise Wunn
+team_a: &id001
+- shernan
+- m-zhayt
+team_b: &id002
+- mikidee
+- wise-wunn
+participants:
+- shernan
+- m-zhayt
+- mikidee
+- wise-wunn
+event_id: unibersikulo-5
+event_name: Unibersikulo 5
+event_date: '2017-03-25'
+battle_format: 2v2
+tournament: Dos Por Dos 2017
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: FgMbIGCzVTM
+  url: https://www.youtube.com/watch?v=FgMbIGCzVTM
+  title: FlipTop - Shernan/M Zhayt vs Mikidee/Wise Wunn @ DosPorDos 2017
+  published_at: null
+  view_count: 3900000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2196
+  duration_formatted: '36:36'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=FgMbIGCzVTM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

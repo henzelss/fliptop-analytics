@@ -1,0 +1,28 @@
+id: ahon-6-day-3-akt-vs-maxford
+rapper_a: akt
+rapper_b: maxford
+team_a:
+- akt
+team_b:
+- maxford
+participants:
+- akt
+- maxford
+event_id: ahon-6-day-3
+event_name: Ahon 6 (Day 3)
+event_date: '2015-12-13'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: false
+rounds: null
+winner: null
+loser: null
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: No show

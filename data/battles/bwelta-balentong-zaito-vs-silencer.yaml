@@ -1,0 +1,38 @@
+id: bwelta-balentong-zaito-vs-silencer
+rapper_a: zaito
+rapper_b: silencer
+team_a:
+- zaito
+team_b:
+- silencer
+participants:
+- zaito
+- silencer
+event_id: bwelta-balentong
+event_name: Bwelta Balentong
+event_date: '2010-07-17'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: zaito
+loser: silencer
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: abu-X3HuLDQ
+  url: https://www.youtube.com/watch?v=abu-X3HuLDQ
+  title: FlipTop - Zaito vs Silencer
+  published_at: '2010-10-22T07:59:34-07:00'
+  view_count: 5400000
+  like_count: null
+  comment_count: null
+  duration_seconds: 890
+  duration_formatted: '14:50'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=abu-X3HuLDQ
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

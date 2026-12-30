@@ -1,0 +1,38 @@
+id: zoning-ranieboy-vs-notorious
+rapper_a: ranieboy
+rapper_b: notorious
+team_a:
+- ranieboy
+team_b:
+- notorious
+participants:
+- ranieboy
+- notorious
+event_id: zoning
+event_name: Zoning
+event_date: '2011-10-22'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: notorious
+loser: ranieboy
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: WId4h046LGM
+  url: https://www.youtube.com/watch?v=WId4h046LGM
+  title: FlipTop - Ranieboy vs Notorious
+  published_at: '2011-06-18T21:29:56-07:00'
+  view_count: 221000
+  like_count: null
+  comment_count: null
+  duration_seconds: 916
+  duration_formatted: '15:16'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=WId4h046LGM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

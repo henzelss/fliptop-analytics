@@ -1,0 +1,38 @@
+id: won-minutes-davao-2-plaridhel-vs-placz
+rapper_a: plaridhel
+rapper_b: placz
+team_a:
+- plaridhel
+team_b:
+- placz
+participants:
+- plaridhel
+- placz
+event_id: won-minutes-davao-2
+event_name: Won Minutes (Davao) 2
+event_date: '2019-08-23'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: plaridhel
+loser: placz
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: lStuw3Oe-w4
+  url: https://www.youtube.com/watch?v=lStuw3Oe-w4
+  title: FlipTop - Plaridhel vs Placz
+  published_at: '2019-09-22T05:49:24-07:00'
+  view_count: 215000
+  like_count: null
+  comment_count: null
+  duration_seconds: 751
+  duration_formatted: '12:31'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=lStuw3Oe-w4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

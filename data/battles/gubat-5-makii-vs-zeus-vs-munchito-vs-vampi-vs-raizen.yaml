@@ -1,0 +1,43 @@
+id: gubat-5-makii-vs-zeus-vs-munchito-vs-vampi-vs-raizen
+rapper_a: Makii
+rapper_b: Zeus
+team_a: []
+team_b: []
+participants:
+- makii
+- zeus
+- munchito
+- vampi
+- raizen
+event_id: gubat-5
+event_name: Gubat 5
+event_date: '2016-09-24'
+battle_format: royal_rumble
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: vampi
+loser:
+- makii
+- zeus
+- munchito
+- raizen
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: NBvfITbgVVk
+  url: https://www.youtube.com/watch?v=NBvfITbgVVk
+  title: FlipTop - Makii vs Zeus vs Munchito vs Vampi vs Raizen - Royal Rumble
+  published_at: null
+  view_count: 289000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2223
+  duration_formatted: '37:03'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=NBvfITbgVVk
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

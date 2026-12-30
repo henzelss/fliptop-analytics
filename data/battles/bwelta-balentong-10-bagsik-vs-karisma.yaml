@@ -1,0 +1,38 @@
+id: bwelta-balentong-10-bagsik-vs-karisma
+rapper_a: bagsik
+rapper_b: karisma
+team_a:
+- bagsik
+team_b:
+- karisma
+participants:
+- bagsik
+- karisma
+event_id: bwelta-balentong-10
+event_name: Bwelta Balentong 10
+event_date: '2023-10-07'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: bagsik
+loser: karisma
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 4hDKK1pfx4o
+  url: https://www.youtube.com/watch?v=4hDKK1pfx4o
+  title: FlipTop - Bagsik vs Karisma
+  published_at: null
+  view_count: 720000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2353
+  duration_formatted: '39:13'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=4hDKK1pfx4o
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

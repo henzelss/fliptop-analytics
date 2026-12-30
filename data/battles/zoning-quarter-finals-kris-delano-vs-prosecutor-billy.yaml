@@ -1,0 +1,38 @@
+id: zoning-quarter-finals-kris-delano-vs-prosecutor-billy
+rapper_a: kris-delano
+rapper_b: prosecutor-billy
+team_a:
+- kris-delano
+team_b:
+- prosecutor-billy
+participants:
+- kris-delano
+- prosecutor-billy
+event_id: zoning-quarter-finals
+event_name: Zoning Quarter Finals
+event_date: '2014-09-30'
+battle_format: 1v1
+tournament: Isabuhay 2014
+tournament_round: null
+is_judged: true
+rounds: null
+winner: kris-delano
+loser: prosecutor-billy
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 7zTePLcK0gE
+  url: https://www.youtube.com/watch?v=7zTePLcK0gE
+  title: FlipTop - Kris Delano vs Prosecutor Billy @ Isabuhay Tournament 2
+  published_at: null
+  view_count: 229000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1301
+  duration_formatted: '21:41'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=7zTePLcK0gE
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

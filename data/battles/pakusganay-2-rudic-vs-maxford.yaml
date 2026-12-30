@@ -1,0 +1,38 @@
+id: pakusganay-2-rudic-vs-maxford
+rapper_a: rudic
+rapper_b: maxford
+team_a:
+- rudic
+team_b:
+- maxford
+participants:
+- rudic
+- maxford
+event_id: pakusganay-2
+event_name: Pakusganay 2
+event_date: '2016-07-16'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: maxford
+loser: rudic
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 86YkNfkWM6E
+  url: https://www.youtube.com/watch?v=86YkNfkWM6E
+  title: FlipTop - Rudic vs Maxford
+  published_at: null
+  view_count: 326000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1590
+  duration_formatted: '26:30'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=86YkNfkWM6E
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

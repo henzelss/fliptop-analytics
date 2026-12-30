@@ -1,0 +1,384 @@
+id: bagsik
+stage_name: Bagsik
+real_name: null
+division: Central Luzon
+hometown: Marilo, Bulacan
+reppin:
+- Archive
+- Madspit
+- High Clasz Entertainment
+debut_date: '2019-03-22'
+year_joined: 2019
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/bagsik
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 17
+    verified_battles: 16
+    wins: 2
+    losses: 14
+    draws: 0
+    unknown: 0
+    win_percentage: 12.5
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 1
+    longest_loss_streak: 11
+  by_format:
+    1v1:
+      battles: 14
+      verified_battles: 14
+      wins: 2
+      losses: 12
+      draws: 0
+      unknown: 0
+      win_percentage: 14.3
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 2
+      verified_battles: 2
+      wins: 0
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    tournament:
+      battles: 3
+      verified_battles: 3
+      wins: 0
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-manila-luxuria-vs-bagsik
+  - second-sight-8-bagsik-vs-vitrum
+  - bwelta-balentong-7-day-1-bagsik-vs-one-lie-ace
+  - ahon-11-day-2-bagsik-vs-c-quence
+  - second-sight-9-apekz-vs-bagsik
+  - unibersikulo-9-cnine-vs-bagsik
+  - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+  - ahon-12-day-2-bagsik-vs-castillo
+  - second-sight-10-bagsik-vs-prince-rhyme
+  - unibersikulo-11-bagsik-vs-manda-baliw
+  - ahon-13-day-2-sur-henyo-vs-kregga-vs-batang-rebelde-vs-lil-strocks-vs-bagsik
+  - pakusganay-7-plaridhel-vs-bagsik
+  - bwelta-balentong-10-bagsik-vs-karisma
+  - ahon-14-day-1-sirdeo-vs-bagsik
+  - zoning-21-bagsik-vs-cygnus
+  - ahon-16-day-1-gl-vs-keelan-vs-3rdy-vs-bagsik-vs-atoms
+  - second-sight-15-day-2-shehyee-vs-bagsik
+  opponents:
+  - 3rdy
+  - apekz
+  - arma
+  - atoms
+  - batang-rebelde
+  - c-quence
+  - castillo
+  - cnine
+  - cygnus
+  - damsa
+  - gl
+  - karisma
+  - keelan
+  - kregga
+  - lil-strocks
+  - luxuria
+  - m-zhayt
+  - manda-baliw
+  - one-lie-ace
+  - plaridhel
+  - prince-rhyme
+  - shehyee
+  - sirdeo
+  - slockone
+  - sur-henyo
+  - vitrum
+  - zaito
+  events:
+  - ahon-11-day-2
+  - ahon-12-day-2
+  - ahon-13-day-2
+  - ahon-14-day-1
+  - ahon-16-day-1
+  - bwelta-balentong-10
+  - bwelta-balentong-7-day-1
+  - pakusganay-7
+  - second-sight-10
+  - second-sight-15-day-2
+  - second-sight-8
+  - second-sight-9
+  - unibersikulo-10
+  - unibersikulo-11
+  - unibersikulo-9
+  - won-minutes-manila
+  - zoning-21
+  head_to_head:
+    luxuria:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - won-minutes-manila-luxuria-vs-bagsik
+    vitrum:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-8-bagsik-vs-vitrum
+    one-lie-ace:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-7-day-1-bagsik-vs-one-lie-ace
+    c-quence:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-11-day-2-bagsik-vs-c-quence
+    apekz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-9-apekz-vs-bagsik
+    cnine:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-9-cnine-vs-bagsik
+    zaito:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    damsa:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    slockone:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    m-zhayt:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    arma:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    castillo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-12-day-2-bagsik-vs-castillo
+    prince-rhyme:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-10-bagsik-vs-prince-rhyme
+    manda-baliw:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-11-bagsik-vs-manda-baliw
+    sur-henyo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-2-sur-henyo-vs-kregga-vs-batang-rebelde-vs-lil-strocks-vs-bagsik
+    kregga:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-2-sur-henyo-vs-kregga-vs-batang-rebelde-vs-lil-strocks-vs-bagsik
+    batang-rebelde:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-2-sur-henyo-vs-kregga-vs-batang-rebelde-vs-lil-strocks-vs-bagsik
+    lil-strocks:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-2-sur-henyo-vs-kregga-vs-batang-rebelde-vs-lil-strocks-vs-bagsik
+    plaridhel:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-7-plaridhel-vs-bagsik
+    karisma:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-10-bagsik-vs-karisma
+    sirdeo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-14-day-1-sirdeo-vs-bagsik
+    cygnus:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-21-bagsik-vs-cygnus
+    gl:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-1-gl-vs-keelan-vs-3rdy-vs-bagsik-vs-atoms
+    keelan:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-1-gl-vs-keelan-vs-3rdy-vs-bagsik-vs-atoms
+    3rdy:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-1-gl-vs-keelan-vs-3rdy-vs-bagsik-vs-atoms
+    atoms:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-1-gl-vs-keelan-vs-3rdy-vs-bagsik-vs-atoms
+    shehyee:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-15-day-2-shehyee-vs-bagsik
+  media:
+    total_views: 15104000
+    videos_with_views: 17
+    avg_duration_seconds: 2159
+    longest_battle_seconds: 3788

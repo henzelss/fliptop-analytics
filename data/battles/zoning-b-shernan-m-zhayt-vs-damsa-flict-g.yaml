@@ -1,0 +1,42 @@
+id: zoning-b-shernan-m-zhayt-vs-damsa-flict-g
+rapper_a: Shernan / M Zhayt
+rapper_b: Damsa / Flict-G
+team_a: &id001
+- shernan
+- m-zhayt
+team_b: &id002
+- damsa
+- flict-g
+participants:
+- shernan
+- m-zhayt
+- damsa
+- flict-g
+event_id: zoning-b
+event_name: Zoning (B)
+event_date: '2017-10-13'
+battle_format: 2v2
+tournament: Dos Por Dos 2017
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 4C-cytF1OzM
+  url: https://www.youtube.com/watch?v=4C-cytF1OzM
+  title: FlipTop - Shernan/M Zhayt vs Flict-G/Damsa @ DosPorDos 2017 Semifinals
+  published_at: '2017-11-30T04:12:27-08:00'
+  view_count: 7600000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2156
+  duration_formatted: '35:56'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=4C-cytF1OzM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

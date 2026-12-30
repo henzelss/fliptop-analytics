@@ -1,0 +1,48 @@
+id: ahon-13-day-1
+name: Ahon 13 (Day 1)
+event_date: '2022-12-16'
+year: 2022
+location: FlipTop Warehouse, Maclang corner P. Guevarra, San Juan City. Philippines
+division: null
+venue: FlipTop Warehouse, Maclang corner P. Guevarra, San Juan City. Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- abra
+- apoc
+- asser
+- c-quence
+- castillo
+- cnine
+- ej-power
+- gameboy
+- gl
+- hazky
+- lhipkram
+- manda-baliw
+- marshall-bonifacio
+- mastafeat
+- pareng-elbiz
+- plaridhel
+- poison-13
+- prince-rhyme
+- shernan
+- sirdeo
+- zaito
+- zaki
+- zend-luke
+battle_ids:
+- ahon-13-day-1-abra-vs-ej-power
+- ahon-13-day-1-gl-vs-marshall-bonifacio
+- ahon-13-day-1-poison-13-vs-zend-luke
+- ahon-13-day-1-shernan-vs-mastafeat
+- ahon-13-day-1-zaito-vs-c-quence-vs-cnine-vs-prince-rhyme-vs-castillo
+- ahon-13-day-1-pareng-elbiz-vs-asser
+- ahon-13-day-1-hazky-vs-sirdeo
+- ahon-13-day-1-zaki-vs-plaridhel
+- ahon-13-day-1-manda-baliw-vs-gameboy
+- ahon-13-day-1-lhipkram-vs-apoc
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

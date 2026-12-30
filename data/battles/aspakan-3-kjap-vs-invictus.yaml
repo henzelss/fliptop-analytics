@@ -1,0 +1,38 @@
+id: aspakan-3-kjap-vs-invictus
+rapper_a: kjap
+rapper_b: invictus
+team_a:
+- kjap
+team_b:
+- invictus
+participants:
+- kjap
+- invictus
+event_id: aspakan-3
+event_name: Aspakan 3
+event_date: '2015-10-10'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: invictus
+loser: kjap
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: vbFHdcAOUQI
+  url: https://www.youtube.com/watch?v=vbFHdcAOUQI
+  title: FlipTop - KJap vs Invictus
+  published_at: null
+  view_count: 305000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1080
+  duration_formatted: '18:00'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=vbFHdcAOUQI
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

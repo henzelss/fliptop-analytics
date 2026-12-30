@@ -1,0 +1,44 @@
+id: ahon-13-day-1-zaito-vs-c-quence-vs-cnine-vs-prince-rhyme-vs-castillo
+rapper_a: Zaito
+rapper_b: C-Quence
+team_a: []
+team_b: []
+participants:
+- zaito
+- c-quence
+- cnine
+- prince-rhyme
+- castillo
+event_id: ahon-13-day-1
+event_name: Ahon 13 (Day 1)
+event_date: '2022-12-16'
+battle_format: royal_rumble
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: cnine
+loser:
+- zaito
+- c-quence
+- prince-rhyme
+- castillo
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: bItSfnf-wmM
+  url: https://www.youtube.com/watch?v=bItSfnf-wmM
+  title: FlipTop - Zaito vs C-Quence vs CNine vs Prince Rhyme vs Castillo  *Royal
+    Rumble*
+  published_at: null
+  view_count: 3600000
+  like_count: null
+  comment_count: null
+  duration_seconds: 3070
+  duration_formatted: '51:10'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=bItSfnf-wmM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

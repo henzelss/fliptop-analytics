@@ -1,0 +1,92 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: FlipTop Rapper Record
+type: object
+required:
+  - id
+  - stage_name
+  - real_name
+  - division
+  - debut_date
+  - source_urls
+  - collected_at
+  - verification_status
+properties:
+  id:
+    type: string
+    pattern: "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+  stage_name:
+    type: string
+    minLength: 1
+  previous_names:
+    type: array
+    items:
+      type: string
+  alter_egos:
+    type: array
+    items:
+      type: string
+  real_name:
+    type: ["string", "null"]
+  division:
+    type: ["string", "null"]
+  hometown:
+    type: ["string", "null"]
+  reppin:
+    type: array
+    items:
+      type: string
+  debut_date:
+    type: ["string", "null"]
+  year_joined:
+    type: ["integer", "null"]
+  titles:
+    type: array
+    items:
+      type: string
+  source_urls:
+    type: array
+    minItems: 1
+    items:
+      type: string
+  collected_at:
+    type: string
+  verification_status:
+    type: string
+    enum: ["verified", "unverified", "conflicting", "unknown"]
+  statistics:
+    type: object
+    properties:
+      overall:
+        type: object
+        properties:
+          battles: { type: integer }
+          verified_battles: { type: integer }
+          wins: { type: integer }
+          losses: { type: integer }
+          draws: { type: integer }
+          unknown: { type: integer }
+          win_percentage: { type: ["number", "null"] }
+          current_win_streak: { type: integer }
+          current_loss_streak: { type: integer }
+          longest_win_streak: { type: integer }
+          longest_loss_streak: { type: integer }
+      by_format:
+        type: object
+      battle_ids:
+        type: array
+        items: { type: string }
+      opponents:
+        type: array
+        items: { type: string }
+      events:
+        type: array
+        items: { type: string }
+      head_to_head:
+        type: object
+      media:
+        type: object
+        properties:
+          total_views: { type: integer }
+          videos_with_views: { type: integer }
+          avg_duration_seconds: { type: ["integer", "null"] }
+          longest_battle_seconds: { type: ["integer", "null"] }

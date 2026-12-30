@@ -1,0 +1,36 @@
+id: bwelta-balentong-9
+name: Bwelta Balentong 9
+event_date: '2022-09-03'
+year: 2022
+location: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+division: null
+venue: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+tournament: Isabuhay 2022
+tournament_results: null
+participating_rappers:
+- castillo
+- cnine
+- damsa
+- goriong-talas
+- harlem
+- illtimate
+- jdee
+- jr-zero
+- lil-strocks
+- luxuria
+- pareng-elbiz
+- pistolero
+- poison-13
+- slockone
+battle_ids:
+- bwelta-balentong-9-pistolero-vs-castillo
+- bwelta-balentong-9-poison-13-vs-pareng-elbiz
+- bwelta-balentong-9-goriong-talas-vs-jdee
+- bwelta-balentong-9-harlem-vs-luxuria
+- bwelta-balentong-9-slockone-vs-lil-strocks
+- bwelta-balentong-9-jr-zero-vs-illtimate
+- bwelta-balentong-9-damsa-vs-cnine
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

@@ -1,0 +1,38 @@
+id: second-sight-4-damsa-vs-jonas
+rapper_a: damsa
+rapper_b: jonas
+team_a:
+- damsa
+team_b:
+- jonas
+participants:
+- damsa
+- jonas
+event_id: second-sight-4
+event_name: Second Sight 4
+event_date: '2016-05-07'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: jonas
+loser: damsa
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: BgbcyhISlmw
+  url: https://www.youtube.com/watch?v=BgbcyhISlmw
+  title: FlipTop - Damsa vs Jonas
+  published_at: null
+  view_count: 1500000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1514
+  duration_formatted: '25:14'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=BgbcyhISlmw
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

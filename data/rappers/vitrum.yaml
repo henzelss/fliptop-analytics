@@ -1,0 +1,334 @@
+id: vitrum
+stage_name: Vitrum
+real_name: null
+division: Calabarzon
+hometown: Cavite/Mandaluyong
+reppin:
+- Manipesto
+- Tabakk
+- Ingay Likha
+debut_date: '2019-03-22'
+year_joined: 2019
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/vitrum
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 21
+    verified_battles: 21
+    wins: 9
+    losses: 12
+    draws: 0
+    unknown: 0
+    win_percentage: 42.9
+    current_win_streak: 0
+    current_loss_streak: 5
+    longest_win_streak: 4
+    longest_loss_streak: 5
+  by_format:
+    1v1:
+      battles: 19
+      verified_battles: 19
+      wins: 8
+      losses: 11
+      draws: 0
+      unknown: 0
+      win_percentage: 42.1
+    2v2:
+      battles: 2
+      verified_battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 6
+      verified_battles: 6
+      wins: 4
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 66.7
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-manila-illtimate-vs-vitrum
+  - second-sight-8-bagsik-vs-vitrum
+  - bwelta-balentong-7-day-2-k-ram-vs-vitrum
+  - second-sight-9-vitrum-vs-onaks
+  - bwelta-balentong-8-goriong-talas-vs-vitrum
+  - zoning-13-sirdeo-vs-vitrum
+  - unibersikulo-10-vitrum-illtimate-vs-arma-castillo
+  - ahon-12-day-2-vitrum-vs-pen-pluma
+  - zoning-14-prince-rhyme-vs-vitrum
+  - ahon-13-day-2-k-ram-slockone-vs-vitrum-illtimate
+  - second-sight-11-manda-baliw-vs-vitrum
+  - bwelta-balentong-10-vitrum-vs-ruffian
+  - ahon-14-day-1-jdee-vs-vitrum
+  - second-sight-12-marshall-bonifacio-vs-vitrum
+  - zoning-17-g-clown-vs-vitrum
+  - bwelta-balentong-11-slockone-vs-vitrum
+  - ahon-15-day-2-gl-vs-vitrum
+  - gubat-15-j-blaque-vs-vitrum
+  - ahon-16-day-2-ej-power-vs-vitrum
+  - second-sight-15-day-1-vitrum-vs-zend-luke
+  - ahon-17-day-1-vitrum-vs-empithri
+  opponents:
+  - arma
+  - bagsik
+  - castillo
+  - ej-power
+  - empithri
+  - g-clown
+  - gl
+  - goriong-talas
+  - illtimate
+  - j-blaque
+  - jdee
+  - k-ram
+  - manda-baliw
+  - marshall-bonifacio
+  - onaks
+  - pen-pluma
+  - prince-rhyme
+  - ruffian
+  - sirdeo
+  - slockone
+  - zend-luke
+  events:
+  - ahon-12-day-2
+  - ahon-13-day-2
+  - ahon-14-day-1
+  - ahon-15-day-2
+  - ahon-16-day-2
+  - ahon-17-day-1
+  - bwelta-balentong-10
+  - bwelta-balentong-11
+  - bwelta-balentong-7-day-2
+  - bwelta-balentong-8
+  - gubat-15
+  - second-sight-11
+  - second-sight-12
+  - second-sight-15-day-1
+  - second-sight-8
+  - second-sight-9
+  - unibersikulo-10
+  - won-minutes-manila
+  - zoning-13
+  - zoning-14
+  - zoning-17
+  head_to_head:
+    illtimate:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - won-minutes-manila-illtimate-vs-vitrum
+    bagsik:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-8-bagsik-vs-vitrum
+    k-ram:
+      battles: 2
+      wins: 0
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-7-day-2-k-ram-vs-vitrum
+      - ahon-13-day-2-k-ram-slockone-vs-vitrum-illtimate
+    onaks:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-9-vitrum-vs-onaks
+    goriong-talas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-8-goriong-talas-vs-vitrum
+    sirdeo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-13-sirdeo-vs-vitrum
+    arma:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-10-vitrum-illtimate-vs-arma-castillo
+    castillo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-10-vitrum-illtimate-vs-arma-castillo
+    pen-pluma:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-12-day-2-vitrum-vs-pen-pluma
+    prince-rhyme:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-14-prince-rhyme-vs-vitrum
+    slockone:
+      battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+      battle_ids:
+      - ahon-13-day-2-k-ram-slockone-vs-vitrum-illtimate
+      - bwelta-balentong-11-slockone-vs-vitrum
+    manda-baliw:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-11-manda-baliw-vs-vitrum
+    ruffian:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-10-vitrum-vs-ruffian
+    jdee:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-14-day-1-jdee-vs-vitrum
+    marshall-bonifacio:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-12-marshall-bonifacio-vs-vitrum
+    g-clown:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-17-g-clown-vs-vitrum
+    gl:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-15-day-2-gl-vs-vitrum
+    j-blaque:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-15-j-blaque-vs-vitrum
+    ej-power:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-2-ej-power-vs-vitrum
+    zend-luke:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-15-day-1-vitrum-vs-zend-luke
+    empithri:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-1-vitrum-vs-empithri
+  media:
+    total_views: 22727000
+    videos_with_views: 20
+    avg_duration_seconds: 2036
+    longest_battle_seconds: 3300

@@ -1,0 +1,36 @@
+id: zoning-19
+name: Zoning 19
+event_date: '2025-05-31'
+year: 2025
+location: The TakeOver Lounge, Pop Up, Katipunan, Quezon City, Philippines
+division: null
+venue: The TakeOver Lounge, Pop Up, Katipunan, Quezon City, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- andros
+- antonym
+- atoms
+- bisente
+- blzr
+- cnine
+- cygnus
+- dave-denver
+- jawz
+- lord-manuel
+- sensei
+- shaboy
+- sickreto
+- supremo
+battle_ids:
+- zoning-19-cnine-vs-cygnus
+- zoning-19-shaboy-vs-bisente
+- zoning-19-blzr-vs-antonym
+- zoning-19-jawz-vs-lord-manuel
+- zoning-19-sensei-vs-andros
+- zoning-19-dave-denver-vs-supremo
+- zoning-19-atoms-vs-sickreto
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

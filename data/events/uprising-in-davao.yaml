@@ -1,0 +1,18 @@
+id: uprising-in-davao
+name: Uprising in Davao
+event_date: '2014-11-23'
+year: 2014
+location: Sound Box Bar, Davao City, Metro Davao, Philippines
+division: null
+venue: Sound Box Bar, Davao City, Metro Davao, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- kregga
+- nikki
+battle_ids:
+- uprising-in-davao-kregga-vs-nikki
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

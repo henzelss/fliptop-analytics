@@ -1,0 +1,38 @@
+id: won-minutes-cebu-2-barbarian-vs-zinntax
+rapper_a: barbarian
+rapper_b: zinntax
+team_a:
+- barbarian
+team_b:
+- zinntax
+participants:
+- barbarian
+- zinntax
+event_id: won-minutes-cebu-2
+event_name: Won Minutes (Cebu) 2
+event_date: '2019-09-27'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: barbarian
+loser: zinntax
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: L5KUQvOa-0Y
+  url: https://www.youtube.com/watch?v=L5KUQvOa-0Y
+  title: FlipTop - Barbarian vs Zinntax
+  published_at: null
+  view_count: 49000
+  like_count: null
+  comment_count: null
+  duration_seconds: 768
+  duration_formatted: '12:48'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=L5KUQvOa-0Y
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

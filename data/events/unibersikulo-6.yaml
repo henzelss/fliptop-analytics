@@ -1,0 +1,36 @@
+id: unibersikulo-6
+name: Unibersikulo 6
+event_date: '2018-10-20'
+year: 2018
+location: Quantum Makati, Bagtikan corner Kamagong, Makati City, Metro Manila, Philippines
+division: null
+venue: Quantum Makati, Bagtikan corner Kamagong, Makati City, Metro Manila, Philippines
+tournament: Isabuhay 2018
+tournament_results: null
+participating_rappers:
+- abra
+- blkd
+- cripli
+- damsa
+- emar-industriya
+- flict-g
+- fukuda
+- m-zhayt
+- pistolero
+- poison-13
+- romano
+- shehyee
+- towpher
+- zaito
+battle_ids:
+- unibersikulo-6-shehyee-vs-fukuda
+- unibersikulo-6-m-zhayt-vs-poison-13
+- unibersikulo-6-abra-vs-pistolero
+- unibersikulo-6-zaito-vs-flict-g
+- unibersikulo-6-towpher-vs-emar-industriya
+- unibersikulo-6-blkd-vs-damsa
+- unibersikulo-6-romano-vs-cripli
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

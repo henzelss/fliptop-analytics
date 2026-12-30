@@ -1,0 +1,33 @@
+id: second-sight-5
+name: Second Sight 5
+event_date: '2017-02-24'
+year: 2017
+location: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+division: null
+venue: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+tournament: Isabuhay 2017
+tournament_results: null
+participating_rappers:
+- batang-rebelde
+- batas
+- ej-power
+- frooz
+- hearty
+- kjap
+- omar-baliw
+- pareng-elbiz
+- poison-13
+- sayadd
+- shernan
+- sur-henyo
+battle_ids:
+- second-sight-5-batas-vs-hearty
+- second-sight-5-shernan-vs-pareng-elbiz
+- second-sight-5-frooz-vs-ej-power
+- second-sight-5-sayadd-vs-omar-baliw
+- second-sight-5-batang-rebelde-vs-sur-henyo
+- second-sight-5-poison-13-vs-kjap
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

@@ -1,0 +1,38 @@
+id: gubat-12-day-1-nikki-vs-k-ram
+rapper_a: nikki
+rapper_b: k-ram
+team_a:
+- nikki
+team_b:
+- k-ram
+participants:
+- nikki
+- k-ram
+event_id: gubat-12-day-1
+event_name: Gubat 12 (Day 1)
+event_date: '2023-09-29'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: nikki
+loser: k-ram
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: IdPP-JPtk4M
+  url: https://www.youtube.com/watch?v=IdPP-JPtk4M
+  title: FlipTop - Nikki vs K-Ram
+  published_at: '2023-10-18T07:10:12-07:00'
+  view_count: 4200000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2476
+  duration_formatted: '41:16'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=IdPP-JPtk4M
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

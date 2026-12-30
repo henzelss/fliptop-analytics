@@ -1,0 +1,38 @@
+id: unibersikulo-silencer-vs-frooz
+rapper_a: silencer
+rapper_b: frooz
+team_a:
+- silencer
+team_b:
+- frooz
+participants:
+- silencer
+- frooz
+event_id: unibersikulo
+event_name: Unibersikulo
+event_date: '2012-07-31'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: frooz
+loser: silencer
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: lZpU7OFl2HY
+  url: https://www.youtube.com/watch?v=lZpU7OFl2HY
+  title: FlipTop - Silencer vs Frooztreitted Hoemmizyd
+  published_at: null
+  view_count: 1900000
+  like_count: null
+  comment_count: null
+  duration_seconds: 940
+  duration_formatted: '15:40'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=lZpU7OFl2HY
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

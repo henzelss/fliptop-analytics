@@ -1,0 +1,39 @@
+id: zoning-16
+name: Zoning 16
+event_date: '2023-07-22'
+year: 2023
+location: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+division: null
+venue: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+tournament: Isabuhay 2023
+tournament_results: null
+participating_rappers:
+- class-g
+- cnine
+- hazky
+- illtimate
+- invictus
+- jdee
+- k-ram
+- karisma
+- manda-baliw
+- onaks
+- plaridhel
+- poison-13
+- ruffian
+- sak-maestro
+- zaito
+- zaki
+battle_ids:
+- zoning-16-poison-13-vs-plaridhel
+- zoning-16-k-ram-vs-zaki
+- zoning-16-sak-maestro-vs-hazky
+- zoning-16-zaito-vs-jdee
+- zoning-16-invictus-vs-illtimate
+- zoning-16-ruffian-vs-class-g
+- zoning-16-cnine-vs-manda-baliw
+- zoning-16-onaks-vs-karisma
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

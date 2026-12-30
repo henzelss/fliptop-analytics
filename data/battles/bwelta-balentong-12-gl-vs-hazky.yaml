@@ -1,0 +1,38 @@
+id: bwelta-balentong-12-gl-vs-hazky
+rapper_a: gl
+rapper_b: hazky
+team_a:
+- gl
+team_b:
+- hazky
+participants:
+- gl
+- hazky
+event_id: bwelta-balentong-12
+event_name: Bwelta Balentong 12
+event_date: '2025-09-20'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: gl
+loser: hazky
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: YHUaTOiGXBI
+  url: https://www.youtube.com/watch?v=YHUaTOiGXBI
+  title: FlipTop - GL vs Hazky
+  published_at: '2025-10-22T05:37:24-07:00'
+  view_count: 3900000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2404
+  duration_formatted: '40:04'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=YHUaTOiGXBI
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

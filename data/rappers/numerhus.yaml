@@ -1,0 +1,153 @@
+id: numerhus
+stage_name: Numerhus
+real_name: null
+division: Metro Manila
+hometown: Cainta, Rizal & Atimonan, Quezon
+reppin:
+- Shockra
+- Fatal Sign Records
+- Rihipmo
+- Repablikan
+debut_date: '2019-03-22'
+year_joined: 2019
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/numerhus
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 6
+    verified_battles: 6
+    wins: 3
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 50.0
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 2
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 6
+      verified_battles: 6
+      wins: 3
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-manila-numerhus-vs-mastafeat
+  - zoning-2019-numerhus-vs-lil-weng
+  - unibersikulo-7-cripli-vs-numerhus
+  - ahon-10-day-2-damsa-vs-numerhus
+  - zoning-10-goriong-talas-vs-numerhus
+  - grain-assault-11-thike-vs-numerhus
+  opponents:
+  - cripli
+  - damsa
+  - goriong-talas
+  - lil-weng
+  - mastafeat
+  - thike
+  events:
+  - ahon-10-day-2
+  - grain-assault-11
+  - unibersikulo-7
+  - won-minutes-manila
+  - zoning-10
+  - zoning-2019
+  head_to_head:
+    mastafeat:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-manila-numerhus-vs-mastafeat
+    lil-weng:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-2019-numerhus-vs-lil-weng
+    cripli:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-7-cripli-vs-numerhus
+    damsa:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-10-day-2-damsa-vs-numerhus
+    goriong-talas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-10-goriong-talas-vs-numerhus
+    thike:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-11-thike-vs-numerhus
+  media:
+    total_views: 4691000
+    videos_with_views: 6
+    avg_duration_seconds: 1376
+    longest_battle_seconds: 1792

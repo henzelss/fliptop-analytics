@@ -1,0 +1,54 @@
+id: ahon-loonie-vs-zaito
+rapper_a: loonie
+rapper_b: zaito
+team_a:
+- loonie
+team_b:
+- zaito
+participants:
+- loonie
+- zaito
+event_id: ahon
+event_name: Ahon
+event_date: '2010-05-15'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: loonie
+loser: zaito
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 2Bp7TcNO-CY
+  url: https://www.youtube.com/watch?v=2Bp7TcNO-CY
+  title: FlipTop - Loonie vs Zaito pt. 1
+  published_at: null
+  view_count: 24900000
+  like_count: null
+  comment_count: null
+  duration_seconds: 836
+  duration_formatted: '13:56'
+  parts:
+  - label: Part 1
+    video_id: 2Bp7TcNO-CY
+    url: https://www.youtube.com/watch?v=2Bp7TcNO-CY
+    title: FlipTop - Loonie vs Zaito pt. 1
+    view_count: 17000000
+    duration_seconds: 432
+    duration_formatted: '7:12'
+  - label: Part 2
+    video_id: VTmNEB6AogU
+    url: https://www.youtube.com/watch?v=VTmNEB6AogU
+    title: FlipTop - Loonie vs Zaito pt. 2
+    view_count: 7900000
+    duration_seconds: 404
+    duration_formatted: '6:44'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=VTmNEB6AogU
+- https://www.youtube.com/watch?v=2Bp7TcNO-CY
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

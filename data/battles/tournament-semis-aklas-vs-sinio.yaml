@@ -1,0 +1,38 @@
+id: tournament-semis-aklas-vs-sinio
+rapper_a: aklas
+rapper_b: sinio
+team_a:
+- aklas
+team_b:
+- sinio
+participants:
+- aklas
+- sinio
+event_id: tournament-semis
+event_name: Tournament Semis
+event_date: '2013-09-27'
+battle_format: 1v1
+tournament: Isabuhay 2013
+tournament_round: null
+is_judged: true
+rounds: null
+winner: aklas
+loser: sinio
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: IQDhOAkSPz8
+  url: https://www.youtube.com/watch?v=IQDhOAkSPz8
+  title: FlipTop - Aklas vs Sinio @ Isabuhay Tournament
+  published_at: null
+  view_count: 16000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1685
+  duration_formatted: '28:05'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=IQDhOAkSPz8
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

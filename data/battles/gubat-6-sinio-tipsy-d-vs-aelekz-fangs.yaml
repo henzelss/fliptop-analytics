@@ -1,0 +1,42 @@
+id: gubat-6-sinio-tipsy-d-vs-aelekz-fangs
+rapper_a: Sinio / Tipsy D
+rapper_b: Aelekz / Fangs
+team_a: &id001
+- sinio
+- tipsy-d
+team_b: &id002
+- aelekz
+- fangs
+participants:
+- sinio
+- tipsy-d
+- aelekz
+- fangs
+event_id: gubat-6
+event_name: Gubat 6
+event_date: '2017-05-06'
+battle_format: 2v2
+tournament: Dos Por Dos 2017
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: iDXXqtXvkmc
+  url: https://www.youtube.com/watch?v=iDXXqtXvkmc
+  title: FlipTop - Sinio/Tipsy D vs Aelekz/Fangs @ DosPorDos 2017
+  published_at: '2017-07-01T01:28:00-07:00'
+  view_count: 19000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2804
+  duration_formatted: '46:44'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=iDXXqtXvkmc
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

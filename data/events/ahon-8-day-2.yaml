@@ -1,0 +1,44 @@
+id: ahon-8-day-2
+name: Ahon 8 (Day 2)
+event_date: '2017-12-09'
+year: 2017
+location: Riverside Studios, Makati City, Metro Manila, Philippines
+division: null
+venue: Riverside Studios, Makati City, Metro Manila, Philippines
+tournament: Dos Por Dos 2017
+tournament_results: null
+participating_rappers:
+- batang-rebelde
+- emar-industriya
+- fukuda
+- hazky
+- ilaya
+- invictus
+- lanzeta
+- lhipkram
+- m-zhayt
+- marshall-bonifacio
+- martin
+- mhot
+- pistolero
+- shernan
+- sinio
+- sixth-threat
+- sur-henyo
+- tatz-maven
+- thike
+- tipsy-d
+battle_ids:
+- ahon-8-day-2-sinio-tipsy-d-vs-shernan-m-zhayt
+- ahon-8-day-2-mhot-vs-sur-henyo
+- ahon-8-day-2-pistolero-vs-lanzeta
+- ahon-8-day-2-thike-vs-marshall-bonifacio
+- ahon-8-day-2-invictus-vs-tatz-maven
+- ahon-8-day-2-lhipkram-vs-sixth-threat
+- ahon-8-day-2-hazky-vs-martin
+- ahon-8-day-2-batang-rebelde-vs-fukuda
+- ahon-8-day-2-ilaya-vs-emar-industriya
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

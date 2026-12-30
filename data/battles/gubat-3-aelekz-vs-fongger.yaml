@@ -1,0 +1,28 @@
+id: gubat-3-aelekz-vs-fongger
+rapper_a: aelekz
+rapper_b: fongger
+team_a:
+- aelekz
+team_b:
+- fongger
+participants:
+- aelekz
+- fongger
+event_id: gubat-3
+event_name: Gubat 3
+event_date: '2015-07-04'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: false
+rounds: null
+winner: null
+loser: null
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: No show

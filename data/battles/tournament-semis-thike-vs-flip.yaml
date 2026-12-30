@@ -1,0 +1,38 @@
+id: tournament-semis-thike-vs-flip
+rapper_a: thike
+rapper_b: flip
+team_a:
+- thike
+team_b:
+- flip
+participants:
+- thike
+- flip
+event_id: tournament-semis
+event_name: Tournament Semis
+event_date: '2013-09-27'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: thike
+loser: flip
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: c7YVtUx6W_Y
+  url: https://www.youtube.com/watch?v=c7YVtUx6W_Y
+  title: FlipTop - Thike vs Flipzydot1
+  published_at: null
+  view_count: 260000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1379
+  duration_formatted: '22:59'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=c7YVtUx6W_Y
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

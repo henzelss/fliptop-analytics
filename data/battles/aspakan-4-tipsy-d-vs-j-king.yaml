@@ -1,0 +1,38 @@
+id: aspakan-4-tipsy-d-vs-j-king
+rapper_a: tipsy-d
+rapper_b: j-king
+team_a:
+- tipsy-d
+team_b:
+- j-king
+participants:
+- tipsy-d
+- j-king
+event_id: aspakan-4
+event_name: Aspakan 4
+event_date: '2016-06-11'
+battle_format: 1v1
+tournament: Isabuhay 2016
+tournament_round: null
+is_judged: true
+rounds: null
+winner: tipsy-d
+loser: j-king
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: TsfHbqZej68
+  url: https://www.youtube.com/watch?v=TsfHbqZej68
+  title: FlipTop - Tipsy D vs J-King @ Isabuhay 2016
+  published_at: '2016-08-03T03:05:42-07:00'
+  view_count: 4600000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1558
+  duration_formatted: '25:58'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=TsfHbqZej68
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,38 @@
+id: second-sight-9-g-clown-vs-cnine
+rapper_a: g-clown
+rapper_b: cnine
+team_a:
+- g-clown
+team_b:
+- cnine
+participants:
+- g-clown
+- cnine
+event_id: second-sight-9
+event_name: Second Sight 9
+event_date: '2021-06-02'
+battle_format: 1v1
+tournament: Isabuhay 2021
+tournament_round: null
+is_judged: true
+rounds: null
+winner: g-clown
+loser: cnine
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: QEJuvfegSqI
+  url: https://www.youtube.com/watch?v=QEJuvfegSqI
+  title: FlipTop - G-Clown vs CNine @ Isabuhay 2021
+  published_at: null
+  view_count: 533000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1344
+  duration_formatted: '22:24'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=QEJuvfegSqI
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

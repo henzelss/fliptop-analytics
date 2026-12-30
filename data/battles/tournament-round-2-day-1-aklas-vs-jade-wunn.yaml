@@ -1,0 +1,28 @@
+id: tournament-round-2-day-1-aklas-vs-jade-wunn
+rapper_a: aklas
+rapper_b: jade-wunn
+team_a:
+- aklas
+team_b:
+- jade-wunn
+participants:
+- aklas
+- jade-wunn
+event_id: tournament-round-2-day-1
+event_name: Tournament Round 2 (Day 1)
+event_date: '2013-07-19'
+battle_format: 1v1
+tournament: Isabuhay 2013
+tournament_round: null
+is_judged: true
+rounds: null
+winner: aklas
+loser: jade-wunn
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

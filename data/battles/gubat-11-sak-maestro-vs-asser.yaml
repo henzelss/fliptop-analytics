@@ -1,0 +1,38 @@
+id: gubat-11-sak-maestro-vs-asser
+rapper_a: sak-maestro
+rapper_b: asser
+team_a:
+- sak-maestro
+team_b:
+- asser
+participants:
+- sak-maestro
+- asser
+event_id: gubat-11
+event_name: Gubat 11
+event_date: '2023-04-14'
+battle_format: 1v1
+tournament: Isabuhay 2023
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sak-maestro
+loser: asser
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: AO78U7C5_lM
+  url: https://www.youtube.com/watch?v=AO78U7C5_lM
+  title: FlipTop - Sak Maestro vs Asser @ Isabuhay 2023
+  published_at: '2023-05-10T05:14:06-07:00'
+  view_count: 2400000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2046
+  duration_formatted: '34:06'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=AO78U7C5_lM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

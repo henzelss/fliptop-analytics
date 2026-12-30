@@ -1,0 +1,38 @@
+id: won-minutes-2024-visayas-pen-pluma-vs-rg
+rapper_a: pen-pluma
+rapper_b: rg
+team_a:
+- pen-pluma
+team_b:
+- rg
+participants:
+- pen-pluma
+- rg
+event_id: won-minutes-2024-visayas
+event_name: Won Minutes 2024 (Visayas)
+event_date: '2024-04-19'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: rg
+loser: pen-pluma
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: fGPW0w7j9Gs
+  url: https://www.youtube.com/watch?v=fGPW0w7j9Gs
+  title: FlipTop - Pen Pluma vs RG
+  published_at: null
+  view_count: 111000
+  like_count: null
+  comment_count: null
+  duration_seconds: 812
+  duration_formatted: '13:32'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=fGPW0w7j9Gs
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

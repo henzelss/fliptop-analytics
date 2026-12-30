@@ -1,0 +1,38 @@
+id: ahon-5-day-2-m-zhayt-vs-asser
+rapper_a: m-zhayt
+rapper_b: asser
+team_a:
+- m-zhayt
+team_b:
+- asser
+participants:
+- m-zhayt
+- asser
+event_id: ahon-5-day-2
+event_name: Ahon 5 (Day 2)
+event_date: '2014-12-20'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: m-zhayt
+loser: asser
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: zAR8BM4JXcI
+  url: https://www.youtube.com/watch?v=zAR8BM4JXcI
+  title: FlipTop - M Zhayt vs Asser
+  published_at: null
+  view_count: 1100000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1577
+  duration_formatted: '26:17'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=zAR8BM4JXcI
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

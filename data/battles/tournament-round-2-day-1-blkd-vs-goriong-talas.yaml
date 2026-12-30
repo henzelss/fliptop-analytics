@@ -1,0 +1,28 @@
+id: tournament-round-2-day-1-blkd-vs-goriong-talas
+rapper_a: blkd
+rapper_b: goriong-talas
+team_a:
+- blkd
+team_b:
+- goriong-talas
+participants:
+- blkd
+- goriong-talas
+event_id: tournament-round-2-day-1
+event_name: Tournament Round 2 (Day 1)
+event_date: '2013-07-19'
+battle_format: 1v1
+tournament: Isabuhay 2013
+tournament_round: null
+is_judged: true
+rounds: null
+winner: blkd
+loser: goriong-talas
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

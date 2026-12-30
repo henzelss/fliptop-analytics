@@ -1,0 +1,38 @@
+id: bwelta-balentong-7-day-2-c-quence-vs-supremo
+rapper_a: c-quence
+rapper_b: supremo
+team_a:
+- c-quence
+team_b:
+- supremo
+participants:
+- c-quence
+- supremo
+event_id: bwelta-balentong-7-day-2
+event_name: Bwelta Balentong 7 (Day 2)
+event_date: '2020-10-02'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: c-quence
+loser: supremo
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 5HHTRGt-Vc4
+  url: https://www.youtube.com/watch?v=5HHTRGt-Vc4
+  title: FlipTop - C-Quence vs Supremo | Quarantine Battles
+  published_at: null
+  view_count: 189000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1354
+  duration_formatted: '22:34'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=5HHTRGt-Vc4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

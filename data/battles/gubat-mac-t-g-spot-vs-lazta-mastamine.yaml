@@ -1,0 +1,42 @@
+id: gubat-mac-t-g-spot-vs-lazta-mastamine
+rapper_a: Mac T / G-Spot
+rapper_b: Lazta / Mastamine
+team_a: &id001
+- mac-t
+- g-spot
+team_b: &id002
+- lazta
+- mastamine
+participants:
+- mac-t
+- g-spot
+- lazta
+- mastamine
+event_id: gubat
+event_name: Gubat
+event_date: '2014-04-25'
+battle_format: 2v2
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: ggUu9M5IalM
+  url: https://www.youtube.com/watch?v=ggUu9M5IalM
+  title: FlipTop - G-Spot/Mac T vs Lazta/Mastamine
+  published_at: null
+  view_count: 203000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1902
+  duration_formatted: '31:42'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=ggUu9M5IalM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

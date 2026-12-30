@@ -1,0 +1,38 @@
+id: ahon-14-day-1-shernan-vs-sak-maestro
+rapper_a: shernan
+rapper_b: sak-maestro
+team_a:
+- shernan
+team_b:
+- sak-maestro
+participants:
+- shernan
+- sak-maestro
+event_id: ahon-14-day-1
+event_name: Ahon 14 (Day 1)
+event_date: '2023-12-16'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: shernan
+loser: sak-maestro
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 4moYcs4NS0w
+  url: https://www.youtube.com/watch?v=4moYcs4NS0w
+  title: FlipTop - Shernan vs Sak Maestro
+  published_at: null
+  view_count: 3400000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2450
+  duration_formatted: '40:50'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=4moYcs4NS0w
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

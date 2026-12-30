@@ -1,0 +1,31 @@
+id: tournament-round-2-day-1
+name: Tournament Round 2 (Day 1)
+event_date: '2013-07-19'
+year: 2013
+location: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+division: null
+venue: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+tournament: Dos Por Dos 2013
+tournament_results: null
+participating_rappers:
+- aklas
+- bassilyo
+- blkd
+- crazymix
+- g-spot
+- goriong-talas
+- j-skeelz
+- jade-wunn
+- mac-t
+- target
+- third-d
+- tipsy-d
+battle_ids:
+- tournament-round-2-day-1-tipsy-d-third-d-vs-mac-t-g-spot
+- tournament-round-2-day-1-aklas-vs-jade-wunn
+- tournament-round-2-day-1-crazymix-bassilyo-vs-target-j-skeelz
+- tournament-round-2-day-1-blkd-vs-goriong-talas
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

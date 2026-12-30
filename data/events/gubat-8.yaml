@@ -1,0 +1,36 @@
+id: gubat-8
+name: Gubat 8
+event_date: '2019-04-13'
+year: 2019
+location: CAP Center, Osmena Blvd., Metro Cebu, Cebu, Philippines
+division: null
+venue: CAP Center, Osmena Blvd., Metro Cebu, Cebu, Philippines
+tournament: Isabuhay 2019
+tournament_results: null
+participating_rappers:
+- asser
+- blkd
+- chris-ace
+- gi
+- gl
+- j-blaque
+- j-king
+- jonas
+- lhipkram
+- marshall-bonifacio
+- martin
+- pen-pluma
+- range
+- shernan
+battle_ids:
+- gubat-8-shernan-vs-range
+- gubat-8-blkd-vs-marshall-bonifacio
+- gubat-8-asser-vs-jonas
+- gubat-8-lhipkram-vs-j-blaque
+- gubat-8-j-king-vs-martin
+- gubat-8-chris-ace-vs-gi
+- gubat-8-pen-pluma-vs-gl
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

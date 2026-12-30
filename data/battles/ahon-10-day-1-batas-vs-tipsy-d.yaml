@@ -1,0 +1,38 @@
+id: ahon-10-day-1-batas-vs-tipsy-d
+rapper_a: batas
+rapper_b: tipsy-d
+team_a:
+- batas
+team_b:
+- tipsy-d
+participants:
+- batas
+- tipsy-d
+event_id: ahon-10-day-1
+event_name: Ahon 10 (Day 1)
+event_date: '2019-12-13'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: batas
+loser: tipsy-d
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: K-WSwDDXVi0
+  url: https://www.youtube.com/watch?v=K-WSwDDXVi0
+  title: FlipTop - Batas vs Tipsy D
+  published_at: '2020-01-15T04:33:32-08:00'
+  view_count: 4500000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1722
+  duration_formatted: '28:42'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=K-WSwDDXVi0
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

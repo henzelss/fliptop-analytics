@@ -1,0 +1,28 @@
+id: ahon-17-day-1-hazky-vs-manda-baliw
+rapper_a: hazky
+rapper_b: manda-baliw
+team_a:
+- hazky
+team_b:
+- manda-baliw
+participants:
+- hazky
+- manda-baliw
+event_id: ahon-17-day-1
+event_name: Ahon 17 (Day 1)
+event_date: '2026-12-19'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: hazky
+loser: manda-baliw
+decision_type: split_decision
+judge_votes: 3-2
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: Video not yet uploaded to YouTube

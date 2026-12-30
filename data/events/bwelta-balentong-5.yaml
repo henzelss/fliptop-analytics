@@ -1,0 +1,36 @@
+id: bwelta-balentong-5
+name: Bwelta Balentong 5
+event_date: '2018-09-08'
+year: 2018
+location: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+division: null
+venue: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+tournament: Isabuhay 2018
+tournament_results: null
+participating_rappers:
+- abra
+- apoc
+- batas
+- fukuda
+- hearty
+- invictus
+- j-king
+- jonas
+- lhipkram
+- pistolero
+- plazma
+- shehyee
+- shernan
+- tipsy-d
+battle_ids:
+- bwelta-balentong-5-batas-vs-fukuda
+- bwelta-balentong-5-plazma-vs-pistolero
+- bwelta-balentong-5-abra-vs-invictus
+- bwelta-balentong-5-shehyee-vs-j-king
+- bwelta-balentong-5-tipsy-d-vs-apoc
+- bwelta-balentong-5-lhipkram-vs-jonas
+- bwelta-balentong-5-shernan-vs-hearty
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

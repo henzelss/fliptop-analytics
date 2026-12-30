@@ -1,0 +1,113 @@
+id: el-quiel
+stage_name: El Quiel
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2015-10-10'
+year_joined: 2015
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/videos/battle/tectonics
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 3
+    verified_battles: 3
+    wins: 1
+    losses: 2
+    draws: 0
+    unknown: 0
+    win_percentage: 33.3
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 1
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 3
+      verified_battles: 3
+      wins: 1
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 33.3
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - aspakan-3-el-quiel-vs-twister
+  - ahon-6-day-3-ej-power-vs-el-quiel
+  - second-sight-4-lhipkram-vs-el-quiel
+  opponents:
+  - ej-power
+  - lhipkram
+  - twister
+  events:
+  - ahon-6-day-3
+  - aspakan-3
+  - second-sight-4
+  head_to_head:
+    twister:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - aspakan-3-el-quiel-vs-twister
+    ej-power:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-6-day-3-ej-power-vs-el-quiel
+    lhipkram:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-4-lhipkram-vs-el-quiel
+  media:
+    total_views: 689000
+    videos_with_views: 3
+    avg_duration_seconds: 1452
+    longest_battle_seconds: 1719

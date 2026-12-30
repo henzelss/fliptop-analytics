@@ -1,0 +1,38 @@
+id: down-n-south-abra-vs-zaito
+rapper_a: abra
+rapper_b: zaito
+team_a:
+- abra
+team_b:
+- zaito
+participants:
+- abra
+- zaito
+event_id: down-n-south
+event_name: Down N South
+event_date: '2010-09-25'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: zaito
+loser: abra
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: l4OwcE3-dBc
+  url: https://www.youtube.com/watch?v=l4OwcE3-dBc
+  title: FlipTop - Abra vs Zaito (Holiday Release)
+  published_at: null
+  view_count: 15000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 894
+  duration_formatted: '14:54'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=l4OwcE3-dBc
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

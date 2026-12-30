@@ -1,0 +1,212 @@
+id: jr-zero
+stage_name: JR Zero
+real_name: null
+division: Mindanao
+hometown: Davao City & Polomolok, South Cotabato
+reppin:
+- 3Digitz
+- R-mus
+- Dongalo Wreckords
+debut_date: '2019-03-29'
+year_joined: 2019
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/jr-zero
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 11
+    verified_battles: 11
+    wins: 5
+    losses: 6
+    draws: 0
+    unknown: 0
+    win_percentage: 45.5
+    current_win_streak: 1
+    current_loss_streak: 0
+    longest_win_streak: 2
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 11
+      verified_battles: 11
+      wins: 5
+      losses: 6
+      draws: 0
+      unknown: 0
+      win_percentage: 45.5
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 2
+      verified_battles: 2
+      wins: 0
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-davao-plaridhel-vs-jr-zero
+  - won-minutes-davao-2-jr-zero-vs-supremo
+  - zoning-11-zend-luke-vs-jr-zero
+  - zoning-13-jr-zero-vs-cnine
+  - ahon-12-day-1-jdee-vs-jr-zero
+  - bwelta-balentong-9-jr-zero-vs-illtimate
+  - ahon-13-day-2-g-clown-vs-jr-zero
+  - pakusganay-7-jr-zero-vs-dopee
+  - second-sight-12-sur-henyo-vs-jr-zero
+  - pakusganay-8-goriong-talas-vs-jr-zero
+  - pakusganay-9-jr-zero-vs-article-clipted
+  opponents:
+  - article-clipted
+  - cnine
+  - dopee
+  - g-clown
+  - goriong-talas
+  - illtimate
+  - jdee
+  - plaridhel
+  - supremo
+  - sur-henyo
+  - zend-luke
+  events:
+  - ahon-12-day-1
+  - ahon-13-day-2
+  - bwelta-balentong-9
+  - pakusganay-7
+  - pakusganay-8
+  - pakusganay-9
+  - second-sight-12
+  - won-minutes-davao
+  - won-minutes-davao-2
+  - zoning-11
+  - zoning-13
+  head_to_head:
+    plaridhel:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-davao-plaridhel-vs-jr-zero
+    supremo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-davao-2-jr-zero-vs-supremo
+    zend-luke:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-11-zend-luke-vs-jr-zero
+    cnine:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-13-jr-zero-vs-cnine
+    jdee:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-12-day-1-jdee-vs-jr-zero
+    illtimate:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-9-jr-zero-vs-illtimate
+    g-clown:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-2-g-clown-vs-jr-zero
+    dopee:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-7-jr-zero-vs-dopee
+    sur-henyo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-12-sur-henyo-vs-jr-zero
+    goriong-talas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-8-goriong-talas-vs-jr-zero
+    article-clipted:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-9-jr-zero-vs-article-clipted
+  media:
+    total_views: 4537000
+    videos_with_views: 11
+    avg_duration_seconds: 1634
+    longest_battle_seconds: 2175

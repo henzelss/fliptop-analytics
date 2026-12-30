@@ -1,0 +1,38 @@
+id: ahon-3-g-spot-vs-akt
+rapper_a: g-spot
+rapper_b: akt
+team_a:
+- g-spot
+team_b:
+- akt
+participants:
+- g-spot
+- akt
+event_id: ahon-3
+event_name: Ahon 3
+event_date: '2011-12-10'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: akt
+loser: g-spot
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: N_LHmFYW47c
+  url: https://www.youtube.com/watch?v=N_LHmFYW47c
+  title: FlipTop - G-Spot vs Nico
+  published_at: null
+  view_count: 176000
+  like_count: null
+  comment_count: null
+  duration_seconds: 958
+  duration_formatted: '15:58'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=N_LHmFYW47c
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

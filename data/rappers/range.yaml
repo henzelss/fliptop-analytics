@@ -1,0 +1,295 @@
+id: range
+stage_name: Range
+real_name: null
+division: Visayas
+hometown: Cebu
+reppin:
+- 3GS
+- Skepthrone Squad
+debut_date: '2014-04-25'
+year_joined: 2014
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/range
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 18
+    verified_battles: 17
+    wins: 2
+    losses: 15
+    draws: 0
+    unknown: 0
+    win_percentage: 11.8
+    current_win_streak: 0
+    current_loss_streak: 6
+    longest_win_streak: 1
+    longest_loss_streak: 8
+  by_format:
+    1v1:
+      battles: 17
+      verified_battles: 17
+      wins: 2
+      losses: 15
+      draws: 0
+      unknown: 0
+      win_percentage: 11.8
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - gubat-aelekz-vs-range
+  - gubat-2-range-vs-zeus
+  - gubat-3-fangs-vs-range
+  - ahon-6-day-1-lanzeta-vs-range
+  - gubat-4-range-vs-makii
+  - gubat-5-range-vs-chaliz
+  - ahon-7-day-2-pistolero-vs-range
+  - gubat-6-frooz-vs-range
+  - zoning-b-cripli-vs-range
+  - gubat-7-zaito-vs-range
+  - ahon-9-day-1-damsa-vs-range
+  - gubat-8-shernan-vs-range
+  - gubat-9-batas-vs-range
+  - ahon-10-day-2-jonas-vs-range
+  - zoning-13-range-vs-harlem
+  - ahon-12-day-1-range-vs-hazky
+  - gubat-10-range-vs-tweng
+  - gubat-11-j-blaque-vs-range
+  opponents:
+  - aelekz
+  - batas
+  - chaliz
+  - cripli
+  - damsa
+  - fangs
+  - frooz
+  - harlem
+  - hazky
+  - j-blaque
+  - jonas
+  - lanzeta
+  - makii
+  - pistolero
+  - shernan
+  - tweng
+  - zaito
+  - zeus
+  events:
+  - ahon-10-day-2
+  - ahon-12-day-1
+  - ahon-6-day-1
+  - ahon-7-day-2
+  - ahon-9-day-1
+  - gubat
+  - gubat-10
+  - gubat-11
+  - gubat-2
+  - gubat-3
+  - gubat-4
+  - gubat-5
+  - gubat-6
+  - gubat-7
+  - gubat-8
+  - gubat-9
+  - zoning-13
+  - zoning-b
+  head_to_head:
+    aelekz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-aelekz-vs-range
+    zeus:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-2-range-vs-zeus
+    fangs:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-3-fangs-vs-range
+    lanzeta:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-6-day-1-lanzeta-vs-range
+    makii:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-4-range-vs-makii
+    chaliz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-5-range-vs-chaliz
+    pistolero:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-7-day-2-pistolero-vs-range
+    frooz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-6-frooz-vs-range
+    cripli:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-b-cripli-vs-range
+    zaito:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-7-zaito-vs-range
+    damsa:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-9-day-1-damsa-vs-range
+    shernan:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - gubat-8-shernan-vs-range
+    batas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-9-batas-vs-range
+    jonas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-10-day-2-jonas-vs-range
+    harlem:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-13-range-vs-harlem
+    hazky:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-12-day-1-range-vs-hazky
+    tweng:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-10-range-vs-tweng
+    j-blaque:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-11-j-blaque-vs-range
+  media:
+    total_views: 52387000
+    videos_with_views: 18
+    avg_duration_seconds: 1626
+    longest_battle_seconds: 2360

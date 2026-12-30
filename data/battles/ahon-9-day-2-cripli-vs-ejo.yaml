@@ -1,0 +1,38 @@
+id: ahon-9-day-2-cripli-vs-ejo
+rapper_a: cripli
+rapper_b: ejo
+team_a:
+- cripli
+team_b:
+- ejo
+participants:
+- cripli
+- ejo
+event_id: ahon-9-day-2
+event_name: Ahon 9 (Day 2)
+event_date: '2018-12-15'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: cripli
+loser: ejo
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: UayzAGJfsMw
+  url: https://www.youtube.com/watch?v=UayzAGJfsMw
+  title: FlipTop - CripLi vs Ejo
+  published_at: null
+  view_count: 718000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1728
+  duration_formatted: '28:48'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=UayzAGJfsMw
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

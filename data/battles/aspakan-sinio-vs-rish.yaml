@@ -1,0 +1,38 @@
+id: aspakan-sinio-vs-rish
+rapper_a: sinio
+rapper_b: rish
+team_a:
+- sinio
+team_b:
+- rish
+participants:
+- sinio
+- rish
+event_id: aspakan
+event_name: Aspakan
+event_date: '2012-10-06'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sinio
+loser: rish
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: yznjBZc2nVM
+  url: https://www.youtube.com/watch?v=yznjBZc2nVM
+  title: FlipTop - Sinio vs Rish
+  published_at: null
+  view_count: 16000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1008
+  duration_formatted: '16:48'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=yznjBZc2nVM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,38 @@
+id: ahon-14-day-1-cnine-vs-karisma
+rapper_a: cnine
+rapper_b: karisma
+team_a:
+- cnine
+team_b:
+- karisma
+participants:
+- cnine
+- karisma
+event_id: ahon-14-day-1
+event_name: Ahon 14 (Day 1)
+event_date: '2023-12-16'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: cnine
+loser: karisma
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: QHVhwMWohPE
+  url: https://www.youtube.com/watch?v=QHVhwMWohPE
+  title: FlipTop - CNine vs Karisma
+  published_at: null
+  view_count: 514000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1904
+  duration_formatted: '31:44'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=QHVhwMWohPE
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

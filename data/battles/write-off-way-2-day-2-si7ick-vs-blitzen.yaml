@@ -1,0 +1,38 @@
+id: write-off-way-2-day-2-si7ick-vs-blitzen
+rapper_a: si7ick
+rapper_b: blitzen
+team_a:
+- si7ick
+team_b:
+- blitzen
+participants:
+- si7ick
+- blitzen
+event_id: write-off-way-2-day-2
+event_name: Write Off Way 2 (Day 2)
+event_date: '2026-08-08'
+battle_format: 1v1
+tournament: Langit Lupa 2026
+tournament_round: null
+is_judged: true
+rounds: null
+winner: blitzen
+loser: si7ick
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: Ecga6fcUO6Q
+  url: https://www.youtube.com/watch?v=Ecga6fcUO6Q
+  title: FlipTop - Si7ick vs Blitzen @ Langit Lupa 2026
+  published_at: '2026-09-05T05:59:15-07:00'
+  view_count: 1100000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2333
+  duration_formatted: '38:53'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=Ecga6fcUO6Q
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

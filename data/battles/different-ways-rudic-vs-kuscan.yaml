@@ -1,0 +1,38 @@
+id: different-ways-rudic-vs-kuscan
+rapper_a: rudic
+rapper_b: kuscan
+team_a:
+- rudic
+team_b:
+- kuscan
+participants:
+- rudic
+- kuscan
+event_id: different-ways
+event_name: Different Ways
+event_date: '2011-05-28'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: rudic
+loser: kuscan
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: Zd10LgEP6Yg
+  url: https://www.youtube.com/watch?v=Zd10LgEP6Yg
+  title: FlipTop - Makatang Taga Mindanao vs Kuscan
+  published_at: null
+  view_count: 82000
+  like_count: null
+  comment_count: null
+  duration_seconds: 799
+  duration_formatted: '13:19'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=Zd10LgEP6Yg
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

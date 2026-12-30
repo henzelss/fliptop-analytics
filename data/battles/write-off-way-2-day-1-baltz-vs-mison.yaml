@@ -1,0 +1,38 @@
+id: write-off-way-2-day-1-baltz-vs-mison
+rapper_a: baltz
+rapper_b: mison
+team_a:
+- baltz
+team_b:
+- mison
+participants:
+- baltz
+- mison
+event_id: write-off-way-2-day-1
+event_name: Write Off Way 2 (Day 1)
+event_date: '2026-08-01'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: baltz
+loser: mison
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 9jDLmlAD1vE
+  url: https://www.youtube.com/watch?v=9jDLmlAD1vE
+  title: FlipTop - Baltz vs Mison
+  published_at: null
+  view_count: 561000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2182
+  duration_formatted: '36:22'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=9jDLmlAD1vE
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

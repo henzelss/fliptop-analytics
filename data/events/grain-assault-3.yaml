@@ -1,0 +1,50 @@
+id: grain-assault-3
+name: Grain Assault 3
+event_date: '2012-02-26'
+year: 2012
+location: Abracadabra Studios, Bagtikan Street, Makati City, Metro Manila, Philippines
+division: null
+venue: Abracadabra Studios, Bagtikan Street, Makati City, Metro Manila, Philippines
+tournament: Dos Por Dos 2012
+tournament_results: null
+participating_rappers:
+- aklas
+- akt
+- apoc
+- badang
+- batang-rebelde
+- daddie-joe-d
+- damsa
+- dhictah
+- dopee
+- g-spot
+- harlem
+- icaruz
+- juan-lazy
+- kamandag
+- kris-delano
+- malupet
+- maxford
+- melchrist
+- one3d
+- papew
+- ranieboy
+- rapido
+- saint-ice
+- sayadd
+- twizzie
+- zaito
+battle_ids:
+- grain-assault-3-harlem-juan-lazy-vs-akt-kamandag
+- grain-assault-3-twizzie-vs-kris-delano
+- grain-assault-3-damsa-vs-badang
+- grain-assault-3-melchrist-papew-vs-dopee-malupet
+- grain-assault-3-ranieboy-vs-icaruz
+- grain-assault-3-aklas-sayadd-vs-maxford-g-spot
+- grain-assault-3-saint-ice-vs-one3d
+- grain-assault-3-apoc-dhictah-vs-rapido-batang-rebelde
+- grain-assault-3-zaito-vs-daddie-joe-d
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

@@ -1,0 +1,28 @@
+id: pakusganay-juan-lazy-vs-rudic
+rapper_a: juan-lazy
+rapper_b: rudic
+team_a:
+- juan-lazy
+team_b:
+- rudic
+participants:
+- juan-lazy
+- rudic
+event_id: pakusganay
+event_name: Pakusganay
+event_date: '2013-03-02'
+battle_format: 1v1
+tournament: Isabuhay 2013
+tournament_round: null
+is_judged: true
+rounds: null
+winner: rudic
+loser: juan-lazy
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

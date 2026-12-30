@@ -1,0 +1,43 @@
+id: pakusganay-7
+name: Pakusganay 7
+event_date: '2023-06-03'
+year: 2023
+location: The Dome, NCCC Mall VP, J.P. Laurel Avenue, Poblacion District, Davao City.
+  Philippines
+division: null
+venue: The Dome, NCCC Mall VP, J.P. Laurel Avenue, Poblacion District, Davao City.
+  Philippines
+tournament: Isabuhay 2023
+tournament_results: null
+participating_rappers:
+- bagsik
+- dopee
+- frooz
+- g-spot
+- gameboy
+- invictus
+- jp
+- jr-zero
+- mac-t
+- nikki
+- pareng-elbiz
+- plaridhel
+- plazma
+- sayadd
+- shernan
+- sickreto
+- sixth-threat
+- zend-luke
+battle_ids:
+- pakusganay-7-sixth-threat-vs-shernan
+- pakusganay-7-sayadd-vs-invictus
+- pakusganay-7-plaridhel-vs-bagsik
+- pakusganay-7-plazma-vs-nikki
+- pakusganay-7-frooz-pareng-elbiz-vs-mac-t-g-spot
+- pakusganay-7-zend-luke-vs-gameboy
+- pakusganay-7-sickreto-vs-jp
+- pakusganay-7-jr-zero-vs-dopee
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

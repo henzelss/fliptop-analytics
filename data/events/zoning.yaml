@@ -1,0 +1,35 @@
+id: zoning
+name: Zoning
+event_date: '2011-10-22'
+year: 2011
+location: Quantum Cafe, Bagtikan Corner Kamagong, Makati City, Philippines
+division: null
+venue: Quantum Cafe, Bagtikan Corner Kamagong, Makati City, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- badang
+- caliber
+- josh-g
+- kris-delano
+- lloyd
+- notorious
+- plazma
+- pricetagg
+- ranieboy
+- saint-ice
+- sincity
+- smugglaz
+- zain-azrai
+battle_ids:
+- zoning-badang-vs-pricetagg
+- zoning-lloyd-vs-saint-ice
+- zoning-smugglaz-vs-caliber
+- zoning-ranieboy-vs-notorious
+- zoning-kris-delano-vs-zain-azrai
+- zoning-plazma-vs-sincity
+- zoning-josh-g-vs-kris-delano
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

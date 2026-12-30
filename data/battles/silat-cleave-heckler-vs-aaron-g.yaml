@@ -1,0 +1,28 @@
+id: silat-cleave-heckler-vs-aaron-g
+rapper_a: cleave-heckler
+rapper_b: aaron-g
+team_a:
+- cleave-heckler
+team_b:
+- aaron-g
+participants:
+- cleave-heckler
+- aaron-g
+event_id: silat
+event_name: Silat
+event_date: '2011-04-09'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: cleave-heckler
+loser: aaron-g
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

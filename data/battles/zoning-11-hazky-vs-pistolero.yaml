@@ -1,0 +1,38 @@
+id: zoning-11-hazky-vs-pistolero
+rapper_a: hazky
+rapper_b: pistolero
+team_a:
+- hazky
+team_b:
+- pistolero
+participants:
+- hazky
+- pistolero
+event_id: zoning-11
+event_name: Zoning 11
+event_date: '2021-06-03'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: pistolero
+loser: hazky
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: aRB4n19Cx8k
+  url: https://www.youtube.com/watch?v=aRB4n19Cx8k
+  title: FlipTop - Hazky vs Pistolero
+  published_at: null
+  view_count: 4200000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1850
+  duration_formatted: '30:50'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=aRB4n19Cx8k
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

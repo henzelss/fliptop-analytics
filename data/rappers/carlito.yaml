@@ -1,0 +1,77 @@
+id: carlito
+stage_name: Carlito
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2024'
+year_joined: 2024
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/videos/battle/won-minutes-2024-luzon-2
+- https://battlerapph.com/battles/eveready-vs-carlito
+collected_at: '2026-12-30T10:39:31Z'
+verification_status: unverified
+statistics:
+  overall:
+    battles: 0
+    verified_battles: 0
+    wins: 0
+    losses: 0
+    draws: 0
+    unknown: 0
+    win_percentage: null
+    current_win_streak: 0
+    current_loss_streak: 0
+    longest_win_streak: 0
+    longest_loss_streak: 0
+  by_format:
+    1v1:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids: []
+  opponents: []
+  events: []
+  head_to_head: {}
+  media:
+    total_views: 0
+    videos_with_views: 0
+    avg_duration_seconds: null
+    longest_battle_seconds: null

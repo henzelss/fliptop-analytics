@@ -1,0 +1,547 @@
+id: goriong-talas
+stage_name: Goriong Talas
+real_name: null
+division: Metro Manila
+hometown: Quezon City
+reppin:
+- Illustrado
+- Uprising
+debut_date: '2010-09-25'
+year_joined: 2010
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/goriong-talas
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 36
+    verified_battles: 32
+    wins: 13
+    losses: 19
+    draws: 0
+    unknown: 0
+    win_percentage: 40.6
+    current_win_streak: 0
+    current_loss_streak: 3
+    longest_win_streak: 3
+    longest_loss_streak: 6
+  by_format:
+    1v1:
+      battles: 31
+      verified_battles: 31
+      wins: 13
+      losses: 18
+      draws: 0
+      unknown: 0
+      win_percentage: 41.9
+    2v2:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 15
+      verified_battles: 15
+      wins: 7
+      losses: 8
+      draws: 0
+      unknown: 0
+      win_percentage: 46.7
+    exhibition:
+      battles: 4
+      verified_battles: 4
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - down-n-south-goriong-talas-vs-redd-blot
+  - 2-on-2-tanza-cavite-goriong-talas-redd-blot-vs-harlem-juan-lazy
+  - grain-assault-2-toma-hawk-vs-goriong-talas
+  - ahon-2-day-2-dello-vs-goriong-talas
+  - bara-ko-barako-goriong-talas-vs-melchrist
+  - fliptop-ilocos-norte-goriong-talas-vs-aklas
+  - hukuman-goriong-talas-red-blot-vs-crazymix-bassilyo
+  - wall-lords-philippines-goriong-talas-vs-flip
+  - ahon-4-day-2-goriong-talas-vs-malupet
+  - grain-assault-4-goriong-talas-vs-sparo
+  - tournament-round-2-day-1-blkd-vs-goriong-talas
+  - grain-assault-5-goriong-talas-vs-kris-delano
+  - second-sight-2-rapido-vs-goriong-talas
+  - gubat-2-asser-vs-goriong-talas
+  - ahon-6-day-2-m-zhayt-vs-goriong-talas
+  - unibersikulo-4-goriong-talas-vs-invictus
+  - unibersikulo-5-goriong-talas-vs-dhuski
+  - zoning-a-mhot-vs-goriong-talas
+  - ahon-8-day-1-batas-vs-blkd-vs-apoc-vs-goriong-talas-vs-tweng
+  - ahon-9-day-2-fukuda-vs-goriong-talas
+  - second-sight-7-goriong-talas-vs-g-clown
+  - zoning-10-goriong-talas-vs-numerhus
+  - ahon-11-day-1-goriong-talas-vs-batang-rebelde
+  - second-sight-9-goriong-talas-vs-illtimate
+  - bwelta-balentong-8-goriong-talas-vs-vitrum
+  - unibersikulo-9-apekz-vs-goriong-talas
+  - ahon-12-day-2-goriong-talas-vs-j-blaque
+  - gubat-10-goriong-talas-vs-pen-pluma
+  - bwelta-balentong-9-goriong-talas-vs-jdee
+  - unibersikulo-11-pistolero-vs-goriong-talas
+  - ahon-14-day-2-lhipkram-vs-goriong-talas
+  - won-minutes-2024-luzon-3-tipsy-d-vs-goriong-talas
+  - pakusganay-8-goriong-talas-vs-jr-zero
+  - ahon-15-day-2-poison-13-vs-goriong-talas
+  - zoning-20-harlem-vs-goriong-talas
+  - second-sight-15-day-2-goriong-talas-vs-ruffian
+  opponents:
+  - aklas
+  - apekz
+  - apoc
+  - asser
+  - bassilyo
+  - batang-rebelde
+  - batas
+  - blkd
+  - crazymix
+  - dello
+  - dhuski
+  - flip
+  - fukuda
+  - g-clown
+  - harlem
+  - illtimate
+  - invictus
+  - j-blaque
+  - jdee
+  - jr-zero
+  - juan-lazy
+  - kris-delano
+  - lhipkram
+  - m-zhayt
+  - malupet
+  - melchrist
+  - mhot
+  - numerhus
+  - pen-pluma
+  - pistolero
+  - poison-13
+  - rapido
+  - redd-blot
+  - ruffian
+  - sparo
+  - tipsy-d
+  - toma-hawk
+  - tweng
+  - vitrum
+  events:
+  - 2-on-2-tanza-cavite
+  - ahon-11-day-1
+  - ahon-12-day-2
+  - ahon-14-day-2
+  - ahon-15-day-2
+  - ahon-2-day-2
+  - ahon-4-day-2
+  - ahon-6-day-2
+  - ahon-8-day-1
+  - ahon-9-day-2
+  - bara-ko-barako
+  - bwelta-balentong-8
+  - bwelta-balentong-9
+  - down-n-south
+  - fliptop-ilocos-norte
+  - grain-assault-2
+  - grain-assault-4
+  - grain-assault-5
+  - gubat-10
+  - gubat-2
+  - hukuman
+  - pakusganay-8
+  - second-sight-15-day-2
+  - second-sight-2
+  - second-sight-7
+  - second-sight-9
+  - tournament-round-2-day-1
+  - unibersikulo-11
+  - unibersikulo-4
+  - unibersikulo-5
+  - unibersikulo-9
+  - wall-lords-philippines
+  - won-minutes-2024-luzon-3
+  - zoning-10
+  - zoning-20
+  - zoning-a
+  head_to_head:
+    redd-blot:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - down-n-south-goriong-talas-vs-redd-blot
+    harlem:
+      battles: 2
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - 2-on-2-tanza-cavite-goriong-talas-redd-blot-vs-harlem-juan-lazy
+      - zoning-20-harlem-vs-goriong-talas
+    juan-lazy:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - 2-on-2-tanza-cavite-goriong-talas-redd-blot-vs-harlem-juan-lazy
+    toma-hawk:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-2-toma-hawk-vs-goriong-talas
+    dello:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-2-day-2-dello-vs-goriong-talas
+    melchrist:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bara-ko-barako-goriong-talas-vs-melchrist
+    aklas:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - fliptop-ilocos-norte-goriong-talas-vs-aklas
+    crazymix:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - hukuman-goriong-talas-red-blot-vs-crazymix-bassilyo
+    bassilyo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - hukuman-goriong-talas-red-blot-vs-crazymix-bassilyo
+    flip:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - wall-lords-philippines-goriong-talas-vs-flip
+    malupet:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-4-day-2-goriong-talas-vs-malupet
+    sparo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-4-goriong-talas-vs-sparo
+    blkd:
+      battles: 2
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tournament-round-2-day-1-blkd-vs-goriong-talas
+      - ahon-8-day-1-batas-vs-blkd-vs-apoc-vs-goriong-talas-vs-tweng
+    kris-delano:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-5-goriong-talas-vs-kris-delano
+    rapido:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-2-rapido-vs-goriong-talas
+    asser:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-2-asser-vs-goriong-talas
+    m-zhayt:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-6-day-2-m-zhayt-vs-goriong-talas
+    invictus:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-4-goriong-talas-vs-invictus
+    dhuski:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-5-goriong-talas-vs-dhuski
+    mhot:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-a-mhot-vs-goriong-talas
+    batas:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-8-day-1-batas-vs-blkd-vs-apoc-vs-goriong-talas-vs-tweng
+    apoc:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-8-day-1-batas-vs-blkd-vs-apoc-vs-goriong-talas-vs-tweng
+    tweng:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-8-day-1-batas-vs-blkd-vs-apoc-vs-goriong-talas-vs-tweng
+    fukuda:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-9-day-2-fukuda-vs-goriong-talas
+    g-clown:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-7-goriong-talas-vs-g-clown
+    numerhus:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-10-goriong-talas-vs-numerhus
+    batang-rebelde:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-11-day-1-goriong-talas-vs-batang-rebelde
+    illtimate:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-9-goriong-talas-vs-illtimate
+    vitrum:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-8-goriong-talas-vs-vitrum
+    apekz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-9-apekz-vs-goriong-talas
+    j-blaque:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-12-day-2-goriong-talas-vs-j-blaque
+    pen-pluma:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-10-goriong-talas-vs-pen-pluma
+    jdee:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-9-goriong-talas-vs-jdee
+    pistolero:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-11-pistolero-vs-goriong-talas
+    lhipkram:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-14-day-2-lhipkram-vs-goriong-talas
+    tipsy-d:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - won-minutes-2024-luzon-3-tipsy-d-vs-goriong-talas
+    jr-zero:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-8-goriong-talas-vs-jr-zero
+    poison-13:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-15-day-2-poison-13-vs-goriong-talas
+    ruffian:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-15-day-2-goriong-talas-vs-ruffian
+  media:
+    total_views: 32548000
+    videos_with_views: 33
+    avg_duration_seconds: 1640
+    longest_battle_seconds: 3645
+previous_names:
+- Spade
+alter_egos:
+- Ghostly

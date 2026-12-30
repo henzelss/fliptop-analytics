@@ -1,0 +1,38 @@
+id: zoning-b-lil-john-vs-khen-magat
+rapper_a: lil-john
+rapper_b: khen-magat
+team_a:
+- lil-john
+team_b:
+- khen-magat
+participants:
+- lil-john
+- khen-magat
+event_id: zoning-b
+event_name: Zoning (B)
+event_date: '2017-10-13'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: lil-john
+loser: khen-magat
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: mhLT3Z1hU6w
+  url: https://www.youtube.com/watch?v=mhLT3Z1hU6w
+  title: FlipTop - LilJohn vs Khen Magat (3 Weeks Preparation)
+  published_at: null
+  view_count: 1000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1460
+  duration_formatted: '24:20'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=mhLT3Z1hU6w
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

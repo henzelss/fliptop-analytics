@@ -1,0 +1,30 @@
+id: fliptop-ilocos-norte
+name: FlipTop @ Ilocos Norte
+event_date: '2011-12-28'
+year: 2011
+location: Ilocos Norte, Centennial Arena, Laoag, Ilocos Norte, Philippines
+division: null
+venue: Ilocos Norte, Centennial Arena, Laoag, Ilocos Norte, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- aklas
+- akt
+- daddy-joe-d
+- goriong-talas
+- melchrist
+- notorious
+- sayadd
+- shehyee
+- target
+- zaito
+battle_ids:
+- fliptop-ilocos-norte-shehyee-vs-akt
+- fliptop-ilocos-norte-goriong-talas-vs-aklas
+- fliptop-ilocos-norte-zaito-vs-sayadd
+- fliptop-ilocos-norte-target-vs-daddy-joe-d
+- fliptop-ilocos-norte-melchrist-vs-notorious
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

@@ -1,0 +1,38 @@
+id: gubat-2-cool-kidd-vs-aelekz
+rapper_a: cool-kidd
+rapper_b: aelekz
+team_a:
+- cool-kidd
+team_b:
+- aelekz
+participants:
+- cool-kidd
+- aelekz
+event_id: gubat-2
+event_name: Gubat 2
+event_date: '2014-10-18'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: aelekz
+loser: cool-kidd
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: fQQR6YN9_vY
+  url: https://www.youtube.com/watch?v=fQQR6YN9_vY
+  title: FlipTop - Cool Kidd vs Aelekz
+  published_at: null
+  view_count: 356000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1154
+  duration_formatted: '19:14'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=fQQR6YN9_vY
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

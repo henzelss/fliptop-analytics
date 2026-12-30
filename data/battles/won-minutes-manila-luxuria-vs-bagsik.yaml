@@ -1,0 +1,38 @@
+id: won-minutes-manila-luxuria-vs-bagsik
+rapper_a: luxuria
+rapper_b: bagsik
+team_a:
+- luxuria
+team_b:
+- bagsik
+participants:
+- luxuria
+- bagsik
+event_id: won-minutes-manila
+event_name: Won Minutes (Manila)
+event_date: '2019-03-22'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: luxuria
+loser: bagsik
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: WGr56CQo3p0
+  url: https://www.youtube.com/watch?v=WGr56CQo3p0
+  title: FlipTop - Luxuria vs Bagsik
+  published_at: null
+  view_count: 557000
+  like_count: null
+  comment_count: null
+  duration_seconds: 756
+  duration_formatted: '12:36'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=WGr56CQo3p0
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,38 @@
+id: bara-ko-barako-g-mar-vs-mizayld
+rapper_a: g-mar
+rapper_b: mizayld
+team_a:
+- g-mar
+team_b:
+- mizayld
+participants:
+- g-mar
+- mizayld
+event_id: bara-ko-barako
+event_name: Bara Ko, Barako
+event_date: '2011-12-17'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: mizayld
+loser: g-mar
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 7NnO4MUiGLA
+  url: https://www.youtube.com/watch?v=7NnO4MUiGLA
+  title: FlipTop - G-Mar vs Mizayld
+  published_at: null
+  view_count: 217000
+  like_count: null
+  comment_count: null
+  duration_seconds: 770
+  duration_formatted: '12:50'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=7NnO4MUiGLA
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

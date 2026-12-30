@@ -1,0 +1,151 @@
+id: nadnad
+stage_name: Nadnad
+real_name: null
+division: Visayas
+hometown: Abuyog, Leyte / Cebu City
+reppin:
+- Pyromania
+- RAPOLLO
+debut_date: '2023-04-15'
+year_joined: 2023
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/nadnad
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 6
+    verified_battles: 5
+    wins: 1
+    losses: 4
+    draws: 0
+    unknown: 1
+    win_percentage: 20.0
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 1
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 6
+      verified_battles: 5
+      wins: 1
+      losses: 4
+      draws: 0
+      unknown: 1
+      win_percentage: 20.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-2023-visayas-nathan-vs-nadnad
+  - gubat-12-day-2-pen-pluma-vs-nadnad
+  - gubat-13-ban-vs-nadnad
+  - gubat-14-nadnad-vs-zero-mb
+  - gubat-15-nadnad-vs-ryl
+  - gubat-16-bisente-vs-nadnad
+  opponents:
+  - ban
+  - bisente
+  - nathan
+  - pen-pluma
+  - ryl
+  - zero-mb
+  events:
+  - gubat-12-day-2
+  - gubat-13
+  - gubat-14
+  - gubat-15
+  - gubat-16
+  - won-minutes-2023-visayas
+  head_to_head:
+    nathan:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - won-minutes-2023-visayas-nathan-vs-nadnad
+    pen-pluma:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-12-day-2-pen-pluma-vs-nadnad
+    ban:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-13-ban-vs-nadnad
+    zero-mb:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-14-nadnad-vs-zero-mb
+    ryl:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-15-nadnad-vs-ryl
+    bisente:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-16-bisente-vs-nadnad
+  media:
+    total_views: 1425000
+    videos_with_views: 6
+    avg_duration_seconds: 1791
+    longest_battle_seconds: 2339

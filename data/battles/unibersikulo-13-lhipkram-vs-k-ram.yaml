@@ -1,0 +1,38 @@
+id: unibersikulo-13-lhipkram-vs-k-ram
+rapper_a: lhipkram
+rapper_b: k-ram
+team_a:
+- lhipkram
+team_b:
+- k-ram
+participants:
+- lhipkram
+- k-ram
+event_id: unibersikulo-13
+event_name: Unibersikulo 13
+event_date: '2025-07-19'
+battle_format: 1v1
+tournament: Isabuhay 2025
+tournament_round: null
+is_judged: true
+rounds: null
+winner: lhipkram
+loser: k-ram
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: prysyM-IED8
+  url: https://www.youtube.com/watch?v=prysyM-IED8
+  title: FlipTop - Lhipkram vs K-Ram @ Isabuhay 2025
+  published_at: null
+  view_count: 2600000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2356
+  duration_formatted: '39:16'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=prysyM-IED8
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

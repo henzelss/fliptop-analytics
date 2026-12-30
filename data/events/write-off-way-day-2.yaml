@@ -1,0 +1,50 @@
+id: write-off-way-day-2
+name: Write Off Way (Day 2)
+event_date: '2026-05-24'
+year: 2026
+location: Matchpoint Sports Bar, SM Cherry, Shaw Blvd., Mandaluyong City, Metro Manila,
+  Philippines
+division: null
+venue: Matchpoint Sports Bar, SM Cherry, Shaw Blvd., Mandaluyong City, Metro Manila,
+  Philippines
+tournament: Langit Lupa 2026
+tournament_results: null
+participating_rappers:
+- article-clipted
+- blzr
+- caytriyu
+- deadline
+- diddle
+- ilaya
+- jabo
+- jp
+- kedo
+- m-zhayt
+- mison
+- mjc
+- oxsmugg
+- ozarugami
+- ryl
+- si7ick
+- sickreto
+- siege
+- threb
+- tuz
+- yagi
+- zantaza
+battle_ids:
+- write-off-way-day-2-m-zhayt-vs-article-clipted
+- write-off-way-day-2-jabo-vs-si7ick
+- write-off-way-day-2-diddle-vs-mison
+- write-off-way-day-2-oxsmugg-vs-ozarugami
+- write-off-way-day-2-ilaya-vs-blzr
+- write-off-way-day-2-caytriyu-vs-sickreto
+- write-off-way-day-2-zantaza-vs-kedo
+- write-off-way-day-2-threb-vs-siege
+- write-off-way-day-2-tuz-vs-mjc
+- write-off-way-day-2-ryl-vs-jp
+- write-off-way-day-2-deadline-vs-yagi
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

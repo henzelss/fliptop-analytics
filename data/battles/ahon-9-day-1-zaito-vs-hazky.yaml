@@ -1,0 +1,38 @@
+id: ahon-9-day-1-zaito-vs-hazky
+rapper_a: zaito
+rapper_b: hazky
+team_a:
+- zaito
+team_b:
+- hazky
+participants:
+- zaito
+- hazky
+event_id: ahon-9-day-1
+event_name: Ahon 9 (Day 1)
+event_date: '2018-12-14'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: null
+loser: null
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: vnGIj6jY5wY
+  url: https://www.youtube.com/watch?v=vnGIj6jY5wY
+  title: FlipTop - Zaito vs Hazky
+  published_at: null
+  view_count: 5500000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1604
+  duration_formatted: '26:44'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=vnGIj6jY5wY
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

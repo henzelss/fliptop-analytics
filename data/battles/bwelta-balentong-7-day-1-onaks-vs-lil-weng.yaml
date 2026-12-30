@@ -1,0 +1,38 @@
+id: bwelta-balentong-7-day-1-onaks-vs-lil-weng
+rapper_a: onaks
+rapper_b: lil-weng
+team_a:
+- onaks
+team_b:
+- lil-weng
+participants:
+- onaks
+- lil-weng
+event_id: bwelta-balentong-7-day-1
+event_name: Bwelta Balentong 7 (Day 1)
+event_date: '2020-10-01'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: onaks
+loser: lil-weng
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: od9Z7jIQgWk
+  url: https://www.youtube.com/watch?v=od9Z7jIQgWk
+  title: FlipTop - Onaks vs LilWeng | Quarantine Battles
+  published_at: null
+  view_count: 253000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1193
+  duration_formatted: '19:53'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=od9Z7jIQgWk
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

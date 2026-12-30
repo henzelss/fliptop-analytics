@@ -1,0 +1,38 @@
+id: ahon-12-day-2-vitrum-vs-pen-pluma
+rapper_a: vitrum
+rapper_b: pen-pluma
+team_a:
+- vitrum
+team_b:
+- pen-pluma
+participants:
+- vitrum
+- pen-pluma
+event_id: ahon-12-day-2
+event_name: Ahon 12 (Day 2)
+event_date: '2021-12-02'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: vitrum
+loser: pen-pluma
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 02tOO0Lydhw
+  url: https://www.youtube.com/watch?v=02tOO0Lydhw
+  title: FlipTop - Vitrum vs Pen Pluma
+  published_at: null
+  view_count: 456000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1991
+  duration_formatted: '33:11'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=02tOO0Lydhw
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

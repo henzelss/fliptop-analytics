@@ -1,0 +1,38 @@
+id: rapollo-mindfields-2025-lil-strocks-vs-chris-ace
+rapper_a: lil-strocks
+rapper_b: chris-ace
+team_a:
+- lil-strocks
+team_b:
+- chris-ace
+participants:
+- lil-strocks
+- chris-ace
+event_id: rapollo-mindfields-2025
+event_name: Rapollo Mindfields 2025
+event_date: '2025-06-27'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: chris-ace
+loser: lil-strocks
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: SUk4U9iPc8U
+  url: https://www.youtube.com/watch?v=SUk4U9iPc8U
+  title: FlipTop - LilStrocks vs Chris Ace
+  published_at: null
+  view_count: 195000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1467
+  duration_formatted: '24:27'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=SUk4U9iPc8U
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

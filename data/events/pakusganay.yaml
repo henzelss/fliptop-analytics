@@ -1,0 +1,42 @@
+id: pakusganay
+name: Pakusganay
+event_date: '2013-03-02'
+year: 2013
+location: GSP Gym, Ponciano Street, Davao City, Metro Davao, Mindanao, Philippines
+division: null
+venue: GSP Gym, Ponciano Street, Davao City, Metro Davao, Mindanao, Philippines
+tournament: Dos Por Dos 2013
+tournament_results: null
+participating_rappers:
+- antz
+- cool-kidd
+- dopee
+- fongger
+- g-spot
+- icaruz
+- juan-lazy
+- mac-t
+- malupet
+- maxford
+- melchrist
+- papew
+- psykadelik
+- rapido
+- rudic
+- sak-maestro
+- snob
+- w-beat
+- zaito
+- zero-hour
+battle_ids:
+- pakusganay-mac-t-g-spot-vs-melchrist-papew
+- pakusganay-juan-lazy-vs-rudic
+- pakusganay-fongger-w-beat-vs-snob-dopee
+- pakusganay-maxford-malupet-vs-icaruz-rapido
+- pakusganay-zero-hour-vs-sak-maestro
+- pakusganay-zaito-vs-antz
+- pakusganay-cool-kidd-vs-psykadelik
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

@@ -1,0 +1,38 @@
+id: zoning-semifinals-batas-vs-rapido
+rapper_a: batas
+rapper_b: rapido
+team_a:
+- batas
+team_b:
+- rapido
+participants:
+- batas
+- rapido
+event_id: zoning-semifinals
+event_name: Zoning Semifinals
+event_date: '2014-11-09'
+battle_format: 1v1
+tournament: Isabuhay 2014
+tournament_round: null
+is_judged: true
+rounds: null
+winner: batas
+loser: rapido
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 6ZEBxLxg4TE
+  url: https://www.youtube.com/watch?v=6ZEBxLxg4TE
+  title: FlipTop - Batas vs Rapido @ Isabuhay Tournament 2
+  published_at: '2015-01-25T03:40:56-08:00'
+  view_count: 2000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1962
+  duration_formatted: '32:42'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=6ZEBxLxg4TE
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

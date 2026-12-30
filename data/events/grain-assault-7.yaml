@@ -1,0 +1,36 @@
+id: grain-assault-7
+name: Grain Assault 7
+event_date: '2016-02-06'
+year: 2016
+location: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+division: null
+venue: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+tournament: Isabuhay 2016
+tournament_results: null
+participating_rappers:
+- akt
+- cripli
+- ej-power
+- flict-g
+- invictus
+- j-king
+- jonas
+- kjap
+- pistolero
+- plazma
+- rapido
+- righteous1
+- romano
+- tipsy-d
+battle_ids:
+- grain-assault-7-tipsy-d-vs-flict-g
+- grain-assault-7-jonas-vs-ej-power
+- grain-assault-7-pistolero-vs-j-king
+- grain-assault-7-akt-vs-righteous1
+- grain-assault-7-plazma-vs-kjap
+- grain-assault-7-invictus-vs-cripli
+- grain-assault-7-rapido-vs-romano
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

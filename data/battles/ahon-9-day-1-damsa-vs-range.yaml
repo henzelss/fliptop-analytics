@@ -1,0 +1,38 @@
+id: ahon-9-day-1-damsa-vs-range
+rapper_a: damsa
+rapper_b: range
+team_a:
+- damsa
+team_b:
+- range
+participants:
+- damsa
+- range
+event_id: ahon-9-day-1
+event_name: Ahon 9 (Day 1)
+event_date: '2018-12-14'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: range
+loser: damsa
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 15FnwiXTplY
+  url: https://www.youtube.com/watch?v=15FnwiXTplY
+  title: FlipTop - Damsa vs Range
+  published_at: null
+  view_count: 2300000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1664
+  duration_formatted: '27:44'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=15FnwiXTplY
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

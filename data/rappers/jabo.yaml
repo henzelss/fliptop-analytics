@@ -1,0 +1,169 @@
+id: jabo
+stage_name: Jabo
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2026-03-21'
+year_joined: 2026
+titles: []
+source_urls:
+- https://battlerapph.com/battles/jabo-vs-boy-sleuth
+- https://www.fliptop.com.ph/tournaments/langit-lupa-2026
+- https://www.fliptop.com.ph/videos/battle/grain-assault-17
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 5
+    verified_battles: 5
+    wins: 2
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 40.0
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 1
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 4
+      verified_battles: 4
+      wins: 2
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    tournament:
+      battles: 2
+      verified_battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - grain-assault-17-jabo-vs-boy-sleuth
+  - write-off-way-day-2-jabo-vs-si7ick
+  - write-off-way-2-day-1-pistolero-vs-jabo
+  - bwelta-balentong-13-jabo-vs-baltz
+  - ahon-17-day-1-batang-rebelde-vs-marshall-bonifacio-vs-tulala-vs-jabo-vs-bisente
+  opponents:
+  - baltz
+  - batang-rebelde
+  - bisente
+  - boy-sleuth
+  - marshall-bonifacio
+  - pistolero
+  - si7ick
+  - tulala
+  events:
+  - ahon-17-day-1
+  - bwelta-balentong-13
+  - grain-assault-17
+  - write-off-way-2-day-1
+  - write-off-way-day-2
+  head_to_head:
+    boy-sleuth:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-17-jabo-vs-boy-sleuth
+    si7ick:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - write-off-way-day-2-jabo-vs-si7ick
+    pistolero:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - write-off-way-2-day-1-pistolero-vs-jabo
+    baltz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-13-jabo-vs-baltz
+    batang-rebelde:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-1-batang-rebelde-vs-marshall-bonifacio-vs-tulala-vs-jabo-vs-bisente
+    marshall-bonifacio:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-1-batang-rebelde-vs-marshall-bonifacio-vs-tulala-vs-jabo-vs-bisente
+    tulala:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-1-batang-rebelde-vs-marshall-bonifacio-vs-tulala-vs-jabo-vs-bisente
+    bisente:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-1-batang-rebelde-vs-marshall-bonifacio-vs-tulala-vs-jabo-vs-bisente
+  media:
+    total_views: 3960000
+    videos_with_views: 3
+    avg_duration_seconds: 2371
+    longest_battle_seconds: 2453

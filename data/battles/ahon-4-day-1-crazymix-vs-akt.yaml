@@ -1,0 +1,38 @@
+id: ahon-4-day-1-crazymix-vs-akt
+rapper_a: crazymix
+rapper_b: akt
+team_a:
+- crazymix
+team_b:
+- akt
+participants:
+- crazymix
+- akt
+event_id: ahon-4-day-1
+event_name: Ahon 4 (Day 1)
+event_date: '2012-11-09'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: crazymix
+loser: akt
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: jHlke-sI0BQ
+  url: https://www.youtube.com/watch?v=jHlke-sI0BQ
+  title: FlipTop - Crazymix vs Nico
+  published_at: null
+  view_count: 403000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1236
+  duration_formatted: '20:36'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=jHlke-sI0BQ
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

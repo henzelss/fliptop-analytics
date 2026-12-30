@@ -1,0 +1,42 @@
+id: ahon-8-day-2-sinio-tipsy-d-vs-shernan-m-zhayt
+rapper_a: Sinio / Tipsy D
+rapper_b: Shernan / M Zhayt
+team_a: &id002
+- sinio
+- tipsy-d
+team_b: &id001
+- shernan
+- m-zhayt
+participants:
+- sinio
+- tipsy-d
+- shernan
+- m-zhayt
+event_id: ahon-8-day-2
+event_name: Ahon 8 (Day 2)
+event_date: '2017-12-09'
+battle_format: 2v2
+tournament: Dos Por Dos 2017
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: YVckx89QcG8
+  url: https://www.youtube.com/watch?v=YVckx89QcG8
+  title: FlipTop - Sinio/Tipsy D vs Shernan/M Zhayt @ DosPorDos Finals 2017
+  published_at: '2018-03-11T05:46:41-07:00'
+  view_count: 17000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2789
+  duration_formatted: '46:29'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=YVckx89QcG8
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,38 @@
+id: zoning-14-prince-rhyme-vs-vitrum
+rapper_a: prince-rhyme
+rapper_b: vitrum
+team_a:
+- prince-rhyme
+team_b:
+- vitrum
+participants:
+- prince-rhyme
+- vitrum
+event_id: zoning-14
+event_name: Zoning 14
+event_date: '2022-07-16'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: prince-rhyme
+loser: vitrum
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: q7mRchSRLW4
+  url: https://www.youtube.com/watch?v=q7mRchSRLW4
+  title: FlipTop - Prince Rhyme vs Vitrum
+  published_at: null
+  view_count: 426000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2065
+  duration_formatted: '34:25'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=q7mRchSRLW4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

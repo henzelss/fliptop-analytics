@@ -1,0 +1,294 @@
+id: jdee
+stage_name: JDee
+real_name: null
+division: Central Luzon
+hometown: Mariveles, Bataan
+reppin:
+- Myself
+debut_date: '2019-03-22'
+year_joined: 2019
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/jdee
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 18
+    verified_battles: 18
+    wins: 10
+    losses: 8
+    draws: 0
+    unknown: 0
+    win_percentage: 55.6
+    current_win_streak: 0
+    current_loss_streak: 6
+    longest_win_streak: 7
+    longest_loss_streak: 6
+  by_format:
+    1v1:
+      battles: 18
+      verified_battles: 18
+      wins: 10
+      losses: 8
+      draws: 0
+      unknown: 0
+      win_percentage: 55.6
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 6
+      verified_battles: 6
+      wins: 3
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-manila-cnine-vs-jdee
+  - zoning-10-duma-vs-jdee
+  - ahon-11-day-2-jdee-vs-one-lie-ace
+  - grain-assault-11-slockone-vs-jdee
+  - zoning-12-onaks-vs-jdee
+  - zoning-13-k-ram-vs-jdee
+  - ahon-12-day-1-jdee-vs-jr-zero
+  - second-sight-10-jdee-vs-zaki
+  - bwelta-balentong-9-goriong-talas-vs-jdee
+  - ahon-13-day-2-j-king-vs-jdee
+  - second-sight-11-jdee-vs-castillo
+  - zoning-16-zaito-vs-jdee
+  - gubat-12-day-2-invictus-vs-jdee
+  - ahon-14-day-1-jdee-vs-vitrum
+  - gubat-13-gl-vs-jdee
+  - zoning-18-ruffian-vs-jdee
+  - unibersikulo-13-jdee-vs-yuniko
+  - write-off-way-day-1-mastafeat-vs-jdee
+  opponents:
+  - castillo
+  - cnine
+  - duma
+  - gl
+  - goriong-talas
+  - invictus
+  - j-king
+  - jr-zero
+  - k-ram
+  - mastafeat
+  - onaks
+  - one-lie-ace
+  - ruffian
+  - slockone
+  - vitrum
+  - yuniko
+  - zaito
+  - zaki
+  events:
+  - ahon-11-day-2
+  - ahon-12-day-1
+  - ahon-13-day-2
+  - ahon-14-day-1
+  - bwelta-balentong-9
+  - grain-assault-11
+  - gubat-12-day-2
+  - gubat-13
+  - second-sight-10
+  - second-sight-11
+  - unibersikulo-13
+  - won-minutes-manila
+  - write-off-way-day-1
+  - zoning-10
+  - zoning-12
+  - zoning-13
+  - zoning-16
+  - zoning-18
+  head_to_head:
+    cnine:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - won-minutes-manila-cnine-vs-jdee
+    duma:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-10-duma-vs-jdee
+    one-lie-ace:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-11-day-2-jdee-vs-one-lie-ace
+    slockone:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-11-slockone-vs-jdee
+    onaks:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-12-onaks-vs-jdee
+    k-ram:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-13-k-ram-vs-jdee
+    jr-zero:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-12-day-1-jdee-vs-jr-zero
+    zaki:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-10-jdee-vs-zaki
+    goriong-talas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-9-goriong-talas-vs-jdee
+    j-king:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-13-day-2-j-king-vs-jdee
+    castillo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-11-jdee-vs-castillo
+    zaito:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-16-zaito-vs-jdee
+    invictus:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-12-day-2-invictus-vs-jdee
+    vitrum:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-14-day-1-jdee-vs-vitrum
+    gl:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-13-gl-vs-jdee
+    ruffian:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-18-ruffian-vs-jdee
+    yuniko:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-13-jdee-vs-yuniko
+    mastafeat:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - write-off-way-day-1-mastafeat-vs-jdee
+  media:
+    total_views: 11663000
+    videos_with_views: 18
+    avg_duration_seconds: 1924
+    longest_battle_seconds: 2653

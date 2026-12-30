@@ -1,0 +1,39 @@
+id: unibersikulo-13
+name: Unibersikulo 13
+event_date: '2025-07-19'
+year: 2025
+location: MetroTent, Metrowalk, Pasig City, Metro Manila, Philippines
+division: null
+venue: MetroTent, Metrowalk, Pasig City, Metro Manila, Philippines
+tournament: Isabuhay 2025
+tournament_results: null
+participating_rappers:
+- batang-rebelde
+- crhyme
+- jdee
+- k-ram
+- katana
+- lhipkram
+- manda-baliw
+- negho-gy
+- poison-13
+- saint-ice
+- sayadd
+- shaboy
+- sirdeo
+- yuniko
+- zaito
+- zaki
+battle_ids:
+- unibersikulo-13-zaki-vs-saint-ice
+- unibersikulo-13-lhipkram-vs-k-ram
+- unibersikulo-13-carlito-vs-katana
+- unibersikulo-13-poison-13-vs-batang-rebelde
+- unibersikulo-13-jdee-vs-yuniko
+- unibersikulo-13-zaito-vs-manda-baliw
+- unibersikulo-13-sirdeo-vs-shaboy
+- unibersikulo-13-negho-gy-vs-crhyme
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

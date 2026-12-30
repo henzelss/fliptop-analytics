@@ -1,0 +1,33 @@
+id: ahon-17-day-1-batang-rebelde-vs-marshall-bonifacio-vs-tulala-vs-jabo-vs-bisente
+rapper_a: Batang Rebelde
+rapper_b: Marshall Bonifacio
+team_a: []
+team_b: []
+participants:
+- batang-rebelde
+- marshall-bonifacio
+- tulala
+- jabo
+- bisente
+event_id: ahon-17-day-1
+event_name: Ahon 17 (Day 1)
+event_date: '2026-12-19'
+battle_format: royal_rumble
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: tulala
+loser:
+- batang-rebelde
+- marshall-bonifacio
+- jabo
+- bisente
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: 'Royal Rumble - Winner: Tulala'

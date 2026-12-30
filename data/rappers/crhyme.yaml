@@ -1,0 +1,182 @@
+id: crhyme
+stage_name: Crhyme
+real_name: null
+division: Metro Manila
+hometown: Las Pinas
+reppin:
+- Gsounds
+- EsseTown
+- StreetWearMNL
+debut_date: '2024-05-04'
+year_joined: 2024
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/crhyme
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 6
+    verified_battles: 6
+    wins: 4
+    losses: 2
+    draws: 0
+    unknown: 0
+    win_percentage: 66.7
+    current_win_streak: 1
+    current_loss_streak: 0
+    longest_win_streak: 2
+    longest_loss_streak: 1
+  by_format:
+    1v1:
+      battles: 5
+      verified_battles: 5
+      wins: 4
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 80.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-2024-luzon-2-dodong-saypa-vs-crhyme
+  - second-sight-13-supremo-vs-crhyme
+  - zoning-18-caspher-vs-crhyme
+  - unibersikulo-13-negho-gy-vs-crhyme
+  - ahon-16-day-2-shaboy-vs-yuniko-vs-article-clipted-vs-crhyme-vs-jawz
+  - write-off-way-2-day-1-crhyme-vs-aubrey
+  opponents:
+  - article-clipted
+  - aubrey
+  - caspher
+  - dodong-saypa
+  - jawz
+  - negho-gy
+  - shaboy
+  - supremo
+  - yuniko
+  events:
+  - ahon-16-day-2
+  - second-sight-13
+  - unibersikulo-13
+  - won-minutes-2024-luzon-2
+  - write-off-way-2-day-1
+  - zoning-18
+  head_to_head:
+    dodong-saypa:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-2024-luzon-2-dodong-saypa-vs-crhyme
+    supremo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-13-supremo-vs-crhyme
+    caspher:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-18-caspher-vs-crhyme
+    negho-gy:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-13-negho-gy-vs-crhyme
+    shaboy:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-2-shaboy-vs-yuniko-vs-article-clipted-vs-crhyme-vs-jawz
+    yuniko:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-2-shaboy-vs-yuniko-vs-article-clipted-vs-crhyme-vs-jawz
+    article-clipted:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-2-shaboy-vs-yuniko-vs-article-clipted-vs-crhyme-vs-jawz
+    jawz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-2-shaboy-vs-yuniko-vs-article-clipted-vs-crhyme-vs-jawz
+    aubrey:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - write-off-way-2-day-1-crhyme-vs-aubrey
+  media:
+    total_views: 3004000
+    videos_with_views: 6
+    avg_duration_seconds: 2239
+    longest_battle_seconds: 3925

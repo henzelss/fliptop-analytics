@@ -1,0 +1,38 @@
+id: won-minutes-2023-visayas-bords-vs-linax
+rapper_a: bords
+rapper_b: linax
+team_a:
+- bords
+team_b:
+- linax
+participants:
+- bords
+- linax
+event_id: won-minutes-2023-visayas
+event_name: Won Minutes 2023 (Visayas)
+event_date: '2023-04-15'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: bords
+loser: linax
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: o8fI9Qv9D1w
+  url: https://www.youtube.com/watch?v=o8fI9Qv9D1w
+  title: FlipTop - Bords vs Linax | Won Minutes Visayas
+  published_at: null
+  view_count: 135000
+  like_count: null
+  comment_count: null
+  duration_seconds: 684
+  duration_formatted: '11:24'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=o8fI9Qv9D1w
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,36 @@
+id: gubat-7
+name: Gubat 7
+event_date: '2018-07-14'
+year: 2018
+location: CAP Center, Osmena Blvd., Metro Cebu, Cebu, Philippines
+division: null
+venue: CAP Center, Osmena Blvd., Metro Cebu, Cebu, Philippines
+tournament: Isabuhay 2018
+tournament_results: null
+participating_rappers:
+- asser
+- chris-ace
+- ejo
+- gi
+- invictus
+- j-blaque
+- lil-john
+- makii
+- marshall-bonifacio
+- martin
+- munchito
+- range
+- tweng
+- zaito
+battle_ids:
+- gubat-7-zaito-vs-range
+- gubat-7-invictus-vs-marshall-bonifacio
+- gubat-7-lil-john-vs-tweng
+- gubat-7-asser-vs-martin
+- gubat-7-ejo-vs-chris-ace
+- gubat-7-j-blaque-vs-makii
+- gubat-7-gi-vs-munchito
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

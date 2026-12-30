@@ -1,0 +1,38 @@
+id: ahon-9-day-2-asser-vs-towpher
+rapper_a: asser
+rapper_b: towpher
+team_a:
+- asser
+team_b:
+- towpher
+participants:
+- asser
+- towpher
+event_id: ahon-9-day-2
+event_name: Ahon 9 (Day 2)
+event_date: '2018-12-15'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: towpher
+loser: asser
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: if-BPCBkcdc
+  url: https://www.youtube.com/watch?v=if-BPCBkcdc
+  title: FlipTop - Asser vs Towpher
+  published_at: null
+  view_count: 836000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1320
+  duration_formatted: '22:00'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=if-BPCBkcdc
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

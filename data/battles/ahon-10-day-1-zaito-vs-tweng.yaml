@@ -1,0 +1,38 @@
+id: ahon-10-day-1-zaito-vs-tweng
+rapper_a: zaito
+rapper_b: tweng
+team_a:
+- zaito
+team_b:
+- tweng
+participants:
+- zaito
+- tweng
+event_id: ahon-10-day-1
+event_name: Ahon 10 (Day 1)
+event_date: '2019-12-13'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: zaito
+loser: tweng
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: lCYDCTcEpIY
+  url: https://www.youtube.com/watch?v=lCYDCTcEpIY
+  title: FlipTop - Zaito vs Tweng
+  published_at: null
+  view_count: 10000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2315
+  duration_formatted: '38:35'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=lCYDCTcEpIY
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

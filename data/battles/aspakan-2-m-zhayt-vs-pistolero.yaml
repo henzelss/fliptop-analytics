@@ -1,0 +1,38 @@
+id: aspakan-2-m-zhayt-vs-pistolero
+rapper_a: m-zhayt
+rapper_b: pistolero
+team_a:
+- m-zhayt
+team_b:
+- pistolero
+participants:
+- m-zhayt
+- pistolero
+event_id: aspakan-2
+event_name: Aspakan 2
+event_date: '2014-07-19'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: m-zhayt
+loser: pistolero
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: IH0zJBb9drM
+  url: https://www.youtube.com/watch?v=IH0zJBb9drM
+  title: FlipTop - M Zhayt vs Pistolero
+  published_at: null
+  view_count: 1200000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1479
+  duration_formatted: '24:39'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=IH0zJBb9drM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

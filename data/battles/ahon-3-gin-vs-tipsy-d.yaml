@@ -1,0 +1,38 @@
+id: ahon-3-gin-vs-tipsy-d
+rapper_a: gin
+rapper_b: tipsy-d
+team_a:
+- gin
+team_b:
+- tipsy-d
+participants:
+- gin
+- tipsy-d
+event_id: ahon-3
+event_name: Ahon 3
+event_date: '2011-12-10'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: tipsy-d
+loser: gin
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: KaguQeHSnO0
+  url: https://www.youtube.com/watch?v=KaguQeHSnO0
+  title: FlipTop - Gin vs Tipsy D
+  published_at: '2012-01-24T16:13:30-08:00'
+  view_count: 1700000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1022
+  duration_formatted: '17:02'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=KaguQeHSnO0
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

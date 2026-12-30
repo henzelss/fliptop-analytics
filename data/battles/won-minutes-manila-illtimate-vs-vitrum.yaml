@@ -1,0 +1,38 @@
+id: won-minutes-manila-illtimate-vs-vitrum
+rapper_a: illtimate
+rapper_b: vitrum
+team_a:
+- illtimate
+team_b:
+- vitrum
+participants:
+- illtimate
+- vitrum
+event_id: won-minutes-manila
+event_name: Won Minutes (Manila)
+event_date: '2019-03-22'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: illtimate
+loser: vitrum
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: O_KZuCcwol0
+  url: https://www.youtube.com/watch?v=O_KZuCcwol0
+  title: FlipTop - Illtimate vs Vitrum
+  published_at: null
+  view_count: 334000
+  like_count: null
+  comment_count: null
+  duration_seconds: 720
+  duration_formatted: '12:00'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=O_KZuCcwol0
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

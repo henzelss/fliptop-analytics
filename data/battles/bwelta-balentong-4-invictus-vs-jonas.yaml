@@ -1,0 +1,38 @@
+id: bwelta-balentong-4-invictus-vs-jonas
+rapper_a: invictus
+rapper_b: jonas
+team_a:
+- invictus
+team_b:
+- jonas
+participants:
+- invictus
+- jonas
+event_id: bwelta-balentong-4
+event_name: Bwelta Balentong 4
+event_date: '2017-08-25'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: invictus
+loser: jonas
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: j3zUyCyzt2I
+  url: https://www.youtube.com/watch?v=j3zUyCyzt2I
+  title: FlipTop - Invictus vs Jonas
+  published_at: null
+  view_count: 894000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1628
+  duration_formatted: '27:08'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=j3zUyCyzt2I
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

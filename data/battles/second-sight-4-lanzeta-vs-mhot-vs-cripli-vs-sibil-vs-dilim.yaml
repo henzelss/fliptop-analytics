@@ -1,0 +1,43 @@
+id: second-sight-4-lanzeta-vs-mhot-vs-cripli-vs-sibil-vs-dilim
+rapper_a: Lanzeta
+rapper_b: Mhot
+team_a: []
+team_b: []
+participants:
+- lanzeta
+- mhot
+- cripli
+- sibil
+- dilim
+event_id: second-sight-4
+event_name: Second Sight 4
+event_date: '2016-05-07'
+battle_format: royal_rumble
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: mhot
+loser:
+- lanzeta
+- cripli
+- sibil
+- dilim
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 9x73t90-RPc
+  url: https://www.youtube.com/watch?v=9x73t90-RPc
+  title: FlipTop - Lanzeta vs Mhot vs CripLi vs Sibil vs Dilim - Royal Rumble
+  published_at: null
+  view_count: 2800000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2196
+  duration_formatted: '36:36'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=9x73t90-RPc
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

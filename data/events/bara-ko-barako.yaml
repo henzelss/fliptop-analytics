@@ -1,0 +1,39 @@
+id: bara-ko-barako
+name: Bara Ko, Barako
+event_date: '2011-12-17'
+year: 2011
+location: Naic Covered Court, Naic, Cavite, Philippines
+division: null
+venue: Naic Covered Court, Naic, Cavite, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- andy-g
+- apekz
+- batang-rebelde
+- daddy-joe-d
+- elias
+- g-mar
+- goriong-talas
+- icaruz
+- jonas
+- krusa
+- melchrist
+- mizayld
+- papew
+- rapido
+- smugglaz
+- yelshawn
+battle_ids:
+- bara-ko-barako-elias-vs-icaruz
+- bara-ko-barako-papew-vs-rapido
+- bara-ko-barako-goriong-talas-vs-melchrist
+- bara-ko-barako-yelshawn-vs-krusa
+- bara-ko-barako-smugglaz-vs-apekz
+- bara-ko-barako-batang-rebelde-vs-jonas
+- bara-ko-barako-andy-g-vs-daddy-joe-d
+- bara-ko-barako-g-mar-vs-mizayld
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

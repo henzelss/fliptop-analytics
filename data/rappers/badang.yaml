@@ -1,0 +1,294 @@
+id: badang
+stage_name: Badang
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2011-02-05'
+year_joined: 2011
+titles: []
+source_urls:
+- https://battlerapph.com/battles/badang-vs-g-spot
+- https://www.fliptop.com.ph/videos/battle/082-magnitude-3
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 18
+    verified_battles: 18
+    wins: 5
+    losses: 13
+    draws: 0
+    unknown: 0
+    win_percentage: 27.8
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 1
+    longest_loss_streak: 5
+  by_format:
+    1v1:
+      battles: 18
+      verified_battles: 18
+      wins: 5
+      losses: 13
+      draws: 0
+      unknown: 0
+      win_percentage: 27.8
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 3
+      verified_battles: 3
+      wins: 0
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - grain-assault-2-harlem-vs-badang
+  - grafilipinas-badang-vs-redd-blot
+  - masamang-damo-batas-ako-video-launch-daddie-joe-d-vs-badang
+  - zoning-badang-vs-pricetagg
+  - grain-assault-3-damsa-vs-badang
+  - unibersikulo-target-vs-badang
+  - ahon-4-day-2-badang-vs-zaito
+  - kataga-2-andy-g-vs-badang
+  - zoning-quarter-finals-thike-vs-badang
+  - ahon-5-day-1-flict-g-vs-badang
+  - grain-assault-6-dello-vs-badang
+  - aspakan-3-badang-vs-romano
+  - 082-magnitude-3-badang-vs-g-spot
+  - ahon-6-day-2-pareng-elbiz-vs-badang
+  - gubat-4-loonie-vs-badang
+  - unibersikulo-4-batas-vs-badang
+  - ahon-7-day-2-rapido-vs-badang
+  - unibersikulo-5-apekz-vs-badang
+  opponents:
+  - andy-g
+  - apekz
+  - batas
+  - daddie-joe-d
+  - damsa
+  - dello
+  - flict-g
+  - g-spot
+  - harlem
+  - loonie
+  - pareng-elbiz
+  - pricetagg
+  - rapido
+  - redd-blot
+  - romano
+  - target
+  - thike
+  - zaito
+  events:
+  - 082-magnitude-3
+  - ahon-4-day-2
+  - ahon-5-day-1
+  - ahon-6-day-2
+  - ahon-7-day-2
+  - aspakan-3
+  - grafilipinas
+  - grain-assault-2
+  - grain-assault-3
+  - grain-assault-6
+  - gubat-4
+  - kataga-2
+  - masamang-damo-batas-ako-video-launch
+  - unibersikulo
+  - unibersikulo-4
+  - unibersikulo-5
+  - zoning
+  - zoning-quarter-finals
+  head_to_head:
+    harlem:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-2-harlem-vs-badang
+    redd-blot:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grafilipinas-badang-vs-redd-blot
+    daddie-joe-d:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - masamang-damo-batas-ako-video-launch-daddie-joe-d-vs-badang
+    pricetagg:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-badang-vs-pricetagg
+    damsa:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-3-damsa-vs-badang
+    target:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-target-vs-badang
+    zaito:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-4-day-2-badang-vs-zaito
+    andy-g:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - kataga-2-andy-g-vs-badang
+    thike:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-quarter-finals-thike-vs-badang
+    flict-g:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-5-day-1-flict-g-vs-badang
+    dello:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-6-dello-vs-badang
+    romano:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-3-badang-vs-romano
+    g-spot:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - 082-magnitude-3-badang-vs-g-spot
+    pareng-elbiz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-6-day-2-pareng-elbiz-vs-badang
+    loonie:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-4-loonie-vs-badang
+    batas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-4-batas-vs-badang
+    rapido:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-7-day-2-rapido-vs-badang
+    apekz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-5-apekz-vs-badang
+  media:
+    total_views: 53402000
+    videos_with_views: 18
+    avg_duration_seconds: 1385
+    longest_battle_seconds: 2076

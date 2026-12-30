@@ -1,0 +1,38 @@
+id: ahon-6-day-1-kregga-vs-cerberus
+rapper_a: kregga
+rapper_b: cerberus
+team_a:
+- kregga
+team_b:
+- cerberus
+participants:
+- kregga
+- cerberus
+event_id: ahon-6-day-1
+event_name: Ahon 6 (Day 1)
+event_date: '2015-12-11'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: kregga
+loser: cerberus
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 6HjZ27CyX0Q
+  url: https://www.youtube.com/watch?v=6HjZ27CyX0Q
+  title: FlipTop - Kregga vs Cerberus
+  published_at: null
+  view_count: 739000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1184
+  duration_formatted: '19:44'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=6HjZ27CyX0Q
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

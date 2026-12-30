@@ -1,0 +1,38 @@
+id: grain-assault-2-toma-hawk-vs-goriong-talas
+rapper_a: toma-hawk
+rapper_b: goriong-talas
+team_a:
+- toma-hawk
+team_b:
+- goriong-talas
+participants:
+- toma-hawk
+- goriong-talas
+event_id: grain-assault-2
+event_name: Grain Assault 2
+event_date: '2011-02-05'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: goriong-talas
+loser: toma-hawk
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: fDnv4tyVwCw
+  url: https://www.youtube.com/watch?v=fDnv4tyVwCw
+  title: FlipTop - Toma Hawk vs Spade
+  published_at: null
+  view_count: 160000
+  like_count: null
+  comment_count: null
+  duration_seconds: 769
+  duration_formatted: '12:49'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=fDnv4tyVwCw
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,115 @@
+id: sparo
+stage_name: Sparo
+real_name: null
+division: Metro Manila
+hometown: Malabon City
+reppin:
+- Malabon Thugs
+- 187 Mobstaz
+debut_date: '2012-10-06'
+year_joined: 2012
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/sparo
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 3
+    verified_battles: 3
+    wins: 0
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 0.0
+    current_win_streak: 0
+    current_loss_streak: 3
+    longest_win_streak: 0
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 3
+      verified_battles: 3
+      wins: 0
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - aspakan-mocks-wun-vs-sparo
+  - ahon-4-day-2-thike-vs-sparo
+  - grain-assault-4-goriong-talas-vs-sparo
+  opponents:
+  - goriong-talas
+  - mocks-wun
+  - thike
+  events:
+  - ahon-4-day-2
+  - aspakan
+  - grain-assault-4
+  head_to_head:
+    mocks-wun:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-mocks-wun-vs-sparo
+    thike:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-4-day-2-thike-vs-sparo
+    goriong-talas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-4-goriong-talas-vs-sparo
+  media:
+    total_views: 1376000
+    videos_with_views: 2
+    avg_duration_seconds: 1065
+    longest_battle_seconds: 1190

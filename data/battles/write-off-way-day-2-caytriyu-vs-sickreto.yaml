@@ -1,0 +1,38 @@
+id: write-off-way-day-2-caytriyu-vs-sickreto
+rapper_a: caytriyu
+rapper_b: sickreto
+team_a:
+- caytriyu
+team_b:
+- sickreto
+participants:
+- caytriyu
+- sickreto
+event_id: write-off-way-day-2
+event_name: Write Off Way (Day 2)
+event_date: '2026-05-24'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: caytriyu
+loser: sickreto
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: JdjvJI3hj_o
+  url: https://www.youtube.com/watch?v=JdjvJI3hj_o
+  title: FlipTop - Caytriyu vs Sickreto
+  published_at: null
+  view_count: 236000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2493
+  duration_formatted: '41:33'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=JdjvJI3hj_o
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,204 @@
+id: hespero
+stage_name: Hespero
+real_name: null
+division: Metro Manila
+hometown: Quezon City
+reppin:
+- Tacoma
+debut_date: '2024-02-24'
+year_joined: 2024
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/hespero
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 8
+    verified_battles: 8
+    wins: 5
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 62.5
+    current_win_streak: 1
+    current_loss_streak: 0
+    longest_win_streak: 4
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 5
+      verified_battles: 5
+      wins: 3
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 60.0
+    2v2:
+      battles: 3
+      verified_battles: 3
+      wins: 2
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 66.7
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 3
+      verified_battles: 3
+      wins: 2
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 66.7
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-2024-luzon-1-saint-ice-vs-hespero
+  - zoning-17-frinze-vs-hespero
+  - bwelta-balentong-11-caspher-hespero-vs-kenzer-mimack
+  - pakusganay-8-caspher-hespero-vs-aubrey-marichu
+  - ahon-15-day-2-caspher-hespero-vs-atoms-cygnus
+  - zoning-18-negho-gy-vs-hespero
+  - zoning-20-hespero-vs-r-zone
+  - write-off-way-2-day-1-hespero-vs-andros
+  opponents:
+  - andros
+  - atoms
+  - aubrey
+  - cygnus
+  - frinze
+  - kenzer
+  - marichu
+  - mimack
+  - negho-gy
+  - r-zone
+  - saint-ice
+  events:
+  - ahon-15-day-2
+  - bwelta-balentong-11
+  - pakusganay-8
+  - won-minutes-2024-luzon-1
+  - write-off-way-2-day-1
+  - zoning-17
+  - zoning-18
+  - zoning-20
+  head_to_head:
+    saint-ice:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-2024-luzon-1-saint-ice-vs-hespero
+    frinze:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-17-frinze-vs-hespero
+    kenzer:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-11-caspher-hespero-vs-kenzer-mimack
+    mimack:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-11-caspher-hespero-vs-kenzer-mimack
+    aubrey:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-8-caspher-hespero-vs-aubrey-marichu
+    marichu:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-8-caspher-hespero-vs-aubrey-marichu
+    atoms:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-15-day-2-caspher-hespero-vs-atoms-cygnus
+    cygnus:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-15-day-2-caspher-hespero-vs-atoms-cygnus
+    negho-gy:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-18-negho-gy-vs-hespero
+    r-zone:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-20-hespero-vs-r-zone
+    andros:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - write-off-way-2-day-1-hespero-vs-andros
+  media:
+    total_views: 3702000
+    videos_with_views: 8
+    avg_duration_seconds: 2181
+    longest_battle_seconds: 3537

@@ -1,0 +1,39 @@
+id: second-sight-2
+name: Second Sight 2
+event_date: '2014-04-11'
+year: 2014
+location: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+division: null
+venue: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+tournament: Isabuhay 2014
+tournament_results: null
+participating_rappers:
+- aklas
+- flip
+- goriong-talas
+- ilaya
+- left-eye-blind
+- lil-john
+- m-zhayt
+- maxford
+- melchrist
+- notorious
+- pareng-elbiz
+- pistolero
+- prosecutor-billy
+- rapido
+- shernan
+- silencer
+battle_ids:
+- second-sight-2-m-zhayt-vs-flip
+- second-sight-2-silencer-vs-lil-john
+- second-sight-2-shernan-vs-pistolero
+- second-sight-2-rapido-vs-goriong-talas
+- second-sight-2-ilaya-vs-left-eye-blind
+- second-sight-2-melchrist-vs-maxford
+- second-sight-2-pareng-elbiz-vs-aklas
+- second-sight-2-notorious-vs-prosecutor-billy
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

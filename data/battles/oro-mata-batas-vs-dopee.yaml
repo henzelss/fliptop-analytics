@@ -1,0 +1,38 @@
+id: oro-mata-batas-vs-dopee
+rapper_a: batas
+rapper_b: dopee
+team_a:
+- batas
+team_b:
+- dopee
+participants:
+- batas
+- dopee
+event_id: oro-mata
+event_name: Oro/Mata
+event_date: '2014-05-09'
+battle_format: 1v1
+tournament: Isabuhay 2014
+tournament_round: null
+is_judged: true
+rounds: null
+winner: batas
+loser: dopee
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: Y6vjhLIAWVc
+  url: https://www.youtube.com/watch?v=Y6vjhLIAWVc
+  title: FlipTop - Batas vs Dopee @ Isabuhay Tournament 2
+  published_at: null
+  view_count: 800000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1268
+  duration_formatted: '21:08'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=Y6vjhLIAWVc
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

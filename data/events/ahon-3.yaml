@@ -1,0 +1,45 @@
+id: ahon-3
+name: Ahon 3
+event_date: '2011-12-10'
+year: 2011
+location: San Juan Gym, San Juan City, Metro Manila, Philippines
+division: null
+venue: San Juan Gym, San Juan City, Metro Manila, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- akt
+- blkd
+- dello
+- durante
+- g-spot
+- gin
+- japormz
+- jedli
+- josh-g
+- krack
+- loonie
+- maxford
+- prosecutor-billy
+- shehyee
+- silencer
+- sincity
+- singleshot
+- sinio
+- tipsy-d
+battle_ids:
+- ahon-3-gin-vs-tipsy-d
+- ahon-3-prosecutor-billy-vs-singleshot
+- ahon-3-krack-vs-japormz
+- ahon-3-g-spot-vs-akt
+- ahon-3-josh-g-vs-durante
+- ahon-3-dello-vs-blkd
+- ahon-3-sinio-vs-maxford
+- ahon-3-loonie-vs-blkd
+- ahon-3-shehyee-vs-silencer
+- ahon-3-jedli-vs-sincity
+- ahon-3-dello-vs-loonie
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

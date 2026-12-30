@@ -1,0 +1,38 @@
+id: gubat-9-chris-ace-vs-pen-pluma
+rapper_a: chris-ace
+rapper_b: pen-pluma
+team_a:
+- chris-ace
+team_b:
+- pen-pluma
+participants:
+- chris-ace
+- pen-pluma
+event_id: gubat-9
+event_name: Gubat 9
+event_date: '2019-09-08'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: chris-ace
+loser: pen-pluma
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: oiN22Wyf_Uo
+  url: https://www.youtube.com/watch?v=oiN22Wyf_Uo
+  title: FlipTop - Chris Ace vs Pen Pluma
+  published_at: null
+  view_count: 277000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1456
+  duration_formatted: '24:16'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=oiN22Wyf_Uo
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

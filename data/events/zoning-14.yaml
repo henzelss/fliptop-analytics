@@ -1,0 +1,36 @@
+id: zoning-14
+name: Zoning 14
+event_date: '2022-07-16'
+year: 2022
+location: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+division: null
+venue: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+tournament: Isabuhay 2022
+tournament_results: null
+participating_rappers:
+- cripli
+- fukuda
+- hazky
+- j-king
+- jonas
+- k-ram
+- mastafeat
+- pareng-elbiz
+- pistolero
+- plaridhel
+- prince-rhyme
+- sirdeo
+- vitrum
+- zend-luke
+battle_ids:
+- zoning-14-jonas-vs-sirdeo
+- zoning-14-hazky-vs-mastafeat
+- zoning-14-pistolero-vs-plaridhel
+- zoning-14-pareng-elbiz-vs-zend-luke
+- zoning-14-fukuda-vs-j-king
+- zoning-14-cripli-vs-k-ram
+- zoning-14-prince-rhyme-vs-vitrum
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

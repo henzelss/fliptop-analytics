@@ -1,0 +1,48 @@
+id: ahon
+name: Ahon
+event_date: '2010-05-15'
+year: 2010
+location: Guerrilla Radio, Pasig City, Philippines
+division: null
+venue: Guerrilla Radio, Pasig City, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- abra
+- apekz
+- batas
+- cleave-heckler
+- daddy-joe-d
+- dello
+- fuego
+- ghandi
+- josh-g
+- juan-lazy
+- loonie
+- mike-makata
+- nothingelse
+- plazma
+- sev
+- shehyee
+- silencer
+- skarm
+- snatch
+- target
+- verb
+- zaito
+battle_ids:
+- ahon-dello-vs-target
+- ahon-skarm-vs-josh-g
+- ahon-loonie-vs-zaito
+- ahon-nothingelse-vs-abra
+- ahon-batas-vs-fuego
+- ahon-juan-lazy-vs-silencer
+- ahon-ghandi-vs-sev
+- ahon-plazma-vs-cleave-heckler
+- ahon-daddy-joe-d-vs-shehyee
+- ahon-apekz-vs-snatch
+- ahon-verb-vs-mike-makata
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

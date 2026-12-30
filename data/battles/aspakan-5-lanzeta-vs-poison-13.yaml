@@ -1,0 +1,38 @@
+id: aspakan-5-lanzeta-vs-poison-13
+rapper_a: lanzeta
+rapper_b: poison-13
+team_a:
+- lanzeta
+team_b:
+- poison-13
+participants:
+- lanzeta
+- poison-13
+event_id: aspakan-5
+event_name: Aspakan 5
+event_date: '2017-10-20'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: poison-13
+loser: lanzeta
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: Yo94Z6I3YVs
+  url: https://www.youtube.com/watch?v=Yo94Z6I3YVs
+  title: FlipTop - Lanzeta vs Poison13
+  published_at: null
+  view_count: 2800000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1448
+  duration_formatted: '24:08'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=Yo94Z6I3YVs
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

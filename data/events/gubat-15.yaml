@@ -1,0 +1,36 @@
+id: gubat-15
+name: Gubat 15
+event_date: '2025-06-28'
+year: 2025
+location: Mariner`s Court, Legaspi Ext., Cebu City, Metro Cebu Philippines
+division: null
+venue: Mariner`s Court, Legaspi Ext., Cebu City, Metro Cebu Philippines
+tournament: Isabuhay 2025
+tournament_results: null
+participating_rappers:
+- ban
+- castillo
+- cripli
+- emar-industriya
+- empithri
+- gl
+- j-blaque
+- keelan
+- marshall-bonifacio
+- nadnad
+- plaridhel
+- ruffian
+- ryl
+- vitrum
+battle_ids:
+- gubat-15-cripli-vs-ban
+- gubat-15-ruffian-vs-plaridhel
+- gubat-15-j-blaque-vs-vitrum
+- gubat-15-gl-vs-emar-industriya
+- gubat-15-marshall-bonifacio-vs-empithri
+- gubat-15-keelan-vs-castillo
+- gubat-15-nadnad-vs-ryl
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

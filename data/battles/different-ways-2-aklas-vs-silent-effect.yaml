@@ -1,0 +1,38 @@
+id: different-ways-2-aklas-vs-silent-effect
+rapper_a: aklas
+rapper_b: silent-effect
+team_a:
+- aklas
+team_b:
+- silent-effect
+participants:
+- aklas
+- silent-effect
+event_id: different-ways-2
+event_name: Different Ways 2
+event_date: '2012-05-19'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: aklas
+loser: silent-effect
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: lyQTC81rbg8
+  url: https://www.youtube.com/watch?v=lyQTC81rbg8
+  title: FlipTop - Aklas vs Silent Effect
+  published_at: '2012-07-05T03:58:49-07:00'
+  view_count: 445000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1318
+  duration_formatted: '21:58'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=lyQTC81rbg8
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

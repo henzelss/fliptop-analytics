@@ -1,0 +1,30 @@
+id: unibersikulo-8
+name: Unibersikulo 8
+event_date: '2020-07-02'
+year: 2020
+location: Quarantine Battle
+division: null
+venue: Quarantine Battle
+tournament: Isabuhay 2020
+tournament_results: null
+participating_rappers:
+- batas
+- cnine
+- harlem
+- j-king
+- lanzeta
+- lemi
+- lhipkram
+- mastafeat
+- one-lie-ace
+- romano
+battle_ids:
+- unibersikulo-8-batas-vs-j-king
+- unibersikulo-8-lhipkram-vs-lanzeta
+- unibersikulo-8-harlem-vs-romano
+- unibersikulo-8-cnine-vs-mastafeat
+- unibersikulo-8-lemi-vs-one-lie-ace
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

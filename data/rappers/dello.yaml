@@ -1,0 +1,234 @@
+id: dello
+stage_name: Dello
+real_name: null
+division: Metro Manila
+hometown: Tondo
+reppin:
+- Skwaterhawz
+- Mongol Unit
+- VBM
+debut_date: '2010-03-20'
+year_joined: 2010
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/dello
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 13
+    verified_battles: 13
+    wins: 9
+    losses: 4
+    draws: 0
+    unknown: 0
+    win_percentage: 69.2
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 6
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 13
+      verified_battles: 13
+      wins: 9
+      losses: 4
+      draws: 0
+      unknown: 0
+      win_percentage: 69.2
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 3
+      verified_battles: 3
+      wins: 2
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 66.7
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - second-sight-dello-vs-batas
+  - ahon-dello-vs-target
+  - tectonics-dello-vs-kial
+  - grain-assault-2-dello-vs-shehyee
+  - ahon-2-day-2-dello-vs-goriong-talas
+  - ahon-2-day-2-dello-vs-zaito
+  - ahon-3-dello-vs-blkd
+  - ahon-3-dello-vs-loonie
+  - unibersikulo-dello-vs-righteous1
+  - grain-assault-6-dello-vs-badang
+  - bwelta-balentong-2-dello-vs-sak-maestro
+  - unibersikulo-3-dello-vs-romano
+  - ahon-7-day-1-dello-vs-thike
+  opponents:
+  - badang
+  - batas
+  - blkd
+  - goriong-talas
+  - kial
+  - loonie
+  - righteous1
+  - romano
+  - sak-maestro
+  - shehyee
+  - target
+  - thike
+  - zaito
+  events:
+  - ahon
+  - ahon-2-day-2
+  - ahon-3
+  - ahon-7-day-1
+  - bwelta-balentong-2
+  - grain-assault-2
+  - grain-assault-6
+  - second-sight
+  - tectonics
+  - unibersikulo
+  - unibersikulo-3
+  head_to_head:
+    batas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-dello-vs-batas
+    target:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-dello-vs-target
+    kial:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tectonics-dello-vs-kial
+    shehyee:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-2-dello-vs-shehyee
+    goriong-talas:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-2-day-2-dello-vs-goriong-talas
+    zaito:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-2-day-2-dello-vs-zaito
+    blkd:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-3-dello-vs-blkd
+    loonie:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-3-dello-vs-loonie
+    righteous1:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-dello-vs-righteous1
+    badang:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-6-dello-vs-badang
+    sak-maestro:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-2-dello-vs-sak-maestro
+    romano:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-3-dello-vs-romano
+    thike:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-7-day-1-dello-vs-thike
+  media:
+    total_views: 112300000
+    videos_with_views: 13
+    avg_duration_seconds: 1269
+    longest_battle_seconds: 1884

@@ -1,0 +1,38 @@
+id: won-minutes-cebu-2-arma-vs-ares
+rapper_a: arma
+rapper_b: ares
+team_a:
+- arma
+team_b:
+- ares
+participants:
+- arma
+- ares
+event_id: won-minutes-cebu-2
+event_name: Won Minutes (Cebu) 2
+event_date: '2019-09-27'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: arma
+loser: ares
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: f6nSIvEZLvY
+  url: https://www.youtube.com/watch?v=f6nSIvEZLvY
+  title: FlipTop - Arma vs Ares
+  published_at: null
+  view_count: 139000
+  like_count: null
+  comment_count: null
+  duration_seconds: 940
+  duration_formatted: '15:40'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=f6nSIvEZLvY
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

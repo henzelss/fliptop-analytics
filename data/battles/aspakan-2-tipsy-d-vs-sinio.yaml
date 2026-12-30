@@ -1,0 +1,38 @@
+id: aspakan-2-tipsy-d-vs-sinio
+rapper_a: tipsy-d
+rapper_b: sinio
+team_a:
+- tipsy-d
+team_b:
+- sinio
+participants:
+- tipsy-d
+- sinio
+event_id: aspakan-2
+event_name: Aspakan 2
+event_date: '2014-07-19'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: tipsy-d
+loser: sinio
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: pVY-2Fqdum0
+  url: https://www.youtube.com/watch?v=pVY-2Fqdum0
+  title: FlipTop - Tipsy D vs Sinio
+  published_at: '2014-10-03T03:00:42-07:00'
+  view_count: 25000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1961
+  duration_formatted: '32:41'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=pVY-2Fqdum0
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

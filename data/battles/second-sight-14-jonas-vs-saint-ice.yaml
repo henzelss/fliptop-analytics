@@ -1,0 +1,38 @@
+id: second-sight-14-jonas-vs-saint-ice
+rapper_a: jonas
+rapper_b: saint-ice
+team_a:
+- jonas
+team_b:
+- saint-ice
+participants:
+- jonas
+- saint-ice
+event_id: second-sight-14
+event_name: Second Sight 14
+event_date: '2025-04-26'
+battle_format: 1v1
+tournament: Isabuhay 2025
+tournament_round: null
+is_judged: true
+rounds: null
+winner: saint-ice
+loser: jonas
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: vl4yAsFJKUY
+  url: https://www.youtube.com/watch?v=vl4yAsFJKUY
+  title: FlipTop - Jonas vs Saint Ice @ Isabuhay 2025
+  published_at: '2025-05-17T06:09:25-07:00'
+  view_count: 2100000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2375
+  duration_formatted: '39:35'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=vl4yAsFJKUY
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

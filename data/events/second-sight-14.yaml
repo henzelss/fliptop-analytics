@@ -1,0 +1,39 @@
+id: second-sight-14
+name: Second Sight 14
+event_date: '2025-04-26'
+year: 2025
+location: Second Sight 14, Isabuhay 2025 @ Metro Tent, Pasig City, Philippines
+division: null
+venue: Second Sight 14, Isabuhay 2025 @ Metro Tent, Pasig City, Philippines
+tournament: Isabuhay 2025
+tournament_results: null
+participating_rappers:
+- 3rdy
+- article-clipted
+- aubrey
+- ban
+- cripli
+- empithri
+- jonas
+- k-ram
+- katana
+- kenzer
+- lhipkram
+- manda-baliw
+- saint-ice
+- sayadd
+- zaki
+- zend-luke
+battle_ids:
+- second-sight-14-jonas-vs-saint-ice
+- second-sight-14-lhipkram-vs-aubrey
+- second-sight-14-cripli-vs-empithri
+- second-sight-14-carlito-vs-article-clipted
+- second-sight-14-zend-luke-vs-zaki
+- second-sight-14-k-ram-vs-kenzer
+- second-sight-14-manda-baliw-vs-ban
+- second-sight-14-katana-vs-3rdy
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

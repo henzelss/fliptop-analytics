@@ -1,0 +1,36 @@
+id: gubat-11
+name: Gubat 11
+event_date: '2023-04-14'
+year: 2023
+location: Mandaue Sports Complex, Mandaue City. Philippines
+division: null
+venue: Mandaue Sports Complex, Mandaue City. Philippines
+tournament: Isabuhay 2023
+tournament_results: null
+participating_rappers:
+- asser
+- ban
+- c-quence
+- empithri
+- gi
+- hazky
+- j-blaque
+- lil-strocks
+- pen-pluma
+- poison-13
+- prince-rhyme
+- range
+- sak-maestro
+- tweng
+battle_ids:
+- gubat-11-sak-maestro-vs-asser
+- gubat-11-hazky-vs-c-quence
+- gubat-11-poison-13-vs-prince-rhyme
+- gubat-11-tweng-vs-lil-strocks
+- gubat-11-pen-pluma-vs-gi
+- gubat-11-ban-vs-empithri
+- gubat-11-j-blaque-vs-range
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

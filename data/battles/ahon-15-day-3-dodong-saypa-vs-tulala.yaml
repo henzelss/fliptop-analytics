@@ -1,0 +1,38 @@
+id: ahon-15-day-3-dodong-saypa-vs-tulala
+rapper_a: dodong-saypa
+rapper_b: tulala
+team_a:
+- dodong-saypa
+team_b:
+- tulala
+participants:
+- dodong-saypa
+- tulala
+event_id: ahon-15-day-3
+event_name: Ahon 15 (Day 3)
+event_date: '2025-03-29'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: dodong-saypa
+loser: tulala
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: opBzcZtWiHQ
+  url: https://www.youtube.com/watch?v=opBzcZtWiHQ
+  title: FlipTop - Dodong Saypa vs Tulala
+  published_at: null
+  view_count: 770000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1756
+  duration_formatted: '29:16'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=opBzcZtWiHQ
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

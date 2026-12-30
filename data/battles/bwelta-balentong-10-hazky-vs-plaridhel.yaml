@@ -1,0 +1,38 @@
+id: bwelta-balentong-10-hazky-vs-plaridhel
+rapper_a: hazky
+rapper_b: plaridhel
+team_a:
+- hazky
+team_b:
+- plaridhel
+participants:
+- hazky
+- plaridhel
+event_id: bwelta-balentong-10
+event_name: Bwelta Balentong 10
+event_date: '2023-10-07'
+battle_format: 1v1
+tournament: Isabuhay 2023
+tournament_round: null
+is_judged: true
+rounds: null
+winner: hazky
+loser: plaridhel
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: RdnJB8Wt_i0
+  url: https://www.youtube.com/watch?v=RdnJB8Wt_i0
+  title: FlipTop - Hazky vs Plaridhel @ Isabuhay 2023 Semifinals
+  published_at: '2023-11-12T04:01:48-08:00'
+  view_count: 1300000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1898
+  duration_formatted: '31:38'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=RdnJB8Wt_i0
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

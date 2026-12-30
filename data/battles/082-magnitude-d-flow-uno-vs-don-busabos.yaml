@@ -1,0 +1,38 @@
+id: 082-magnitude-d-flow-uno-vs-don-busabos
+rapper_a: d-flow-uno
+rapper_b: don-busabos
+team_a:
+- d-flow-uno
+team_b:
+- don-busabos
+participants:
+- d-flow-uno
+- don-busabos
+event_id: 082-magnitude
+event_name: 082 Magnitude
+event_date: '2011-09-24'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: don-busabos
+loser: d-flow-uno
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: qklZkVviWXE
+  url: https://www.youtube.com/watch?v=qklZkVviWXE
+  title: FlipTop - D-Flow Uno vs Don Busabos
+  published_at: null
+  view_count: 83000
+  like_count: null
+  comment_count: null
+  duration_seconds: 817
+  duration_formatted: '13:37'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=qklZkVviWXE
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

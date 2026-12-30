@@ -1,0 +1,38 @@
+id: ahon-8-day-1-lil-john-vs-sayadd
+rapper_a: lil-john
+rapper_b: sayadd
+team_a:
+- lil-john
+team_b:
+- sayadd
+participants:
+- lil-john
+- sayadd
+event_id: ahon-8-day-1
+event_name: Ahon 8 (Day 1)
+event_date: '2017-12-08'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sayadd
+loser: lil-john
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: jZgGidI-EW8
+  url: https://www.youtube.com/watch?v=jZgGidI-EW8
+  title: FlipTop - LilJohn vs Sayadd
+  published_at: null
+  view_count: 1100000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1388
+  duration_formatted: '23:08'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=jZgGidI-EW8
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

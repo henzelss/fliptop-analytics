@@ -1,0 +1,45 @@
+id: ahon-6-day-2
+name: Ahon 6 (Day 2)
+event_date: '2015-12-12'
+year: 2015
+location: San Juan Gym, N. Domingo, San Juan City, Metro Manila, Philippines
+division: null
+venue: San Juan Gym, N. Domingo, San Juan City, Metro Manila, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- abra
+- aklas
+- andy-g
+- apekz
+- asser
+- badang
+- damsa
+- dhictah
+- frooz
+- g-clown
+- goriong-talas
+- harlem
+- loonie
+- m-zhayt
+- pareng-elbiz
+- pistolero
+- plazma
+- righteous1
+- shehyee
+- thike
+battle_ids:
+- ahon-6-day-2-loonie-vs-shehyee
+- ahon-6-day-2-abra-vs-aklas
+- ahon-6-day-2-frooz-vs-asser
+- ahon-6-day-2-apekz-vs-righteous1
+- ahon-6-day-2-pareng-elbiz-vs-badang
+- ahon-6-day-2-pistolero-vs-andy-g
+- ahon-6-day-2-m-zhayt-vs-goriong-talas
+- ahon-6-day-2-harlem-vs-plazma
+- ahon-6-day-2-thike-vs-dhictah
+- ahon-6-day-2-g-clown-vs-damsa
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

@@ -1,0 +1,38 @@
+id: gubat-2-asser-vs-goriong-talas
+rapper_a: asser
+rapper_b: goriong-talas
+team_a:
+- asser
+team_b:
+- goriong-talas
+participants:
+- asser
+- goriong-talas
+event_id: gubat-2
+event_name: Gubat 2
+event_date: '2014-10-18'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: asser
+loser: goriong-talas
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 1xdwg-Y170U
+  url: https://www.youtube.com/watch?v=1xdwg-Y170U
+  title: FlipTop - Asser vs Spade
+  published_at: null
+  view_count: 949000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1552
+  duration_formatted: '25:52'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=1xdwg-Y170U
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

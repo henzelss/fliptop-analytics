@@ -1,0 +1,38 @@
+id: ahon-2-day-1-target-vs-juan-lazy
+rapper_a: target
+rapper_b: juan-lazy
+team_a:
+- target
+team_b:
+- juan-lazy
+participants:
+- target
+- juan-lazy
+event_id: ahon-2-day-1
+event_name: Ahon 2 (Day 1)
+event_date: '2011-07-01'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: target
+loser: juan-lazy
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 1NC16SE3fsM
+  url: https://www.youtube.com/watch?v=1NC16SE3fsM
+  title: FlipTop - Target vs Juan Lazy
+  published_at: null
+  view_count: 2100000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1089
+  duration_formatted: '18:09'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=1NC16SE3fsM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

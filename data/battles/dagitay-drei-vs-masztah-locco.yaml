@@ -1,0 +1,28 @@
+id: dagitay-drei-vs-masztah-locco
+rapper_a: drei
+rapper_b: masztah-locco
+team_a:
+- drei
+team_b:
+- masztah-locco
+participants:
+- drei
+- masztah-locco
+event_id: dagitay
+event_name: Dagitay
+event_date: '2012-07-28'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: masztah-locco
+loser: drei
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

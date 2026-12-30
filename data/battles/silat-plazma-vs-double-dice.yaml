@@ -1,0 +1,38 @@
+id: silat-plazma-vs-double-dice
+rapper_a: plazma
+rapper_b: double-dice
+team_a:
+- plazma
+team_b:
+- double-dice
+participants:
+- plazma
+- double-dice
+event_id: silat
+event_name: Silat
+event_date: '2011-04-09'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: plazma
+loser: double-dice
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 8cCVmz-EbsY
+  url: https://www.youtube.com/watch?v=8cCVmz-EbsY
+  title: FlipTop - Plazma vs Double Dice
+  published_at: null
+  view_count: 91000
+  like_count: null
+  comment_count: null
+  duration_seconds: 668
+  duration_formatted: '11:08'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=8cCVmz-EbsY
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

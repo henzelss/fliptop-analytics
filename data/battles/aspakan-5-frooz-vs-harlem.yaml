@@ -1,0 +1,38 @@
+id: aspakan-5-frooz-vs-harlem
+rapper_a: frooz
+rapper_b: harlem
+team_a:
+- frooz
+team_b:
+- harlem
+participants:
+- frooz
+- harlem
+event_id: aspakan-5
+event_name: Aspakan 5
+event_date: '2017-10-20'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: frooz
+loser: harlem
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: EMWLmxkrnII
+  url: https://www.youtube.com/watch?v=EMWLmxkrnII
+  title: FlipTop - Frooz vs Harlem
+  published_at: null
+  view_count: 925000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1381
+  duration_formatted: '23:01'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=EMWLmxkrnII
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

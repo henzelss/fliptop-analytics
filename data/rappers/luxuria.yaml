@@ -1,0 +1,309 @@
+id: luxuria
+stage_name: Luxuria
+real_name: null
+division: Metro Manila
+hometown: Binangonan, Rizal
+reppin:
+- Myself
+- Unlock Clothing
+debut_date: '2019-03-22'
+year_joined: 2019
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/luxuria
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 17
+    verified_battles: 13
+    wins: 6
+    losses: 7
+    draws: 0
+    unknown: 1
+    win_percentage: 46.2
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 3
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 13
+      verified_battles: 13
+      wins: 6
+      losses: 7
+      draws: 0
+      unknown: 0
+      win_percentage: 46.2
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 7
+      verified_battles: 7
+      wins: 5
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 71.4
+    exhibition:
+      battles: 3
+      verified_battles: 3
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-manila-luxuria-vs-bagsik
+  - second-sight-7-pistolero-vs-luxuria
+  - bwelta-balentong-7-day-1-k-ram-vs-luxuria
+  - ahon-11-day-2-illtimate-vs-luxuria
+  - second-sight-9-frooz-vs-luxuria
+  - bwelta-balentong-8-batas-vs-luxuria
+  - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+  - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+  - unibersikulo-9-m-zhayt-vs-luxuria
+  - ahon-12-day-1-pareng-elbiz-vs-luxuria
+  - second-sight-10-zaito-vs-luxuria
+  - bwelta-balentong-9-harlem-vs-luxuria
+  - unibersikulo-11-poison-13-vs-luxuria
+  - ahon-13-day-2-pistolero-vs-luxuria
+  - second-sight-11-pistolero-luxuria-vs-mastafeat-hearty
+  - gubat-12-day-1-shernan-vs-luxuria
+  - write-off-way-2-day-2-luxuria-vs-pamoso
+  opponents:
+  - bagsik
+  - batas
+  - c-quence
+  - cnine
+  - frooz
+  - harlem
+  - hearty
+  - illtimate
+  - k-ram
+  - m-zhayt
+  - mastafeat
+  - pamoso
+  - pareng-elbiz
+  - pistolero
+  - poison-13
+  - shernan
+  - slockone
+  - thike
+  - zaito
+  events:
+  - ahon-11-day-2
+  - ahon-12-day-1
+  - ahon-13-day-2
+  - bwelta-balentong-7-day-1
+  - bwelta-balentong-8
+  - bwelta-balentong-9
+  - gubat-12-day-1
+  - second-sight-10
+  - second-sight-11
+  - second-sight-7
+  - second-sight-9
+  - unibersikulo-11
+  - unibersikulo-9
+  - won-minutes-manila
+  - write-off-way-2-day-2
+  - zoning-12
+  head_to_head:
+    bagsik:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-manila-luxuria-vs-bagsik
+    pistolero:
+      battles: 4
+      wins: 0
+      losses: 2
+      draws: 0
+      unknown: 1
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-7-pistolero-vs-luxuria
+      - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+      - ahon-13-day-2-pistolero-vs-luxuria
+    k-ram:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-7-day-1-k-ram-vs-luxuria
+    illtimate:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-11-day-2-illtimate-vs-luxuria
+    frooz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-9-frooz-vs-luxuria
+    batas:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-8-batas-vs-luxuria
+    harlem:
+      battles: 2
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+      - bwelta-balentong-9-harlem-vs-luxuria
+    mastafeat:
+      battles: 2
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+      - second-sight-11-pistolero-luxuria-vs-mastafeat-hearty
+    cnine:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+    slockone:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+    m-zhayt:
+      battles: 2
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+      - unibersikulo-9-m-zhayt-vs-luxuria
+    thike:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+    c-quence:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+    pareng-elbiz:
+      battles: 2
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+      - ahon-12-day-1-pareng-elbiz-vs-luxuria
+    zaito:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-10-zaito-vs-luxuria
+    poison-13:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-11-poison-13-vs-luxuria
+    hearty:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - second-sight-11-pistolero-luxuria-vs-mastafeat-hearty
+    shernan:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - gubat-12-day-1-shernan-vs-luxuria
+    pamoso:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - write-off-way-2-day-2-luxuria-vs-pamoso
+  media:
+    total_views: 26650000
+    videos_with_views: 17
+    avg_duration_seconds: 1772
+    longest_battle_seconds: 2647

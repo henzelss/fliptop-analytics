@@ -1,0 +1,38 @@
+id: second-sight-6-shehyee-vs-lhipkram
+rapper_a: shehyee
+rapper_b: lhipkram
+team_a:
+- shehyee
+team_b:
+- lhipkram
+participants:
+- shehyee
+- lhipkram
+event_id: second-sight-6
+event_name: Second Sight 6
+event_date: '2018-03-16'
+battle_format: 1v1
+tournament: Isabuhay 2018
+tournament_round: null
+is_judged: true
+rounds: null
+winner: shehyee
+loser: lhipkram
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: KELX-x_1ZGg
+  url: https://www.youtube.com/watch?v=KELX-x_1ZGg
+  title: FlipTop - Shehyee vs Lhipkram @ Isabuhay 2018
+  published_at: null
+  view_count: 3000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2192
+  duration_formatted: '36:32'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=KELX-x_1ZGg
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

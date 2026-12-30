@@ -1,0 +1,38 @@
+id: ahon-13-day-1-manda-baliw-vs-gameboy
+rapper_a: manda-baliw
+rapper_b: gameboy
+team_a:
+- manda-baliw
+team_b:
+- gameboy
+participants:
+- manda-baliw
+- gameboy
+event_id: ahon-13-day-1
+event_name: Ahon 13 (Day 1)
+event_date: '2022-12-16'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: manda-baliw
+loser: gameboy
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: k5AdJL5U_do
+  url: https://www.youtube.com/watch?v=k5AdJL5U_do
+  title: FlipTop - Manda Baliw vs Gameboy
+  published_at: null
+  view_count: 1400000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1678
+  duration_formatted: '27:58'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=k5AdJL5U_do
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

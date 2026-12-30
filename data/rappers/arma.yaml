@@ -1,0 +1,202 @@
+id: arma
+stage_name: Arma
+real_name: null
+division: Visayas
+hometown: Iloilo City
+reppin:
+- 50 Hundred
+- Walang Iwanan Brothers
+- Serallo Boys
+- Gerahay Letra
+debut_date: '2019-04-12'
+year_joined: 2019
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/arma
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 6
+    verified_battles: 5
+    wins: 2
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 40.0
+    current_win_streak: 0
+    current_loss_streak: 3
+    longest_win_streak: 2
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 4
+      verified_battles: 4
+      wins: 2
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    2v2:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-cebu-arma-vs-renzaurus
+  - won-minutes-cebu-2-arma-vs-ares
+  - unibersikulo-10-vitrum-illtimate-vs-arma-castillo
+  - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+  - ahon-12-day-2-prince-rhyme-vs-arma
+  - zoning-15-onlison-vs-arma
+  opponents:
+  - ares
+  - bagsik
+  - damsa
+  - illtimate
+  - m-zhayt
+  - onlison
+  - prince-rhyme
+  - renzaurus
+  - slockone
+  - vitrum
+  - zaito
+  events:
+  - ahon-12-day-2
+  - unibersikulo-10
+  - won-minutes-cebu
+  - won-minutes-cebu-2
+  - zoning-15
+  head_to_head:
+    renzaurus:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-cebu-arma-vs-renzaurus
+    ares:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-cebu-2-arma-vs-ares
+    vitrum:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-10-vitrum-illtimate-vs-arma-castillo
+    illtimate:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-10-vitrum-illtimate-vs-arma-castillo
+    zaito:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    damsa:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    slockone:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    m-zhayt:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    bagsik:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    prince-rhyme:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-12-day-2-prince-rhyme-vs-arma
+    onlison:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-15-onlison-vs-arma
+  media:
+    total_views: 2399000
+    videos_with_views: 6
+    avg_duration_seconds: 1562
+    longest_battle_seconds: 2394

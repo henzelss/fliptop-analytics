@@ -1,0 +1,35 @@
+id: dos-por-dos-zoning
+name: Dos Por Dos Zoning
+event_date: '2012-05-05'
+year: 2012
+location: B-Side, The Collective, Malugay Street, Makati City, Metro Manila, Philippines
+division: null
+venue: B-Side, The Collective, Malugay Street, Makati City, Metro Manila, Philippines
+tournament: Dos Por Dos 2012
+tournament_results: null
+participating_rappers:
+- abra
+- aklas
+- apoc
+- bassilyo
+- crazymix
+- dhictah
+- frooz
+- harlem
+- juan-lazy
+- loonie
+- melchrist
+- papew
+- pareng-elbiz
+- sayadd
+- shehyee
+- smugglaz
+battle_ids:
+- dos-por-dos-zoning-shehyee-smugglaz-vs-frooz-pareng-elbiz
+- dos-por-dos-zoning-apoc-dhictah-vs-harlem-juan-lazy
+- dos-por-dos-zoning-aklas-sayadd-vs-melchrist-papew
+- dos-por-dos-zoning-crazymix-bassilyo-vs-loonie-abra
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

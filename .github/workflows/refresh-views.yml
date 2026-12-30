@@ -1,0 +1,44 @@
+name: Refresh YouTube Views & New Battles
+
+on:
+  schedule:
+    # Runs daily at 00:00 UTC (08:00 PHT)
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-views:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: pip install pyyaml requests beautifulsoup4 jsonschema yt-dlp
+
+      - name: Refresh @fliptopbattles YouTube catalog
+        run: |
+          yt-dlp --flat-playlist --dump-json "https://www.youtube.com/@fliptopbattles/videos" > data/statistics/youtube_channel_cache.jsonl
+          python scripts/match_youtube.py
+          python scripts/validate.py
+          python scripts/generate_stats.py
+
+      - name: Commit updated stats if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/ src/data/database.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(data): refresh YouTube view counts and battle metadata"
+            git push
+          fi

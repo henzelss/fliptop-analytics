@@ -1,0 +1,38 @@
+id: gubat-14-batang-rebelde-vs-cripli
+rapper_a: batang-rebelde
+rapper_b: cripli
+team_a:
+- batang-rebelde
+team_b:
+- cripli
+participants:
+- batang-rebelde
+- cripli
+event_id: gubat-14
+event_name: Gubat 14
+event_date: '2024-11-23'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: cripli
+loser: batang-rebelde
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: KaJ9LEN-xQo
+  url: https://www.youtube.com/watch?v=KaJ9LEN-xQo
+  title: FlipTop - CripLi vs Batang Rebelde
+  published_at: null
+  view_count: 1800000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2647
+  duration_formatted: '44:07'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=KaJ9LEN-xQo
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

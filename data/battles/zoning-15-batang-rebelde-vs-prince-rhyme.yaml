@@ -1,0 +1,38 @@
+id: zoning-15-batang-rebelde-vs-prince-rhyme
+rapper_a: batang-rebelde
+rapper_b: prince-rhyme
+team_a:
+- batang-rebelde
+team_b:
+- prince-rhyme
+participants:
+- batang-rebelde
+- prince-rhyme
+event_id: zoning-15
+event_name: Zoning 15
+event_date: '2022-11-05'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: batang-rebelde
+loser: prince-rhyme
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: bJ8G0fJTnok
+  url: https://www.youtube.com/watch?v=bJ8G0fJTnok
+  title: FlipTop - Batang Rebelde vs Prince Rhyme
+  published_at: null
+  view_count: 542000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1866
+  duration_formatted: '31:06'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=bJ8G0fJTnok
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

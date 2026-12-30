@@ -1,0 +1,41 @@
+id: second-sight-15-day-1
+name: Second Sight 15 (Day 1)
+event_date: '2026-04-25'
+year: 2026
+location: The Filinvest Tent, Muntinlupa City, Metro Manila, Philippines
+division: null
+venue: The Filinvest Tent, Muntinlupa City, Metro Manila, Philippines
+tournament: Isabuhay 2026
+tournament_results: null
+participating_rappers:
+- cripli
+- empithri
+- g-clown
+- harlem
+- hazky
+- jonas
+- kregga
+- manda-baliw
+- saint-ice
+- sak-maestro
+- shaboy
+- shernan
+- slockone
+- sur-henyo
+- towpher
+- vitrum
+- yuniko
+- zend-luke
+battle_ids:
+- second-sight-15-day-1-shernan-hazky-vs-cripli-towpher
+- second-sight-15-day-1-sak-maestro-vs-shaboy
+- second-sight-15-day-1-vitrum-vs-zend-luke
+- second-sight-15-day-1-sur-henyo-vs-saint-ice
+- second-sight-15-day-1-kregga-vs-slockone
+- second-sight-15-day-1-jonas-vs-empithri
+- second-sight-15-day-1-harlem-vs-manda-baliw
+- second-sight-15-day-1-g-clown-vs-yuniko
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

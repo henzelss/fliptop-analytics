@@ -1,0 +1,332 @@
+id: juan-lazy
+stage_name: Juan Lazy
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2010-05-15'
+year_joined: 2010
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/videos/battle/2-on-2-tanza-cavite
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 16
+    verified_battles: 15
+    wins: 7
+    losses: 7
+    draws: 1
+    unknown: 0
+    win_percentage: 46.7
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 3
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 9
+      verified_battles: 9
+      wins: 3
+      losses: 5
+      draws: 1
+      unknown: 0
+      win_percentage: 33.3
+    2v2:
+      battles: 6
+      verified_battles: 6
+      wins: 4
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 66.7
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 5
+      verified_battles: 5
+      wins: 3
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 60.0
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - ahon-juan-lazy-vs-silencer
+  - bwelta-balentong-shehyee-vs-juan-lazy
+  - down-n-south-juan-lazy-vs-flict-g
+  - 2-on-2-tanza-cavite-goriong-talas-redd-blot-vs-harlem-juan-lazy
+  - grain-assault-2-daddy-joe-d-vs-juan-lazy
+  - ahon-2-day-1-target-vs-juan-lazy
+  - ahon-2-day-2-blkd-kahir-vs-harlem-juan-lazy
+  - grain-assault-3-harlem-juan-lazy-vs-akt-kamandag
+  - dos-por-dos-zoning-apoc-dhictah-vs-harlem-juan-lazy
+  - dos-por-dos-semis-melchrist-papew-vs-harlem-juan-lazy
+  - unibersikulo-shehyee-smugglaz-vs-harlem-juan-lazy
+  - pakusganay-juan-lazy-vs-rudic
+  - 082-magnitude-ikaduha-tipsy-d-vs-juan-lazy
+  - unibersikulo-2-harlem-vs-juan-lazy
+  - ahon-5-day-1-harlem-juan-lazy-vs-mac-t-g-spot
+  - bwelta-balentong-3-j-skeelz-vs-juan-lazy
+  opponents:
+  - akt
+  - apoc
+  - blkd
+  - daddy-joe-d
+  - dhictah
+  - flict-g
+  - g-spot
+  - goriong-talas
+  - harlem
+  - j-skeelz
+  - kahir
+  - kamandag
+  - mac-t
+  - melchrist
+  - papew
+  - redd-blot
+  - rudic
+  - shehyee
+  - silencer
+  - smugglaz
+  - target
+  - tipsy-d
+  events:
+  - 082-magnitude-ikaduha
+  - 2-on-2-tanza-cavite
+  - ahon
+  - ahon-2-day-1
+  - ahon-2-day-2
+  - ahon-5-day-1
+  - bwelta-balentong
+  - bwelta-balentong-3
+  - dos-por-dos-semis
+  - dos-por-dos-zoning
+  - down-n-south
+  - grain-assault-2
+  - grain-assault-3
+  - pakusganay
+  - unibersikulo
+  - unibersikulo-2
+  head_to_head:
+    silencer:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-juan-lazy-vs-silencer
+    shehyee:
+      battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+      battle_ids:
+      - bwelta-balentong-shehyee-vs-juan-lazy
+      - unibersikulo-shehyee-smugglaz-vs-harlem-juan-lazy
+    flict-g:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - down-n-south-juan-lazy-vs-flict-g
+    goriong-talas:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - 2-on-2-tanza-cavite-goriong-talas-redd-blot-vs-harlem-juan-lazy
+    redd-blot:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - 2-on-2-tanza-cavite-goriong-talas-redd-blot-vs-harlem-juan-lazy
+    daddy-joe-d:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-2-daddy-joe-d-vs-juan-lazy
+    target:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-2-day-1-target-vs-juan-lazy
+    blkd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-2-day-2-blkd-kahir-vs-harlem-juan-lazy
+    kahir:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-2-day-2-blkd-kahir-vs-harlem-juan-lazy
+    akt:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-3-harlem-juan-lazy-vs-akt-kamandag
+    kamandag:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-3-harlem-juan-lazy-vs-akt-kamandag
+    apoc:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - dos-por-dos-zoning-apoc-dhictah-vs-harlem-juan-lazy
+    dhictah:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - dos-por-dos-zoning-apoc-dhictah-vs-harlem-juan-lazy
+    melchrist:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - dos-por-dos-semis-melchrist-papew-vs-harlem-juan-lazy
+    papew:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - dos-por-dos-semis-melchrist-papew-vs-harlem-juan-lazy
+    smugglaz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-shehyee-smugglaz-vs-harlem-juan-lazy
+    rudic:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-juan-lazy-vs-rudic
+    tipsy-d:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - 082-magnitude-ikaduha-tipsy-d-vs-juan-lazy
+    harlem:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 1
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-2-harlem-vs-juan-lazy
+    mac-t:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-5-day-1-harlem-juan-lazy-vs-mac-t-g-spot
+    g-spot:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-5-day-1-harlem-juan-lazy-vs-mac-t-g-spot
+    j-skeelz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-3-j-skeelz-vs-juan-lazy
+  media:
+    total_views: 40256000
+    videos_with_views: 14
+    avg_duration_seconds: 1655
+    longest_battle_seconds: 3208
+previous_names:
+- Juan Tamad

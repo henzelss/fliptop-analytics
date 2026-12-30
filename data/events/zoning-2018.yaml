@@ -1,0 +1,36 @@
+id: zoning-2018
+name: Zoning 2018
+event_date: '2018-06-29'
+year: 2018
+location: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+division: null
+venue: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- blkd
+- damsa
+- frooz
+- hazky
+- j-skeelz
+- jonas
+- khen-magat
+- kregga
+- lanzeta
+- lhipkram
+- poison-13
+- romano
+- sur-henyo
+- thike
+battle_ids:
+- zoning-2018-blkd-vs-lanzeta
+- zoning-2018-romano-vs-poison-13
+- zoning-2018-j-skeelz-vs-thike
+- zoning-2018-jonas-vs-hazky
+- zoning-2018-kregga-vs-sur-henyo
+- zoning-2018-frooz-vs-lhipkram
+- zoning-2018-damsa-vs-khen-magat
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

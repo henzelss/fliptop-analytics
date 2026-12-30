@@ -1,0 +1,41 @@
+id: bwelta-balentong-11
+name: Bwelta Balentong 11
+event_date: '2024-09-21'
+year: 2024
+location: Metro Tent Convention Center, Pasig City, Metro Manila, Philippines
+division: null
+venue: Metro Tent Convention Center, Pasig City, Metro Manila, Philippines
+tournament: Isabuhay 2024
+tournament_results: null
+participating_rappers:
+- caspher
+- cripli
+- don-rafael
+- ej-power
+- gl
+- hazky
+- hespero
+- katana
+- keelan
+- kenzer
+- m-zhayt
+- manda-baliw
+- mimack
+- shernan
+- sinio
+- slockone
+- vitrum
+- zend-luke
+battle_ids:
+- bwelta-balentong-11-sinio-vs-shernan
+- bwelta-balentong-11-gl-vs-ej-power
+- bwelta-balentong-11-slockone-vs-vitrum
+- bwelta-balentong-11-m-zhayt-vs-zend-luke
+- bwelta-balentong-11-hazky-vs-cripli
+- bwelta-balentong-11-manda-baliw-vs-katana
+- bwelta-balentong-11-caspher-hespero-vs-kenzer-mimack
+- bwelta-balentong-11-don-rafael-vs-keelan
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

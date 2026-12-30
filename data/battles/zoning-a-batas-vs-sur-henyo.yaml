@@ -1,0 +1,38 @@
+id: zoning-a-batas-vs-sur-henyo
+rapper_a: batas
+rapper_b: sur-henyo
+team_a:
+- batas
+team_b:
+- sur-henyo
+participants:
+- batas
+- sur-henyo
+event_id: zoning-a
+event_name: Zoning (A)
+event_date: '2017-06-16'
+battle_format: 1v1
+tournament: Isabuhay 2017
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sur-henyo
+loser: batas
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: to9lxyOjNfE
+  url: https://www.youtube.com/watch?v=to9lxyOjNfE
+  title: FlipTop - Batas vs Sur Henyo @ Isabuhay 2017
+  published_at: '2017-09-26T03:56:51-07:00'
+  view_count: 2600000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1456
+  duration_formatted: '24:16'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=to9lxyOjNfE
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

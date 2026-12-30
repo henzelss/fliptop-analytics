@@ -1,0 +1,413 @@
+id: romano
+stage_name: Romano
+real_name: null
+division: Central Luzon
+hometown: Cabanatuan
+reppin:
+- 3GS
+- Outright
+- Cursebox
+- Rappscab Music
+- Nefra
+- TKConnection
+debut_date: '2014-07-19'
+year_joined: 2014
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/romano
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 24
+    verified_battles: 22
+    wins: 14
+    losses: 8
+    draws: 0
+    unknown: 0
+    win_percentage: 63.6
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 6
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 20
+      verified_battles: 19
+      wins: 12
+      losses: 7
+      draws: 0
+      unknown: 0
+      win_percentage: 63.2
+    2v2:
+      battles: 3
+      verified_battles: 3
+      wins: 2
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 66.7
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 10
+      verified_battles: 9
+      wins: 6
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 66.7
+    exhibition:
+      battles: 1
+      verified_battles: 2
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - aspakan-2-romano-vs-harvey
+  - zoning-semifinals-romano-vs-cerberus
+  - ahon-5-day-2-romano-vs-makii
+  - grain-assault-6-m-zhayt-vs-romano
+  - bwelta-balentong-2-pistolero-vs-romano
+  - unibersikulo-3-dello-vs-romano
+  - aspakan-3-badang-vs-romano
+  - ahon-6-day-1-batas-vs-romano
+  - grain-assault-7-rapido-vs-romano
+  - aspakan-4-akt-vs-romano
+  - bwelta-balentong-3-romano-vs-jonas
+  - ahon-7-day-2-melchrist-vs-romano
+  - kabanata-thike-hazky-vs-j-king-romano
+  - bwelta-balentong-4-j-king-romano-vs-maxford-snob
+  - aspakan-5-sinio-tipsy-d-vs-j-king-romano
+  - ahon-8-day-1-plazma-vs-romano
+  - zoning-2018-romano-vs-poison-13
+  - unibersikulo-6-romano-vs-cripli
+  - unibersikulo-7-romano-vs-papew
+  - ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+  - unibersikulo-8-harlem-vs-romano
+  - bwelta-balentong-7-day-1-romano-vs-pareng-elbiz
+  - second-sight-12-romano-vs-3rdy
+  - unibersikulo-12-ej-power-vs-romano
+  opponents:
+  - 3rdy
+  - akt
+  - badang
+  - batas
+  - cerberus
+  - cripli
+  - dello
+  - ej-power
+  - harlem
+  - harvey
+  - hazky
+  - jonas
+  - lhipkram
+  - m-zhayt
+  - makii
+  - maxford
+  - melchrist
+  - papew
+  - pareng-elbiz
+  - pistolero
+  - plazma
+  - poison-13
+  - rapido
+  - shernan
+  - sinio
+  - snob
+  - thike
+  - tipsy-d
+  events:
+  - ahon-10-day-2
+  - ahon-5-day-2
+  - ahon-6-day-1
+  - ahon-7-day-2
+  - ahon-8-day-1
+  - aspakan-2
+  - aspakan-3
+  - aspakan-4
+  - aspakan-5
+  - bwelta-balentong-2
+  - bwelta-balentong-3
+  - bwelta-balentong-4
+  - bwelta-balentong-7-day-1
+  - grain-assault-6
+  - grain-assault-7
+  - kabanata
+  - second-sight-12
+  - unibersikulo-12
+  - unibersikulo-3
+  - unibersikulo-6
+  - unibersikulo-7
+  - unibersikulo-8
+  - zoning-2018
+  - zoning-semifinals
+  head_to_head:
+    harvey:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-2-romano-vs-harvey
+    cerberus:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-semifinals-romano-vs-cerberus
+    makii:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-5-day-2-romano-vs-makii
+    m-zhayt:
+      battles: 2
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-6-m-zhayt-vs-romano
+      - ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+    pistolero:
+      battles: 2
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-2-pistolero-vs-romano
+      - ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+    dello:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-3-dello-vs-romano
+    badang:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - aspakan-3-badang-vs-romano
+    batas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-6-day-1-batas-vs-romano
+    rapido:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - grain-assault-7-rapido-vs-romano
+    akt:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-4-akt-vs-romano
+    jonas:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-3-romano-vs-jonas
+    melchrist:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-7-day-2-melchrist-vs-romano
+    thike:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - kabanata-thike-hazky-vs-j-king-romano
+    hazky:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - kabanata-thike-hazky-vs-j-king-romano
+    maxford:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-4-j-king-romano-vs-maxford-snob
+    snob:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-4-j-king-romano-vs-maxford-snob
+    sinio:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-5-sinio-tipsy-d-vs-j-king-romano
+    tipsy-d:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-5-sinio-tipsy-d-vs-j-king-romano
+    plazma:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-8-day-1-plazma-vs-romano
+    poison-13:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-2018-romano-vs-poison-13
+    cripli:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-6-romano-vs-cripli
+    papew:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-7-romano-vs-papew
+    shernan:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+    lhipkram:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+    harlem:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-8-harlem-vs-romano
+    pareng-elbiz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-7-day-1-romano-vs-pareng-elbiz
+    3rdy:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-12-romano-vs-3rdy
+    ej-power:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-12-ej-power-vs-romano
+  media:
+    total_views: 69765000
+    videos_with_views: 23
+    avg_duration_seconds: 1869
+    longest_battle_seconds: 2657

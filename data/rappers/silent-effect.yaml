@@ -1,0 +1,138 @@
+id: silent-effect
+stage_name: Silent Effect
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2011-09-24'
+year_joined: 2011
+titles: []
+source_urls:
+- https://battlerapph.com/battles/aklas-vs-silent-effect
+- https://www.fliptop.com.ph/videos/battle/different-ways-2
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 5
+    verified_battles: 5
+    wins: 2
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 40.0
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 1
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 5
+      verified_battles: 5
+      wins: 2
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 40.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - 082-magnitude-ferdie-vs-silent-effect
+  - different-ways-2-aklas-vs-silent-effect
+  - oro-mata-hizuka-vs-silent-effect
+  - 082-magnitude-3-rapido-vs-silent-effect
+  - pakusganay-2-nikki-vs-silent-effect
+  opponents:
+  - aklas
+  - ferdie
+  - hizuka
+  - nikki
+  - rapido
+  events:
+  - 082-magnitude
+  - 082-magnitude-3
+  - different-ways-2
+  - oro-mata
+  - pakusganay-2
+  head_to_head:
+    ferdie:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - 082-magnitude-ferdie-vs-silent-effect
+    aklas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - different-ways-2-aklas-vs-silent-effect
+    hizuka:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - oro-mata-hizuka-vs-silent-effect
+    rapido:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - 082-magnitude-3-rapido-vs-silent-effect
+    nikki:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-2-nikki-vs-silent-effect
+  media:
+    total_views: 2946000
+    videos_with_views: 5
+    avg_duration_seconds: 1386
+    longest_battle_seconds: 1767

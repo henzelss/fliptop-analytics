@@ -1,0 +1,42 @@
+id: sabong-sumulong
+name: Sabong Sumulong
+event_date: '2010-11-12'
+year: 2010
+location: Texas Cockpit Arena, Marikina City (border Antipolo), Philippines
+division: null
+venue: Texas Cockpit Arena, Marikina City (border Antipolo), Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- andy-g
+- bizzy
+- blkd
+- caliber
+- cleave-heckler
+- daddy-joe-d
+- dalmacio-armas
+- hearty
+- kahir
+- kritiko
+- lil-coli
+- lil-sisa
+- melchrist
+- negatibo
+- righteous1
+- shehyee
+- sincity
+- slimer
+battle_ids:
+- sabong-sumulong-sincity-vs-cleave-heckler
+- sabong-sumulong-lil-coli-vs-caliber
+- sabong-sumulong-kahir-vs-righteous1
+- sabong-sumulong-lil-sisa-vs-hearty
+- sabong-sumulong-slimer-vs-bizzy
+- sabong-sumulong-shehyee-vs-andy-g
+- sabong-sumulong-blkd-vs-melchrist
+- sabong-sumulong-daddy-joe-d-vs-negatibo
+- sabong-sumulong-dalmacio-armas-vs-kritiko
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

@@ -1,0 +1,124 @@
+id: japormz
+stage_name: Japormz
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2011-11-05'
+year_joined: 2011
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 4
+    verified_battles: 4
+    wins: 1
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 25.0
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 1
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 4
+      verified_battles: 4
+      wins: 1
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 25.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - gapo-de-gulat-2-sayadd-vs-japormz
+  - ahon-3-krack-vs-japormz
+  - hukuman-kahir-vs-japormz
+  - aspakan-frooz-vs-japormz
+  opponents:
+  - frooz
+  - kahir
+  - krack
+  - sayadd
+  events:
+  - ahon-3
+  - aspakan
+  - gapo-de-gulat-2
+  - hukuman
+  head_to_head:
+    sayadd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gapo-de-gulat-2-sayadd-vs-japormz
+    krack:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-3-krack-vs-japormz
+    kahir:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - hukuman-kahir-vs-japormz
+    frooz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-frooz-vs-japormz
+  media:
+    total_views: 4700000
+    videos_with_views: 3
+    avg_duration_seconds: 1236
+    longest_battle_seconds: 1340

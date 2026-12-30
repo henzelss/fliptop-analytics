@@ -1,0 +1,38 @@
+id: grain-assault-batas-vs-abra
+rapper_a: batas
+rapper_b: abra
+team_a:
+- batas
+team_b:
+- abra
+participants:
+- batas
+- abra
+event_id: grain-assault
+event_name: Grain Assault
+event_date: '2010-02-06'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: batas
+loser: abra
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: IyH87QWShus
+  url: https://www.youtube.com/watch?v=IyH87QWShus
+  title: FlipTop - Batas vs Abra
+  published_at: null
+  view_count: 1400000
+  like_count: null
+  comment_count: null
+  duration_seconds: 509
+  duration_formatted: '8:29'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=IyH87QWShus
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,41 @@
+id: second-sight-11
+name: Second Sight 11
+event_date: '2023-03-18'
+year: 2023
+location: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+division: null
+venue: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+tournament: Isabuhay 2023
+tournament_results: null
+participating_rappers:
+- castillo
+- class-g
+- cnine
+- g-clown
+- hearty
+- illtimate
+- j-king
+- jdee
+- karisma
+- lax-hartis
+- luxuria
+- manda-baliw
+- mastafeat
+- pistolero
+- ruffian
+- slockone
+- vitrum
+- zaito
+battle_ids:
+- second-sight-11-zaito-vs-j-king
+- second-sight-11-slockone-vs-cnine
+- second-sight-11-jdee-vs-castillo
+- second-sight-11-g-clown-vs-illtimate
+- second-sight-11-ruffian-vs-karisma
+- second-sight-11-manda-baliw-vs-vitrum
+- second-sight-11-class-g-vs-lax-hartis
+- second-sight-11-pistolero-luxuria-vs-mastafeat-hearty
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

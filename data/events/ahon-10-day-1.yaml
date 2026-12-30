@@ -1,0 +1,46 @@
+id: ahon-10-day-1
+name: Ahon 10 (Day 1)
+event_date: '2019-12-13'
+year: 2019
+location: TIU Theater, Mezzanine, Makati Cinema Square, Makati City, Metro Manila,
+  Philippines
+division: null
+venue: TIU Theater, Mezzanine, Makati Cinema Square, Makati City, Metro Manila, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- batas
+- g-clown
+- gl
+- hazky
+- ilaya
+- invictus
+- kregga
+- lil-weng
+- mhot
+- nikki
+- pen-pluma
+- poison-13
+- sak-maestro
+- sayadd
+- tipsy-d
+- tweng
+- youngone
+- yuniko
+- zaito
+- zend-luke
+battle_ids:
+- ahon-10-day-1-batas-vs-tipsy-d
+- ahon-10-day-1-mhot-vs-kregga
+- ahon-10-day-1-sak-maestro-vs-invictus
+- ahon-10-day-1-g-clown-vs-poison-13
+- ahon-10-day-1-hazky-vs-nikki
+- ahon-10-day-1-zaito-vs-tweng
+- ahon-10-day-1-zend-luke-vs-gl
+- ahon-10-day-1-sayadd-vs-ilaya
+- ahon-10-day-1-yuniko-vs-pen-pluma
+- ahon-10-day-1-lil-weng-vs-youngone
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

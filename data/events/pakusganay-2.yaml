@@ -1,0 +1,46 @@
+id: pakusganay-2
+name: Pakusganay 2
+event_date: '2016-07-16'
+year: 2016
+location: CAP Auditorium, Rizal Street, Poblacion District, Metro Davao, Philippines
+division: null
+venue: CAP Auditorium, Rizal Street, Poblacion District, Metro Davao, Philippines
+tournament: Isabuhay 2016
+tournament_results: null
+participating_rappers:
+- blkd
+- cedie
+- cool-kidd
+- dave-ill
+- dosage
+- fukuda
+- g-clown
+- hizuka
+- kregga
+- loonie
+- mardszen
+- maxford
+- nikki
+- onlison
+- rudic
+- sak-maestro
+- silent-effect
+- sixth-threat
+- stiff
+- tatz-maven
+- zero-hour
+battle_ids:
+- pakusganay-2-loonie-vs-g-clown
+- pakusganay-2-blkd-vs-zero-hour
+- pakusganay-2-kregga-vs-sak-maestro
+- pakusganay-2-nikki-vs-silent-effect
+- pakusganay-2-rudic-vs-maxford
+- pakusganay-2-onlison-vs-hizuka
+- pakusganay-2-cool-kidd-vs-tatz-maven
+- pakusganay-2-sixth-threat-vs-cedie
+- pakusganay-2-fukuda-vs-dosage
+- pakusganay-2-stiff-vs-dave-ill-vs-mardszen
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

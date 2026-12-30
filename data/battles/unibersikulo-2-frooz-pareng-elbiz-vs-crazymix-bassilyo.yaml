@@ -1,0 +1,32 @@
+id: unibersikulo-2-frooz-pareng-elbiz-vs-crazymix-bassilyo
+rapper_a: Frooz / Pareng Elbiz
+rapper_b: Crazymix / Bassilyo
+team_a: &id001
+- frooz
+- pareng-elbiz
+team_b: &id002
+- crazymix
+- bassilyo
+participants:
+- frooz
+- pareng-elbiz
+- crazymix
+- bassilyo
+event_id: unibersikulo-2
+event_name: Unibersikulo 2
+event_date: '2013-12-21'
+battle_format: 2v2
+tournament: Dos Por Dos 2013
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

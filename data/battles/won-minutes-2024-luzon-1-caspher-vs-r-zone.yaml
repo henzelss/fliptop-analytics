@@ -1,0 +1,38 @@
+id: won-minutes-2024-luzon-1-caspher-vs-r-zone
+rapper_a: caspher
+rapper_b: r-zone
+team_a:
+- caspher
+team_b:
+- r-zone
+participants:
+- caspher
+- r-zone
+event_id: won-minutes-2024-luzon-1
+event_name: Won Minutes 2024 (Luzon 1)
+event_date: '2024-02-24'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: caspher
+loser: r-zone
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: L4qMFMFwdU4
+  url: https://www.youtube.com/watch?v=L4qMFMFwdU4
+  title: FlipTop - Caspher vs R-Zone
+  published_at: null
+  view_count: 173000
+  like_count: null
+  comment_count: null
+  duration_seconds: 859
+  duration_formatted: '14:19'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=L4qMFMFwdU4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,139 @@
+id: kjap
+stage_name: KJap
+real_name: null
+division: Central Luzon
+hometown: Baguio City & Pangasinan
+reppin:
+- Hukbong Lirikkkall
+- RTKULO
+debut_date: '2015-10-10'
+year_joined: 2015
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/kjap
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 5
+    verified_battles: 5
+    wins: 2
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 40.0
+    current_win_streak: 1
+    current_loss_streak: 0
+    longest_win_streak: 1
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 5
+      verified_battles: 5
+      wins: 2
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 40.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - aspakan-3-kjap-vs-invictus
+  - grain-assault-7-plazma-vs-kjap
+  - aspakan-4-righteous1-vs-kjap
+  - second-sight-5-poison-13-vs-kjap
+  - aspakan-5-kjap-vs-wrathsol
+  opponents:
+  - invictus
+  - plazma
+  - poison-13
+  - righteous1
+  - wrathsol
+  events:
+  - aspakan-3
+  - aspakan-4
+  - aspakan-5
+  - grain-assault-7
+  - second-sight-5
+  head_to_head:
+    invictus:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-3-kjap-vs-invictus
+    plazma:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-7-plazma-vs-kjap
+    righteous1:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - aspakan-4-righteous1-vs-kjap
+    poison-13:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-5-poison-13-vs-kjap
+    wrathsol:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - aspakan-5-kjap-vs-wrathsol
+  media:
+    total_views: 2081000
+    videos_with_views: 5
+    avg_duration_seconds: 1234
+    longest_battle_seconds: 1413

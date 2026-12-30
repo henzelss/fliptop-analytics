@@ -1,0 +1,38 @@
+id: bara-ko-barako-goriong-talas-vs-melchrist
+rapper_a: goriong-talas
+rapper_b: melchrist
+team_a:
+- goriong-talas
+team_b:
+- melchrist
+participants:
+- goriong-talas
+- melchrist
+event_id: bara-ko-barako
+event_name: Bara Ko, Barako
+event_date: '2011-12-17'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: goriong-talas
+loser: melchrist
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: TBiYd5z2Rxg
+  url: https://www.youtube.com/watch?v=TBiYd5z2Rxg
+  title: FlipTop - Spade vs Melchrist
+  published_at: null
+  view_count: 197000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1006
+  duration_formatted: '16:46'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=TBiYd5z2Rxg
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

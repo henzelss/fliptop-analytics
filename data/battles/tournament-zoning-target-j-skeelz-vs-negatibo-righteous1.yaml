@@ -1,0 +1,42 @@
+id: tournament-zoning-target-j-skeelz-vs-negatibo-righteous1
+rapper_a: Target / J Skeelz
+rapper_b: Negatibo / Righteous1
+team_a: &id001
+- target
+- j-skeelz
+team_b: &id002
+- negatibo
+- righteous1
+participants:
+- target
+- j-skeelz
+- negatibo
+- righteous1
+event_id: tournament-zoning
+event_name: Tournament Zoning
+event_date: '2013-05-17'
+battle_format: 2v2
+tournament: Dos Por Dos 2013
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: veuVwZ5VWiE
+  url: https://www.youtube.com/watch?v=veuVwZ5VWiE
+  title: FlipTop - Target/J-Skeelz vs Negatibo/Righteous1 @ Dos Por Dos 2
+  published_at: null
+  view_count: 2400000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2786
+  duration_formatted: '46:26'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=veuVwZ5VWiE
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

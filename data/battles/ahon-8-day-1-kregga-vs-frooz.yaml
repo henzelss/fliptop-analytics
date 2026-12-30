@@ -1,0 +1,38 @@
+id: ahon-8-day-1-kregga-vs-frooz
+rapper_a: kregga
+rapper_b: frooz
+team_a:
+- kregga
+team_b:
+- frooz
+participants:
+- kregga
+- frooz
+event_id: ahon-8-day-1
+event_name: Ahon 8 (Day 1)
+event_date: '2017-12-08'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: kregga
+loser: frooz
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: s9rssg0tXYg
+  url: https://www.youtube.com/watch?v=s9rssg0tXYg
+  title: FlipTop - Kregga vs Frooz
+  published_at: null
+  view_count: 489000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1236
+  duration_formatted: '20:36'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=s9rssg0tXYg
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

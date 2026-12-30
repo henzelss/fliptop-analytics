@@ -1,0 +1,38 @@
+id: unibersikulo-10-slockone-vs-prince-rhyme
+rapper_a: slockone
+rapper_b: prince-rhyme
+team_a:
+- slockone
+team_b:
+- prince-rhyme
+participants:
+- slockone
+- prince-rhyme
+event_id: unibersikulo-10
+event_name: Unibersikulo 10
+event_date: '2021-06-08'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: slockone
+loser: prince-rhyme
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: C6FNWfPWT7I
+  url: https://www.youtube.com/watch?v=C6FNWfPWT7I
+  title: FlipTop - SlockOne vs Prince Rhyme
+  published_at: null
+  view_count: 318000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1544
+  duration_formatted: '25:44'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=C6FNWfPWT7I
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

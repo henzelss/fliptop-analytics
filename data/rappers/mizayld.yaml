@@ -1,0 +1,204 @@
+id: mizayld
+stage_name: Mizayld
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2011-12-17'
+year_joined: 2011
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 4
+    verified_battles: 3
+    wins: 2
+    losses: 1
+    draws: 0
+    unknown: 1
+    win_percentage: 66.7
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 2
+    longest_loss_streak: 1
+  by_format:
+    1v1:
+      battles: 3
+      verified_battles: 3
+      wins: 2
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 66.7
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - bara-ko-barako-g-mar-vs-mizayld
+  - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+  - kataga-mizayld-vs-ranieboy
+  - ahon-4-day-2-mastamine-vs-mizayld
+  opponents:
+  - akt
+  - batang-rebelde
+  - g-mar
+  - icaruz
+  - kamandag
+  - mastamine
+  - ranieboy
+  - rapido
+  - sayantipiko
+  - third-d
+  - tipsy-d
+  - zaito
+  events:
+  - ahon-4-day-2
+  - bara-ko-barako
+  - dos-por-dos-semis
+  - kataga
+  head_to_head:
+    g-mar:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bara-ko-barako-g-mar-vs-mizayld
+    zaito:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    rapido:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    icaruz:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    batang-rebelde:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    akt:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    kamandag:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    tipsy-d:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    third-d:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    sayantipiko:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    ranieboy:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - kataga-mizayld-vs-ranieboy
+    mastamine:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-4-day-2-mastamine-vs-mizayld
+  media:
+    total_views: 657000
+    videos_with_views: 3
+    avg_duration_seconds: 809
+    longest_battle_seconds: 848

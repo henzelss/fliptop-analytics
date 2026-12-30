@@ -1,0 +1,50 @@
+id: aspakan
+name: Aspakan
+event_date: '2012-10-06'
+year: 2012
+location: Party Piknikan, Lazatin Blvd., Villa Victoria, San Fernando City, Pampanga,
+  Philippines
+division: null
+venue: Party Piknikan, Lazatin Blvd., Villa Victoria, San Fernando City, Pampanga,
+  Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- 2khelle
+- akt
+- apoc
+- asero
+- dhictah
+- el-d-no
+- frooz
+- jade-wunn
+- jaffie
+- japormz
+- lirikal
+- mocks-wun
+- pareng-elbiz
+- primethugz
+- prosecutor-billy
+- righteous1
+- rish
+- sayantipiko
+- sinio
+- sparo
+- third-d
+- verse1
+battle_ids:
+- aspakan-mocks-wun-vs-sparo
+- aspakan-apoc-vs-sayantipiko
+- aspakan-sinio-vs-rish
+- aspakan-prosecutor-billy-vs-el-d-no
+- aspakan-frooz-vs-japormz
+- aspakan-dhictah-vs-third-d
+- aspakan-pareng-elbiz-vs-jaffie
+- aspakan-righteous1-vs-asero
+- aspakan-akt-vs-2khelle
+- aspakan-jade-wunn-vs-lirikal
+- aspakan-primethugz-vs-verse1
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

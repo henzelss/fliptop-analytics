@@ -1,0 +1,38 @@
+id: second-sight-12-apoc-vs-ruffian
+rapper_a: apoc
+rapper_b: ruffian
+team_a:
+- apoc
+team_b:
+- ruffian
+participants:
+- apoc
+- ruffian
+event_id: second-sight-12
+event_name: Second Sight 12
+event_date: '2024-03-23'
+battle_format: 1v1
+tournament: Isabuhay 2024
+tournament_round: null
+is_judged: true
+rounds: null
+winner: ruffian
+loser: apoc
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: TmrDz8b6aBw
+  url: https://www.youtube.com/watch?v=TmrDz8b6aBw
+  title: FlipTop - Apoc vs Ruffian @ Isabuhay 2024
+  published_at: null
+  view_count: 658000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2508
+  duration_formatted: '41:48'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=TmrDz8b6aBw
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

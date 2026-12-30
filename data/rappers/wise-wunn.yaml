@@ -1,0 +1,110 @@
+id: wise-wunn
+stage_name: Wise Wunn
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2016-02-20'
+year_joined: 2016
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 2
+    verified_battles: 2
+    wins: 0
+    losses: 2
+    draws: 0
+    unknown: 0
+    win_percentage: 0.0
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 0
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    2v2:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - kataga-3-mhot-vs-wise-wun
+  - unibersikulo-5-shernan-m-zhayt-vs-mikidee-wise-wunn
+  opponents:
+  - m-zhayt
+  - mhot
+  - shernan
+  events:
+  - kataga-3
+  - unibersikulo-5
+  head_to_head:
+    mhot:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - kataga-3-mhot-vs-wise-wun
+    shernan:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-5-shernan-m-zhayt-vs-mikidee-wise-wunn
+    m-zhayt:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-5-shernan-m-zhayt-vs-mikidee-wise-wunn
+  media:
+    total_views: 4838000
+    videos_with_views: 2
+    avg_duration_seconds: 1691
+    longest_battle_seconds: 2196

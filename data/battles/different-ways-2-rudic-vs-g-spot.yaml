@@ -1,0 +1,38 @@
+id: different-ways-2-rudic-vs-g-spot
+rapper_a: rudic
+rapper_b: g-spot
+team_a:
+- rudic
+team_b:
+- g-spot
+participants:
+- rudic
+- g-spot
+event_id: different-ways-2
+event_name: Different Ways 2
+event_date: '2012-05-19'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: rudic
+loser: g-spot
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: N8RGnLmjnRI
+  url: https://www.youtube.com/watch?v=N8RGnLmjnRI
+  title: FlipTop - Rudic vs G-Spot
+  published_at: null
+  view_count: 179000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1166
+  duration_formatted: '19:26'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=N8RGnLmjnRI
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,38 @@
+id: 082-magnitude-dopee-vs-wangbo-loco
+rapper_a: dopee
+rapper_b: wangbo-loco
+team_a:
+- dopee
+team_b:
+- wangbo-loco
+participants:
+- dopee
+- wangbo-loco
+event_id: 082-magnitude
+event_name: 082 Magnitude
+event_date: '2011-09-24'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: dopee
+loser: wangbo-loco
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: TW75mIu1ifA
+  url: https://www.youtube.com/watch?v=TW75mIu1ifA
+  title: FlipTop - Dopee vs Wangbo Loco
+  published_at: null
+  view_count: 130000
+  like_count: null
+  comment_count: null
+  duration_seconds: 944
+  duration_formatted: '15:44'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=TW75mIu1ifA
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

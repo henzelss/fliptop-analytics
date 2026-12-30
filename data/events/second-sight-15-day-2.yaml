@@ -1,0 +1,39 @@
+id: second-sight-15-day-2
+name: Second Sight 15 (Day 2)
+event_date: '2026-04-26'
+year: 2026
+location: The Filinvest Tent, Muntinlupa City, Metro Manila, Philippines
+division: null
+venue: The Filinvest Tent, Muntinlupa City, Metro Manila, Philippines
+tournament: Isabuhay 2026
+tournament_results: null
+participating_rappers:
+- bagsik
+- ban
+- frooz
+- goriong-talas
+- invictus
+- katana
+- keelan
+- m-zhayt
+- marshall-bonifacio
+- plaridhel
+- poison-13
+- ruffian
+- sayadd
+- sensei
+- shehyee
+- zaki
+battle_ids:
+- second-sight-15-day-2-poison-13-vs-sensei
+- second-sight-15-day-2-katana-vs-invictus
+- second-sight-15-day-2-shehyee-vs-bagsik
+- second-sight-15-day-2-m-zhayt-vs-plaridhel
+- second-sight-15-day-2-zaki-vs-ban
+- second-sight-15-day-2-sayadd-vs-marshall-bonifacio
+- second-sight-15-day-2-frooz-vs-keelan
+- second-sight-15-day-2-goriong-talas-vs-ruffian
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

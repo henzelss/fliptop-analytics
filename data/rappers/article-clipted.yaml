@@ -1,0 +1,240 @@
+id: article-clipted
+stage_name: Article Clipted
+real_name: null
+division: Mindanao
+hometown: General Santos City
+reppin:
+- 8.51G
+- Digmaan Gensan
+- Pangkat Magat
+debut_date: '2023-06-04'
+year_joined: 2023
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/article-clipted
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 10
+    verified_battles: 9
+    wins: 4
+    losses: 5
+    draws: 0
+    unknown: 1
+    win_percentage: 44.4
+    current_win_streak: 1
+    current_loss_streak: 0
+    longest_win_streak: 2
+    longest_loss_streak: 4
+  by_format:
+    1v1:
+      battles: 8
+      verified_battles: 7
+      wins: 4
+      losses: 3
+      draws: 0
+      unknown: 1
+      win_percentage: 57.1
+    2v2:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    royal_rumble:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    tournament:
+      battles: 2
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 1
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-2023-mindanao-article-clipted-vs-derekta
+  - second-sight-13-aubrey-marichu-vs-sickreto-article-clipted
+  - pakusganay-8-dosage-vs-article-clipted
+  - second-sight-14-carlito-vs-article-clipted
+  - zoning-20-article-clipted-vs-jamy-sykes
+  - ahon-16-day-2-shaboy-vs-yuniko-vs-article-clipted-vs-crhyme-vs-jawz
+  - write-off-way-day-2-m-zhayt-vs-article-clipted
+  - gubat-16-mistah-lefty-vs-article-clipted
+  - pakusganay-9-jr-zero-vs-article-clipted
+  - ahon-17-day-2-article-clipted-vs-dave-denver
+  opponents:
+  - aubrey
+  - crhyme
+  - dave-denver
+  - derekta
+  - dosage
+  - jamy-sykes
+  - jawz
+  - jr-zero
+  - m-zhayt
+  - marichu
+  - mistah-lefty
+  - sayadd
+  - shaboy
+  - yuniko
+  events:
+  - ahon-16-day-2
+  - ahon-17-day-2
+  - gubat-16
+  - pakusganay-8
+  - pakusganay-9
+  - second-sight-13
+  - second-sight-14
+  - won-minutes-2023-mindanao
+  - write-off-way-day-2
+  - zoning-20
+  head_to_head:
+    derekta:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-2023-mindanao-article-clipted-vs-derekta
+    aubrey:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-13-aubrey-marichu-vs-sickreto-article-clipted
+    marichu:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-13-aubrey-marichu-vs-sickreto-article-clipted
+    dosage:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-8-dosage-vs-article-clipted
+    sayadd:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - second-sight-14-carlito-vs-article-clipted
+    jamy-sykes:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-20-article-clipted-vs-jamy-sykes
+    shaboy:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-2-shaboy-vs-yuniko-vs-article-clipted-vs-crhyme-vs-jawz
+    yuniko:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-2-shaboy-vs-yuniko-vs-article-clipted-vs-crhyme-vs-jawz
+    crhyme:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-2-shaboy-vs-yuniko-vs-article-clipted-vs-crhyme-vs-jawz
+    jawz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-2-shaboy-vs-yuniko-vs-article-clipted-vs-crhyme-vs-jawz
+    m-zhayt:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - write-off-way-day-2-m-zhayt-vs-article-clipted
+    mistah-lefty:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-16-mistah-lefty-vs-article-clipted
+    jr-zero:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-9-jr-zero-vs-article-clipted
+    dave-denver:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-17-day-2-article-clipted-vs-dave-denver
+  media:
+    total_views: 4084000
+    videos_with_views: 9
+    avg_duration_seconds: 2124
+    longest_battle_seconds: 3925

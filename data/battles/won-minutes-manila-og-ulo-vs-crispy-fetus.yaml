@@ -1,0 +1,38 @@
+id: won-minutes-manila-og-ulo-vs-crispy-fetus
+rapper_a: og-ulo
+rapper_b: crispy-fetus
+team_a:
+- og-ulo
+team_b:
+- crispy-fetus
+participants:
+- og-ulo
+- crispy-fetus
+event_id: won-minutes-manila
+event_name: Won Minutes (Manila)
+event_date: '2019-03-22'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: og-ulo
+loser: crispy-fetus
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: A4S2yofCP7k
+  url: https://www.youtube.com/watch?v=A4S2yofCP7k
+  title: FlipTop - OG Ulo vs Crispy Fetus
+  published_at: null
+  view_count: 275000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1028
+  duration_formatted: '17:08'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=A4S2yofCP7k
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

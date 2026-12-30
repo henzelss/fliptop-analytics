@@ -1,0 +1,36 @@
+id: gubat-9
+name: Gubat 9
+event_date: '2019-09-08'
+year: 2019
+location: CAP Center, Osmena Blvd., Metro Cebu, Cebu, Philippines
+division: null
+venue: CAP Center, Osmena Blvd., Metro Cebu, Cebu, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- asser
+- batas
+- chris-ace
+- doc-pau
+- fangs
+- gi
+- gl
+- j-blaque
+- lil-strocks
+- marshall-bonifacio
+- martin
+- pen-pluma
+- range
+- tweng
+battle_ids:
+- gubat-9-batas-vs-range
+- gubat-9-tweng-vs-asser
+- gubat-9-fangs-vs-marshall-bonifacio
+- gubat-9-j-blaque-vs-martin
+- gubat-9-chris-ace-vs-pen-pluma
+- gubat-9-doc-pau-vs-gl
+- gubat-9-gi-vs-lil-strocks
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

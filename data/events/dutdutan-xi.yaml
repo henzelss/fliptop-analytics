@@ -1,0 +1,24 @@
+id: dutdutan-xi
+name: Dutdutan XI
+event_date: '2011-08-27'
+year: 2011
+location: World Trade Center, Pasay City, Philippines
+division: null
+venue: World Trade Center, Pasay City, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- abra
+- cleave-heckler
+- libs
+- shehyee
+- target
+- zaito
+battle_ids:
+- dutdutan-xi-shehyee-vs-abra
+- dutdutan-xi-target-vs-zaito
+- dutdutan-xi-libs-vs-cleave-heckler
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

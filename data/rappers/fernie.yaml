@@ -1,0 +1,114 @@
+id: fernie
+stage_name: Fernie
+real_name: null
+division: Metro Manila
+hometown: Tondo
+reppin:
+- Detalyados
+debut_date: '2024-02-24'
+year_joined: 2024
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/fernie
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 3
+    verified_battles: 3
+    wins: 1
+    losses: 2
+    draws: 0
+    unknown: 0
+    win_percentage: 33.3
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 1
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 3
+      verified_battles: 3
+      wins: 1
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 33.3
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-2024-luzon-1-freek-vs-fernie
+  - won-minutes-2024-luzon-3-fernie-vs-pamoso
+  - zoning-18-fernie-vs-jamy-sykes
+  opponents:
+  - freek
+  - jamy-sykes
+  - pamoso
+  events:
+  - won-minutes-2024-luzon-1
+  - won-minutes-2024-luzon-3
+  - zoning-18
+  head_to_head:
+    freek:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-2024-luzon-1-freek-vs-fernie
+    pamoso:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - won-minutes-2024-luzon-3-fernie-vs-pamoso
+    jamy-sykes:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-18-fernie-vs-jamy-sykes
+  media:
+    total_views: 447000
+    videos_with_views: 3
+    avg_duration_seconds: 1127
+    longest_battle_seconds: 1730

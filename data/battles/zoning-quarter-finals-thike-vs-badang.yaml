@@ -1,0 +1,38 @@
+id: zoning-quarter-finals-thike-vs-badang
+rapper_a: thike
+rapper_b: badang
+team_a:
+- thike
+team_b:
+- badang
+participants:
+- thike
+- badang
+event_id: zoning-quarter-finals
+event_name: Zoning Quarter Finals
+event_date: '2014-09-30'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: thike
+loser: badang
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: T2L1xXaP8NI
+  url: https://www.youtube.com/watch?v=T2L1xXaP8NI
+  title: FlipTop - Thike vs Badang
+  published_at: null
+  view_count: 404000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1471
+  duration_formatted: '24:31'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=T2L1xXaP8NI
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

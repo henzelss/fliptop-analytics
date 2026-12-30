@@ -1,0 +1,38 @@
+id: aspakan-4-lil-john-vs-lanzeta
+rapper_a: lil-john
+rapper_b: lanzeta
+team_a:
+- lil-john
+team_b:
+- lanzeta
+participants:
+- lil-john
+- lanzeta
+event_id: aspakan-4
+event_name: Aspakan 4
+event_date: '2016-06-11'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: lil-john
+loser: lanzeta
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: fGnbqVL7G0Y
+  url: https://www.youtube.com/watch?v=fGnbqVL7G0Y
+  title: FlipTop - LilJohn vs Lanzeta
+  published_at: null
+  view_count: 4900000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1687
+  duration_formatted: '28:07'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=fGnbqVL7G0Y
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

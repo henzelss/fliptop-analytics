@@ -1,0 +1,38 @@
+id: grain-assault-5-thike-vs-ejo
+rapper_a: thike
+rapper_b: ejo
+team_a:
+- thike
+team_b:
+- ejo
+participants:
+- thike
+- ejo
+event_id: grain-assault-5
+event_name: Grain Assault 5
+event_date: '2014-02-07'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: thike
+loser: ejo
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: EFYN6wiyMCA
+  url: https://www.youtube.com/watch?v=EFYN6wiyMCA
+  title: FlipTop - Thike vs Ejo
+  published_at: null
+  view_count: 128000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1169
+  duration_formatted: '19:29'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=EFYN6wiyMCA
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

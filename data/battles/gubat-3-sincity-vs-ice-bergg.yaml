@@ -1,0 +1,38 @@
+id: gubat-3-sincity-vs-ice-bergg
+rapper_a: sincity
+rapper_b: ice-bergg
+team_a:
+- sincity
+team_b:
+- ice-bergg
+participants:
+- sincity
+- ice-bergg
+event_id: gubat-3
+event_name: Gubat 3
+event_date: '2015-07-04'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sincity
+loser: ice-bergg
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: cUCqeBUh2JM
+  url: https://www.youtube.com/watch?v=cUCqeBUh2JM
+  title: FlipTop - SinCity vs Ice Bergg
+  published_at: null
+  view_count: 316000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1526
+  duration_formatted: '25:26'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=cUCqeBUh2JM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

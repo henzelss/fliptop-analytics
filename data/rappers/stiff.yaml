@@ -1,0 +1,170 @@
+id: stiff
+stage_name: Stiff
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2013-11-09'
+year_joined: 2013
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 6
+    verified_battles: 6
+    wins: 4
+    losses: 2
+    draws: 0
+    unknown: 0
+    win_percentage: 66.7
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 2
+    longest_loss_streak: 1
+  by_format:
+    1v1:
+      battles: 4
+      verified_battles: 4
+      wins: 2
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    2v2:
+      battles: 1
+      verified_battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - 082-magnitude-ikaduha-stiff-vs-ran
+  - oro-mata-malupet-don-busabos-vs-stiff-fukuda
+  - 082-magnitude-3-cool-kidd-vs-stiff
+  - pakusganay-2-stiff-vs-dave-ill-vs-mardszen
+  - pakusganay-4-stiff-vs-snob
+  - won-minutes-davao-maxford-vs-stiff
+  opponents:
+  - cool-kidd
+  - dave-ill
+  - don-busabos
+  - malupet
+  - mardszen
+  - maxford
+  - onlison
+  - snob
+  events:
+  - 082-magnitude-3
+  - 082-magnitude-ikaduha
+  - oro-mata
+  - pakusganay-2
+  - pakusganay-4
+  - won-minutes-davao
+  head_to_head:
+    onlison:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - 082-magnitude-ikaduha-stiff-vs-ran
+    malupet:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - oro-mata-malupet-don-busabos-vs-stiff-fukuda
+    don-busabos:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - oro-mata-malupet-don-busabos-vs-stiff-fukuda
+    cool-kidd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - 082-magnitude-3-cool-kidd-vs-stiff
+    dave-ill:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-2-stiff-vs-dave-ill-vs-mardszen
+    mardszen:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-2-stiff-vs-dave-ill-vs-mardszen
+    snob:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-4-stiff-vs-snob
+    maxford:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - won-minutes-davao-maxford-vs-stiff
+  media:
+    total_views: 1012000
+    videos_with_views: 6
+    avg_duration_seconds: 1504
+    longest_battle_seconds: 2476
+previous_names:
+- Stiffler

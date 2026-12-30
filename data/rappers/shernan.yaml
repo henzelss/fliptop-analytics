@@ -1,0 +1,540 @@
+id: shernan
+stage_name: Shernan
+real_name: null
+division: Metro Manila
+hometown: Muntinlupa
+reppin:
+- 3GS
+- Muntinlupa’s Most Wanted
+- Allstar Production
+debut_date: '2014-04-11'
+year_joined: 2014
+titles:
+- Dos Por Dos 2017 Champion
+source_urls:
+- https://www.fliptop.com.ph/emcees/shernan
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 33
+    verified_battles: 25
+    wins: 15
+    losses: 10
+    draws: 0
+    unknown: 0
+    win_percentage: 60.0
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 6
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 19
+      verified_battles: 19
+      wins: 10
+      losses: 9
+      draws: 0
+      unknown: 0
+      win_percentage: 52.6
+    2v2:
+      battles: 6
+      verified_battles: 6
+      wins: 5
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 83.3
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 7
+      verified_battles: 7
+      wins: 6
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 85.7
+    exhibition:
+      battles: 8
+      verified_battles: 8
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - second-sight-2-shernan-vs-pistolero
+  - aspakan-2-shernan-vs-mocks-wun
+  - zoning-semifinals-shernan-m-zhayt-vs-thike-g-clown
+  - ahon-5-day-1-shernan-vs-fongger
+  - grain-assault-6-rapido-vs-shernan
+  - bwelta-balentong-2-blkd-vs-shernan
+  - unibersikulo-3-batas-vs-shernan
+  - ahon-6-day-1-zaito-vs-shernan
+  - gubat-4-shernan-vs-tweng
+  - gubat-5-apekz-vs-shernan
+  - ahon-7-day-2-shernan-vs-lil-sisa
+  - second-sight-5-shernan-vs-pareng-elbiz
+  - unibersikulo-5-shernan-m-zhayt-vs-mikidee-wise-wunn
+  - zoning-a-shernan-m-zhayt-vs-crazymix-bassilyo
+  - zoning-b-shernan-m-zhayt-vs-damsa-flict-g
+  - ahon-8-day-2-sinio-tipsy-d-vs-shernan-m-zhayt
+  - bwelta-balentong-5-shernan-vs-hearty
+  - ahon-9-day-1-shernan-vs-lanzeta
+  - gubat-8-shernan-vs-range
+  - bwelta-balentong-6-shernan-vs-hazky
+  - ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+  - the-fliptop-festival-day-2-shernan-vs-poison-13
+  - ahon-11-day-2-shernan-vs-frooz
+  - ahon-12-day-2-shernan-vs-jonas
+  - ahon-13-day-1-shernan-vs-mastafeat
+  - pakusganay-7-sixth-threat-vs-shernan
+  - gubat-12-day-1-shernan-vs-luxuria
+  - ahon-14-day-1-shernan-vs-sak-maestro
+  - bwelta-balentong-11-sinio-vs-shernan
+  - ahon-15-day-1-shernan-vs-pistolero-2
+  - second-sight-15-day-1-shernan-hazky-vs-cripli-towpher
+  - pakusganay-9-shernan-vs-nikki
+  - ahon-17-day-1-gl-vs-shernan
+  opponents:
+  - apekz
+  - bassilyo
+  - batas
+  - blkd
+  - crazymix
+  - cripli
+  - damsa
+  - flict-g
+  - fongger
+  - frooz
+  - g-clown
+  - gl
+  - hazky
+  - hearty
+  - jonas
+  - lanzeta
+  - lhipkram
+  - lil-sisa
+  - luxuria
+  - m-zhayt
+  - mastafeat
+  - mikidee
+  - mocks-wun
+  - nikki
+  - pareng-elbiz
+  - pistolero
+  - poison-13
+  - range
+  - rapido
+  - romano
+  - sak-maestro
+  - sinio
+  - sixth-threat
+  - thike
+  - tipsy-d
+  - towpher
+  - tweng
+  - wise-wunn
+  - zaito
+  events:
+  - ahon-10-day-2
+  - ahon-11-day-2
+  - ahon-12-day-2
+  - ahon-13-day-1
+  - ahon-14-day-1
+  - ahon-15-day-1
+  - ahon-17-day-1
+  - ahon-5-day-1
+  - ahon-6-day-1
+  - ahon-7-day-2
+  - ahon-8-day-2
+  - ahon-9-day-1
+  - aspakan-2
+  - bwelta-balentong-11
+  - bwelta-balentong-2
+  - bwelta-balentong-5
+  - bwelta-balentong-6
+  - grain-assault-6
+  - gubat-12-day-1
+  - gubat-4
+  - gubat-5
+  - gubat-8
+  - pakusganay-7
+  - pakusganay-9
+  - second-sight-15-day-1
+  - second-sight-2
+  - second-sight-5
+  - the-fliptop-festival-day-2
+  - unibersikulo-3
+  - unibersikulo-5
+  - zoning-a
+  - zoning-b
+  - zoning-semifinals
+  head_to_head:
+    pistolero:
+      battles: 3
+      wins: 0
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-2-shernan-vs-pistolero
+      - ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+      - ahon-15-day-1-shernan-vs-pistolero-2
+    mocks-wun:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - aspakan-2-shernan-vs-mocks-wun
+    thike:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-semifinals-shernan-m-zhayt-vs-thike-g-clown
+    g-clown:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-semifinals-shernan-m-zhayt-vs-thike-g-clown
+    fongger:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-5-day-1-shernan-vs-fongger
+    rapido:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-6-rapido-vs-shernan
+    blkd:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-2-blkd-vs-shernan
+    batas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-3-batas-vs-shernan
+    zaito:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-6-day-1-zaito-vs-shernan
+    tweng:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-4-shernan-vs-tweng
+    apekz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-5-apekz-vs-shernan
+    lil-sisa:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-7-day-2-shernan-vs-lil-sisa
+    pareng-elbiz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-5-shernan-vs-pareng-elbiz
+    mikidee:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-5-shernan-m-zhayt-vs-mikidee-wise-wunn
+    wise-wunn:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-5-shernan-m-zhayt-vs-mikidee-wise-wunn
+    crazymix:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-a-shernan-m-zhayt-vs-crazymix-bassilyo
+    bassilyo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-a-shernan-m-zhayt-vs-crazymix-bassilyo
+    damsa:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-b-shernan-m-zhayt-vs-damsa-flict-g
+    flict-g:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-b-shernan-m-zhayt-vs-damsa-flict-g
+    sinio:
+      battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+      battle_ids:
+      - ahon-8-day-2-sinio-tipsy-d-vs-shernan-m-zhayt
+      - bwelta-balentong-11-sinio-vs-shernan
+    tipsy-d:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-8-day-2-sinio-tipsy-d-vs-shernan-m-zhayt
+    hearty:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-5-shernan-vs-hearty
+    lanzeta:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-9-day-1-shernan-vs-lanzeta
+    range:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - gubat-8-shernan-vs-range
+    hazky:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - bwelta-balentong-6-shernan-vs-hazky
+    m-zhayt:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+    lhipkram:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+    romano:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+    poison-13:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - the-fliptop-festival-day-2-shernan-vs-poison-13
+    frooz:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-11-day-2-shernan-vs-frooz
+    jonas:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-12-day-2-shernan-vs-jonas
+    mastafeat:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-13-day-1-shernan-vs-mastafeat
+    sixth-threat:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-7-sixth-threat-vs-shernan
+    luxuria:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - gubat-12-day-1-shernan-vs-luxuria
+    sak-maestro:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-14-day-1-shernan-vs-sak-maestro
+    cripli:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-15-day-1-shernan-hazky-vs-cripli-towpher
+    towpher:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-15-day-1-shernan-hazky-vs-cripli-towpher
+    nikki:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-9-shernan-vs-nikki
+    gl:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-1-gl-vs-shernan
+  media:
+    total_views: 289600000
+    videos_with_views: 32
+    avg_duration_seconds: 2070
+    longest_battle_seconds: 3291

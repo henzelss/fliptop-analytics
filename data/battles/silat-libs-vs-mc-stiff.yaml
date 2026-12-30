@@ -1,0 +1,38 @@
+id: silat-libs-vs-mc-stiff
+rapper_a: libs
+rapper_b: mc-stiff
+team_a:
+- libs
+team_b:
+- mc-stiff
+participants:
+- libs
+- mc-stiff
+event_id: silat
+event_name: Silat
+event_date: '2011-04-09'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: libs
+loser: mc-stiff
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: _TxcOeThlFk
+  url: https://www.youtube.com/watch?v=_TxcOeThlFk
+  title: FlipTop - Libs vs MC Stiff
+  published_at: null
+  view_count: 83000
+  like_count: null
+  comment_count: null
+  duration_seconds: 934
+  duration_formatted: '15:34'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=_TxcOeThlFk
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

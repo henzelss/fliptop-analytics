@@ -1,0 +1,38 @@
+id: gubat-6-j-blaque-vs-vampi
+rapper_a: j-blaque
+rapper_b: vampi
+team_a:
+- j-blaque
+team_b:
+- vampi
+participants:
+- j-blaque
+- vampi
+event_id: gubat-6
+event_name: Gubat 6
+event_date: '2017-05-06'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: j-blaque
+loser: vampi
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: VGRJQgBnpcQ
+  url: https://www.youtube.com/watch?v=VGRJQgBnpcQ
+  title: FlipTop - J-Blaque vs Vampi
+  published_at: null
+  view_count: 336000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1714
+  duration_formatted: '28:34'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=VGRJQgBnpcQ
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

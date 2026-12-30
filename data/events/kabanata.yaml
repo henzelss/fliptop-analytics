@@ -1,0 +1,37 @@
+id: kabanata
+name: Kabanata
+event_date: '2017-04-08'
+year: 2017
+location: Nueva Ecija Colleges Gymnasium, Cabanatuan City, Nueva Ecija
+division: null
+venue: Nueva Ecija Colleges Gymnasium, Cabanatuan City, Nueva Ecija
+tournament: Dos Por Dos 2017
+tournament_results: null
+participating_rappers:
+- damsa
+- flict-g
+- frooz
+- hazky
+- hearty
+- invictus
+- j-king
+- lanzeta
+- lil-john
+- mocks-wun
+- poison-13
+- rich-flo
+- righteous1
+- romano
+- thike
+- wrathsol
+battle_ids:
+- kabanata-thike-hazky-vs-j-king-romano
+- kabanata-lil-john-vs-hearty
+- kabanata-poison-13-vs-mocks-wun
+- kabanata-frooz-vs-righteous1
+- kabanata-wrathsol-vs-rich-flo
+- kabanata-damsa-flict-g-vs-invictus-lanzeta
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

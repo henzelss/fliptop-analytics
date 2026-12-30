@@ -1,0 +1,48 @@
+id: aspakan-3
+name: Aspakan 3
+event_date: '2015-10-10'
+year: 2015
+location: Amphigarden, Balibago St., Angeles, Pampanga, Philippines
+division: null
+venue: Amphigarden, Balibago St., Angeles, Pampanga, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- akt
+- badang
+- cerberus
+- dhuski
+- ej-power
+- el-quiel
+- invictus
+- j-king
+- kjap
+- lanzeta
+- lil-john
+- mocks-wun
+- poison-13
+- prosecutor-billy
+- rentao
+- rich-flo
+- romano
+- sayadd
+- sur-henyo
+- thike
+- tipsy-d
+- twister
+battle_ids:
+- aspakan-3-badang-vs-romano
+- aspakan-3-cerberus-vs-lanzeta
+- aspakan-3-prosecutor-billy-vs-j-king
+- aspakan-3-thike-vs-akt
+- aspakan-3-tipsy-d-vs-sayadd
+- aspakan-3-poison-13-vs-rentao
+- aspakan-3-lil-john-vs-mocks-wun
+- aspakan-3-el-quiel-vs-twister
+- aspakan-3-kjap-vs-invictus
+- aspakan-3-dhuski-vs-sur-henyo
+- aspakan-3-ej-power-vs-rich-flo
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

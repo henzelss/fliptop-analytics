@@ -1,0 +1,38 @@
+id: gubat-4-fangs-vs-onlison
+rapper_a: fangs
+rapper_b: onlison
+team_a:
+- fangs
+team_b:
+- onlison
+participants:
+- fangs
+- onlison
+event_id: gubat-4
+event_name: Gubat 4
+event_date: '2016-03-12'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: fangs
+loser: onlison
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: bw98VPcJj8U
+  url: https://www.youtube.com/watch?v=bw98VPcJj8U
+  title: FlipTop - Fangs vs Ran
+  published_at: null
+  view_count: 360000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1667
+  duration_formatted: '27:47'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=bw98VPcJj8U
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

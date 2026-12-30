@@ -1,0 +1,590 @@
+id: batang-rebelde
+stage_name: Batang Rebelde
+real_name: null
+division: Calabarzon
+hometown: Cavite
+reppin:
+- Lo’ Waist Gang
+- Blast Music
+- Exodus
+debut_date: '2011-12-17'
+year_joined: 2011
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/batang-rebelde
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 35
+    verified_battles: 32
+    wins: 18
+    losses: 14
+    draws: 0
+    unknown: 2
+    win_percentage: 56.2
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 3
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 30
+      verified_battles: 29
+      wins: 18
+      losses: 11
+      draws: 0
+      unknown: 1
+      win_percentage: 62.1
+    2v2:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    royal_rumble:
+      battles: 2
+      verified_battles: 2
+      wins: 0
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    tournament:
+      battles: 4
+      verified_battles: 4
+      wins: 0
+      losses: 4
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - bara-ko-barako-batang-rebelde-vs-jonas
+  - grain-assault-3-apoc-dhictah-vs-rapido-batang-rebelde
+  - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+  - kataga-zaito-vs-batang-rebelde
+  - ahon-4-day-1-batang-rebelde-vs-negatibo
+  - tournament-zoning-sinio-vs-batang-rebelde
+  - tournament-semis-rudic-vs-batang-rebelde
+  - grain-assault-5-aklas-vs-batang-rebelde
+  - gubat-fongger-vs-batang-rebelde
+  - kataga-2-batang-rebelde-vs-g-clown
+  - zoning-semifinals-batang-rebelde-vs-lil-john
+  - kataga-3-batang-rebelde-vs-icaruz
+  - second-sight-4-batang-rebelde-vs-kris-delano
+  - second-sight-5-batang-rebelde-vs-sur-henyo
+  - zoning-a-frooz-vs-batang-rebelde
+  - zoning-b-batang-rebelde-vs-pistolero
+  - ahon-8-day-2-batang-rebelde-vs-fukuda
+  - second-sight-6-plazma-vs-batang-rebelde
+  - zoning-10-batang-rebelde-vs-akt
+  - ahon-11-day-1-goriong-talas-vs-batang-rebelde
+  - grain-assault-11-jonas-vs-batang-rebelde
+  - zoning-12-invictus-vs-batang-rebelde
+  - ahon-12-day-1-kregga-vs-batang-rebelde
+  - second-sight-10-batang-rebelde-vs-mastafeat
+  - zoning-15-batang-rebelde-vs-prince-rhyme
+  - ahon-13-day-2-sur-henyo-vs-kregga-vs-batang-rebelde-vs-lil-strocks-vs-bagsik
+  - bwelta-balentong-10-batang-rebelde-vs-manda-baliw
+  - ahon-14-day-2-batang-rebelde-vs-castillo
+  - unibersikulo-12-tipsy-d-vs-batang-rebelde
+  - gubat-14-batang-rebelde-vs-cripli
+  - ahon-15-day-2-hazky-vs-batang-rebelde
+  - unibersikulo-13-poison-13-vs-batang-rebelde
+  - zoning-21-deadpan-vs-miasonin
+  - zoning-22-batang-rebelde-vs-3rdy
+  - ahon-17-day-1-batang-rebelde-vs-marshall-bonifacio-vs-tulala-vs-jabo-vs-bisente
+  opponents:
+  - 3rdy
+  - aklas
+  - akt
+  - apoc
+  - bagsik
+  - bisente
+  - castillo
+  - cripli
+  - dhictah
+  - fongger
+  - frooz
+  - fukuda
+  - g-clown
+  - goriong-talas
+  - hazky
+  - icaruz
+  - invictus
+  - jabo
+  - jonas
+  - kamandag
+  - kregga
+  - kris-delano
+  - lil-john
+  - lil-strocks
+  - manda-baliw
+  - marshall-bonifacio
+  - mastafeat
+  - mizayld
+  - negatibo
+  - pistolero
+  - plazma
+  - poison-13
+  - prince-rhyme
+  - rapido
+  - rudic
+  - sayantipiko
+  - shehyee
+  - sinio
+  - sur-henyo
+  - third-d
+  - tipsy-d
+  - tulala
+  - zaito
+  events:
+  - ahon-11-day-1
+  - ahon-12-day-1
+  - ahon-13-day-2
+  - ahon-14-day-2
+  - ahon-15-day-2
+  - ahon-17-day-1
+  - ahon-4-day-1
+  - ahon-8-day-2
+  - bara-ko-barako
+  - bwelta-balentong-10
+  - dos-por-dos-semis
+  - grain-assault-11
+  - grain-assault-3
+  - grain-assault-5
+  - gubat
+  - gubat-14
+  - kataga
+  - kataga-2
+  - kataga-3
+  - second-sight-10
+  - second-sight-4
+  - second-sight-5
+  - second-sight-6
+  - tournament-semis
+  - tournament-zoning
+  - unibersikulo-12
+  - unibersikulo-13
+  - zoning-10
+  - zoning-12
+  - zoning-15
+  - zoning-21
+  - zoning-22
+  - zoning-a
+  - zoning-b
+  - zoning-semifinals
+  head_to_head:
+    jonas:
+      battles: 2
+      wins: 2
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bara-ko-barako-batang-rebelde-vs-jonas
+      - grain-assault-11-jonas-vs-batang-rebelde
+    apoc:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-3-apoc-dhictah-vs-rapido-batang-rebelde
+    dhictah:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-3-apoc-dhictah-vs-rapido-batang-rebelde
+    zaito:
+      battles: 2
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: 100.0
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+      - kataga-zaito-vs-batang-rebelde
+    rapido:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    mizayld:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    icaruz:
+      battles: 2
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: 100.0
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+      - kataga-3-batang-rebelde-vs-icaruz
+    akt:
+      battles: 2
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: 100.0
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+      - zoning-10-batang-rebelde-vs-akt
+    kamandag:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    tipsy-d:
+      battles: 2
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 1
+      win_percentage: 0.0
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+      - unibersikulo-12-tipsy-d-vs-batang-rebelde
+    third-d:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    sayantipiko:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    negatibo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-4-day-1-batang-rebelde-vs-negatibo
+    sinio:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tournament-zoning-sinio-vs-batang-rebelde
+    rudic:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-semis-rudic-vs-batang-rebelde
+    aklas:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-5-aklas-vs-batang-rebelde
+    fongger:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - gubat-fongger-vs-batang-rebelde
+    g-clown:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - kataga-2-batang-rebelde-vs-g-clown
+    lil-john:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-semifinals-batang-rebelde-vs-lil-john
+    kris-delano:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-4-batang-rebelde-vs-kris-delano
+    sur-henyo:
+      battles: 2
+      wins: 0
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-5-batang-rebelde-vs-sur-henyo
+      - ahon-13-day-2-sur-henyo-vs-kregga-vs-batang-rebelde-vs-lil-strocks-vs-bagsik
+    frooz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-a-frooz-vs-batang-rebelde
+    pistolero:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-b-batang-rebelde-vs-pistolero
+    fukuda:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-8-day-2-batang-rebelde-vs-fukuda
+    plazma:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-6-plazma-vs-batang-rebelde
+    goriong-talas:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-11-day-1-goriong-talas-vs-batang-rebelde
+    invictus:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-12-invictus-vs-batang-rebelde
+    kregga:
+      battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+      battle_ids:
+      - ahon-12-day-1-kregga-vs-batang-rebelde
+      - ahon-13-day-2-sur-henyo-vs-kregga-vs-batang-rebelde-vs-lil-strocks-vs-bagsik
+    mastafeat:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-10-batang-rebelde-vs-mastafeat
+    prince-rhyme:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-15-batang-rebelde-vs-prince-rhyme
+    lil-strocks:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-2-sur-henyo-vs-kregga-vs-batang-rebelde-vs-lil-strocks-vs-bagsik
+    bagsik:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-2-sur-henyo-vs-kregga-vs-batang-rebelde-vs-lil-strocks-vs-bagsik
+    manda-baliw:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-10-batang-rebelde-vs-manda-baliw
+    castillo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-14-day-2-batang-rebelde-vs-castillo
+    cripli:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-14-batang-rebelde-vs-cripli
+    hazky:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-15-day-2-hazky-vs-batang-rebelde
+    poison-13:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-13-poison-13-vs-batang-rebelde
+    shehyee:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-21-deadpan-vs-miasonin
+    3rdy:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-22-batang-rebelde-vs-3rdy
+    marshall-bonifacio:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-1-batang-rebelde-vs-marshall-bonifacio-vs-tulala-vs-jabo-vs-bisente
+    tulala:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-1-batang-rebelde-vs-marshall-bonifacio-vs-tulala-vs-jabo-vs-bisente
+    jabo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-1-batang-rebelde-vs-marshall-bonifacio-vs-tulala-vs-jabo-vs-bisente
+    bisente:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-1-batang-rebelde-vs-marshall-bonifacio-vs-tulala-vs-jabo-vs-bisente
+  media:
+    total_views: 29275000
+    videos_with_views: 32
+    avg_duration_seconds: 1740
+    longest_battle_seconds: 3156
+previous_names: []
+alter_egos:
+- Mia Sonin

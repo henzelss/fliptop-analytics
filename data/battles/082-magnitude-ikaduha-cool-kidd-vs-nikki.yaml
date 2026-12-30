@@ -1,0 +1,38 @@
+id: 082-magnitude-ikaduha-cool-kidd-vs-nikki
+rapper_a: cool-kidd
+rapper_b: nikki
+team_a:
+- cool-kidd
+team_b:
+- nikki
+participants:
+- cool-kidd
+- nikki
+event_id: 082-magnitude-ikaduha
+event_name: 082 Magnitude Ikaduha
+event_date: '2013-11-09'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: cool-kidd
+loser: nikki
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: -Aqn-8-VGMI
+  url: https://www.youtube.com/watch?v=-Aqn-8-VGMI
+  title: FlipTop - Cool Kidd vs Nikki
+  published_at: null
+  view_count: 200000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1215
+  duration_formatted: '20:15'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=-Aqn-8-VGMI
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

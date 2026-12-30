@@ -1,0 +1,38 @@
+id: silat-josh-g-vs-mc-stiff
+rapper_a: josh-g
+rapper_b: mc-stiff
+team_a:
+- josh-g
+team_b:
+- mc-stiff
+participants:
+- josh-g
+- mc-stiff
+event_id: silat
+event_name: Silat
+event_date: '2011-04-09'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: josh-g
+loser: mc-stiff
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: M5zpk0TKOnw
+  url: https://www.youtube.com/watch?v=M5zpk0TKOnw
+  title: FlipTop - joshG vs MC Stiff
+  published_at: null
+  view_count: 156000
+  like_count: null
+  comment_count: null
+  duration_seconds: 714
+  duration_formatted: '11:54'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=M5zpk0TKOnw
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

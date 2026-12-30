@@ -1,0 +1,38 @@
+id: gubat-fongger-vs-batang-rebelde
+rapper_a: fongger
+rapper_b: batang-rebelde
+team_a:
+- fongger
+team_b:
+- batang-rebelde
+participants:
+- fongger
+- batang-rebelde
+event_id: gubat
+event_name: Gubat
+event_date: '2014-04-25'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: null
+loser: null
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: DxmLSvUn25A
+  url: https://www.youtube.com/watch?v=DxmLSvUn25A
+  title: FlipTop - Fongger vs Batang Rebelde
+  published_at: null
+  view_count: 1400000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1529
+  duration_formatted: '25:29'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=DxmLSvUn25A
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

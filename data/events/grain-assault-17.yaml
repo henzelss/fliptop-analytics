@@ -1,0 +1,41 @@
+id: grain-assault-17
+name: Grain Assault 17
+event_date: '2026-03-21'
+year: 2026
+location: Matchpoint Sports Bar, SM Cherry, Shaw Blvd., Mandaluyong City, Metro Manila,
+  Philippines
+division: null
+venue: Matchpoint Sports Bar, SM Cherry, Shaw Blvd., Mandaluyong City, Metro Manila,
+  Philippines
+tournament: Langit Lupa 2026
+tournament_results: null
+participating_rappers:
+- baltz
+- blitzen
+- boy-sleuth
+- diddle
+- exodus
+- ivar
+- jabo
+- john-delo
+- kulas
+- mison
+- ru
+- saff
+- si7ick
+- steven
+- vld
+- z-han
+battle_ids:
+- grain-assault-17-jabo-vs-boy-sleuth
+- grain-assault-17-si7ick-vs-ivar
+- grain-assault-17-diddle-vs-kulas
+- grain-assault-17-baltz-vs-exodus
+- grain-assault-17-blitzen-vs-vld
+- grain-assault-17-john-delo-vs-ru
+- grain-assault-17-mison-vs-saff
+- grain-assault-17-steven-vs-z-han
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

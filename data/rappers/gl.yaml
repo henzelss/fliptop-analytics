@@ -1,0 +1,389 @@
+id: gl
+stage_name: GL
+real_name: null
+division: Visayas
+hometown: Palo, Leyte
+reppin:
+- Lorem Ipsum
+- Alas Kwatro
+- Passion’s Fruit
+debut_date: '2019-04-13'
+year_joined: 2019
+titles:
+- Isabuhay 2024 Champion
+source_urls:
+- https://www.fliptop.com.ph/emcees/gl
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 23
+    verified_battles: 22
+    wins: 17
+    losses: 5
+    draws: 0
+    unknown: 1
+    win_percentage: 77.3
+    current_win_streak: 2
+    current_loss_streak: 0
+    longest_win_streak: 8
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 22
+      verified_battles: 21
+      wins: 17
+      losses: 4
+      draws: 0
+      unknown: 1
+      win_percentage: 81.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    tournament:
+      battles: 6
+      verified_battles: 6
+      wins: 5
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 83.3
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - gubat-8-pen-pluma-vs-gl
+  - gubat-9-doc-pau-vs-gl
+  - ahon-10-day-1-zend-luke-vs-gl
+  - bwelta-balentong-8-gl-vs-chris-ace
+  - zoning-12-m-zhayt-vs-gl
+  - ahon-12-day-1-gl-vs-yuniko
+  - gubat-10-gl-vs-lil-strocks
+  - unibersikulo-11-sayadd-vs-gl
+  - ahon-13-day-1-gl-vs-marshall-bonifacio
+  - bwelta-balentong-10-gl-vs-lhipkram
+  - ahon-14-day-1-gl-vs-plaridhel
+  - gubat-13-gl-vs-jdee
+  - unibersikulo-12-sur-henyo-vs-gl
+  - bwelta-balentong-11-gl-vs-ej-power
+  - ahon-15-day-2-gl-vs-vitrum
+  - rapollo-mindfields-2025-sinagtala-vs-1ce-water
+  - gubat-15-gl-vs-emar-industriya
+  - bwelta-balentong-12-gl-vs-hazky
+  - bwelta-balentong-12-gl-vs-ruffian
+  - ahon-16-day-1-gl-vs-keelan-vs-3rdy-vs-bagsik-vs-atoms
+  - ahon-16-day-2-gl-vs-poison-13
+  - pakusganay-9-gl-vs-zaki
+  - ahon-17-day-1-gl-vs-shernan
+  opponents:
+  - 3rdy
+  - atoms
+  - bagsik
+  - chris-ace
+  - doc-pau
+  - ej-power
+  - emar-industriya
+  - hazky
+  - j-blaque
+  - jdee
+  - keelan
+  - lhipkram
+  - lil-strocks
+  - m-zhayt
+  - marshall-bonifacio
+  - pen-pluma
+  - plaridhel
+  - poison-13
+  - ruffian
+  - sayadd
+  - shernan
+  - sur-henyo
+  - vitrum
+  - yuniko
+  - zaki
+  - zend-luke
+  events:
+  - ahon-10-day-1
+  - ahon-12-day-1
+  - ahon-13-day-1
+  - ahon-14-day-1
+  - ahon-15-day-2
+  - ahon-16-day-1
+  - ahon-16-day-2
+  - ahon-17-day-1
+  - bwelta-balentong-10
+  - bwelta-balentong-11
+  - bwelta-balentong-12
+  - bwelta-balentong-8
+  - gubat-10
+  - gubat-13
+  - gubat-15
+  - gubat-8
+  - gubat-9
+  - pakusganay-9
+  - rapollo-mindfields-2025
+  - unibersikulo-11
+  - unibersikulo-12
+  - zoning-12
+  head_to_head:
+    pen-pluma:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-8-pen-pluma-vs-gl
+    doc-pau:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-9-doc-pau-vs-gl
+    zend-luke:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-10-day-1-zend-luke-vs-gl
+    chris-ace:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-8-gl-vs-chris-ace
+    m-zhayt:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-12-m-zhayt-vs-gl
+    yuniko:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-12-day-1-gl-vs-yuniko
+    lil-strocks:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-10-gl-vs-lil-strocks
+    sayadd:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-11-sayadd-vs-gl
+    marshall-bonifacio:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-13-day-1-gl-vs-marshall-bonifacio
+    lhipkram:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-10-gl-vs-lhipkram
+    plaridhel:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-14-day-1-gl-vs-plaridhel
+    jdee:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-13-gl-vs-jdee
+    sur-henyo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-12-sur-henyo-vs-gl
+    ej-power:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-11-gl-vs-ej-power
+    vitrum:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-15-day-2-gl-vs-vitrum
+    j-blaque:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - rapollo-mindfields-2025-sinagtala-vs-1ce-water
+    emar-industriya:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-15-gl-vs-emar-industriya
+    hazky:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-12-gl-vs-hazky
+    ruffian:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-12-gl-vs-ruffian
+    keelan:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-1-gl-vs-keelan-vs-3rdy-vs-bagsik-vs-atoms
+    3rdy:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-1-gl-vs-keelan-vs-3rdy-vs-bagsik-vs-atoms
+    bagsik:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-1-gl-vs-keelan-vs-3rdy-vs-bagsik-vs-atoms
+    atoms:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-1-gl-vs-keelan-vs-3rdy-vs-bagsik-vs-atoms
+    poison-13:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-2-gl-vs-poison-13
+    zaki:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-9-gl-vs-zaki
+    shernan:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-17-day-1-gl-vs-shernan
+  media:
+    total_views: 51758000
+    videos_with_views: 22
+    avg_duration_seconds: 2202
+    longest_battle_seconds: 3788
+previous_names: []
+alter_egos:
+- Sinagtala

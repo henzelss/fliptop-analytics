@@ -1,0 +1,136 @@
+id: omar-baliw
+stage_name: Omar Baliw
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2014-06-28'
+year_joined: 2014
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 5
+    verified_battles: 5
+    wins: 2
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 40.0
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 1
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 5
+      verified_battles: 5
+      wins: 2
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 40.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - kataga-2-omar-baliw-vs-k-vill
+  - zoning-quarter-finals-omar-baliw-vs-left-eye-blind
+  - ahon-5-day-2-omar-baliw-vs-cool-kidd
+  - unibersikulo-3-plazma-vs-omar-baliw
+  - second-sight-5-sayadd-vs-omar-baliw
+  opponents:
+  - cool-kidd
+  - k-vill
+  - left-eye-blind
+  - plazma
+  - sayadd
+  events:
+  - ahon-5-day-2
+  - kataga-2
+  - second-sight-5
+  - unibersikulo-3
+  - zoning-quarter-finals
+  head_to_head:
+    k-vill:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - kataga-2-omar-baliw-vs-k-vill
+    left-eye-blind:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-quarter-finals-omar-baliw-vs-left-eye-blind
+    cool-kidd:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-5-day-2-omar-baliw-vs-cool-kidd
+    plazma:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-3-plazma-vs-omar-baliw
+    sayadd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-5-sayadd-vs-omar-baliw
+  media:
+    total_views: 2415000
+    videos_with_views: 5
+    avg_duration_seconds: 1098
+    longest_battle_seconds: 1269

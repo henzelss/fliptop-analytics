@@ -1,0 +1,36 @@
+id: second-sight-9
+name: Second Sight 9
+event_date: '2021-06-02'
+year: 2021
+location: Quarantine Battle
+division: null
+venue: Quarantine Battle
+tournament: Isabuhay 2021
+tournament_results: null
+participating_rappers:
+- apekz
+- bagsik
+- cnine
+- frooz
+- g-clown
+- goriong-talas
+- harlem
+- illtimate
+- k-ram
+- luxuria
+- mastafeat
+- onaks
+- righteous1
+- vitrum
+battle_ids:
+- second-sight-9-apekz-vs-bagsik
+- second-sight-9-g-clown-vs-cnine
+- second-sight-9-frooz-vs-luxuria
+- second-sight-9-goriong-talas-vs-illtimate
+- second-sight-9-mastafeat-vs-k-ram
+- second-sight-9-vitrum-vs-onaks
+- second-sight-9-harlem-vs-righteous1
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

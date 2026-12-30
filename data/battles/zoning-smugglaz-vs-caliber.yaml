@@ -1,0 +1,38 @@
+id: zoning-smugglaz-vs-caliber
+rapper_a: smugglaz
+rapper_b: caliber
+team_a:
+- smugglaz
+team_b:
+- caliber
+participants:
+- smugglaz
+- caliber
+event_id: zoning
+event_name: Zoning
+event_date: '2011-10-22'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: smugglaz
+loser: caliber
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: x5yjKPFteLk
+  url: https://www.youtube.com/watch?v=x5yjKPFteLk
+  title: FlipTop - Smugglaz vs Caliber
+  published_at: null
+  view_count: 3100000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1019
+  duration_formatted: '16:59'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=x5yjKPFteLk
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

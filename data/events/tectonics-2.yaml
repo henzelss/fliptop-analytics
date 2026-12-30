@@ -1,0 +1,38 @@
+id: tectonics-2
+name: Tectonics 2
+event_date: '2013-04-27'
+year: 2013
+location: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+division: null
+venue: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- anygma
+- apoc
+- batas
+- bender
+- charron
+- loe-pesci
+- one3d
+- plazma
+- prot-g
+- shazaam
+- sincity
+- skarm
+- tantrum
+- twizzie
+- zaito
+battle_ids:
+- tectonics-2-apoc-vs-one3d
+- tectonics-2-sincity-vs-twizzie
+- tectonics-2-skarm-vs-charron
+- tectonics-2-batas-vs-shazaam
+- tectonics-2-plazma-vs-tantrum
+- tectonics-2-anygma-vs-loe-pesci
+- tectonics-2-prot-g-vs-bender
+- tectonics-2-zaito-vs-charron
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

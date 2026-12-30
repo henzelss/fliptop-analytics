@@ -1,0 +1,38 @@
+id: gapo-de-gulat-sayadd-vs-akt
+rapper_a: sayadd
+rapper_b: akt
+team_a:
+- sayadd
+team_b:
+- akt
+participants:
+- sayadd
+- akt
+event_id: gapo-de-gulat
+event_name: Gapo de Gulat
+event_date: '2010-10-29'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sayadd
+loser: akt
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: XeN1B_Iq3sM
+  url: https://www.youtube.com/watch?v=XeN1B_Iq3sM
+  title: FlipTop - Sayadd vs Nico
+  published_at: null
+  view_count: 199000
+  like_count: null
+  comment_count: null
+  duration_seconds: 604
+  duration_formatted: '10:04'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=XeN1B_Iq3sM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

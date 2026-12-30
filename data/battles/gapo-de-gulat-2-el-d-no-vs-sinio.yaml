@@ -1,0 +1,38 @@
+id: gapo-de-gulat-2-el-d-no-vs-sinio
+rapper_a: el-d-no
+rapper_b: sinio
+team_a:
+- el-d-no
+team_b:
+- sinio
+participants:
+- el-d-no
+- sinio
+event_id: gapo-de-gulat-2
+event_name: Gapo de Gulat 2
+event_date: '2011-11-05'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sinio
+loser: el-d-no
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: tMDZRsgxjo0
+  url: https://www.youtube.com/watch?v=tMDZRsgxjo0
+  title: FlipTop - El D'no vs Sinio
+  published_at: null
+  view_count: 5900000
+  like_count: null
+  comment_count: null
+  duration_seconds: 748
+  duration_formatted: '12:28'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=tMDZRsgxjo0
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

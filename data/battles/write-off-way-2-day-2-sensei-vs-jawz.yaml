@@ -1,0 +1,38 @@
+id: write-off-way-2-day-2-sensei-vs-jawz
+rapper_a: sensei
+rapper_b: jawz
+team_a:
+- sensei
+team_b:
+- jawz
+participants:
+- sensei
+- jawz
+event_id: write-off-way-2-day-2
+event_name: Write Off Way 2 (Day 2)
+event_date: '2026-08-08'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: jawz
+loser: sensei
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: Emp_brFp6vw
+  url: https://www.youtube.com/watch?v=Emp_brFp6vw
+  title: FlipTop - Sensei vs Jawz
+  published_at: null
+  view_count: 830000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2325
+  duration_formatted: '38:45'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=Emp_brFp6vw
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

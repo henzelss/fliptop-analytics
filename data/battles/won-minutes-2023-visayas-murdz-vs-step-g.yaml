@@ -1,0 +1,38 @@
+id: won-minutes-2023-visayas-murdz-vs-step-g
+rapper_a: murdz
+rapper_b: step-g
+team_a:
+- murdz
+team_b:
+- step-g
+participants:
+- murdz
+- step-g
+event_id: won-minutes-2023-visayas
+event_name: Won Minutes 2023 (Visayas)
+event_date: '2023-04-15'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: murdz
+loser: step-g
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: ff_cbFgi7JM
+  url: https://www.youtube.com/watch?v=ff_cbFgi7JM
+  title: FlipTop - Murdz vs $tep G | Won Minutes Visayas
+  published_at: null
+  view_count: 242000
+  like_count: null
+  comment_count: null
+  duration_seconds: 677
+  duration_formatted: '11:17'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=ff_cbFgi7JM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

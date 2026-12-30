@@ -1,0 +1,38 @@
+id: rapollo-mindfields-2025-ivar-vs-asjo
+rapper_a: ivar
+rapper_b: asjo
+team_a:
+- ivar
+team_b:
+- asjo
+participants:
+- ivar
+- asjo
+event_id: rapollo-mindfields-2025
+event_name: Rapollo Mindfields 2025
+event_date: '2025-06-27'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: ivar
+loser: asjo
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: ACj9U03S0Ac
+  url: https://www.youtube.com/watch?v=ACj9U03S0Ac
+  title: FlipTop - Ivar vs Asjo
+  published_at: null
+  view_count: 104000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1021
+  duration_formatted: '17:01'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=ACj9U03S0Ac
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

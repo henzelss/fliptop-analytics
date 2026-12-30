@@ -1,0 +1,185 @@
+id: cool-kidd
+stage_name: Cool Kidd
+real_name: null
+division: Mindanao
+hometown: Davao City
+reppin:
+- MurderCapital
+- Karabineros
+debut_date: '2011-09-24'
+year_joined: 2011
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/cool-kidd
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 8
+    verified_battles: 8
+    wins: 5
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 62.5
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 4
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 7
+      verified_battles: 7
+      wins: 4
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 57.1
+    2v2:
+      battles: 1
+      verified_battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - 082-magnitude-cool-kidd-vs-madd-nj
+  - pakusganay-cool-kidd-vs-psykadelik
+  - 082-magnitude-ikaduha-cool-kidd-vs-nikki
+  - oro-mata-maxford-cool-kidd-vs-onlison-kaream
+  - gubat-2-cool-kidd-vs-aelekz
+  - ahon-5-day-2-omar-baliw-vs-cool-kidd
+  - 082-magnitude-3-cool-kidd-vs-stiff
+  - pakusganay-2-cool-kidd-vs-tatz-maven
+  opponents:
+  - aelekz
+  - kaream
+  - madd-nj
+  - nikki
+  - omar-baliw
+  - onlison
+  - psykadelik
+  - stiff
+  - tatz-maven
+  events:
+  - 082-magnitude
+  - 082-magnitude-3
+  - 082-magnitude-ikaduha
+  - ahon-5-day-2
+  - gubat-2
+  - oro-mata
+  - pakusganay
+  - pakusganay-2
+  head_to_head:
+    madd-nj:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - 082-magnitude-cool-kidd-vs-madd-nj
+    psykadelik:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-cool-kidd-vs-psykadelik
+    nikki:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - 082-magnitude-ikaduha-cool-kidd-vs-nikki
+    onlison:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - oro-mata-maxford-cool-kidd-vs-onlison-kaream
+    kaream:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - oro-mata-maxford-cool-kidd-vs-onlison-kaream
+    aelekz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-2-cool-kidd-vs-aelekz
+    omar-baliw:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-5-day-2-omar-baliw-vs-cool-kidd
+    stiff:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - 082-magnitude-3-cool-kidd-vs-stiff
+    tatz-maven:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-2-cool-kidd-vs-tatz-maven
+  media:
+    total_views: 1651000
+    videos_with_views: 8
+    avg_duration_seconds: 1191
+    longest_battle_seconds: 1826

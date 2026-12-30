@@ -1,0 +1,38 @@
+id: grain-assault-3-twizzie-vs-kris-delano
+rapper_a: twizzie
+rapper_b: kris-delano
+team_a:
+- twizzie
+team_b:
+- kris-delano
+participants:
+- twizzie
+- kris-delano
+event_id: grain-assault-3
+event_name: Grain Assault 3
+event_date: '2012-02-26'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: twizzie
+loser: kris-delano
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: dy1Jr3PIryY
+  url: https://www.youtube.com/watch?v=dy1Jr3PIryY
+  title: FlipTop - Twizzie vs Kris Delano
+  published_at: null
+  view_count: 135000
+  like_count: null
+  comment_count: null
+  duration_seconds: 864
+  duration_formatted: '14:24'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=dy1Jr3PIryY
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

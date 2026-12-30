@@ -1,0 +1,38 @@
+id: hukuman-kahir-vs-japormz
+rapper_a: kahir
+rapper_b: japormz
+team_a:
+- kahir
+team_b:
+- japormz
+participants:
+- kahir
+- japormz
+event_id: hukuman
+event_name: Hukuman
+event_date: '2012-03-17'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: kahir
+loser: japormz
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: jd47us2dQOk
+  url: https://www.youtube.com/watch?v=jd47us2dQOk
+  title: FlipTop - Kahir vs Japormz
+  published_at: null
+  view_count: 1700000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1314
+  duration_formatted: '21:54'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=jd47us2dQOk
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

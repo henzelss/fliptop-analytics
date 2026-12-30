@@ -1,0 +1,38 @@
+id: ahon-6-day-1-batas-vs-romano
+rapper_a: batas
+rapper_b: romano
+team_a:
+- batas
+team_b:
+- romano
+participants:
+- batas
+- romano
+event_id: ahon-6-day-1
+event_name: Ahon 6 (Day 1)
+event_date: '2015-12-11'
+battle_format: 1v1
+tournament: Isabuhay 2015
+tournament_round: null
+is_judged: true
+rounds: null
+winner: batas
+loser: romano
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: o1t_Dr3s864
+  url: https://www.youtube.com/watch?v=o1t_Dr3s864
+  title: FlipTop - Batas vs Romano @ Isabuhay 2015 Finals
+  published_at: '2016-02-13T02:12:08-08:00'
+  view_count: 3200000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1535
+  duration_formatted: '25:35'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=o1t_Dr3s864
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

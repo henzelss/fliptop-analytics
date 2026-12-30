@@ -1,0 +1,38 @@
+id: oro-mata-sinio-vs-g-spot
+rapper_a: sinio
+rapper_b: g-spot
+team_a:
+- sinio
+team_b:
+- g-spot
+participants:
+- sinio
+- g-spot
+event_id: oro-mata
+event_name: Oro/Mata
+event_date: '2014-05-09'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sinio
+loser: g-spot
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: kSaHstqhkX0
+  url: https://www.youtube.com/watch?v=kSaHstqhkX0
+  title: FlipTop - Sinio vs G-Spot
+  published_at: '2014-07-22T00:12:46-07:00'
+  view_count: 13000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1463
+  duration_formatted: '24:23'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=kSaHstqhkX0
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

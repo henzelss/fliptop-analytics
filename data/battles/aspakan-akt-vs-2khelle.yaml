@@ -1,0 +1,38 @@
+id: aspakan-akt-vs-2khelle
+rapper_a: akt
+rapper_b: 2khelle
+team_a:
+- akt
+team_b:
+- 2khelle
+participants:
+- akt
+- 2khelle
+event_id: aspakan
+event_name: Aspakan
+event_date: '2012-10-06'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: akt
+loser: 2khelle
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: lCayXs4D_9M
+  url: https://www.youtube.com/watch?v=lCayXs4D_9M
+  title: FlipTop - Nico vs 2khelle
+  published_at: null
+  view_count: 595000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2280
+  duration_formatted: '38:00'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=lCayXs4D_9M
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,175 @@
+id: supremo
+stage_name: Supremo
+real_name: null
+division: Metro Manila
+hometown: Trece Martires / Dasmarinas, Cavite
+reppin:
+- UNKNOWN
+- Motus Battle League
+debut_date: '2019-03-29'
+year_joined: 2019
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/supremo
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 8
+    verified_battles: 8
+    wins: 2
+    losses: 6
+    draws: 0
+    unknown: 0
+    win_percentage: 25.0
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 1
+    longest_loss_streak: 4
+  by_format:
+    1v1:
+      battles: 8
+      verified_battles: 8
+      wins: 2
+      losses: 6
+      draws: 0
+      unknown: 0
+      win_percentage: 25.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-davao-supremo-vs-scars
+  - won-minutes-davao-2-jr-zero-vs-supremo
+  - bwelta-balentong-7-day-2-c-quence-vs-supremo
+  - ahon-11-day-1-duma-vs-supremo
+  - zoning-11-supremo-vs-bonet
+  - won-minutes-2024-luzon-2-supremo-vs-philos
+  - second-sight-13-supremo-vs-crhyme
+  - zoning-19-dave-denver-vs-supremo
+  opponents:
+  - bonet
+  - c-quence
+  - crhyme
+  - dave-denver
+  - duma
+  - jr-zero
+  - philos
+  - scars
+  events:
+  - ahon-11-day-1
+  - bwelta-balentong-7-day-2
+  - second-sight-13
+  - won-minutes-2024-luzon-2
+  - won-minutes-davao
+  - won-minutes-davao-2
+  - zoning-11
+  - zoning-19
+  head_to_head:
+    scars:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-davao-supremo-vs-scars
+    jr-zero:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - won-minutes-davao-2-jr-zero-vs-supremo
+    c-quence:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-7-day-2-c-quence-vs-supremo
+    duma:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-11-day-1-duma-vs-supremo
+    bonet:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-11-supremo-vs-bonet
+    philos:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-2024-luzon-2-supremo-vs-philos
+    crhyme:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-13-supremo-vs-crhyme
+    dave-denver:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-19-dave-denver-vs-supremo
+  media:
+    total_views: 1566000
+    videos_with_views: 8
+    avg_duration_seconds: 1352
+    longest_battle_seconds: 2112

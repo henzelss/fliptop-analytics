@@ -1,0 +1,42 @@
+id: second-sight-13-aubrey-marichu-vs-sickreto-article-clipted
+rapper_a: Aubrey / Marichu
+rapper_b: Sickreto / Article Clipted
+team_a: &id001
+- aubrey
+- marichu
+team_b: &id002
+- sickreto
+- article-clipted
+participants:
+- aubrey
+- marichu
+- sickreto
+- article-clipted
+event_id: second-sight-13
+event_name: Second Sight 13
+event_date: '2024-10-05'
+battle_format: 2v2
+tournament: Dos Por Dos 2024
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: zQCVkoL-PZE
+  url: https://www.youtube.com/watch?v=zQCVkoL-PZE
+  title: FlipTop - Aubrey / Marichu vs Sickreto / Article Clipted @ DosPorDos2024
+  published_at: null
+  view_count: 523000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2697
+  duration_formatted: '44:57'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=zQCVkoL-PZE
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

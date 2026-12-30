@@ -1,0 +1,28 @@
+id: sabong-sumulong-kahir-vs-righteous1
+rapper_a: kahir
+rapper_b: righteous1
+team_a:
+- kahir
+team_b:
+- righteous1
+participants:
+- kahir
+- righteous1
+event_id: sabong-sumulong
+event_name: Sabong Sumulong
+event_date: '2010-11-12'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: righteous1
+loser: kahir
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,38 @@
+id: ahon-5-day-2-omar-baliw-vs-cool-kidd
+rapper_a: omar-baliw
+rapper_b: cool-kidd
+team_a:
+- omar-baliw
+team_b:
+- cool-kidd
+participants:
+- omar-baliw
+- cool-kidd
+event_id: ahon-5-day-2
+event_name: Ahon 5 (Day 2)
+event_date: '2014-12-20'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: omar-baliw
+loser: cool-kidd
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: GbM67NUZWRA
+  url: https://www.youtube.com/watch?v=GbM67NUZWRA
+  title: FlipTop - Omar Baliw vs Cool Kidd
+  published_at: null
+  view_count: 222000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1134
+  duration_formatted: '18:54'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=GbM67NUZWRA
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

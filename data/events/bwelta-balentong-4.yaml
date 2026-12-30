@@ -1,0 +1,42 @@
+id: bwelta-balentong-4
+name: Bwelta Balentong 4
+event_date: '2017-08-25'
+year: 2017
+location: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+division: null
+venue: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+tournament: Dos Por Dos 2017
+tournament_results: null
+participating_rappers:
+- apekz
+- asser
+- damsa
+- dilim
+- flict-g
+- fukuda
+- invictus
+- j-king
+- jonas
+- kris-delano
+- lil-john
+- maxford
+- mhot
+- plazma
+- pricetagg
+- romano
+- sibil
+- sinio
+- snob
+- tipsy-d
+battle_ids:
+- bwelta-balentong-4-sinio-tipsy-d-vs-pricetagg-kris-delano
+- bwelta-balentong-4-apekz-vs-mhot
+- bwelta-balentong-4-damsa-flict-g-vs-dilim-sibil
+- bwelta-balentong-4-j-king-romano-vs-maxford-snob
+- bwelta-balentong-4-asser-vs-fukuda
+- bwelta-balentong-4-plazma-vs-lil-john
+- bwelta-balentong-4-invictus-vs-jonas
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

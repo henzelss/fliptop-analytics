@@ -1,0 +1,38 @@
+id: ahon-13-day-1-poison-13-vs-zend-luke
+rapper_a: poison-13
+rapper_b: zend-luke
+team_a:
+- poison-13
+team_b:
+- zend-luke
+participants:
+- poison-13
+- zend-luke
+event_id: ahon-13-day-1
+event_name: Ahon 13 (Day 1)
+event_date: '2022-12-16'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: poison-13
+loser: zend-luke
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: C2IAsPfoMc8
+  url: https://www.youtube.com/watch?v=C2IAsPfoMc8
+  title: FlipTop - Poison13 vs Zend Luke
+  published_at: null
+  view_count: 1300000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1441
+  duration_formatted: '24:01'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=C2IAsPfoMc8
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

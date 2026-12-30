@@ -1,0 +1,41 @@
+id: dagitay
+name: Dagitay
+event_date: '2012-07-28'
+year: 2012
+location: Hayahay Treehouse Bar & Grill Flores Avenue, Piapi Beach, 6200 Dumaguete
+  City , Negros Oriental, Philippines
+division: null
+venue: Hayahay Treehouse Bar & Grill Flores Avenue, Piapi Beach, 6200 Dumaguete City
+  , Negros Oriental, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- batang-x
+- drei
+- ejo
+- fongger
+- jaytee
+- jojo
+- lazta
+- mastamine
+- masztah-locco
+- pricetagg
+- rudic
+- sniper
+- stielo
+- tweng
+- w-beat
+- zaito
+battle_ids:
+- dagitay-zaito-vs-pricetagg
+- dagitay-tweng-vs-fongger
+- dagitay-rudic-vs-mastamine
+- dagitay-jaytee-vs-jojo
+- dagitay-ejo-vs-w-beat
+- dagitay-lazta-vs-sniper
+- dagitay-drei-vs-masztah-locco
+- dagitay-stielo-vs-batang-x
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

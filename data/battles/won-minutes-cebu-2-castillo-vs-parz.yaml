@@ -1,0 +1,38 @@
+id: won-minutes-cebu-2-castillo-vs-parz
+rapper_a: castillo
+rapper_b: parz
+team_a:
+- castillo
+team_b:
+- parz
+participants:
+- castillo
+- parz
+event_id: won-minutes-cebu-2
+event_name: Won Minutes (Cebu) 2
+event_date: '2019-09-27'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: castillo
+loser: parz
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 4E26bKTu7Fs
+  url: https://www.youtube.com/watch?v=4E26bKTu7Fs
+  title: FlipTop - Castillo vs Parz
+  published_at: null
+  view_count: 127000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1004
+  duration_formatted: '16:44'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=4E26bKTu7Fs
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

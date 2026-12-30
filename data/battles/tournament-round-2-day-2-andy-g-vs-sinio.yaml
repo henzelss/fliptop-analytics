@@ -1,0 +1,28 @@
+id: tournament-round-2-day-2-andy-g-vs-sinio
+rapper_a: andy-g
+rapper_b: sinio
+team_a:
+- andy-g
+team_b:
+- sinio
+participants:
+- andy-g
+- sinio
+event_id: tournament-round-2-day-2
+event_name: Tournament Round 2 (Day 2)
+event_date: '2013-07-20'
+battle_format: 1v1
+tournament: Isabuhay 2013
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sinio
+loser: andy-g
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

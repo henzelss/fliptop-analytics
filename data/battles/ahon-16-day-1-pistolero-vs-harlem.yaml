@@ -1,0 +1,38 @@
+id: ahon-16-day-1-pistolero-vs-harlem
+rapper_a: pistolero
+rapper_b: harlem
+team_a:
+- pistolero
+team_b:
+- harlem
+participants:
+- pistolero
+- harlem
+event_id: ahon-16-day-1
+event_name: Ahon 16 (Day 1)
+event_date: '2025-12-13'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: pistolero
+loser: harlem
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: LlbgujCVl60
+  url: https://www.youtube.com/watch?v=LlbgujCVl60
+  title: FlipTop - Pistolero vs Harlem
+  published_at: null
+  view_count: 676000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2145
+  duration_formatted: '35:45'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=LlbgujCVl60
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,36 @@
+id: different-ways
+name: Different Ways
+event_date: '2011-05-28'
+year: 2011
+location: Durian Bar, Madrazo Compound, Davao City, Philippines
+division: null
+venue: Durian Bar, Madrazo Compound, Davao City, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- blackleaf
+- don-busabos
+- dopee
+- g-spot
+- ice
+- kuscan
+- mac-t
+- madd-nj
+- malupet
+- maxford
+- psykadelik
+- rudic
+- snob
+- whitey-uno
+battle_ids:
+- different-ways-maxford-vs-whitey-uno
+- different-ways-dopee-vs-mac-t
+- different-ways-snob-vs-g-spot
+- different-ways-malupet-vs-don-busabos
+- different-ways-blackleaf-vs-madd-nj
+- different-ways-psykadelik-vs-ice
+- different-ways-rudic-vs-kuscan
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

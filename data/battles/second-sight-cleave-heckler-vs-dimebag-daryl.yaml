@@ -1,0 +1,38 @@
+id: second-sight-cleave-heckler-vs-dimebag-daryl
+rapper_a: cleave-heckler
+rapper_b: dimebag-daryl
+team_a:
+- cleave-heckler
+team_b:
+- dimebag-daryl
+participants:
+- cleave-heckler
+- dimebag-daryl
+event_id: second-sight
+event_name: Second Sight
+event_date: '2010-03-20'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: cleave-heckler
+loser: dimebag-daryl
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: rGMcIGfnTL4
+  url: https://www.youtube.com/watch?v=rGMcIGfnTL4
+  title: FlipTop - Tim vs DimeBag Daryl (Edited)
+  published_at: null
+  view_count: 194000
+  like_count: null
+  comment_count: null
+  duration_seconds: 311
+  duration_formatted: '5:11'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=rGMcIGfnTL4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

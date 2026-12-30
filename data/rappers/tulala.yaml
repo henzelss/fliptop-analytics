@@ -1,0 +1,197 @@
+id: tulala
+stage_name: Tulala
+real_name: null
+division: Metro Manila
+hometown: Dasmarinas / Imus, Cavite
+reppin:
+- Ingay Likha
+- Tuligsalitaan
+- Pulo
+- Dugkat Pinas
+- Cannalayaan
+- DIY OR DIE
+debut_date: '2024-02-24'
+year_joined: 2024
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/tulala
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 7
+    verified_battles: 7
+    wins: 3
+    losses: 4
+    draws: 0
+    unknown: 0
+    win_percentage: 42.9
+    current_win_streak: 2
+    current_loss_streak: 0
+    longest_win_streak: 2
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 6
+      verified_battles: 6
+      wins: 2
+      losses: 4
+      draws: 0
+      unknown: 0
+      win_percentage: 33.3
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 1
+      verified_battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-2024-luzon-1-andros-vs-tulala
+  - won-minutes-2024-luzon-3-tulala-vs-crispy-fetus
+  - second-sight-13-tulala-vs-caytriyu
+  - ahon-15-day-3-dodong-saypa-vs-tulala
+  - zoning-20-blizzard-vs-tulala
+  - write-off-way-2-day-1-tulala-vs-antonym
+  - ahon-17-day-1-batang-rebelde-vs-marshall-bonifacio-vs-tulala-vs-jabo-vs-bisente
+  opponents:
+  - andros
+  - antonym
+  - batang-rebelde
+  - bisente
+  - blizzard
+  - caytriyu
+  - crispy-fetus
+  - dodong-saypa
+  - jabo
+  - marshall-bonifacio
+  events:
+  - ahon-15-day-3
+  - ahon-17-day-1
+  - second-sight-13
+  - won-minutes-2024-luzon-1
+  - won-minutes-2024-luzon-3
+  - write-off-way-2-day-1
+  - zoning-20
+  head_to_head:
+    andros:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - won-minutes-2024-luzon-1-andros-vs-tulala
+    crispy-fetus:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-2024-luzon-3-tulala-vs-crispy-fetus
+    caytriyu:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-13-tulala-vs-caytriyu
+    dodong-saypa:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-15-day-3-dodong-saypa-vs-tulala
+    blizzard:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-20-blizzard-vs-tulala
+    antonym:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - write-off-way-2-day-1-tulala-vs-antonym
+    batang-rebelde:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-17-day-1-batang-rebelde-vs-marshall-bonifacio-vs-tulala-vs-jabo-vs-bisente
+    marshall-bonifacio:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-17-day-1-batang-rebelde-vs-marshall-bonifacio-vs-tulala-vs-jabo-vs-bisente
+    jabo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-17-day-1-batang-rebelde-vs-marshall-bonifacio-vs-tulala-vs-jabo-vs-bisente
+    bisente:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-17-day-1-batang-rebelde-vs-marshall-bonifacio-vs-tulala-vs-jabo-vs-bisente
+  media:
+    total_views: 3172000
+    videos_with_views: 6
+    avg_duration_seconds: 1719
+    longest_battle_seconds: 2363

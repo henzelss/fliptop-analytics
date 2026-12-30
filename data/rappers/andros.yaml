@@ -1,0 +1,124 @@
+id: andros
+stage_name: Andros
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2024-02-24'
+year_joined: 2024
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 4
+    verified_battles: 4
+    wins: 1
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 25.0
+    current_win_streak: 0
+    current_loss_streak: 3
+    longest_win_streak: 1
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 4
+      verified_battles: 4
+      wins: 1
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 25.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-2024-luzon-1-andros-vs-tulala
+  - zoning-17-caspher-vs-andros
+  - zoning-19-sensei-vs-andros
+  - write-off-way-2-day-1-hespero-vs-andros
+  opponents:
+  - caspher
+  - hespero
+  - sensei
+  - tulala
+  events:
+  - won-minutes-2024-luzon-1
+  - write-off-way-2-day-1
+  - zoning-17
+  - zoning-19
+  head_to_head:
+    tulala:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-2024-luzon-1-andros-vs-tulala
+    caspher:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-17-caspher-vs-andros
+    sensei:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-19-sensei-vs-andros
+    hespero:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - write-off-way-2-day-1-hespero-vs-andros
+  media:
+    total_views: 1040000
+    videos_with_views: 4
+    avg_duration_seconds: 1627
+    longest_battle_seconds: 2008

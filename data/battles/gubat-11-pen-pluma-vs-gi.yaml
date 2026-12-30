@@ -1,0 +1,38 @@
+id: gubat-11-pen-pluma-vs-gi
+rapper_a: pen-pluma
+rapper_b: gi
+team_a:
+- pen-pluma
+team_b:
+- gi
+participants:
+- pen-pluma
+- gi
+event_id: gubat-11
+event_name: Gubat 11
+event_date: '2023-04-14'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: pen-pluma
+loser: gi
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: LOzAhN92lo4
+  url: https://www.youtube.com/watch?v=LOzAhN92lo4
+  title: FlipTop - Pen Pluma vs GI
+  published_at: null
+  view_count: 488000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1728
+  duration_formatted: '28:48'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=LOzAhN92lo4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

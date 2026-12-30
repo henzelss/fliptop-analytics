@@ -1,0 +1,38 @@
+id: won-minutes-2023-mindanao-3rdy-vs-cors
+rapper_a: 3rdy
+rapper_b: cors
+team_a:
+- 3rdy
+team_b:
+- cors
+participants:
+- 3rdy
+- cors
+event_id: won-minutes-2023-mindanao
+event_name: Won Minutes 2023 (Mindanao)
+event_date: '2023-06-04'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: 3rdy
+loser: cors
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: okmV0PMb9E4
+  url: https://www.youtube.com/watch?v=okmV0PMb9E4
+  title: FlipTop - 3rdy vs Cors | Won Minutes Mindanao
+  published_at: null
+  view_count: 355000
+  like_count: null
+  comment_count: null
+  duration_seconds: 673
+  duration_formatted: '11:13'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=okmV0PMb9E4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

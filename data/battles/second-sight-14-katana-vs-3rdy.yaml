@@ -1,0 +1,38 @@
+id: second-sight-14-katana-vs-3rdy
+rapper_a: katana
+rapper_b: 3rdy
+team_a:
+- katana
+team_b:
+- 3rdy
+participants:
+- katana
+- 3rdy
+event_id: second-sight-14
+event_name: Second Sight 14
+event_date: '2025-04-26'
+battle_format: 1v1
+tournament: Isabuhay 2025
+tournament_round: null
+is_judged: true
+rounds: null
+winner: katana
+loser: 3rdy
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: NcFLAIy_YRc
+  url: https://www.youtube.com/watch?v=NcFLAIy_YRc
+  title: FlipTop - Katana vs 3rdy @ Isabuhay 2025
+  published_at: null
+  view_count: 1600000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2539
+  duration_formatted: '42:19'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=NcFLAIy_YRc
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

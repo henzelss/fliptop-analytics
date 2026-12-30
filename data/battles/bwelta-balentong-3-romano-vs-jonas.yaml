@@ -1,0 +1,38 @@
+id: bwelta-balentong-3-romano-vs-jonas
+rapper_a: romano
+rapper_b: jonas
+team_a:
+- romano
+team_b:
+- jonas
+participants:
+- romano
+- jonas
+event_id: bwelta-balentong-3
+event_name: Bwelta Balentong 3
+event_date: '2016-09-17'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: romano
+loser: jonas
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: x46WuzFAcAM
+  url: https://www.youtube.com/watch?v=x46WuzFAcAM
+  title: FlipTop - Romano vs Jonas
+  published_at: null
+  view_count: 3400000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1848
+  duration_formatted: '30:48'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=x46WuzFAcAM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

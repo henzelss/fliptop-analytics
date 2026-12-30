@@ -1,0 +1,38 @@
+id: ahon-5-day-2-tipsy-d-vs-j-skeelz
+rapper_a: tipsy-d
+rapper_b: j-skeelz
+team_a:
+- tipsy-d
+team_b:
+- j-skeelz
+participants:
+- tipsy-d
+- j-skeelz
+event_id: ahon-5-day-2
+event_name: Ahon 5 (Day 2)
+event_date: '2014-12-20'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: tipsy-d
+loser: j-skeelz
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: n0ltrzxrWPQ
+  url: https://www.youtube.com/watch?v=n0ltrzxrWPQ
+  title: FlipTop - Tipsy D vs J Skeelz
+  published_at: null
+  view_count: 4700000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1877
+  duration_formatted: '31:17'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=n0ltrzxrWPQ
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,466 @@
+id: slockone
+stage_name: SlockOne
+real_name: null
+division: Calabarzon
+hometown: La Pinas
+reppin:
+- 3GS
+- Team Kumpronta
+- Team KLB
+- South Choppers
+debut_date: '2019-03-22'
+year_joined: 2019
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/slockone
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 26
+    verified_battles: 22
+    wins: 11
+    losses: 11
+    draws: 0
+    unknown: 1
+    win_percentage: 50.0
+    current_win_streak: 1
+    current_loss_streak: 0
+    longest_win_streak: 6
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 20
+      verified_battles: 20
+      wins: 10
+      losses: 10
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    2v2:
+      battles: 2
+      verified_battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 6
+      verified_battles: 6
+      wins: 3
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    exhibition:
+      battles: 3
+      verified_battles: 3
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-manila-duma-vs-slockone
+  - zoning-10-sirdeo-vs-slockone
+  - ahon-11-day-1-lil-weng-vs-slockone
+  - grain-assault-11-m-zhayt-jonas-vs-one-lie-ace-slockone
+  - grain-assault-11-slockone-vs-jdee
+  - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+  - zoning-12-slockone-vs-one-lie-ace
+  - unibersikulo-10-slockone-vs-prince-rhyme
+  - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+  - ahon-12-day-2-slockone-vs-plaridhel
+  - second-sight-10-poison-13-vs-slockone
+  - bwelta-balentong-9-slockone-vs-lil-strocks
+  - zoning-15-m-zhayt-manda-baliw-vs-k-ram-slockone
+  - ahon-13-day-2-k-ram-slockone-vs-vitrum-illtimate
+  - second-sight-11-slockone-vs-cnine
+  - ahon-14-day-1-slockone-vs-mastafeat
+  - second-sight-12-slockone-vs-class-g
+  - zoning-17-slockone-vs-ruffian
+  - bwelta-balentong-11-slockone-vs-vitrum
+  - ahon-15-day-1-cripli-towpher-vs-k-ram-slockone
+  - ahon-15-day-3-hazky-vs-slockone
+  - bwelta-balentong-12-j-blaque-vs-slockone
+  - ahon-16-day-1-manda-baliw-vs-slockone
+  - second-sight-15-day-1-kregga-vs-slockone
+  - zoning-22-shehyee-vs-slockone
+  - ahon-17-day-2-slockone-vs-yuniko
+  opponents:
+  - arma
+  - bagsik
+  - class-g
+  - cnine
+  - cripli
+  - damsa
+  - duma
+  - harlem
+  - hazky
+  - illtimate
+  - j-blaque
+  - jdee
+  - jonas
+  - k-ram
+  - kregga
+  - lil-strocks
+  - lil-weng
+  - luxuria
+  - m-zhayt
+  - manda-baliw
+  - mastafeat
+  - one-lie-ace
+  - pistolero
+  - plaridhel
+  - poison-13
+  - prince-rhyme
+  - ruffian
+  - shehyee
+  - sirdeo
+  - towpher
+  - vitrum
+  - yuniko
+  - zaito
+  events:
+  - ahon-11-day-1
+  - ahon-12-day-2
+  - ahon-13-day-2
+  - ahon-14-day-1
+  - ahon-15-day-1
+  - ahon-15-day-3
+  - ahon-16-day-1
+  - ahon-17-day-2
+  - bwelta-balentong-11
+  - bwelta-balentong-12
+  - bwelta-balentong-9
+  - grain-assault-11
+  - second-sight-10
+  - second-sight-11
+  - second-sight-12
+  - second-sight-15-day-1
+  - unibersikulo-10
+  - won-minutes-manila
+  - zoning-10
+  - zoning-12
+  - zoning-15
+  - zoning-17
+  - zoning-22
+  head_to_head:
+    duma:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - won-minutes-manila-duma-vs-slockone
+    sirdeo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-10-sirdeo-vs-slockone
+    lil-weng:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-11-day-1-lil-weng-vs-slockone
+    m-zhayt:
+      battles: 3
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - grain-assault-11-m-zhayt-jonas-vs-one-lie-ace-slockone
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+      - zoning-15-m-zhayt-manda-baliw-vs-k-ram-slockone
+    jonas:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - grain-assault-11-m-zhayt-jonas-vs-one-lie-ace-slockone
+    jdee:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-11-slockone-vs-jdee
+    harlem:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+    luxuria:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+    mastafeat:
+      battles: 2
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+      - ahon-14-day-1-slockone-vs-mastafeat
+    pistolero:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+    cnine:
+      battles: 2
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+      - second-sight-11-slockone-vs-cnine
+    one-lie-ace:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-12-slockone-vs-one-lie-ace
+    prince-rhyme:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-10-slockone-vs-prince-rhyme
+    zaito:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    damsa:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    bagsik:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    arma:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    plaridhel:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-12-day-2-slockone-vs-plaridhel
+    poison-13:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-10-poison-13-vs-slockone
+    lil-strocks:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-9-slockone-vs-lil-strocks
+    manda-baliw:
+      battles: 2
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-15-m-zhayt-manda-baliw-vs-k-ram-slockone
+      - ahon-16-day-1-manda-baliw-vs-slockone
+    k-ram:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-15-m-zhayt-manda-baliw-vs-k-ram-slockone
+    vitrum:
+      battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+      battle_ids:
+      - ahon-13-day-2-k-ram-slockone-vs-vitrum-illtimate
+      - bwelta-balentong-11-slockone-vs-vitrum
+    illtimate:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-13-day-2-k-ram-slockone-vs-vitrum-illtimate
+    class-g:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-12-slockone-vs-class-g
+    ruffian:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-17-slockone-vs-ruffian
+    cripli:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-15-day-1-cripli-towpher-vs-k-ram-slockone
+    towpher:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-15-day-1-cripli-towpher-vs-k-ram-slockone
+    hazky:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-15-day-3-hazky-vs-slockone
+    j-blaque:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-12-j-blaque-vs-slockone
+    kregga:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-15-day-1-kregga-vs-slockone
+    shehyee:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-22-shehyee-vs-slockone
+    yuniko:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-17-day-2-slockone-vs-yuniko
+  media:
+    total_views: 27657000
+    videos_with_views: 25
+    avg_duration_seconds: 1848
+    longest_battle_seconds: 2976

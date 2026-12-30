@@ -1,0 +1,31 @@
+id: tournament-round-2-day-2
+name: Tournament Round 2 (Day 2)
+event_date: '2013-07-20'
+year: 2013
+location: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+division: null
+venue: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+tournament: Isabuhay 2013
+tournament_results: null
+participating_rappers:
+- abra
+- andy-g
+- apekz
+- dopee
+- flict-g
+- frooz
+- icaruz
+- pareng-elbiz
+- rapido
+- rudic
+- sinio
+- snob
+battle_ids:
+- tournament-round-2-day-2-flict-g-vs-rudic
+- tournament-round-2-day-2-andy-g-vs-sinio
+- tournament-round-2-day-2-icaruz-rapido-vs-dopee-snob
+- tournament-round-2-day-2-frooz-pareng-elbiz-vs-abra-apekz
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

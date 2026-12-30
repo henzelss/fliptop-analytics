@@ -1,0 +1,38 @@
+id: gubat-5-plazma-vs-asser
+rapper_a: plazma
+rapper_b: asser
+team_a:
+- plazma
+team_b:
+- asser
+participants:
+- plazma
+- asser
+event_id: gubat-5
+event_name: Gubat 5
+event_date: '2016-09-24'
+battle_format: 1v1
+tournament: Isabuhay 2016
+tournament_round: null
+is_judged: true
+rounds: null
+winner: plazma
+loser: asser
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: tYZoTyuz4Wg
+  url: https://www.youtube.com/watch?v=tYZoTyuz4Wg
+  title: FlipTop - Plazma vs Asser @ Isabuhay 2016 Semifinals
+  published_at: '2016-11-13T02:06:48-08:00'
+  view_count: 835000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1310
+  duration_formatted: '21:50'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=tYZoTyuz4Wg
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

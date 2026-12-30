@@ -1,0 +1,41 @@
+id: ahon-2-day-1
+name: Ahon 2 (Day 1)
+event_date: '2011-07-01'
+year: 2011
+location: Hades Bar, Quezon City, Philippines
+division: null
+venue: Hades Bar, Quezon City, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- akt
+- andy-g
+- apoc
+- batas
+- blackleaf
+- daddy-joe-d
+- damsa
+- dhictah
+- harlem
+- juan-lazy
+- kamandag
+- kjah
+- notorious
+- raynoa
+- righteous1
+- rudic
+- target
+- toma-hawk
+battle_ids:
+- ahon-2-day-1-daddy-joe-d-vs-damsa
+- ahon-2-day-1-raynoa-vs-kamandag
+- ahon-2-day-1-apoc-dhictah-vs-akt-toma-hawk
+- ahon-2-day-1-batas-vs-righteous1
+- ahon-2-day-1-blackleaf-vs-kjah
+- ahon-2-day-1-rudic-vs-notorious
+- ahon-2-day-1-harlem-vs-andy-g
+- ahon-2-day-1-target-vs-juan-lazy
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

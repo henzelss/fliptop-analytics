@@ -1,0 +1,293 @@
+id: third-d
+stage_name: Third D
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2011-11-05'
+year_joined: 2011
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/videos/battle/tournament-round-2-day-1
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 8
+    verified_battles: 7
+    wins: 2
+    losses: 5
+    draws: 0
+    unknown: 1
+    win_percentage: 28.6
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 2
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 3
+      verified_battles: 3
+      wins: 0
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    2v2:
+      battles: 4
+      verified_battles: 4
+      wins: 2
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 4
+      verified_battles: 4
+      wins: 2
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - gapo-de-gulat-2-third-d-vs-mocks-wun
+  - hukuman-loonie-abra-vs-tipsy-d-third-d
+  - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+  - aspakan-dhictah-vs-third-d
+  - grain-assault-4-tipsy-d-third-d-vs-thike-g-clown
+  - tournament-round-2-day-1-tipsy-d-third-d-vs-mac-t-g-spot
+  - tournament-semis-crazymix-bassilyo-vs-tipsy-d-third-d
+  - aspakan-2-frooz-vs-third-d
+  opponents:
+  - abra
+  - akt
+  - bassilyo
+  - batang-rebelde
+  - crazymix
+  - dhictah
+  - frooz
+  - g-clown
+  - g-spot
+  - icaruz
+  - kamandag
+  - loonie
+  - mac-t
+  - mizayld
+  - mocks-wun
+  - rapido
+  - sayantipiko
+  - thike
+  - tipsy-d
+  - zaito
+  events:
+  - aspakan
+  - aspakan-2
+  - dos-por-dos-semis
+  - gapo-de-gulat-2
+  - grain-assault-4
+  - hukuman
+  - tournament-round-2-day-1
+  - tournament-semis
+  head_to_head:
+    mocks-wun:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gapo-de-gulat-2-third-d-vs-mocks-wun
+    loonie:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - hukuman-loonie-abra-vs-tipsy-d-third-d
+    abra:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - hukuman-loonie-abra-vs-tipsy-d-third-d
+    zaito:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    rapido:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    mizayld:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    icaruz:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    batang-rebelde:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    akt:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    kamandag:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    tipsy-d:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    sayantipiko:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    dhictah:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-dhictah-vs-third-d
+    thike:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-4-tipsy-d-third-d-vs-thike-g-clown
+    g-clown:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-4-tipsy-d-third-d-vs-thike-g-clown
+    mac-t:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-round-2-day-1-tipsy-d-third-d-vs-mac-t-g-spot
+    g-spot:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-round-2-day-1-tipsy-d-third-d-vs-mac-t-g-spot
+    crazymix:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tournament-semis-crazymix-bassilyo-vs-tipsy-d-third-d
+    bassilyo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tournament-semis-crazymix-bassilyo-vs-tipsy-d-third-d
+    frooz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-2-frooz-vs-third-d
+  media:
+    total_views: 26252000
+    videos_with_views: 6
+    avg_duration_seconds: 1556
+    longest_battle_seconds: 2226

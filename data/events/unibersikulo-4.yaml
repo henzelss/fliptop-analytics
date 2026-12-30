@@ -1,0 +1,33 @@
+id: unibersikulo-4
+name: Unibersikulo 4
+event_date: '2016-10-29'
+year: 2016
+location: Quantum Space, Bagtikan St., Makati City, Metro Manila Philippines
+division: null
+venue: Quantum Space, Bagtikan St., Makati City, Metro Manila Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- badang
+- batas
+- damsa
+- goriong-talas
+- invictus
+- jonas
+- loonie
+- m-zhayt
+- mark-grist
+- melchrist
+- pistolero
+- rapido
+battle_ids:
+- unibersikulo-4-batas-vs-badang
+- unibersikulo-4-rapido-vs-damsa
+- unibersikulo-4-goriong-talas-vs-invictus
+- unibersikulo-4-m-zhayt-vs-jonas
+- unibersikulo-4-melchrist-vs-pistolero
+- unibersikulo-4-loonie-vs-mark-grist
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

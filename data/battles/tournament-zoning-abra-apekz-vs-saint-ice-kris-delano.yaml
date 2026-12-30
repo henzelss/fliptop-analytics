@@ -1,0 +1,28 @@
+id: tournament-zoning-abra-apekz-vs-saint-ice-kris-delano
+rapper_a: Abra / Apekz
+rapper_b: Saint Ice / Kris Delano
+team_a: []
+team_b: []
+participants:
+- abra
+- apekz
+event_id: tournament-zoning
+event_name: Tournament Zoning
+event_date: '2013-05-17'
+battle_format: 2v2
+tournament: Dos Por Dos 2013
+tournament_round: null
+is_judged: true
+rounds: null
+winner:
+- abra
+- apekz
+loser: null
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,38 @@
+id: zoning-18-pamoso-vs-caytriyu
+rapper_a: pamoso
+rapper_b: caytriyu
+team_a:
+- pamoso
+team_b:
+- caytriyu
+participants:
+- pamoso
+- caytriyu
+event_id: zoning-18
+event_name: Zoning 18
+event_date: '2025-05-24'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: pamoso
+loser: caytriyu
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 7rjqA-IWl_o
+  url: https://www.youtube.com/watch?v=7rjqA-IWl_o
+  title: FlipTop - Pamoso vs Caytriyu
+  published_at: null
+  view_count: 204000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1864
+  duration_formatted: '31:04'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=7rjqA-IWl_o
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

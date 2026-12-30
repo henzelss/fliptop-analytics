@@ -1,0 +1,38 @@
+id: won-minutes-manila-duma-vs-slockone
+rapper_a: duma
+rapper_b: slockone
+team_a:
+- duma
+team_b:
+- slockone
+participants:
+- duma
+- slockone
+event_id: won-minutes-manila
+event_name: Won Minutes (Manila)
+event_date: '2019-03-22'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: duma
+loser: slockone
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: TcJEedJa-HM
+  url: https://www.youtube.com/watch?v=TcJEedJa-HM
+  title: FlipTop - Duma vs SlockOne
+  published_at: null
+  view_count: 313000
+  like_count: null
+  comment_count: null
+  duration_seconds: 747
+  duration_formatted: '12:27'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=TcJEedJa-HM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

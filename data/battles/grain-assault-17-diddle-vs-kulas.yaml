@@ -1,0 +1,38 @@
+id: grain-assault-17-diddle-vs-kulas
+rapper_a: diddle
+rapper_b: kulas
+team_a:
+- diddle
+team_b:
+- kulas
+participants:
+- diddle
+- kulas
+event_id: grain-assault-17
+event_name: Grain Assault 17
+event_date: '2026-03-21'
+battle_format: 1v1
+tournament: Langit Lupa 2026
+tournament_round: null
+is_judged: true
+rounds: null
+winner: diddle
+loser: kulas
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: uVHhF8XrA2w
+  url: https://www.youtube.com/watch?v=uVHhF8XrA2w
+  title: FlipTop - Diddle vs Kulas @ Langit Lupa 2026
+  published_at: null
+  view_count: 692000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2017
+  duration_formatted: '33:37'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=uVHhF8XrA2w
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

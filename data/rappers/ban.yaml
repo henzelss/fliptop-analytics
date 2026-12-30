@@ -1,0 +1,213 @@
+id: ban
+stage_name: Ban
+real_name: null
+division: Visayas
+hometown: Ibabao, Cordova, Cebu & Ibo, Lapu-Lapu City
+reppin:
+- Shaman Ubec
+- RAPOLLO
+- CRBL
+- Kampo
+debut_date: '2023-04-14'
+year_joined: 2023
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/ban
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 11
+    verified_battles: 11
+    wins: 7
+    losses: 4
+    draws: 0
+    unknown: 0
+    win_percentage: 63.6
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 6
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 11
+      verified_battles: 11
+      wins: 7
+      losses: 4
+      draws: 0
+      unknown: 0
+      win_percentage: 63.6
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 3
+      verified_battles: 3
+      wins: 2
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 66.7
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - gubat-11-ban-vs-empithri
+  - gubat-12-day-2-ban-vs-nathan
+  - gubat-13-ban-vs-nadnad
+  - gubat-14-ban-vs-kenzer
+  - second-sight-14-manda-baliw-vs-ban
+  - gubat-15-cripli-vs-ban
+  - bwelta-balentong-12-lhipkram-vs-ban
+  - ahon-16-day-2-saint-ice-vs-ban
+  - second-sight-15-day-2-zaki-vs-ban
+  - gubat-16-jonas-vs-ban
+  - ahon-17-day-1-pistolero-vs-ban
+  opponents:
+  - cripli
+  - empithri
+  - jonas
+  - kenzer
+  - lhipkram
+  - manda-baliw
+  - nadnad
+  - nathan
+  - pistolero
+  - saint-ice
+  - zaki
+  events:
+  - ahon-16-day-2
+  - ahon-17-day-1
+  - bwelta-balentong-12
+  - gubat-11
+  - gubat-12-day-2
+  - gubat-13
+  - gubat-14
+  - gubat-15
+  - gubat-16
+  - second-sight-14
+  - second-sight-15-day-2
+  head_to_head:
+    empithri:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-11-ban-vs-empithri
+    nathan:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-12-day-2-ban-vs-nathan
+    nadnad:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-13-ban-vs-nadnad
+    kenzer:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-14-ban-vs-kenzer
+    manda-baliw:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-14-manda-baliw-vs-ban
+    cripli:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-15-cripli-vs-ban
+    lhipkram:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-12-lhipkram-vs-ban
+    saint-ice:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-2-saint-ice-vs-ban
+    zaki:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-15-day-2-zaki-vs-ban
+    jonas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-16-jonas-vs-ban
+    pistolero:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-1-pistolero-vs-ban
+  media:
+    total_views: 12913000
+    videos_with_views: 10
+    avg_duration_seconds: 2368
+    longest_battle_seconds: 3090

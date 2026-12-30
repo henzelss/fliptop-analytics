@@ -1,0 +1,38 @@
+id: won-minutes-2024-luzon-1-meraj-vs-lord-manuel
+rapper_a: meraj
+rapper_b: lord-manuel
+team_a:
+- meraj
+team_b:
+- lord-manuel
+participants:
+- meraj
+- lord-manuel
+event_id: won-minutes-2024-luzon-1
+event_name: Won Minutes 2024 (Luzon 1)
+event_date: '2024-02-24'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: lord-manuel
+loser: meraj
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: lHEhRi69prg
+  url: https://www.youtube.com/watch?v=lHEhRi69prg
+  title: FlipTop - Meraj vs Lord Manuel
+  published_at: null
+  view_count: 127000
+  like_count: null
+  comment_count: null
+  duration_seconds: 762
+  duration_formatted: '12:42'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=lHEhRi69prg
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

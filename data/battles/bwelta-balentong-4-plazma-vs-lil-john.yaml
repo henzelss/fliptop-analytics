@@ -1,0 +1,38 @@
+id: bwelta-balentong-4-plazma-vs-lil-john
+rapper_a: plazma
+rapper_b: lil-john
+team_a:
+- plazma
+team_b:
+- lil-john
+participants:
+- plazma
+- lil-john
+event_id: bwelta-balentong-4
+event_name: Bwelta Balentong 4
+event_date: '2017-08-25'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: plazma
+loser: lil-john
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: gFno5uyGziY
+  url: https://www.youtube.com/watch?v=gFno5uyGziY
+  title: FlipTop - Plazma vs LilJohn
+  published_at: null
+  view_count: 869000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1316
+  duration_formatted: '21:56'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=gFno5uyGziY
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,38 @@
+id: bwelta-balentong-12-gl-vs-ruffian
+rapper_a: gl
+rapper_b: ruffian
+team_a:
+- gl
+team_b:
+- ruffian
+participants:
+- gl
+- ruffian
+event_id: bwelta-balentong-12
+event_name: Bwelta Balentong 12
+event_date: '2025-09-20'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: gl
+loser: ruffian
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: QfNRBbL65Uk
+  url: https://www.youtube.com/watch?v=QfNRBbL65Uk
+  title: FlipTop - GL vs Ruffian
+  published_at: null
+  view_count: 3200000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2478
+  duration_formatted: '41:18'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=QfNRBbL65Uk
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

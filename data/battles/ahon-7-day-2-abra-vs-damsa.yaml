@@ -1,0 +1,38 @@
+id: ahon-7-day-2-abra-vs-damsa
+rapper_a: abra
+rapper_b: damsa
+team_a:
+- abra
+team_b:
+- damsa
+participants:
+- abra
+- damsa
+event_id: ahon-7-day-2
+event_name: Ahon 7 (Day 2)
+event_date: '2016-12-17'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: damsa
+loser: abra
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: BVi9KrcbsA0
+  url: https://www.youtube.com/watch?v=BVi9KrcbsA0
+  title: FlipTop - Abra vs Damsa
+  published_at: null
+  view_count: 3500000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1651
+  duration_formatted: '27:31'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=BVi9KrcbsA0
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

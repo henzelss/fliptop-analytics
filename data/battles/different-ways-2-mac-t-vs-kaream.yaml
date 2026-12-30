@@ -1,0 +1,38 @@
+id: different-ways-2-mac-t-vs-kaream
+rapper_a: mac-t
+rapper_b: kaream
+team_a:
+- mac-t
+team_b:
+- kaream
+participants:
+- mac-t
+- kaream
+event_id: different-ways-2
+event_name: Different Ways 2
+event_date: '2012-05-19'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: mac-t
+loser: kaream
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 5soFpWhc11w
+  url: https://www.youtube.com/watch?v=5soFpWhc11w
+  title: FlipTop - Mac-T vs Kaream
+  published_at: null
+  view_count: 60000
+  like_count: null
+  comment_count: null
+  duration_seconds: 775
+  duration_formatted: '12:55'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=5soFpWhc11w
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,38 @@
+id: ahon-12-day-1-range-vs-hazky
+rapper_a: range
+rapper_b: hazky
+team_a:
+- range
+team_b:
+- hazky
+participants:
+- range
+- hazky
+event_id: ahon-12-day-1
+event_name: Ahon 12 (Day 1)
+event_date: '2021-12-01'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: hazky
+loser: range
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: EiZjr3ryx-0
+  url: https://www.youtube.com/watch?v=EiZjr3ryx-0
+  title: FlipTop - Range vs Hazky
+  published_at: null
+  view_count: 3700000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1598
+  duration_formatted: '26:38'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=EiZjr3ryx-0
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

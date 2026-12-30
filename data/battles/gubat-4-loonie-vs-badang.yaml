@@ -1,0 +1,38 @@
+id: gubat-4-loonie-vs-badang
+rapper_a: loonie
+rapper_b: badang
+team_a:
+- loonie
+team_b:
+- badang
+participants:
+- loonie
+- badang
+event_id: gubat-4
+event_name: Gubat 4
+event_date: '2016-03-12'
+battle_format: 1v1
+tournament: Isabuhay 2016
+tournament_round: null
+is_judged: true
+rounds: null
+winner: loonie
+loser: badang
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: njsDvhOKw-Y
+  url: https://www.youtube.com/watch?v=njsDvhOKw-Y
+  title: FlipTop - Loonie vs Badang @ Isabuhay 2016
+  published_at: '2016-06-01T05:25:05-07:00'
+  view_count: 10000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1410
+  duration_formatted: '23:30'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=njsDvhOKw-Y
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

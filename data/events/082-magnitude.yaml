@@ -1,0 +1,48 @@
+id: 082-magnitude
+name: 082 Magnitude
+event_date: '2011-09-24'
+year: 2011
+location: Arvince Place, Quimpo Blvd., Davao City, Philippines
+division: null
+venue: Arvince Place, Quimpo Blvd., Davao City, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- antz
+- big-sick
+- cool-kidd
+- d-flow-uno
+- don-busabos
+- donnie
+- dopee
+- double-d
+- ferdie
+- g-spot
+- kalidido
+- kaream
+- madd-nj
+- malupet
+- maxford
+- nothingelse
+- plazma
+- rudic
+- silent-effect
+- singleshot
+- snob
+- wangbo-loco
+battle_ids:
+- 082-magnitude-big-sick-vs-nothingelse
+- 082-magnitude-maxford-vs-snob
+- 082-magnitude-plazma-vs-double-d
+- 082-magnitude-cool-kidd-vs-madd-nj
+- 082-magnitude-d-flow-uno-vs-don-busabos
+- 082-magnitude-singleshot-vs-kalidido
+- 082-magnitude-ferdie-vs-silent-effect
+- 082-magnitude-rudic-vs-malupet
+- 082-magnitude-donnie-vs-g-spot
+- 082-magnitude-dopee-vs-wangbo-loco
+- 082-magnitude-antz-vs-kaream
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

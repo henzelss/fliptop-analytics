@@ -1,0 +1,36 @@
+id: second-sight-3
+name: Second Sight 3
+event_date: '2015-03-13'
+year: 2015
+location: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+division: null
+venue: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+tournament: Isabuhay 2015
+tournament_results: null
+participating_rappers:
+- blkd
+- fongger
+- g-clown
+- ilaya
+- kial
+- kregga
+- left-eye-blind
+- lil-john
+- nerdskillz
+- pistolero
+- sak-maestro
+- sayadd
+- shehyee
+- thike
+battle_ids:
+- second-sight-3-blkd-vs-thike
+- second-sight-3-shehyee-vs-pistolero
+- second-sight-3-fongger-vs-sak-maestro
+- second-sight-3-sayadd-vs-kregga
+- second-sight-3-ilaya-vs-kial
+- second-sight-3-g-clown-vs-lil-john
+- second-sight-3-left-eye-blind-vs-nerdskillz
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

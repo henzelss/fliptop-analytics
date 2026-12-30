@@ -1,0 +1,38 @@
+id: write-off-way-2-day-1-boy-sleuth-vs-ivar
+rapper_a: boy-sleuth
+rapper_b: ivar
+team_a:
+- boy-sleuth
+team_b:
+- ivar
+participants:
+- boy-sleuth
+- ivar
+event_id: write-off-way-2-day-1
+event_name: Write Off Way 2 (Day 1)
+event_date: '2026-08-01'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: ivar
+loser: boy-sleuth
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: _4P5Pwy_pCM
+  url: https://www.youtube.com/watch?v=_4P5Pwy_pCM
+  title: FlipTop - Boy Sleuth vs Ivar
+  published_at: null
+  view_count: 743000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2342
+  duration_formatted: '39:02'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=_4P5Pwy_pCM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

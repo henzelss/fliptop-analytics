@@ -1,0 +1,97 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: FlipTop Battle Record
+type: object
+required:
+  - id
+  - rapper_a
+  - rapper_b
+  - event_id
+  - event_name
+  - event_date
+  - battle_format
+  - rounds
+  - winner
+  - loser
+  - decision_type
+  - judge_votes
+  - source_urls
+  - collected_at
+  - verification_status
+properties:
+  id:
+    type: string
+    pattern: "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+  rapper_a:
+    type: ["string", "null"]
+  rapper_b:
+    type: ["string", "null"]
+  team_a:
+    type: array
+    items: { type: string }
+  team_b:
+    type: array
+    items: { type: string }
+  participants:
+    type: array
+    items: { type: string }
+  event_id:
+    type: string
+  event_name:
+    type: string
+  event_date:
+    type: ["string", "null"]
+  battle_format:
+    type: string
+    enum: ["1v1", "2v2", "royal_rumble", "exhibition", "other"]
+  tournament:
+    type: ["string", "null"]
+  tournament_round:
+    type: ["string", "null"]
+  is_judged:
+    type: boolean
+  rounds:
+    type: ["integer", "null"]
+  winner:
+    type: ["string", "array", "null"]
+  loser:
+    type: ["string", "array", "null"]
+  decision_type:
+    type: string
+    enum: ["unanimous_decision", "split_decision", "draw", "other_documented", "unknown"]
+  judge_votes:
+    type: ["string", "null"]
+  youtube:
+    type: ["object", "null"]
+    properties:
+      video_id: { type: ["string", "null"] }
+      url: { type: ["string", "null"] }
+      title: { type: ["string", "null"] }
+      published_at: { type: ["string", "null"] }
+      view_count: { type: ["integer", "null"] }
+      like_count: { type: ["integer", "null"] }
+      comment_count: { type: ["integer", "null"] }
+      duration_seconds: { type: ["integer", "null"] }
+      duration_formatted: { type: ["string", "null"] }
+      parts:
+        type: array
+        items:
+          type: object
+          properties:
+            label: { type: string }
+            video_id: { type: string }
+            url: { type: string }
+            title: { type: ["string", "null"] }
+            view_count: { type: ["integer", "null"] }
+            duration_seconds: { type: ["integer", "null"] }
+            duration_formatted: { type: ["string", "null"] }
+  source_urls:
+    type: array
+    minItems: 1
+    items: { type: string }
+  collected_at:
+    type: string
+  verification_status:
+    type: string
+    enum: ["verified", "unverified", "conflicting", "unknown"]
+  notes:
+    type: ["string", "null"]

@@ -1,0 +1,38 @@
+id: gubat-14-mimack-vs-barbarian
+rapper_a: mimack
+rapper_b: barbarian
+team_a:
+- mimack
+team_b:
+- barbarian
+participants:
+- mimack
+- barbarian
+event_id: gubat-14
+event_name: Gubat 14
+event_date: '2024-11-23'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: mimack
+loser: barbarian
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: AZrqLS-3NGY
+  url: https://www.youtube.com/watch?v=AZrqLS-3NGY
+  title: FlipTop - Mimack vs Barbarian
+  published_at: null
+  view_count: 198000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2024
+  duration_formatted: '33:44'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=AZrqLS-3NGY
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

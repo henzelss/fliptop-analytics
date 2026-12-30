@@ -1,0 +1,166 @@
+id: karisma
+stage_name: Karisma
+real_name: null
+division: Metro Manila
+hometown: Mandaluyong
+reppin:
+- PULO
+- MM13
+- Hidden Gem PH
+- 9 Style
+- Dirty South
+debut_date: '2023-03-18'
+year_joined: 2023
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/karisma
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 7
+    verified_battles: 7
+    wins: 3
+    losses: 4
+    draws: 0
+    unknown: 0
+    win_percentage: 42.9
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 2
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 7
+      verified_battles: 7
+      wins: 3
+      losses: 4
+      draws: 0
+      unknown: 0
+      win_percentage: 42.9
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - second-sight-11-ruffian-vs-karisma
+  - zoning-16-onaks-vs-karisma
+  - bwelta-balentong-10-bagsik-vs-karisma
+  - ahon-14-day-1-cnine-vs-karisma
+  - ahon-15-day-3-karisma-vs-class-g
+  - zoning-21-aubrey-vs-karisma
+  - write-off-way-2-day-1-caspher-vs-karisma
+  opponents:
+  - aubrey
+  - bagsik
+  - caspher
+  - class-g
+  - cnine
+  - onaks
+  - ruffian
+  events:
+  - ahon-14-day-1
+  - ahon-15-day-3
+  - bwelta-balentong-10
+  - second-sight-11
+  - write-off-way-2-day-1
+  - zoning-16
+  - zoning-21
+  head_to_head:
+    ruffian:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-11-ruffian-vs-karisma
+    onaks:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-16-onaks-vs-karisma
+    bagsik:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-10-bagsik-vs-karisma
+    cnine:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-14-day-1-cnine-vs-karisma
+    class-g:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-15-day-3-karisma-vs-class-g
+    aubrey:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-21-aubrey-vs-karisma
+    caspher:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - write-off-way-2-day-1-caspher-vs-karisma
+  media:
+    total_views: 4967000
+    videos_with_views: 7
+    avg_duration_seconds: 2143
+    longest_battle_seconds: 2571

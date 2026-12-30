@@ -1,0 +1,38 @@
+id: gubat-8-asser-vs-jonas
+rapper_a: asser
+rapper_b: jonas
+team_a:
+- asser
+team_b:
+- jonas
+participants:
+- asser
+- jonas
+event_id: gubat-8
+event_name: Gubat 8
+event_date: '2019-04-13'
+battle_format: 1v1
+tournament: Isabuhay 2019
+tournament_round: null
+is_judged: true
+rounds: null
+winner: asser
+loser: jonas
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: j5J-QMycLRQ
+  url: https://www.youtube.com/watch?v=j5J-QMycLRQ
+  title: FlipTop - Asser vs Jonas @ Isabuhay 2019
+  published_at: null
+  view_count: 1300000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1214
+  duration_formatted: '20:14'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=j5J-QMycLRQ
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

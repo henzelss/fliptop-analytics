@@ -1,0 +1,28 @@
+id: won-minutes-davao-2-mardszen-vs-malupet
+rapper_a: mardszen
+rapper_b: malupet
+team_a:
+- mardszen
+team_b:
+- malupet
+participants:
+- mardszen
+- malupet
+event_id: won-minutes-davao-2
+event_name: Won Minutes (Davao) 2
+event_date: '2019-08-23'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: malupet
+loser: mardszen
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

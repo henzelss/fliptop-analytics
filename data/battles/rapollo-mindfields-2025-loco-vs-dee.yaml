@@ -1,0 +1,38 @@
+id: rapollo-mindfields-2025-loco-vs-dee
+rapper_a: loco
+rapper_b: dee
+team_a:
+- loco
+team_b:
+- dee
+participants:
+- loco
+- dee
+event_id: rapollo-mindfields-2025
+event_name: Rapollo Mindfields 2025
+event_date: '2025-06-27'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: dee
+loser: loco
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: gBJGGHH9-XU
+  url: https://www.youtube.com/watch?v=gBJGGHH9-XU
+  title: FlipTop - Loco vs Dee | Bisaya Battle
+  published_at: null
+  view_count: 148000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1415
+  duration_formatted: '23:35'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=gBJGGHH9-XU
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

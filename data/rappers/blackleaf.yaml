@@ -1,0 +1,139 @@
+id: blackleaf
+stage_name: Blackleaf
+real_name: null
+division: Mindanao
+hometown: Davao
+reppin:
+- Kalawakan Krew
+- Lifelinez
+debut_date: '2011-05-28'
+year_joined: 2011
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/blackleaf
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 5
+    verified_battles: 5
+    wins: 2
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 40.0
+    current_win_streak: 2
+    current_loss_streak: 0
+    longest_win_streak: 2
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 5
+      verified_battles: 5
+      wins: 2
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 40.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - different-ways-blackleaf-vs-madd-nj
+  - ahon-2-day-1-blackleaf-vs-kjah
+  - different-ways-2-akt-vs-blackleaf
+  - ahon-4-day-2-blackleaf-vs-stielo
+  - gubat-2-blackleaf-vs-makii
+  opponents:
+  - akt
+  - kjah
+  - madd-nj
+  - makii
+  - stielo
+  events:
+  - ahon-2-day-1
+  - ahon-4-day-2
+  - different-ways
+  - different-ways-2
+  - gubat-2
+  head_to_head:
+    madd-nj:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - different-ways-blackleaf-vs-madd-nj
+    kjah:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-2-day-1-blackleaf-vs-kjah
+    akt:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - different-ways-2-akt-vs-blackleaf
+    stielo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-4-day-2-blackleaf-vs-stielo
+    makii:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-2-blackleaf-vs-makii
+  media:
+    total_views: 935000
+    videos_with_views: 5
+    avg_duration_seconds: 1040
+    longest_battle_seconds: 1301

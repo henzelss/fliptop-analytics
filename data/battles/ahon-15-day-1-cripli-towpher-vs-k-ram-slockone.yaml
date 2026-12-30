@@ -1,0 +1,42 @@
+id: ahon-15-day-1-cripli-towpher-vs-k-ram-slockone
+rapper_a: CripLi / Towpher
+rapper_b: K-Ram / SlockOne
+team_a: &id001
+- cripli
+- towpher
+team_b: &id002
+- k-ram
+- slockone
+participants:
+- cripli
+- towpher
+- k-ram
+- slockone
+event_id: ahon-15-day-1
+event_name: Ahon 15 (Day 1)
+event_date: '2024-12-20'
+battle_format: 2v2
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: RLzQ5N4llGs
+  url: https://www.youtube.com/watch?v=RLzQ5N4llGs
+  title: FlipTop - CripLi / Towpher vs K-Ram / SlockOne
+  published_at: null
+  view_count: 3500000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2638
+  duration_formatted: '43:58'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=RLzQ5N4llGs
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

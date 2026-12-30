@@ -1,0 +1,54 @@
+id: ahon-nothingelse-vs-abra
+rapper_a: nothingelse
+rapper_b: abra
+team_a:
+- nothingelse
+team_b:
+- abra
+participants:
+- nothingelse
+- abra
+event_id: ahon
+event_name: Ahon
+event_date: '2010-05-15'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: nothingelse
+loser: abra
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: mG9m-4IQ1cU
+  url: https://www.youtube.com/watch?v=mG9m-4IQ1cU
+  title: FlipTop - NothingElse vs Abra pt.1
+  published_at: null
+  view_count: 4000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 641
+  duration_formatted: '10:41'
+  parts:
+  - label: Part 1
+    video_id: mG9m-4IQ1cU
+    url: https://www.youtube.com/watch?v=mG9m-4IQ1cU
+    title: FlipTop - NothingElse vs Abra pt.1
+    view_count: 2800000
+    duration_seconds: 427
+    duration_formatted: '7:07'
+  - label: Part 2
+    video_id: 5HzADOge5TA
+    url: https://www.youtube.com/watch?v=5HzADOge5TA
+    title: FlipTop - NothingElse vs Abra pt. 2
+    view_count: 1200000
+    duration_seconds: 214
+    duration_formatted: '3:34'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=mG9m-4IQ1cU
+- https://www.youtube.com/watch?v=5HzADOge5TA
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

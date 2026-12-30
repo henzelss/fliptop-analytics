@@ -1,0 +1,33 @@
+id: bwelta-balentong-8
+name: Bwelta Balentong 8
+event_date: '2021-06-04'
+year: 2021
+location: Quarantine Battle
+division: null
+venue: Quarantine Battle
+tournament: Isabuhay 2021
+tournament_results: null
+participating_rappers:
+- apekz
+- batas
+- chris-ace
+- gl
+- goriong-talas
+- j-blaque
+- lil-strocks
+- luxuria
+- mastafeat
+- pareng-elbiz
+- thike
+- vitrum
+battle_ids:
+- bwelta-balentong-8-apekz-vs-mastafeat
+- bwelta-balentong-8-batas-vs-luxuria
+- bwelta-balentong-8-goriong-talas-vs-vitrum
+- bwelta-balentong-8-thike-vs-pareng-elbiz
+- bwelta-balentong-8-gl-vs-chris-ace
+- bwelta-balentong-8-j-blaque-vs-lil-strocks
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

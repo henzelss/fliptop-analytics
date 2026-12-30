@@ -1,0 +1,127 @@
+id: mistah-lefty
+stage_name: Mistah Lefty
+real_name: null
+division: Visayas
+hometown: Mandaue City
+reppin:
+- RAPOLLO
+- Dumuduong
+debut_date: '2024-04-20'
+year_joined: 2024
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/mistah-lefty
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 4
+    verified_battles: 4
+    wins: 2
+    losses: 2
+    draws: 0
+    unknown: 0
+    win_percentage: 50.0
+    current_win_streak: 2
+    current_loss_streak: 0
+    longest_win_streak: 2
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 4
+      verified_battles: 4
+      wins: 2
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - gubat-13-kregga-vs-mistah-lefty
+  - pakusganay-8-plaridhel-vs-mistah-lefty
+  - gubat-14-zend-luke-vs-mistah-lefty
+  - gubat-16-mistah-lefty-vs-article-clipted
+  opponents:
+  - article-clipted
+  - kregga
+  - plaridhel
+  - zend-luke
+  events:
+  - gubat-13
+  - gubat-14
+  - gubat-16
+  - pakusganay-8
+  head_to_head:
+    kregga:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-13-kregga-vs-mistah-lefty
+    plaridhel:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-8-plaridhel-vs-mistah-lefty
+    zend-luke:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-14-zend-luke-vs-mistah-lefty
+    article-clipted:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-16-mistah-lefty-vs-article-clipted
+  media:
+    total_views: 2289000
+    videos_with_views: 4
+    avg_duration_seconds: 2212
+    longest_battle_seconds: 2378

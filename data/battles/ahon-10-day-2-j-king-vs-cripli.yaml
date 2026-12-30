@@ -1,0 +1,38 @@
+id: ahon-10-day-2-j-king-vs-cripli
+rapper_a: j-king
+rapper_b: cripli
+team_a:
+- j-king
+team_b:
+- cripli
+participants:
+- j-king
+- cripli
+event_id: ahon-10-day-2
+event_name: Ahon 10 (Day 2)
+event_date: '2019-12-14'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: cripli
+loser: j-king
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: FmLQg78fcVg
+  url: https://www.youtube.com/watch?v=FmLQg78fcVg
+  title: FlipTop - J-King vs CripLi
+  published_at: null
+  view_count: 1800000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1514
+  duration_formatted: '25:14'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=FmLQg78fcVg
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,20 @@
+id: 2-on-2-tanza-cavite
+name: 2 on 2 (Tanza, Cavite)
+event_date: '2010-10-16'
+year: 2010
+location: Tanza, Cavite, Philippines
+division: null
+venue: Tanza, Cavite, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- goriong-talas
+- harlem
+- juan-lazy
+- redd-blot
+battle_ids:
+- 2-on-2-tanza-cavite-goriong-talas-redd-blot-vs-harlem-juan-lazy
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

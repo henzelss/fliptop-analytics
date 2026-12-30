@@ -1,0 +1,162 @@
+id: notorious
+stage_name: Notorious
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2011-07-01'
+year_joined: 2011
+titles: []
+source_urls:
+- https://battlerapph.com/battles/andy-g-vs-notorious
+- https://www.fliptop.com.ph/videos/battle/masamang-damo-batas-ako-video-launch
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 7
+    verified_battles: 7
+    wins: 4
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 57.1
+    current_win_streak: 0
+    current_loss_streak: 3
+    longest_win_streak: 4
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 7
+      verified_battles: 7
+      wins: 4
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 57.1
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - ahon-2-day-1-rudic-vs-notorious
+  - masamang-damo-batas-ako-video-launch-andy-g-vs-notorious
+  - zoning-ranieboy-vs-notorious
+  - fliptop-ilocos-norte-melchrist-vs-notorious
+  - unibersikulo-tipsy-d-vs-notorious
+  - tournament-zoning-troublesome-vs-notorious
+  - second-sight-2-notorious-vs-prosecutor-billy
+  opponents:
+  - andy-g
+  - melchrist
+  - prosecutor-billy
+  - ranieboy
+  - rudic
+  - tipsy-d
+  - troublesome
+  events:
+  - ahon-2-day-1
+  - fliptop-ilocos-norte
+  - masamang-damo-batas-ako-video-launch
+  - second-sight-2
+  - tournament-zoning
+  - unibersikulo
+  - zoning
+  head_to_head:
+    rudic:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-2-day-1-rudic-vs-notorious
+    andy-g:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - masamang-damo-batas-ako-video-launch-andy-g-vs-notorious
+    ranieboy:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-ranieboy-vs-notorious
+    melchrist:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - fliptop-ilocos-norte-melchrist-vs-notorious
+    tipsy-d:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-tipsy-d-vs-notorious
+    troublesome:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tournament-zoning-troublesome-vs-notorious
+    prosecutor-billy:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-2-notorious-vs-prosecutor-billy
+  media:
+    total_views: 4528000
+    videos_with_views: 7
+    avg_duration_seconds: 1091
+    longest_battle_seconds: 1641

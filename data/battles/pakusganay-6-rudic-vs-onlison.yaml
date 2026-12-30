@@ -1,0 +1,38 @@
+id: pakusganay-6-rudic-vs-onlison
+rapper_a: rudic
+rapper_b: onlison
+team_a:
+- rudic
+team_b:
+- onlison
+participants:
+- rudic
+- onlison
+event_id: pakusganay-6
+event_name: Pakusganay 6
+event_date: '2019-08-24'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: onlison
+loser: rudic
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: jJyu2XqBb0s
+  url: https://www.youtube.com/watch?v=jJyu2XqBb0s
+  title: FlipTop - Rudic vs Ran
+  published_at: null
+  view_count: 307000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1800
+  duration_formatted: '30:00'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=jJyu2XqBb0s
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

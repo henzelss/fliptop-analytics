@@ -1,0 +1,21 @@
+id: the-fliptop-festival-day-2
+name: The FlipTop Festival (Day 2)
+event_date: '2020-02-08'
+year: 2020
+location: Aseana City Event Grounds, Paranaque City, Metro Manila, Philippines
+division: null
+venue: Aseana City Event Grounds, Paranaque City, Metro Manila, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- poison-13
+- sak-maestro
+- shernan
+- zaito
+battle_ids:
+- the-fliptop-festival-day-2-shernan-vs-poison-13
+- the-fliptop-festival-day-2-zaito-vs-sak-maestro
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

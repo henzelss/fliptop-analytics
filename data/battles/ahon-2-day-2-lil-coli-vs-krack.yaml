@@ -1,0 +1,38 @@
+id: ahon-2-day-2-lil-coli-vs-krack
+rapper_a: lil-coli
+rapper_b: krack
+team_a:
+- lil-coli
+team_b:
+- krack
+participants:
+- lil-coli
+- krack
+event_id: ahon-2-day-2
+event_name: Ahon 2 (Day 2)
+event_date: '2011-07-02'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: krack
+loser: lil-coli
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: DCcmWiYvzo8
+  url: https://www.youtube.com/watch?v=DCcmWiYvzo8
+  title: FlipTop - Lil Coli vs Krack
+  published_at: null
+  view_count: 222000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1181
+  duration_formatted: '19:41'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=DCcmWiYvzo8
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

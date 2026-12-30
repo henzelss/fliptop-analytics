@@ -1,0 +1,38 @@
+id: zoning-13-k-ram-vs-jdee
+rapper_a: k-ram
+rapper_b: jdee
+team_a:
+- k-ram
+team_b:
+- jdee
+participants:
+- k-ram
+- jdee
+event_id: zoning-13
+event_name: Zoning 13
+event_date: '2021-06-07'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: jdee
+loser: k-ram
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: -kbb9YSmDu4
+  url: https://www.youtube.com/watch?v=-kbb9YSmDu4
+  title: FlipTop - K-Ram vs JDee
+  published_at: null
+  view_count: 659000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1887
+  duration_formatted: '31:27'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=-kbb9YSmDu4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

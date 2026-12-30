@@ -1,0 +1,160 @@
+id: sickreto
+stage_name: Sickreto
+real_name: null
+division: Mindanao
+hometown: Gensan City & Cotabato City
+reppin:
+- Pangkat Magat
+debut_date: '2023-06-03'
+year_joined: 2023
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/sickreto
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 6
+    verified_battles: 6
+    wins: 4
+    losses: 2
+    draws: 0
+    unknown: 0
+    win_percentage: 66.7
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 2
+    longest_loss_streak: 1
+  by_format:
+    1v1:
+      battles: 5
+      verified_battles: 5
+      wins: 4
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 80.0
+    2v2:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - pakusganay-7-sickreto-vs-jp
+  - ahon-14-day-2-sickreto-vs-murdz
+  - second-sight-13-aubrey-marichu-vs-sickreto-article-clipted
+  - pakusganay-8-sickreto-vs-derekta
+  - zoning-19-atoms-vs-sickreto
+  - write-off-way-day-2-caytriyu-vs-sickreto
+  opponents:
+  - atoms
+  - aubrey
+  - caytriyu
+  - derekta
+  - jp
+  - marichu
+  - murdz
+  events:
+  - ahon-14-day-2
+  - pakusganay-7
+  - pakusganay-8
+  - second-sight-13
+  - write-off-way-day-2
+  - zoning-19
+  head_to_head:
+    jp:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-7-sickreto-vs-jp
+    murdz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-14-day-2-sickreto-vs-murdz
+    aubrey:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-13-aubrey-marichu-vs-sickreto-article-clipted
+    marichu:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-13-aubrey-marichu-vs-sickreto-article-clipted
+    derekta:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-8-sickreto-vs-derekta
+    atoms:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-19-atoms-vs-sickreto
+    caytriyu:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - write-off-way-day-2-caytriyu-vs-sickreto
+  media:
+    total_views: 1631000
+    videos_with_views: 6
+    avg_duration_seconds: 2190
+    longest_battle_seconds: 2697

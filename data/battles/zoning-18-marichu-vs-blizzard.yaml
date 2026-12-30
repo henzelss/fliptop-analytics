@@ -1,0 +1,38 @@
+id: zoning-18-marichu-vs-blizzard
+rapper_a: marichu
+rapper_b: blizzard
+team_a:
+- marichu
+team_b:
+- blizzard
+participants:
+- marichu
+- blizzard
+event_id: zoning-18
+event_name: Zoning 18
+event_date: '2025-05-24'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: blizzard
+loser: marichu
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: KYLK5MzAopA
+  url: https://www.youtube.com/watch?v=KYLK5MzAopA
+  title: FlipTop - Marichu vs Blizzard
+  published_at: null
+  view_count: 401000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1850
+  duration_formatted: '30:50'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=KYLK5MzAopA
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

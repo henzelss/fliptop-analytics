@@ -1,0 +1,38 @@
+id: second-sight-8-hazky-vs-poison-13
+rapper_a: hazky
+rapper_b: poison-13
+team_a:
+- hazky
+team_b:
+- poison-13
+participants:
+- hazky
+- poison-13
+event_id: second-sight-8
+event_name: Second Sight 8
+event_date: '2020-07-01'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: poison-13
+loser: hazky
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: JrKrg2ELX8w
+  url: https://www.youtube.com/watch?v=JrKrg2ELX8w
+  title: FlipTop - Hazky vs Poison13 | Quarantine Battles
+  published_at: null
+  view_count: 3400000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1509
+  duration_formatted: '25:09'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=JrKrg2ELX8w
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

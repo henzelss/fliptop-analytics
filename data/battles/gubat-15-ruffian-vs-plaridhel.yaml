@@ -1,0 +1,38 @@
+id: gubat-15-ruffian-vs-plaridhel
+rapper_a: ruffian
+rapper_b: plaridhel
+team_a:
+- ruffian
+team_b:
+- plaridhel
+participants:
+- ruffian
+- plaridhel
+event_id: gubat-15
+event_name: Gubat 15
+event_date: '2025-06-28'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: ruffian
+loser: plaridhel
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 7T8zNOHHZzs
+  url: https://www.youtube.com/watch?v=7T8zNOHHZzs
+  title: FlipTop - Ruffian vs Plaridhel
+  published_at: null
+  view_count: 868000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2839
+  duration_formatted: '47:19'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=7T8zNOHHZzs
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

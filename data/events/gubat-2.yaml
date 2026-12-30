@@ -1,0 +1,39 @@
+id: gubat-2
+name: Gubat 2
+event_date: '2014-10-18'
+year: 2014
+location: CAP Center, Osmena Blvd., Metro Cebu, Cebu, Philippines
+division: null
+venue: CAP Center, Osmena Blvd., Metro Cebu, Cebu, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- aelekz
+- aklas
+- andy-g
+- asser
+- blackleaf
+- cool-kidd
+- fangs
+- fongger
+- goriong-talas
+- ice-bergg
+- mackata
+- makii
+- range
+- sak-maestro
+- tweng
+- zeus
+battle_ids:
+- gubat-2-asser-vs-goriong-talas
+- gubat-2-andy-g-vs-fongger
+- gubat-2-aklas-vs-tweng
+- gubat-2-sak-maestro-vs-ice-bergg
+- gubat-2-blackleaf-vs-makii
+- gubat-2-cool-kidd-vs-aelekz
+- gubat-2-fangs-vs-mackata
+- gubat-2-range-vs-zeus
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

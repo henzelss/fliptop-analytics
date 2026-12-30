@@ -1,0 +1,38 @@
+id: second-sight-13-dave-denver-vs-kalixs
+rapper_a: dave-denver
+rapper_b: kalixs
+team_a:
+- dave-denver
+team_b:
+- kalixs
+participants:
+- dave-denver
+- kalixs
+event_id: second-sight-13
+event_name: Second Sight 13
+event_date: '2024-10-05'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: dave-denver
+loser: kalixs
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: LWXRl-NG5dk
+  url: https://www.youtube.com/watch?v=LWXRl-NG5dk
+  title: FlipTop - Dave Denver vs Kalixs
+  published_at: null
+  view_count: 212000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2278
+  duration_formatted: '37:58'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=LWXRl-NG5dk
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

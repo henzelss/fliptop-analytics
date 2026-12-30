@@ -1,0 +1,42 @@
+id: ahon-16-day-2
+name: Ahon 16 (Day 2)
+event_date: '2025-12-14'
+year: 2025
+location: The Tent, Las Pinas City, Metro Manila, Philippines
+division: null
+venue: The Tent, Las Pinas City, Metro Manila, Philippines
+tournament: Isabuhay 2025
+tournament_results: null
+participating_rappers:
+- article-clipted
+- ban
+- crhyme
+- cripli
+- ej-power
+- empithri
+- gl
+- jawz
+- k-ram
+- katana
+- lhipkram
+- poison-13
+- saint-ice
+- sayadd
+- shaboy
+- vitrum
+- yuniko
+- zaki
+- zend-luke
+battle_ids:
+- ahon-16-day-2-gl-vs-poison-13
+- ahon-16-day-2-lhipkram-vs-katana
+- ahon-16-day-2-ej-power-vs-vitrum
+- ahon-16-day-2-sayadd-vs-zend-luke
+- ahon-16-day-2-cripli-vs-zaki
+- ahon-16-day-2-saint-ice-vs-ban
+- ahon-16-day-2-k-ram-vs-empithri
+- ahon-16-day-2-shaboy-vs-yuniko-vs-article-clipted-vs-crhyme-vs-jawz
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

@@ -1,0 +1,248 @@
+id: sirdeo
+stage_name: SirDeo
+real_name: null
+division: Central Luzon
+hometown: Mariveles, Bataan
+reppin:
+- MHP
+- BRC
+- Niyowma Production
+debut_date: '2019-03-22'
+year_joined: 2019
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/sirdeo
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 14
+    verified_battles: 13
+    wins: 5
+    losses: 8
+    draws: 0
+    unknown: 0
+    win_percentage: 38.5
+    current_win_streak: 0
+    current_loss_streak: 3
+    longest_win_streak: 2
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 13
+      verified_battles: 13
+      wins: 5
+      losses: 8
+      draws: 0
+      unknown: 0
+      win_percentage: 38.5
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-manila-sirdeo-vs-youngone
+  - zoning-10-sirdeo-vs-slockone
+  - ahon-11-day-2-akt-vs-sirdeo
+  - zoning-11-sirdeo-vs-c-quence
+  - zoning-12-mastafeat-vs-sirdeo
+  - zoning-13-sirdeo-vs-vitrum
+  - ahon-12-day-1-sirdeo-vs-k-ram
+  - zoning-14-jonas-vs-sirdeo
+  - ahon-13-day-1-hazky-vs-sirdeo
+  - bwelta-balentong-10-j-king-vs-sirdeo
+  - ahon-14-day-1-sirdeo-vs-bagsik
+  - zoning-17-lhipkram-vs-sirdeo
+  - unibersikulo-13-sirdeo-vs-shaboy
+  - write-off-way-2-day-2-sirdeo-vs-negho-gy
+  opponents:
+  - akt
+  - bagsik
+  - c-quence
+  - hazky
+  - j-king
+  - jonas
+  - k-ram
+  - lhipkram
+  - mastafeat
+  - negho-gy
+  - shaboy
+  - slockone
+  - vitrum
+  - youngone
+  events:
+  - ahon-11-day-2
+  - ahon-12-day-1
+  - ahon-13-day-1
+  - ahon-14-day-1
+  - bwelta-balentong-10
+  - unibersikulo-13
+  - won-minutes-manila
+  - write-off-way-2-day-2
+  - zoning-10
+  - zoning-11
+  - zoning-12
+  - zoning-13
+  - zoning-14
+  - zoning-17
+  head_to_head:
+    youngone:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - won-minutes-manila-sirdeo-vs-youngone
+    slockone:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-10-sirdeo-vs-slockone
+    akt:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-11-day-2-akt-vs-sirdeo
+    c-quence:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-11-sirdeo-vs-c-quence
+    mastafeat:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-12-mastafeat-vs-sirdeo
+    vitrum:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-13-sirdeo-vs-vitrum
+    k-ram:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-12-day-1-sirdeo-vs-k-ram
+    jonas:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-14-jonas-vs-sirdeo
+    hazky:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-1-hazky-vs-sirdeo
+    j-king:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-10-j-king-vs-sirdeo
+    bagsik:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-14-day-1-sirdeo-vs-bagsik
+    lhipkram:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-17-lhipkram-vs-sirdeo
+    shaboy:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-13-sirdeo-vs-shaboy
+    negho-gy:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - write-off-way-2-day-2-sirdeo-vs-negho-gy
+  media:
+    total_views: 17562000
+    videos_with_views: 14
+    avg_duration_seconds: 2067
+    longest_battle_seconds: 2568

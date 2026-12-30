@@ -1,0 +1,18 @@
+id: grafilipinas
+name: Grafilipinas
+event_date: '2011-07-09'
+year: 2011
+location: Grafilipinas. FlipTop x Meiday x Wall Lords
+division: null
+venue: Grafilipinas. FlipTop x Meiday x Wall Lords
+tournament: null
+tournament_results: null
+participating_rappers:
+- badang
+- redd-blot
+battle_ids:
+- grafilipinas-badang-vs-redd-blot
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

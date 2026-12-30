@@ -1,0 +1,42 @@
+id: unibersikulo-5-pricetagg-kris-delano-vs-pistolero-prince-rhyme
+rapper_a: PriceTagg / Kris Delano
+rapper_b: Pistolero / Prince Rhyme
+team_a: &id001
+- pricetagg
+- kris-delano
+team_b: &id002
+- pistolero
+- prince-rhyme
+participants:
+- pricetagg
+- kris-delano
+- pistolero
+- prince-rhyme
+event_id: unibersikulo-5
+event_name: Unibersikulo 5
+event_date: '2017-03-25'
+battle_format: 2v2
+tournament: Dos Por Dos 2017
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: q-_Q5wzcaEA
+  url: https://www.youtube.com/watch?v=q-_Q5wzcaEA
+  title: FlipTop - PriceTagg/Kris Delano vs Pistolero/Prince Rhyme @ DosPorDos 2017
+  published_at: null
+  view_count: 1600000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2009
+  duration_formatted: '33:29'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=q-_Q5wzcaEA
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

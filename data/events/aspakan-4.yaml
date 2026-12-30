@@ -1,0 +1,45 @@
+id: aspakan-4
+name: Aspakan 4
+event_date: '2016-06-11'
+year: 2016
+location: GPP, Mabiga, Mabalacat City, Pampanga, Philippines
+division: null
+venue: GPP, Mabiga, Mabalacat City, Pampanga, Philippines
+tournament: Isabuhay 2016
+tournament_results: null
+participating_rappers:
+- akt
+- asser
+- dhuski
+- hazky
+- invictus
+- j-king
+- kamandag
+- kjap
+- lanzeta
+- lil-john
+- mocks-wun
+- poison-13
+- rapido
+- rich-flo
+- righteous1
+- romano
+- sinio
+- sur-henyo
+- tipsy-d
+- twister
+- zaito
+battle_ids:
+- aspakan-4-tipsy-d-vs-j-king
+- aspakan-4-rapido-vs-asser-2
+- aspakan-4-sinio-vs-zaito
+- aspakan-4-lil-john-vs-lanzeta
+- aspakan-4-akt-vs-romano
+- aspakan-4-invictus-vs-poison-13
+- aspakan-4-hazky-vs-dhuski
+- aspakan-4-righteous1-vs-kjap
+- aspakan-4-mocks-wun-vs-kamandag-vs-sur-henyo-vs-twsiter-vs-rich-flo
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

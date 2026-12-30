@@ -1,0 +1,388 @@
+id: marshall-bonifacio
+stage_name: Marshall Bonifacio
+real_name: null
+division: Visayas
+hometown: Iligan/Cebu
+reppin:
+- Dimokaya063
+- Rapollo
+- Outbox
+- Writers’ Block
+- TKS
+debut_date: '2016-09-24'
+year_joined: 2016
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/marshall-bonifacio
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 23
+    verified_battles: 22
+    wins: 9
+    losses: 13
+    draws: 0
+    unknown: 0
+    win_percentage: 40.9
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 3
+    longest_loss_streak: 5
+  by_format:
+    1v1:
+      battles: 21
+      verified_battles: 21
+      wins: 9
+      losses: 12
+      draws: 0
+      unknown: 0
+      win_percentage: 42.9
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    tournament:
+      battles: 4
+      verified_battles: 4
+      wins: 0
+      losses: 4
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - gubat-5-marshall-bonifacio-vs-jamal
+  - ahon-7-day-2-lhipkram-vs-marshall-bonifacio
+  - gubat-6-marshall-bonifacio-vs-chaliz
+  - pakusganay-3-tatz-maven-vs-marshall-bonifacio
+  - ahon-8-day-2-thike-vs-marshall-bonifacio
+  - gubat-7-invictus-vs-marshall-bonifacio
+  - ahon-9-day-2-marshall-bonifacio-vs-martin
+  - gubat-8-blkd-vs-marshall-bonifacio
+  - gubat-9-fangs-vs-marshall-bonifacio
+  - ahon-10-day-2-towpher-vs-marshall-bonifacio
+  - ahon-11-day-1-lanzeta-vs-marshall-bonifacio
+  - zoning-11-kregga-vs-marshall-bonifacio
+  - zoning-13-plazma-vs-marshall-bonifacio
+  - ahon-12-day-1-pistolero-vs-marshall-bonifacio
+  - zoning-15-j-blaque-vs-marshall-bonifacio
+  - ahon-13-day-1-gl-vs-marshall-bonifacio
+  - gubat-12-day-2-asser-vs-marshall-bonifacio
+  - ahon-14-day-2-m-zhayt-vs-marshall-bonifacio
+  - second-sight-12-marshall-bonifacio-vs-vitrum
+  - gubat-15-marshall-bonifacio-vs-empithri
+  - second-sight-15-day-2-sayadd-vs-marshall-bonifacio
+  - pakusganay-9-marshall-bonifacio-vs-3rdy
+  - ahon-17-day-1-batang-rebelde-vs-marshall-bonifacio-vs-tulala-vs-jabo-vs-bisente
+  opponents:
+  - 3rdy
+  - asser
+  - batang-rebelde
+  - bisente
+  - blkd
+  - chaliz
+  - empithri
+  - fangs
+  - gl
+  - invictus
+  - j-blaque
+  - jabo
+  - jamal
+  - kregga
+  - lanzeta
+  - lhipkram
+  - m-zhayt
+  - martin
+  - pistolero
+  - plazma
+  - sayadd
+  - tatz-maven
+  - thike
+  - towpher
+  - tulala
+  - vitrum
+  events:
+  - ahon-10-day-2
+  - ahon-11-day-1
+  - ahon-12-day-1
+  - ahon-13-day-1
+  - ahon-14-day-2
+  - ahon-17-day-1
+  - ahon-7-day-2
+  - ahon-8-day-2
+  - ahon-9-day-2
+  - gubat-12-day-2
+  - gubat-15
+  - gubat-5
+  - gubat-6
+  - gubat-7
+  - gubat-8
+  - gubat-9
+  - pakusganay-3
+  - pakusganay-9
+  - second-sight-12
+  - second-sight-15-day-2
+  - zoning-11
+  - zoning-13
+  - zoning-15
+  head_to_head:
+    jamal:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-5-marshall-bonifacio-vs-jamal
+    lhipkram:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-7-day-2-lhipkram-vs-marshall-bonifacio
+    chaliz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-6-marshall-bonifacio-vs-chaliz
+    tatz-maven:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-3-tatz-maven-vs-marshall-bonifacio
+    thike:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-8-day-2-thike-vs-marshall-bonifacio
+    invictus:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-7-invictus-vs-marshall-bonifacio
+    martin:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-9-day-2-marshall-bonifacio-vs-martin
+    blkd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-8-blkd-vs-marshall-bonifacio
+    fangs:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - gubat-9-fangs-vs-marshall-bonifacio
+    towpher:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-10-day-2-towpher-vs-marshall-bonifacio
+    lanzeta:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-11-day-1-lanzeta-vs-marshall-bonifacio
+    kregga:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-11-kregga-vs-marshall-bonifacio
+    plazma:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-13-plazma-vs-marshall-bonifacio
+    pistolero:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-12-day-1-pistolero-vs-marshall-bonifacio
+    j-blaque:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-15-j-blaque-vs-marshall-bonifacio
+    gl:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-1-gl-vs-marshall-bonifacio
+    asser:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-12-day-2-asser-vs-marshall-bonifacio
+    m-zhayt:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-14-day-2-m-zhayt-vs-marshall-bonifacio
+    vitrum:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-12-marshall-bonifacio-vs-vitrum
+    empithri:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-15-marshall-bonifacio-vs-empithri
+    sayadd:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-15-day-2-sayadd-vs-marshall-bonifacio
+    3rdy:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-9-marshall-bonifacio-vs-3rdy
+    batang-rebelde:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-1-batang-rebelde-vs-marshall-bonifacio-vs-tulala-vs-jabo-vs-bisente
+    tulala:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-1-batang-rebelde-vs-marshall-bonifacio-vs-tulala-vs-jabo-vs-bisente
+    jabo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-1-batang-rebelde-vs-marshall-bonifacio-vs-tulala-vs-jabo-vs-bisente
+    bisente:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-1-batang-rebelde-vs-marshall-bonifacio-vs-tulala-vs-jabo-vs-bisente
+  media:
+    total_views: 19213000
+    videos_with_views: 22
+    avg_duration_seconds: 1675
+    longest_battle_seconds: 2356

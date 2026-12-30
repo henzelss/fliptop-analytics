@@ -1,0 +1,315 @@
+id: abra
+stage_name: Abra
+real_name: null
+division: Metro Manila
+hometown: Pasig
+reppin:
+- LDP
+- Team Sunday
+- Konektado
+debut_date: '2010-02-06'
+year_joined: 2010
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/abra
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 17
+    verified_battles: 17
+    wins: 8
+    losses: 9
+    draws: 0
+    unknown: 0
+    win_percentage: 47.1
+    current_win_streak: 1
+    current_loss_streak: 0
+    longest_win_streak: 3
+    longest_loss_streak: 4
+  by_format:
+    1v1:
+      battles: 12
+      verified_battles: 12
+      wins: 5
+      losses: 7
+      draws: 0
+      unknown: 0
+      win_percentage: 41.7
+    2v2:
+      battles: 5
+      verified_battles: 5
+      wins: 3
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 60.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 8
+      verified_battles: 8
+      wins: 5
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 62.5
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - grain-assault-batas-vs-abra
+  - ahon-nothingelse-vs-abra
+  - bwelta-balentong-abra-vs-harlem
+  - down-n-south-abra-vs-zaito
+  - dutdutan-xi-shehyee-vs-abra
+  - hukuman-loonie-abra-vs-tipsy-d-third-d
+  - dos-por-dos-zoning-crazymix-bassilyo-vs-loonie-abra
+  - dos-por-dos-semis-loonie-abra-vs-shehyee-smugglaz
+  - tournament-zoning-abra-apekz-vs-saint-ice-kris-delano
+  - tournament-round-2-day-2-frooz-pareng-elbiz-vs-abra-apekz
+  - unibersikulo-3-abra-vs-pricetagg
+  - ahon-6-day-2-abra-vs-aklas
+  - ahon-7-day-2-abra-vs-damsa
+  - second-sight-6-abra-vs-poison-13
+  - bwelta-balentong-5-abra-vs-invictus
+  - unibersikulo-6-abra-vs-pistolero
+  - ahon-13-day-1-abra-vs-ej-power
+  opponents:
+  - aklas
+  - apekz
+  - bassilyo
+  - batas
+  - crazymix
+  - damsa
+  - ej-power
+  - frooz
+  - harlem
+  - invictus
+  - nothingelse
+  - pareng-elbiz
+  - pistolero
+  - poison-13
+  - pricetagg
+  - shehyee
+  - smugglaz
+  - third-d
+  - tipsy-d
+  - zaito
+  events:
+  - ahon
+  - ahon-13-day-1
+  - ahon-6-day-2
+  - ahon-7-day-2
+  - bwelta-balentong
+  - bwelta-balentong-5
+  - dos-por-dos-semis
+  - dos-por-dos-zoning
+  - down-n-south
+  - dutdutan-xi
+  - grain-assault
+  - hukuman
+  - second-sight-6
+  - tournament-round-2-day-2
+  - tournament-zoning
+  - unibersikulo-3
+  - unibersikulo-6
+  head_to_head:
+    batas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-batas-vs-abra
+    nothingelse:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-nothingelse-vs-abra
+    harlem:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-abra-vs-harlem
+    zaito:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - down-n-south-abra-vs-zaito
+    shehyee:
+      battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+      battle_ids:
+      - dutdutan-xi-shehyee-vs-abra
+      - dos-por-dos-semis-loonie-abra-vs-shehyee-smugglaz
+    tipsy-d:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - hukuman-loonie-abra-vs-tipsy-d-third-d
+    third-d:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - hukuman-loonie-abra-vs-tipsy-d-third-d
+    crazymix:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - dos-por-dos-zoning-crazymix-bassilyo-vs-loonie-abra
+    bassilyo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - dos-por-dos-zoning-crazymix-bassilyo-vs-loonie-abra
+    smugglaz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - dos-por-dos-semis-loonie-abra-vs-shehyee-smugglaz
+    apekz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-zoning-abra-apekz-vs-saint-ice-kris-delano
+    frooz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tournament-round-2-day-2-frooz-pareng-elbiz-vs-abra-apekz
+    pareng-elbiz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tournament-round-2-day-2-frooz-pareng-elbiz-vs-abra-apekz
+    pricetagg:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-3-abra-vs-pricetagg
+    aklas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-6-day-2-abra-vs-aklas
+    damsa:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-7-day-2-abra-vs-damsa
+    poison-13:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-6-abra-vs-poison-13
+    invictus:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-5-abra-vs-invictus
+    pistolero:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-6-abra-vs-pistolero
+    ej-power:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-13-day-1-abra-vs-ej-power
+  media:
+    total_views: 173500000
+    videos_with_views: 16
+    avg_duration_seconds: 1565
+    longest_battle_seconds: 2593

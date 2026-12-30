@@ -1,0 +1,182 @@
+id: cygnus
+stage_name: Cygnus
+real_name: null
+division: Metro Manila
+hometown: Mabolo, Naga City
+reppin:
+- Riprap Entertainment
+- The Hagda
+debut_date: '2024-08-03'
+year_joined: 2024
+titles:
+- Dos Por Dos² 2024 Champion
+source_urls:
+- https://www.fliptop.com.ph/emcees/cygnus
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 6
+    verified_battles: 6
+    wins: 4
+    losses: 2
+    draws: 0
+    unknown: 0
+    win_percentage: 66.7
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 4
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 3
+      verified_battles: 3
+      wins: 1
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 33.3
+    2v2:
+      battles: 3
+      verified_battles: 3
+      wins: 3
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 3
+      verified_battles: 3
+      wins: 3
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-2024-luzon-3-cygnus-vs-jamy-sykes
+  - second-sight-13-jawz-bisente-vs-atoms-cygnus
+  - gubat-14-negho-gy-pamoso-vs-atoms-cygnus
+  - ahon-15-day-2-caspher-hespero-vs-atoms-cygnus
+  - zoning-19-cnine-vs-cygnus
+  - zoning-21-bagsik-vs-cygnus
+  opponents:
+  - bagsik
+  - bisente
+  - caspher
+  - cnine
+  - hespero
+  - jamy-sykes
+  - jawz
+  - negho-gy
+  - pamoso
+  events:
+  - ahon-15-day-2
+  - gubat-14
+  - second-sight-13
+  - won-minutes-2024-luzon-3
+  - zoning-19
+  - zoning-21
+  head_to_head:
+    jamy-sykes:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-2024-luzon-3-cygnus-vs-jamy-sykes
+    jawz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-13-jawz-bisente-vs-atoms-cygnus
+    bisente:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-13-jawz-bisente-vs-atoms-cygnus
+    negho-gy:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-14-negho-gy-pamoso-vs-atoms-cygnus
+    pamoso:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-14-negho-gy-pamoso-vs-atoms-cygnus
+    caspher:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-15-day-2-caspher-hespero-vs-atoms-cygnus
+    hespero:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-15-day-2-caspher-hespero-vs-atoms-cygnus
+    cnine:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-19-cnine-vs-cygnus
+    bagsik:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-21-bagsik-vs-cygnus
+  media:
+    total_views: 2850000
+    videos_with_views: 6
+    avg_duration_seconds: 2498
+    longest_battle_seconds: 3537

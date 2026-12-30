@@ -1,0 +1,38 @@
+id: won-minutes-davao-resiak-vs-placz
+rapper_a: resiak
+rapper_b: placz
+team_a:
+- resiak
+team_b:
+- placz
+participants:
+- resiak
+- placz
+event_id: won-minutes-davao
+event_name: Won Minutes (Davao)
+event_date: '2019-03-29'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: resiak
+loser: placz
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: KbuvtcbnzOA
+  url: https://www.youtube.com/watch?v=KbuvtcbnzOA
+  title: FlipTop - Resiak vs Placz
+  published_at: null
+  view_count: 95000
+  like_count: null
+  comment_count: null
+  duration_seconds: 645
+  duration_formatted: '10:45'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=KbuvtcbnzOA
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

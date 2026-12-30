@@ -1,0 +1,28 @@
+id: grain-assault-nothingelse-vs-rbto
+rapper_a: nothingelse
+rapper_b: rbto
+team_a:
+- nothingelse
+team_b:
+- rbto
+participants:
+- nothingelse
+- rbto
+event_id: grain-assault
+event_name: Grain Assault
+event_date: '2010-02-06'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: nothingelse
+loser: rbto
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,38 @@
+id: won-minutes-manila-cricket-vs-bonet
+rapper_a: cricket
+rapper_b: bonet
+team_a:
+- cricket
+team_b:
+- bonet
+participants:
+- cricket
+- bonet
+event_id: won-minutes-manila
+event_name: Won Minutes (Manila)
+event_date: '2019-03-22'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: bonet
+loser: cricket
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: xf9UfPniXgw
+  url: https://www.youtube.com/watch?v=xf9UfPniXgw
+  title: FlipTop - Cricket vs Bonet
+  published_at: null
+  view_count: 182000
+  like_count: null
+  comment_count: null
+  duration_seconds: 727
+  duration_formatted: '12:07'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=xf9UfPniXgw
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

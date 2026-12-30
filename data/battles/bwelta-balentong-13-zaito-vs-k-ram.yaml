@@ -1,0 +1,38 @@
+id: bwelta-balentong-13-zaito-vs-k-ram
+rapper_a: zaito
+rapper_b: k-ram
+team_a:
+- zaito
+team_b:
+- k-ram
+participants:
+- zaito
+- k-ram
+event_id: bwelta-balentong-13
+event_name: Bwelta Balentong 13
+event_date: '2026-10-10'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: k-ram
+loser: zaito
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: X767Yydwv7M
+  url: https://www.youtube.com/watch?v=X767Yydwv7M
+  title: FlipTop - Zaito vs K-Ram
+  published_at: null
+  view_count: 6000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1966
+  duration_formatted: '32:46'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=X767Yydwv7M
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

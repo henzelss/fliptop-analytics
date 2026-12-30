@@ -1,0 +1,38 @@
+id: down-n-south-juan-lazy-vs-flict-g
+rapper_a: juan-lazy
+rapper_b: flict-g
+team_a:
+- juan-lazy
+team_b:
+- flict-g
+participants:
+- juan-lazy
+- flict-g
+event_id: down-n-south
+event_name: Down N South
+event_date: '2010-09-25'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: juan-lazy
+loser: flict-g
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: yMHt2591Sns
+  url: https://www.youtube.com/watch?v=yMHt2591Sns
+  title: FlipTop - Juan Tamad vs Flict-G
+  published_at: null
+  view_count: 998000
+  like_count: null
+  comment_count: null
+  duration_seconds: 815
+  duration_formatted: '13:35'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=yMHt2591Sns
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

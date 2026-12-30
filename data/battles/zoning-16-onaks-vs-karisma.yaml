@@ -1,0 +1,38 @@
+id: zoning-16-onaks-vs-karisma
+rapper_a: onaks
+rapper_b: karisma
+team_a:
+- onaks
+team_b:
+- karisma
+participants:
+- onaks
+- karisma
+event_id: zoning-16
+event_name: Zoning 16
+event_date: '2023-07-22'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: karisma
+loser: onaks
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: KNYrL6Ni1No
+  url: https://www.youtube.com/watch?v=KNYrL6Ni1No
+  title: FlipTop - Onaks vs Karisma
+  published_at: null
+  view_count: 501000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1889
+  duration_formatted: '31:29'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=KNYrL6Ni1No
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

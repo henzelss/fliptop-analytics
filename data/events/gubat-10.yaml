@@ -1,0 +1,36 @@
+id: gubat-10
+name: Gubat 10
+event_date: '2022-05-14'
+year: 2022
+location: Hoops Dome, Lapulapu City, Cebu, Philippines
+division: null
+venue: Hoops Dome, Lapulapu City, Cebu, Philippines
+tournament: Isabuhay 2022
+tournament_results: null
+participating_rappers:
+- asser
+- castillo
+- cnine
+- fangs
+- gi
+- gl
+- goriong-talas
+- j-blaque
+- lil-strocks
+- m-zhayt
+- makii
+- pen-pluma
+- range
+- tweng
+battle_ids:
+- gubat-10-range-vs-tweng
+- gubat-10-asser-vs-fangs
+- gubat-10-m-zhayt-vs-j-blaque
+- gubat-10-goriong-talas-vs-pen-pluma
+- gubat-10-gl-vs-lil-strocks
+- gubat-10-cnine-vs-castillo
+- gubat-10-makii-vs-gi
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

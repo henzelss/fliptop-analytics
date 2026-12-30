@@ -1,0 +1,44 @@
+id: won-minutes-2023-visayas
+name: Won Minutes 2023 (Visayas)
+event_date: '2023-04-15'
+year: 2023
+location: Raised 21 - Bar and Cocktail Lounge, Panagdait, Kasambagan, Mabolo, Cebu
+  City. Philippines
+division: null
+venue: Raised 21 - Bar and Cocktail Lounge, Panagdait, Kasambagan, Mabolo, Cebu City.
+  Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- barbarian
+- bords
+- chibi
+- chimax
+- crypto
+- deadline
+- drop-d
+- keji
+- kenzer
+- lawrence
+- linax
+- mimack
+- murdz
+- nadnad
+- nathan
+- rg
+- step-g
+- zero-mb
+battle_ids:
+- won-minutes-2023-visayas-murdz-vs-step-g
+- won-minutes-2023-visayas-nathan-vs-nadnad
+- won-minutes-2023-visayas-bords-vs-linax
+- won-minutes-2023-visayas-barbarian-vs-crypto
+- won-minutes-2023-visayas-zero-mb-vs-rg
+- won-minutes-2023-visayas-kenzer-vs-chibi
+- won-minutes-2023-visayas-chimax-vs-drop-d
+- won-minutes-2023-visayas-deadline-vs-lawrence
+- won-minutes-2023-visayas-mimack-vs-keji
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

@@ -1,0 +1,256 @@
+id: towpher
+stage_name: Towpher
+real_name: null
+division: Calabarzon
+hometown: Naga
+reppin:
+- Juan Dela Crew
+- NCHC
+- Crazy Family
+- Barrio De Bara
+debut_date: '2016-02-20'
+year_joined: 2016
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/towpher
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 12
+    verified_battles: 12
+    wins: 10
+    losses: 2
+    draws: 0
+    unknown: 0
+    win_percentage: 83.3
+    current_win_streak: 8
+    current_loss_streak: 0
+    longest_win_streak: 8
+    longest_loss_streak: 1
+  by_format:
+    1v1:
+      battles: 8
+      verified_battles: 8
+      wins: 7
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 87.5
+    2v2:
+      battles: 4
+      verified_battles: 4
+      wins: 3
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 75.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - kataga-3-towpher-vs-tikboy
+  - second-sight-4-poison-13-vs-towpher
+  - ahon-7-day-1-invictus-lanzeta-vs-cripli-towpher
+  - unibersikulo-5-crazymix-bassilyo-vs-cripli-towpher
+  - ahon-8-day-1-g-clown-vs-towpher
+  - unibersikulo-6-towpher-vs-emar-industriya
+  - ahon-9-day-2-asser-vs-towpher
+  - unibersikulo-7-damsa-vs-towpher
+  - ahon-10-day-2-towpher-vs-marshall-bonifacio
+  - ahon-15-day-1-cripli-towpher-vs-k-ram-slockone
+  - second-sight-15-day-1-shernan-hazky-vs-cripli-towpher
+  - zoning-22-towpher-vs-k-ram
+  opponents:
+  - asser
+  - bassilyo
+  - crazymix
+  - damsa
+  - emar-industriya
+  - g-clown
+  - hazky
+  - invictus
+  - k-ram
+  - lanzeta
+  - marshall-bonifacio
+  - poison-13
+  - shernan
+  - slockone
+  - tikboy
+  events:
+  - ahon-10-day-2
+  - ahon-15-day-1
+  - ahon-7-day-1
+  - ahon-8-day-1
+  - ahon-9-day-2
+  - kataga-3
+  - second-sight-15-day-1
+  - second-sight-4
+  - unibersikulo-5
+  - unibersikulo-6
+  - unibersikulo-7
+  - zoning-22
+  head_to_head:
+    tikboy:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - kataga-3-towpher-vs-tikboy
+    poison-13:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-4-poison-13-vs-towpher
+    invictus:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-7-day-1-invictus-lanzeta-vs-cripli-towpher
+    lanzeta:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-7-day-1-invictus-lanzeta-vs-cripli-towpher
+    crazymix:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-5-crazymix-bassilyo-vs-cripli-towpher
+    bassilyo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-5-crazymix-bassilyo-vs-cripli-towpher
+    g-clown:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-8-day-1-g-clown-vs-towpher
+    emar-industriya:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-6-towpher-vs-emar-industriya
+    asser:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-9-day-2-asser-vs-towpher
+    damsa:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-7-damsa-vs-towpher
+    marshall-bonifacio:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-10-day-2-towpher-vs-marshall-bonifacio
+    k-ram:
+      battles: 2
+      wins: 2
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-15-day-1-cripli-towpher-vs-k-ram-slockone
+      - zoning-22-towpher-vs-k-ram
+    slockone:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-15-day-1-cripli-towpher-vs-k-ram-slockone
+    shernan:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-15-day-1-shernan-hazky-vs-cripli-towpher
+    hazky:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-15-day-1-shernan-hazky-vs-cripli-towpher
+  media:
+    total_views: 23638000
+    videos_with_views: 12
+    avg_duration_seconds: 1732
+    longest_battle_seconds: 3291

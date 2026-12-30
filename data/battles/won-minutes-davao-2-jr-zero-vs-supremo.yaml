@@ -1,0 +1,38 @@
+id: won-minutes-davao-2-jr-zero-vs-supremo
+rapper_a: jr-zero
+rapper_b: supremo
+team_a:
+- jr-zero
+team_b:
+- supremo
+participants:
+- jr-zero
+- supremo
+event_id: won-minutes-davao-2
+event_name: Won Minutes (Davao) 2
+event_date: '2019-08-23'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: jr-zero
+loser: supremo
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: DF2fGUWGK_U
+  url: https://www.youtube.com/watch?v=DF2fGUWGK_U
+  title: FlipTop - JR Zero vs Supremo
+  published_at: null
+  view_count: 137000
+  like_count: null
+  comment_count: null
+  duration_seconds: 678
+  duration_formatted: '11:18'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=DF2fGUWGK_U
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

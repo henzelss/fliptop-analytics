@@ -1,0 +1,28 @@
+id: second-sight-3-fongger-vs-sak-maestro
+rapper_a: fongger
+rapper_b: sak-maestro
+team_a:
+- fongger
+team_b:
+- sak-maestro
+participants:
+- fongger
+- sak-maestro
+event_id: second-sight-3
+event_name: Second Sight 3
+event_date: '2015-03-13'
+battle_format: 1v1
+tournament: Isabuhay 2015
+tournament_round: null
+is_judged: false
+rounds: null
+winner: null
+loser: null
+decision_type: other_documented
+judge_votes: null
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: No show

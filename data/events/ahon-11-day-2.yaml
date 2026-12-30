@@ -1,0 +1,42 @@
+id: ahon-11-day-2
+name: Ahon 11 (Day 2)
+event_date: '2020-12-02'
+year: 2020
+location: Quarantine Battle
+division: null
+venue: Quarantine Battle
+tournament: null
+tournament_results: null
+participating_rappers:
+- akt
+- bagsik
+- c-quence
+- frooz
+- harlem
+- hazky
+- illtimate
+- jdee
+- k-ram
+- lhipkram
+- luxuria
+- one-lie-ace
+- pareng-elbiz
+- plazma
+- poison-13
+- shernan
+- sirdeo
+- yuniko
+battle_ids:
+- ahon-11-day-2-shernan-vs-frooz
+- ahon-11-day-2-lhipkram-vs-hazky
+- ahon-11-day-2-poison-13-vs-plazma
+- ahon-11-day-2-harlem-vs-pareng-elbiz
+- ahon-11-day-2-yuniko-vs-k-ram
+- ahon-11-day-2-akt-vs-sirdeo
+- ahon-11-day-2-illtimate-vs-luxuria
+- ahon-11-day-2-bagsik-vs-c-quence
+- ahon-11-day-2-jdee-vs-one-lie-ace
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

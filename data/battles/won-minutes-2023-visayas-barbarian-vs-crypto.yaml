@@ -1,0 +1,38 @@
+id: won-minutes-2023-visayas-barbarian-vs-crypto
+rapper_a: barbarian
+rapper_b: crypto
+team_a:
+- barbarian
+team_b:
+- crypto
+participants:
+- barbarian
+- crypto
+event_id: won-minutes-2023-visayas
+event_name: Won Minutes 2023 (Visayas)
+event_date: '2023-04-15'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: crypto
+loser: barbarian
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: Sh7_MSr4t2w
+  url: https://www.youtube.com/watch?v=Sh7_MSr4t2w
+  title: FlipTop - Barbarian vs Crypto | Won Minutes Visayas
+  published_at: null
+  view_count: 127000
+  like_count: null
+  comment_count: null
+  duration_seconds: 672
+  duration_formatted: '11:12'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=Sh7_MSr4t2w
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

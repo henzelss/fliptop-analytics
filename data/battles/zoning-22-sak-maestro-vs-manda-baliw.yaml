@@ -1,0 +1,38 @@
+id: zoning-22-sak-maestro-vs-manda-baliw
+rapper_a: sak-maestro
+rapper_b: manda-baliw
+team_a:
+- sak-maestro
+team_b:
+- manda-baliw
+participants:
+- sak-maestro
+- manda-baliw
+event_id: zoning-22
+event_name: Zoning 22
+event_date: '2026-07-04'
+battle_format: 1v1
+tournament: Isabuhay 2026
+tournament_round: null
+is_judged: true
+rounds: null
+winner: manda-baliw
+loser: sak-maestro
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: LwH8yCV_FBQ
+  url: https://www.youtube.com/watch?v=LwH8yCV_FBQ
+  title: FlipTop - Sak Maestro vs Manda Baliw @ Isabuhay 2026
+  published_at: null
+  view_count: 3500000
+  like_count: null
+  comment_count: null
+  duration_seconds: 3081
+  duration_formatted: '51:21'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=LwH8yCV_FBQ
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

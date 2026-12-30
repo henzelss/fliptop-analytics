@@ -1,0 +1,36 @@
+id: won-minutes-2023-mindanao
+name: Won Minutes 2023 (Mindanao)
+event_date: '2023-06-04'
+year: 2023
+location: Davao City. Philippines
+division: null
+venue: Davao City. Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- 3rdy
+- article-clipted
+- classico
+- cors
+- davera
+- derekta
+- driex
+- henz
+- kros
+- mhel
+- resiak
+- ron-aaron
+- yagi
+- zion
+battle_ids:
+- won-minutes-2023-mindanao-article-clipted-vs-derekta
+- won-minutes-2023-mindanao-resiak-vs-classico
+- won-minutes-2023-mindanao-3rdy-vs-cors
+- won-minutes-2023-mindanao-yagi-vs-ron-aaron
+- won-minutes-2023-mindanao-kros-vs-driex
+- won-minutes-2023-mindanao-henz-vs-davera
+- won-minutes-2023-mindanao-zion-vs-mhel
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

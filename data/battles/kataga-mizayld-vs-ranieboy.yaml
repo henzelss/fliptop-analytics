@@ -1,0 +1,38 @@
+id: kataga-mizayld-vs-ranieboy
+rapper_a: mizayld
+rapper_b: ranieboy
+team_a:
+- mizayld
+team_b:
+- ranieboy
+participants:
+- mizayld
+- ranieboy
+event_id: kataga
+event_name: Kataga
+event_date: '2012-09-08'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: mizayld
+loser: ranieboy
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: XE6TcNn-FLA
+  url: https://www.youtube.com/watch?v=XE6TcNn-FLA
+  title: FlipTop - Mizayld vs Ranieboy
+  published_at: null
+  view_count: 321000
+  like_count: null
+  comment_count: null
+  duration_seconds: 848
+  duration_formatted: '14:08'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=XE6TcNn-FLA
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,38 @@
+id: write-off-way-day-1
+name: Write Off Way (Day 1)
+event_date: '2026-05-23'
+year: 2026
+location: Matchpoint Sports Bar, SM Cherry, Shaw Blvd., Mandaluyong City, Metro Manila,
+  Philippines
+division: null
+venue: Matchpoint Sports Bar, SM Cherry, Shaw Blvd., Mandaluyong City, Metro Manila,
+  Philippines
+tournament: Langit Lupa 2026
+tournament_results: null
+participating_rappers:
+- baltz
+- blitzen
+- choyfacts
+- fourth-tune
+- jdee
+- john-delo
+- mastafeat
+- miks-maharlika
+- nasha
+- steven
+- uno-mas
+- wang-boo
+- xzvt
+- yv
+battle_ids:
+- write-off-way-day-1-baltz-vs-steven
+- write-off-way-day-1-blitzen-vs-john-delo
+- write-off-way-day-1-nasha-vs-miks-maharlika
+- write-off-way-day-1-mastafeat-vs-jdee
+- write-off-way-day-1-wang-boo-vs-choyfacts
+- write-off-way-day-1-uno-mas-vs-yv
+- write-off-way-day-1-fourth-tune-vs-xzvt
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

@@ -1,0 +1,48 @@
+id: ahon-8-day-1
+name: Ahon 8 (Day 1)
+event_date: '2017-12-08'
+year: 2017
+location: Riverside Studios, Makati City, Metro Manila, Philippines
+division: null
+venue: Riverside Studios, Makati City, Metro Manila, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- apoc
+- asser
+- batas
+- blkd
+- cripli
+- damsa
+- frooz
+- g-clown
+- goriong-talas
+- j-king
+- j-skeelz
+- jonas
+- khen-magat
+- kregga
+- lil-john
+- nikki
+- plazma
+- poison-13
+- romano
+- sayadd
+- towpher
+- tweng
+- zaito
+battle_ids:
+- ahon-8-day-1-batas-vs-blkd-vs-apoc-vs-goriong-talas-vs-tweng
+- ahon-8-day-1-lil-john-vs-sayadd
+- ahon-8-day-1-damsa-vs-asser
+- ahon-8-day-1-zaito-vs-nikki
+- ahon-8-day-1-kregga-vs-frooz
+- ahon-8-day-1-j-king-vs-poison-13
+- ahon-8-day-1-j-skeelz-vs-khen-magat
+- ahon-8-day-1-g-clown-vs-towpher
+- ahon-8-day-1-jonas-vs-cripli
+- ahon-8-day-1-plazma-vs-romano
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

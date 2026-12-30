@@ -1,0 +1,38 @@
+id: ahon-15-day-1-manda-baliw-vs-meraj
+rapper_a: manda-baliw
+rapper_b: meraj
+team_a:
+- manda-baliw
+team_b:
+- meraj
+participants:
+- manda-baliw
+- meraj
+event_id: ahon-15-day-1
+event_name: Ahon 15 (Day 1)
+event_date: '2024-12-20'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: manda-baliw
+loser: meraj
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: PM1jg_Y0VP0
+  url: https://www.youtube.com/watch?v=PM1jg_Y0VP0
+  title: FlipTop - Manda Baliw vs Meraj
+  published_at: null
+  view_count: 746000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2051
+  duration_formatted: '34:11'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=PM1jg_Y0VP0
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

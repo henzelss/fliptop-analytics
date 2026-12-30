@@ -1,0 +1,38 @@
+id: unibersikulo-11-bagsik-vs-manda-baliw
+rapper_a: bagsik
+rapper_b: manda-baliw
+team_a:
+- bagsik
+team_b:
+- manda-baliw
+participants:
+- bagsik
+- manda-baliw
+event_id: unibersikulo-11
+event_name: Unibersikulo 11
+event_date: '2022-10-15'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: manda-baliw
+loser: bagsik
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: esRLSBBbYPE
+  url: https://www.youtube.com/watch?v=esRLSBBbYPE
+  title: FlipTop - Bagsik vs Manda Baliw
+  published_at: null
+  view_count: 1900000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2440
+  duration_formatted: '40:40'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=esRLSBBbYPE
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

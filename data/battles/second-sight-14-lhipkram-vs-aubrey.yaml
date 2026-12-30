@@ -1,0 +1,38 @@
+id: second-sight-14-lhipkram-vs-aubrey
+rapper_a: lhipkram
+rapper_b: aubrey
+team_a:
+- lhipkram
+team_b:
+- aubrey
+participants:
+- lhipkram
+- aubrey
+event_id: second-sight-14
+event_name: Second Sight 14
+event_date: '2025-04-26'
+battle_format: 1v1
+tournament: Isabuhay 2025
+tournament_round: null
+is_judged: true
+rounds: null
+winner: lhipkram
+loser: aubrey
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: ZmA_WXN_YY4
+  url: https://www.youtube.com/watch?v=ZmA_WXN_YY4
+  title: FlipTop - Lhipkram vs Aubrey @ Isabuhay 2025
+  published_at: null
+  view_count: 1500000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2163
+  duration_formatted: '36:03'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=ZmA_WXN_YY4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,30 @@
+id: won-minutes-davao-2
+name: Won Minutes (Davao) 2
+event_date: '2019-08-23'
+year: 2019
+location: Laysa`s BBQ Grill, Bonifacio St., Poblacion District, Metro Davao, Philippines
+division: null
+venue: Laysa`s BBQ Grill, Bonifacio St., Poblacion District, Metro Davao, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- classico
+- jr-zero
+- malupet
+- mardszen
+- placz
+- plaridhel
+- resiak
+- sael
+- scars
+- supremo
+battle_ids:
+- won-minutes-davao-2-plaridhel-vs-placz
+- won-minutes-davao-2-mardszen-vs-malupet
+- won-minutes-davao-2-classico-vs-sael
+- won-minutes-davao-2-resiak-vs-scars
+- won-minutes-davao-2-jr-zero-vs-supremo
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

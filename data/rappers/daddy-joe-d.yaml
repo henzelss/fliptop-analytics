@@ -1,0 +1,196 @@
+id: daddy-joe-d
+stage_name: Daddy Joe D
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2010-05-15'
+year_joined: 2010
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 10
+    verified_battles: 10
+    wins: 2
+    losses: 8
+    draws: 0
+    unknown: 0
+    win_percentage: 20.0
+    current_win_streak: 0
+    current_loss_streak: 4
+    longest_win_streak: 1
+    longest_loss_streak: 4
+  by_format:
+    1v1:
+      battles: 10
+      verified_battles: 10
+      wins: 2
+      losses: 8
+      draws: 0
+      unknown: 0
+      win_percentage: 20.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - ahon-daddy-joe-d-vs-shehyee
+  - bwelta-balentong-apekz-vs-daddy-joe-d
+  - gapo-de-gulat-daddy-joe-d-vs-asero
+  - sabong-sumulong-daddy-joe-d-vs-negatibo
+  - grain-assault-2-daddy-joe-d-vs-juan-lazy
+  - ahon-2-day-1-daddy-joe-d-vs-damsa
+  - bara-ko-barako-andy-g-vs-daddy-joe-d
+  - fliptop-ilocos-norte-target-vs-daddy-joe-d
+  - wall-lords-philippines-flict-g-vs-daddy-joe-d
+  - ahon-4-day-2-g-spot-vs-daddy-joe-d
+  opponents:
+  - andy-g
+  - apekz
+  - asero
+  - damsa
+  - flict-g
+  - g-spot
+  - juan-lazy
+  - negatibo
+  - shehyee
+  - target
+  events:
+  - ahon
+  - ahon-2-day-1
+  - ahon-4-day-2
+  - bara-ko-barako
+  - bwelta-balentong
+  - fliptop-ilocos-norte
+  - gapo-de-gulat
+  - grain-assault-2
+  - sabong-sumulong
+  - wall-lords-philippines
+  head_to_head:
+    shehyee:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-daddy-joe-d-vs-shehyee
+    apekz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-apekz-vs-daddy-joe-d
+    asero:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gapo-de-gulat-daddy-joe-d-vs-asero
+    negatibo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - sabong-sumulong-daddy-joe-d-vs-negatibo
+    juan-lazy:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-2-daddy-joe-d-vs-juan-lazy
+    damsa:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-2-day-1-daddy-joe-d-vs-damsa
+    andy-g:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bara-ko-barako-andy-g-vs-daddy-joe-d
+    target:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - fliptop-ilocos-norte-target-vs-daddy-joe-d
+    flict-g:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - wall-lords-philippines-flict-g-vs-daddy-joe-d
+    g-spot:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-4-day-2-g-spot-vs-daddy-joe-d
+  media:
+    total_views: 4913000
+    videos_with_views: 9
+    avg_duration_seconds: 1047
+    longest_battle_seconds: 1554

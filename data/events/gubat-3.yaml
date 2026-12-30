@@ -1,0 +1,33 @@
+id: gubat-3
+name: Gubat 3
+event_date: '2015-07-04'
+year: 2015
+location: CAP Center, Metro Cebu, Cebu, Philippines
+division: null
+venue: CAP Center, Metro Cebu, Cebu, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- aelekz
+- asser
+- fangs
+- fongger
+- ice-bergg
+- kregga
+- m-zhayt
+- mackata
+- range
+- rapido
+- sincity
+- zeus
+battle_ids:
+- gubat-3-rapido-vs-asser
+- gubat-3-m-zhayt-vs-kregga
+- gubat-3-sincity-vs-ice-bergg
+- gubat-3-fangs-vs-range
+- gubat-3-aelekz-vs-fongger
+- gubat-3-mackata-vs-zeus
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

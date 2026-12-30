@@ -1,0 +1,38 @@
+id: silat-zain-azrai-vs-fuego
+rapper_a: zain-azrai
+rapper_b: fuego
+team_a:
+- zain-azrai
+team_b:
+- fuego
+participants:
+- zain-azrai
+- fuego
+event_id: silat
+event_name: Silat
+event_date: '2011-04-09'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: zain-azrai
+loser: fuego
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: OmBxq7BbQHc
+  url: https://www.youtube.com/watch?v=OmBxq7BbQHc
+  title: FlipTop - Zain Azrai vs Fuego
+  published_at: null
+  view_count: 111000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1138
+  duration_formatted: '18:58'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=OmBxq7BbQHc
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

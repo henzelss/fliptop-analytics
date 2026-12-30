@@ -1,0 +1,538 @@
+id: harlem
+stage_name: Harlem
+real_name: null
+division: Metro Manila
+hometown: Pasig City
+reppin:
+- Myself
+debut_date: '2010-03-20'
+year_joined: 2010
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/harlem
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 33
+    verified_battles: 31
+    wins: 14
+    losses: 16
+    draws: 1
+    unknown: 1
+    win_percentage: 45.2
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 3
+    longest_loss_streak: 4
+  by_format:
+    1v1:
+      battles: 25
+      verified_battles: 25
+      wins: 10
+      losses: 14
+      draws: 1
+      unknown: 0
+      win_percentage: 40.0
+    2v2:
+      battles: 6
+      verified_battles: 6
+      wins: 4
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 66.7
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 9
+      verified_battles: 9
+      wins: 5
+      losses: 4
+      draws: 0
+      unknown: 0
+      win_percentage: 55.6
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - second-sight-apekz-vs-harlem
+  - bwelta-balentong-abra-vs-harlem
+  - down-n-south-harlem-vs-caliber
+  - 2-on-2-tanza-cavite-goriong-talas-redd-blot-vs-harlem-juan-lazy
+  - tectonics-harlem-vs-dhictah
+  - grain-assault-2-harlem-vs-badang
+  - ahon-2-day-1-harlem-vs-andy-g
+  - ahon-2-day-2-blkd-kahir-vs-harlem-juan-lazy
+  - grain-assault-3-harlem-juan-lazy-vs-akt-kamandag
+  - dos-por-dos-zoning-apoc-dhictah-vs-harlem-juan-lazy
+  - dos-por-dos-semis-melchrist-papew-vs-harlem-juan-lazy
+  - unibersikulo-shehyee-smugglaz-vs-harlem-juan-lazy
+  - 082-magnitude-ikaduha-harlem-vs-zero-hour
+  - unibersikulo-2-harlem-vs-juan-lazy
+  - ahon-5-day-1-harlem-juan-lazy-vs-mac-t-g-spot
+  - ahon-6-day-2-harlem-vs-plazma
+  - second-sight-4-harlem-vs-thike
+  - aspakan-5-frooz-vs-harlem
+  - unibersikulo-8-harlem-vs-romano
+  - ahon-11-day-2-harlem-vs-pareng-elbiz
+  - second-sight-9-harlem-vs-righteous1
+  - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+  - zoning-12-harlem-vs-zend-luke
+  - zoning-13-range-vs-harlem
+  - ahon-12-day-1-harlem-vs-mastafeat
+  - second-sight-10-harlem-vs-c-quence
+  - bwelta-balentong-9-harlem-vs-luxuria
+  - ahon-13-day-2-harlem-vs-j-blaque
+  - ahon-14-day-2-harlem-vs-sur-henyo
+  - ahon-15-day-2-harlem-vs-katana
+  - zoning-20-harlem-vs-goriong-talas
+  - ahon-16-day-1-pistolero-vs-harlem
+  - second-sight-15-day-1-harlem-vs-manda-baliw
+  opponents:
+  - abra
+  - akt
+  - andy-g
+  - apekz
+  - apoc
+  - badang
+  - blkd
+  - c-quence
+  - caliber
+  - cnine
+  - dhictah
+  - frooz
+  - g-spot
+  - goriong-talas
+  - j-blaque
+  - juan-lazy
+  - kahir
+  - kamandag
+  - katana
+  - luxuria
+  - mac-t
+  - manda-baliw
+  - mastafeat
+  - melchrist
+  - papew
+  - pareng-elbiz
+  - pistolero
+  - plazma
+  - range
+  - redd-blot
+  - righteous1
+  - romano
+  - shehyee
+  - slockone
+  - smugglaz
+  - sur-henyo
+  - thike
+  - zend-luke
+  - zero-hour
+  events:
+  - 082-magnitude-ikaduha
+  - 2-on-2-tanza-cavite
+  - ahon-11-day-2
+  - ahon-12-day-1
+  - ahon-13-day-2
+  - ahon-14-day-2
+  - ahon-15-day-2
+  - ahon-16-day-1
+  - ahon-2-day-1
+  - ahon-2-day-2
+  - ahon-5-day-1
+  - ahon-6-day-2
+  - aspakan-5
+  - bwelta-balentong
+  - bwelta-balentong-9
+  - dos-por-dos-semis
+  - dos-por-dos-zoning
+  - down-n-south
+  - grain-assault-2
+  - grain-assault-3
+  - second-sight
+  - second-sight-10
+  - second-sight-15-day-1
+  - second-sight-4
+  - second-sight-9
+  - tectonics
+  - unibersikulo
+  - unibersikulo-2
+  - unibersikulo-8
+  - zoning-12
+  - zoning-13
+  - zoning-20
+  head_to_head:
+    apekz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-apekz-vs-harlem
+    abra:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-abra-vs-harlem
+    caliber:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - down-n-south-harlem-vs-caliber
+    goriong-talas:
+      battles: 2
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - 2-on-2-tanza-cavite-goriong-talas-redd-blot-vs-harlem-juan-lazy
+      - zoning-20-harlem-vs-goriong-talas
+    redd-blot:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - 2-on-2-tanza-cavite-goriong-talas-redd-blot-vs-harlem-juan-lazy
+    dhictah:
+      battles: 2
+      wins: 2
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tectonics-harlem-vs-dhictah
+      - dos-por-dos-zoning-apoc-dhictah-vs-harlem-juan-lazy
+    badang:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-2-harlem-vs-badang
+    andy-g:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-2-day-1-harlem-vs-andy-g
+    blkd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-2-day-2-blkd-kahir-vs-harlem-juan-lazy
+    kahir:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-2-day-2-blkd-kahir-vs-harlem-juan-lazy
+    akt:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-3-harlem-juan-lazy-vs-akt-kamandag
+    kamandag:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-3-harlem-juan-lazy-vs-akt-kamandag
+    apoc:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - dos-por-dos-zoning-apoc-dhictah-vs-harlem-juan-lazy
+    melchrist:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - dos-por-dos-semis-melchrist-papew-vs-harlem-juan-lazy
+    papew:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - dos-por-dos-semis-melchrist-papew-vs-harlem-juan-lazy
+    shehyee:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-shehyee-smugglaz-vs-harlem-juan-lazy
+    smugglaz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-shehyee-smugglaz-vs-harlem-juan-lazy
+    zero-hour:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - 082-magnitude-ikaduha-harlem-vs-zero-hour
+    juan-lazy:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 1
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-2-harlem-vs-juan-lazy
+    mac-t:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-5-day-1-harlem-juan-lazy-vs-mac-t-g-spot
+    g-spot:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-5-day-1-harlem-juan-lazy-vs-mac-t-g-spot
+    plazma:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-6-day-2-harlem-vs-plazma
+    thike:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-4-harlem-vs-thike
+    frooz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-5-frooz-vs-harlem
+    romano:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-8-harlem-vs-romano
+    pareng-elbiz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-11-day-2-harlem-vs-pareng-elbiz
+    righteous1:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-9-harlem-vs-righteous1
+    luxuria:
+      battles: 2
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 1
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+      - bwelta-balentong-9-harlem-vs-luxuria
+    mastafeat:
+      battles: 2
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 1
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+      - ahon-12-day-1-harlem-vs-mastafeat
+    pistolero:
+      battles: 2
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 1
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+      - ahon-16-day-1-pistolero-vs-harlem
+    cnine:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+    slockone:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+    zend-luke:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-12-harlem-vs-zend-luke
+    range:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-13-range-vs-harlem
+    c-quence:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-10-harlem-vs-c-quence
+    j-blaque:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-2-harlem-vs-j-blaque
+    sur-henyo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-14-day-2-harlem-vs-sur-henyo
+    katana:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-15-day-2-harlem-vs-katana
+    manda-baliw:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-15-day-1-harlem-vs-manda-baliw
+  media:
+    total_views: 48398000
+    videos_with_views: 32
+    avg_duration_seconds: 1764
+    longest_battle_seconds: 3208

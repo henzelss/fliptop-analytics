@@ -1,0 +1,290 @@
+id: yuniko
+stage_name: Yuniko
+real_name: null
+division: Metro Manila
+hometown: Caloocan City
+reppin:
+- NJ Records
+- Alas Kwatro
+- Norte Suprema
+debut_date: '2019-03-22'
+year_joined: 2019
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/yuniko
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 15
+    verified_battles: 15
+    wins: 6
+    losses: 9
+    draws: 0
+    unknown: 0
+    win_percentage: 40.0
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 3
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 14
+      verified_battles: 14
+      wins: 6
+      losses: 8
+      draws: 0
+      unknown: 0
+      win_percentage: 42.9
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    tournament:
+      battles: 3
+      verified_battles: 3
+      wins: 1
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 33.3
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-manila-yuniko-vs-lil-weng
+  - second-sight-7-duma-vs-yuniko
+  - ahon-10-day-1-yuniko-vs-pen-pluma
+  - second-sight-8-m-zhayt-vs-yuniko
+  - bwelta-balentong-7-day-2-yuniko-vs-cnine
+  - ahon-11-day-2-yuniko-vs-k-ram
+  - ahon-12-day-1-gl-vs-yuniko
+  - unibersikulo-11-yuniko-vs-c-quence
+  - zoning-17-yuniko-vs-saint-ice
+  - unibersikulo-13-jdee-vs-yuniko
+  - zoning-21-zend-luke-vs-yuniko
+  - ahon-16-day-2-shaboy-vs-yuniko-vs-article-clipted-vs-crhyme-vs-jawz
+  - second-sight-15-day-1-g-clown-vs-yuniko
+  - zoning-22-poison-13-vs-yuniko
+  - ahon-17-day-2-slockone-vs-yuniko
+  opponents:
+  - article-clipted
+  - c-quence
+  - cnine
+  - crhyme
+  - duma
+  - g-clown
+  - gl
+  - jawz
+  - jdee
+  - k-ram
+  - lil-weng
+  - m-zhayt
+  - pen-pluma
+  - poison-13
+  - saint-ice
+  - shaboy
+  - slockone
+  - zend-luke
+  events:
+  - ahon-10-day-1
+  - ahon-11-day-2
+  - ahon-12-day-1
+  - ahon-16-day-2
+  - ahon-17-day-2
+  - bwelta-balentong-7-day-2
+  - second-sight-15-day-1
+  - second-sight-7
+  - second-sight-8
+  - unibersikulo-11
+  - unibersikulo-13
+  - won-minutes-manila
+  - zoning-17
+  - zoning-21
+  - zoning-22
+  head_to_head:
+    lil-weng:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-manila-yuniko-vs-lil-weng
+    duma:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-7-duma-vs-yuniko
+    pen-pluma:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-10-day-1-yuniko-vs-pen-pluma
+    m-zhayt:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-8-m-zhayt-vs-yuniko
+    cnine:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-7-day-2-yuniko-vs-cnine
+    k-ram:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-11-day-2-yuniko-vs-k-ram
+    gl:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-12-day-1-gl-vs-yuniko
+    c-quence:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-11-yuniko-vs-c-quence
+    saint-ice:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-17-yuniko-vs-saint-ice
+    jdee:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-13-jdee-vs-yuniko
+    zend-luke:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-21-zend-luke-vs-yuniko
+    shaboy:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-2-shaboy-vs-yuniko-vs-article-clipted-vs-crhyme-vs-jawz
+    article-clipted:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-2-shaboy-vs-yuniko-vs-article-clipted-vs-crhyme-vs-jawz
+    crhyme:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-2-shaboy-vs-yuniko-vs-article-clipted-vs-crhyme-vs-jawz
+    jawz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-2-shaboy-vs-yuniko-vs-article-clipted-vs-crhyme-vs-jawz
+    g-clown:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-15-day-1-g-clown-vs-yuniko
+    poison-13:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-22-poison-13-vs-yuniko
+    slockone:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-2-slockone-vs-yuniko
+  media:
+    total_views: 12109000
+    videos_with_views: 14
+    avg_duration_seconds: 2010
+    longest_battle_seconds: 3925

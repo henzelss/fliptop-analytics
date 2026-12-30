@@ -1,0 +1,51 @@
+id: hukuman
+name: Hukuman
+event_date: '2012-03-17'
+year: 2012
+location: Orani Covered Court, Orani Plaza, Orani, Bataan, Philippines
+division: null
+venue: Orani Covered Court, Orani Plaza, Orani, Bataan, Philippines
+tournament: Dos Por Dos 2012
+tournament_results: null
+participating_rappers:
+- 2khelle
+- abra
+- andy-g
+- asero
+- bassilyo
+- caliber
+- crazymix
+- frooz
+- goriong-talas
+- jaffie
+- japormz
+- jaytee
+- kahir
+- loonie
+- mocks-wun
+- pareng-elbiz
+- prosecutor-billy
+- redd-blot
+- rish
+- sayantipiko
+- shehyee
+- silencer
+- smugglaz
+- stielo
+- third-d
+- tipsy-d
+battle_ids:
+- hukuman-goriong-talas-red-blot-vs-crazymix-bassilyo
+- hukuman-loonie-abra-vs-tipsy-d-third-d
+- hukuman-shehyee-smugglaz-vs-stielo-jaytee
+- hukuman-frooz-pareng-elbiz-vs-supreme-flip
+- hukuman-prosecutor-billy-vs-andy-g
+- hukuman-sayantipiko-vs-2khelle
+- hukuman-mocks-wun-vs-caliber
+- hukuman-silencer-vs-asero
+- hukuman-jaffie-vs-rish
+- hukuman-kahir-vs-japormz
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

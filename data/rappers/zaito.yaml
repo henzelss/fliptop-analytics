@@ -1,0 +1,675 @@
+id: zaito
+stage_name: Zaito
+real_name: null
+division: Calabarzon
+hometown: Cavite
+reppin:
+- Uprising
+debut_date: '2010-05-15'
+year_joined: 2010
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/zaito
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 38
+    verified_battles: 32
+    wins: 9
+    losses: 23
+    draws: 0
+    unknown: 2
+    win_percentage: 28.1
+    current_win_streak: 0
+    current_loss_streak: 4
+    longest_win_streak: 2
+    longest_loss_streak: 7
+  by_format:
+    1v1:
+      battles: 31
+      verified_battles: 30
+      wins: 9
+      losses: 21
+      draws: 0
+      unknown: 1
+      win_percentage: 30.0
+    2v2:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    royal_rumble:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    tournament:
+      battles: 4
+      verified_battles: 4
+      wins: 1
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 25.0
+    exhibition:
+      battles: 4
+      verified_battles: 4
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - ahon-loonie-vs-zaito
+  - bwelta-balentong-zaito-vs-silencer
+  - down-n-south-abra-vs-zaito
+  - ahon-2-day-2-dello-vs-zaito
+  - dutdutan-xi-target-vs-zaito
+  - fliptop-ilocos-norte-zaito-vs-sayadd
+  - grain-assault-3-zaito-vs-daddie-joe-d
+  - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+  - dagitay-zaito-vs-pricetagg
+  - unibersikulo-zaito-vs-bassilyo
+  - kataga-zaito-vs-batang-rebelde
+  - ahon-4-day-2-badang-vs-zaito
+  - pakusganay-zaito-vs-antz
+  - tectonics-2-zaito-vs-charron
+  - ahon-5-day-1-smugglaz-vs-zaito
+  - unibersikulo-3-zaito-vs-pareng-elbiz
+  - ahon-6-day-1-zaito-vs-shernan
+  - aspakan-4-sinio-vs-zaito
+  - ahon-7-day-1-zaito-vs-lil-john
+  - pakusganay-3-zaito-andy-g-vs-maxford-snob
+  - ahon-8-day-1-zaito-vs-nikki
+  - gubat-7-zaito-vs-range
+  - unibersikulo-6-zaito-vs-flict-g
+  - ahon-9-day-1-zaito-vs-hazky
+  - zoning-2019-tipsy-d-vs-zaito
+  - bwelta-balentong-6-zaito-vs-thike
+  - ahon-10-day-1-zaito-vs-tweng
+  - the-fliptop-festival-day-2-zaito-vs-sak-maestro
+  - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+  - unibersikulo-10-zaito-vs-frooz
+  - ahon-12-day-2-mhot-vs-zaito
+  - second-sight-10-zaito-vs-luxuria
+  - ahon-13-day-1-zaito-vs-c-quence-vs-cnine-vs-prince-rhyme-vs-castillo
+  - second-sight-11-zaito-vs-j-king
+  - zoning-16-zaito-vs-jdee
+  - unibersikulo-13-zaito-vs-manda-baliw
+  - bwelta-balentong-13-zaito-vs-k-ram
+  - ahon-17-day-1-zaito-vs-jonas
+  opponents:
+  - abra
+  - akt
+  - antz
+  - arma
+  - badang
+  - bagsik
+  - bassilyo
+  - batang-rebelde
+  - c-quence
+  - castillo
+  - charron
+  - cnine
+  - daddie-joe-d
+  - damsa
+  - dello
+  - flict-g
+  - frooz
+  - hazky
+  - icaruz
+  - j-king
+  - jdee
+  - jonas
+  - k-ram
+  - kamandag
+  - lil-john
+  - loonie
+  - luxuria
+  - m-zhayt
+  - manda-baliw
+  - maxford
+  - mhot
+  - mizayld
+  - nikki
+  - pareng-elbiz
+  - pricetagg
+  - prince-rhyme
+  - range
+  - rapido
+  - sak-maestro
+  - sayadd
+  - sayantipiko
+  - shernan
+  - silencer
+  - sinio
+  - slockone
+  - smugglaz
+  - snob
+  - target
+  - thike
+  - third-d
+  - tipsy-d
+  - tweng
+  events:
+  - ahon
+  - ahon-10-day-1
+  - ahon-12-day-2
+  - ahon-13-day-1
+  - ahon-17-day-1
+  - ahon-2-day-2
+  - ahon-4-day-2
+  - ahon-5-day-1
+  - ahon-6-day-1
+  - ahon-7-day-1
+  - ahon-8-day-1
+  - ahon-9-day-1
+  - aspakan-4
+  - bwelta-balentong
+  - bwelta-balentong-13
+  - bwelta-balentong-6
+  - dagitay
+  - dos-por-dos-semis
+  - down-n-south
+  - dutdutan-xi
+  - fliptop-ilocos-norte
+  - grain-assault-3
+  - gubat-7
+  - kataga
+  - pakusganay
+  - pakusganay-3
+  - second-sight-10
+  - second-sight-11
+  - tectonics-2
+  - the-fliptop-festival-day-2
+  - unibersikulo
+  - unibersikulo-10
+  - unibersikulo-13
+  - unibersikulo-3
+  - unibersikulo-6
+  - zoning-16
+  - zoning-2019
+  head_to_head:
+    loonie:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-loonie-vs-zaito
+    silencer:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-zaito-vs-silencer
+    abra:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - down-n-south-abra-vs-zaito
+    dello:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-2-day-2-dello-vs-zaito
+    target:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - dutdutan-xi-target-vs-zaito
+    sayadd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - fliptop-ilocos-norte-zaito-vs-sayadd
+    daddie-joe-d:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-3-zaito-vs-daddie-joe-d
+    rapido:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    mizayld:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    icaruz:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    batang-rebelde:
+      battles: 2
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 1
+      win_percentage: 0.0
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+      - kataga-zaito-vs-batang-rebelde
+    akt:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    kamandag:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    tipsy-d:
+      battles: 2
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 1
+      win_percentage: 0.0
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+      - zoning-2019-tipsy-d-vs-zaito
+    third-d:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    sayantipiko:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+    pricetagg:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - dagitay-zaito-vs-pricetagg
+    bassilyo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-zaito-vs-bassilyo
+    badang:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-4-day-2-badang-vs-zaito
+    antz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-zaito-vs-antz
+    charron:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - tectonics-2-zaito-vs-charron
+    smugglaz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-5-day-1-smugglaz-vs-zaito
+    pareng-elbiz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-3-zaito-vs-pareng-elbiz
+    shernan:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-6-day-1-zaito-vs-shernan
+    sinio:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-4-sinio-vs-zaito
+    lil-john:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-7-day-1-zaito-vs-lil-john
+    maxford:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-3-zaito-andy-g-vs-maxford-snob
+    snob:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-3-zaito-andy-g-vs-maxford-snob
+    nikki:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-8-day-1-zaito-vs-nikki
+    range:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-7-zaito-vs-range
+    flict-g:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-6-zaito-vs-flict-g
+    hazky:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - ahon-9-day-1-zaito-vs-hazky
+    thike:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-6-zaito-vs-thike
+    tweng:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-10-day-1-zaito-vs-tweng
+    sak-maestro:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - the-fliptop-festival-day-2-zaito-vs-sak-maestro
+    damsa:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    slockone:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    m-zhayt:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    bagsik:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    arma:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - unibersikulo-10-zaito-damsa-slockone-vs-m-zhayt-bagsik-arma
+    frooz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-10-zaito-vs-frooz
+    mhot:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-12-day-2-mhot-vs-zaito
+    luxuria:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-10-zaito-vs-luxuria
+    c-quence:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-1-zaito-vs-c-quence-vs-cnine-vs-prince-rhyme-vs-castillo
+    cnine:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-1-zaito-vs-c-quence-vs-cnine-vs-prince-rhyme-vs-castillo
+    prince-rhyme:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-1-zaito-vs-c-quence-vs-cnine-vs-prince-rhyme-vs-castillo
+    castillo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-1-zaito-vs-c-quence-vs-cnine-vs-prince-rhyme-vs-castillo
+    j-king:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-11-zaito-vs-j-king
+    jdee:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-16-zaito-vs-jdee
+    manda-baliw:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-13-zaito-vs-manda-baliw
+    k-ram:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-13-zaito-vs-k-ram
+    jonas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-1-zaito-vs-jonas
+  media:
+    total_views: 256300000
+    videos_with_views: 36
+    avg_duration_seconds: 1555
+    longest_battle_seconds: 3070

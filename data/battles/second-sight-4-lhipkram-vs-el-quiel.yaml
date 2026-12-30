@@ -1,0 +1,38 @@
+id: second-sight-4-lhipkram-vs-el-quiel
+rapper_a: lhipkram
+rapper_b: el-quiel
+team_a:
+- lhipkram
+team_b:
+- el-quiel
+participants:
+- lhipkram
+- el-quiel
+event_id: second-sight-4
+event_name: Second Sight 4
+event_date: '2016-05-07'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: lhipkram
+loser: el-quiel
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: awb3QTd0wYM
+  url: https://www.youtube.com/watch?v=awb3QTd0wYM
+  title: FlipTop - Lhipkram vs El Quiel
+  published_at: null
+  view_count: 123000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1719
+  duration_formatted: '28:39'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=awb3QTd0wYM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

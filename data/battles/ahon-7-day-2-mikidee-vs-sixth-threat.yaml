@@ -1,0 +1,38 @@
+id: ahon-7-day-2-mikidee-vs-sixth-threat
+rapper_a: mikidee
+rapper_b: sixth-threat
+team_a:
+- mikidee
+team_b:
+- sixth-threat
+participants:
+- mikidee
+- sixth-threat
+event_id: ahon-7-day-2
+event_name: Ahon 7 (Day 2)
+event_date: '2016-12-17'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sixth-threat
+loser: mikidee
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: y8BKpG8mkHE
+  url: https://www.youtube.com/watch?v=y8BKpG8mkHE
+  title: FlipTop - Mikidee vs Sixth Threat
+  published_at: null
+  view_count: 686000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1438
+  duration_formatted: '23:58'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=y8BKpG8mkHE
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

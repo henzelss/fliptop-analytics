@@ -1,0 +1,338 @@
+id: j-blaque
+stage_name: J-Blaque
+real_name: null
+division: Visayas
+hometown: Lapu-Lapu City
+reppin:
+- C.A.L
+- 999 Squad
+- SSWB
+- 032 Souldierz
+- Rapollo
+debut_date: '2016-09-24'
+year_joined: 2016
+titles:
+- Isabuhay 2021 Champion
+source_urls:
+- https://www.fliptop.com.ph/emcees/j-blaque
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 21
+    verified_battles: 20
+    wins: 12
+    losses: 8
+    draws: 0
+    unknown: 1
+    win_percentage: 60.0
+    current_win_streak: 0
+    current_loss_streak: 3
+    longest_win_streak: 6
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 21
+      verified_battles: 20
+      wins: 12
+      losses: 8
+      draws: 0
+      unknown: 1
+      win_percentage: 60.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 5
+      verified_battles: 5
+      wins: 4
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 80.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - gubat-5-aelekz-vs-j-blaque
+  - gubat-6-j-blaque-vs-vampi
+  - gubat-7-j-blaque-vs-makii
+  - gubat-8-lhipkram-vs-j-blaque
+  - gubat-9-j-blaque-vs-martin
+  - ahon-10-day-2-j-blaque-vs-duma
+  - bwelta-balentong-8-j-blaque-vs-lil-strocks
+  - zoning-12-g-clown-vs-j-blaque
+  - unibersikulo-9-zend-luke-vs-j-blaque
+  - ahon-12-day-2-goriong-talas-vs-j-blaque
+  - gubat-10-m-zhayt-vs-j-blaque
+  - zoning-15-j-blaque-vs-marshall-bonifacio
+  - ahon-13-day-2-harlem-vs-j-blaque
+  - gubat-11-j-blaque-vs-range
+  - ahon-14-day-1-pistolero-vs-j-blaque
+  - gubat-14-j-blaque-vs-kregga
+  - rapollo-mindfields-2025-sinagtala-vs-1ce-water
+  - gubat-15-j-blaque-vs-vitrum
+  - bwelta-balentong-12-j-blaque-vs-slockone
+  - gubat-16-katana-vs-j-blaque
+  - bwelta-balentong-13-j-blaque-vs-sur-henyo
+  opponents:
+  - aelekz
+  - duma
+  - g-clown
+  - gl
+  - goriong-talas
+  - harlem
+  - katana
+  - kregga
+  - lhipkram
+  - lil-strocks
+  - m-zhayt
+  - makii
+  - marshall-bonifacio
+  - martin
+  - pistolero
+  - range
+  - slockone
+  - sur-henyo
+  - vampi
+  - vitrum
+  - zend-luke
+  events:
+  - ahon-10-day-2
+  - ahon-12-day-2
+  - ahon-13-day-2
+  - ahon-14-day-1
+  - bwelta-balentong-12
+  - bwelta-balentong-13
+  - bwelta-balentong-8
+  - gubat-10
+  - gubat-11
+  - gubat-14
+  - gubat-15
+  - gubat-16
+  - gubat-5
+  - gubat-6
+  - gubat-7
+  - gubat-8
+  - gubat-9
+  - rapollo-mindfields-2025
+  - unibersikulo-9
+  - zoning-12
+  - zoning-15
+  head_to_head:
+    aelekz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-5-aelekz-vs-j-blaque
+    vampi:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-6-j-blaque-vs-vampi
+    makii:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-7-j-blaque-vs-makii
+    lhipkram:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-8-lhipkram-vs-j-blaque
+    martin:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-9-j-blaque-vs-martin
+    duma:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-10-day-2-j-blaque-vs-duma
+    lil-strocks:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-8-j-blaque-vs-lil-strocks
+    g-clown:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-12-g-clown-vs-j-blaque
+    zend-luke:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-9-zend-luke-vs-j-blaque
+    goriong-talas:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-12-day-2-goriong-talas-vs-j-blaque
+    m-zhayt:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-10-m-zhayt-vs-j-blaque
+    marshall-bonifacio:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-15-j-blaque-vs-marshall-bonifacio
+    harlem:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-13-day-2-harlem-vs-j-blaque
+    range:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-11-j-blaque-vs-range
+    pistolero:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-14-day-1-pistolero-vs-j-blaque
+    kregga:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-14-j-blaque-vs-kregga
+    gl:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - rapollo-mindfields-2025-sinagtala-vs-1ce-water
+    vitrum:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-15-j-blaque-vs-vitrum
+    slockone:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-12-j-blaque-vs-slockone
+    katana:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-16-katana-vs-j-blaque
+    sur-henyo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-13-j-blaque-vs-sur-henyo
+  media:
+    total_views: 22532000
+    videos_with_views: 20
+    avg_duration_seconds: 1944
+    longest_battle_seconds: 3645
+previous_names: []
+alter_egos:
+- 1ce Water

@@ -1,0 +1,38 @@
+id: zoning-12-apoc-vs-poison-13
+rapper_a: apoc
+rapper_b: poison-13
+team_a:
+- apoc
+team_b:
+- poison-13
+participants:
+- apoc
+- poison-13
+event_id: zoning-12
+event_name: Zoning 12
+event_date: '2021-06-05'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: poison-13
+loser: apoc
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: mjd1uTBY9wA
+  url: https://www.youtube.com/watch?v=mjd1uTBY9wA
+  title: FlipTop - Apoc vs Poison13
+  published_at: null
+  view_count: 1400000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1530
+  duration_formatted: '25:30'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=mjd1uTBY9wA
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

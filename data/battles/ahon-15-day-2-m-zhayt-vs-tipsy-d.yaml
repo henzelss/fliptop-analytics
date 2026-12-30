@@ -1,0 +1,38 @@
+id: ahon-15-day-2-m-zhayt-vs-tipsy-d
+rapper_a: m-zhayt
+rapper_b: tipsy-d
+team_a:
+- m-zhayt
+team_b:
+- tipsy-d
+participants:
+- m-zhayt
+- tipsy-d
+event_id: ahon-15-day-2
+event_name: Ahon 15 (Day 2)
+event_date: '2024-12-21'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: tipsy-d
+loser: m-zhayt
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: spHgPSIKhyo
+  url: https://www.youtube.com/watch?v=spHgPSIKhyo
+  title: FlipTop - Tipsy D vs M Zhayt
+  published_at: null
+  view_count: 6400000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2938
+  duration_formatted: '48:58'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=spHgPSIKhyo
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

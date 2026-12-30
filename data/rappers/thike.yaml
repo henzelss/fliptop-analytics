@@ -1,0 +1,422 @@
+id: thike
+stage_name: Thike
+real_name: null
+division: Calabarzon
+hometown: Antipolo
+reppin:
+- No Mannas
+- RPN Records
+debut_date: '2012-09-08'
+year_joined: 2012
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/thike
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 25
+    verified_battles: 24
+    wins: 13
+    losses: 11
+    draws: 0
+    unknown: 0
+    win_percentage: 54.2
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 3
+    longest_loss_streak: 4
+  by_format:
+    1v1:
+      battles: 21
+      verified_battles: 21
+      wins: 13
+      losses: 8
+      draws: 0
+      unknown: 0
+      win_percentage: 61.9
+    2v2:
+      battles: 3
+      verified_battles: 3
+      wins: 0
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 3
+      verified_battles: 3
+      wins: 0
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - kataga-thike-vs-damsa
+  - ahon-4-day-2-thike-vs-sparo
+  - grain-assault-4-tipsy-d-third-d-vs-thike-g-clown
+  - tournament-semis-thike-vs-flip
+  - grain-assault-5-thike-vs-ejo
+  - gubat-thike-vs-makii
+  - kataga-2-thike-vs-icaruz
+  - zoning-quarter-finals-thike-vs-badang
+  - zoning-semifinals-shernan-m-zhayt-vs-thike-g-clown
+  - ahon-5-day-1-thike-vs-lil-john
+  - second-sight-3-blkd-vs-thike
+  - aspakan-3-thike-vs-akt
+  - ahon-6-day-2-thike-vs-dhictah
+  - second-sight-4-harlem-vs-thike
+  - bwelta-balentong-3-target-vs-thike
+  - ahon-7-day-1-dello-vs-thike
+  - kabanata-thike-hazky-vs-j-king-romano
+  - ahon-8-day-2-thike-vs-marshall-bonifacio
+  - zoning-2018-j-skeelz-vs-thike
+  - bwelta-balentong-6-zaito-vs-thike
+  - grain-assault-11-thike-vs-numerhus
+  - bwelta-balentong-8-thike-vs-pareng-elbiz
+  - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+  - ahon-12-day-2-frooz-vs-thike
+  - zoning-20-thike-vs-j-king
+  opponents:
+  - akt
+  - badang
+  - blkd
+  - c-quence
+  - damsa
+  - dello
+  - dhictah
+  - ejo
+  - flip
+  - frooz
+  - harlem
+  - icaruz
+  - j-king
+  - j-skeelz
+  - lil-john
+  - luxuria
+  - m-zhayt
+  - makii
+  - marshall-bonifacio
+  - numerhus
+  - pareng-elbiz
+  - pistolero
+  - romano
+  - shernan
+  - sparo
+  - target
+  - third-d
+  - tipsy-d
+  - zaito
+  events:
+  - ahon-12-day-2
+  - ahon-4-day-2
+  - ahon-5-day-1
+  - ahon-6-day-2
+  - ahon-7-day-1
+  - ahon-8-day-2
+  - aspakan-3
+  - bwelta-balentong-3
+  - bwelta-balentong-6
+  - bwelta-balentong-8
+  - grain-assault-11
+  - grain-assault-4
+  - grain-assault-5
+  - gubat
+  - kabanata
+  - kataga
+  - kataga-2
+  - second-sight-3
+  - second-sight-4
+  - tournament-semis
+  - zoning-12
+  - zoning-20
+  - zoning-2018
+  - zoning-quarter-finals
+  - zoning-semifinals
+  head_to_head:
+    damsa:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - kataga-thike-vs-damsa
+    sparo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-4-day-2-thike-vs-sparo
+    tipsy-d:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-4-tipsy-d-third-d-vs-thike-g-clown
+    third-d:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-4-tipsy-d-third-d-vs-thike-g-clown
+    flip:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-semis-thike-vs-flip
+    ejo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-5-thike-vs-ejo
+    makii:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-thike-vs-makii
+    icaruz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - kataga-2-thike-vs-icaruz
+    badang:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-quarter-finals-thike-vs-badang
+    shernan:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-semifinals-shernan-m-zhayt-vs-thike-g-clown
+    m-zhayt:
+      battles: 2
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-semifinals-shernan-m-zhayt-vs-thike-g-clown
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+    lil-john:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-5-day-1-thike-vs-lil-john
+    blkd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-3-blkd-vs-thike
+    akt:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-3-thike-vs-akt
+    dhictah:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-6-day-2-thike-vs-dhictah
+    harlem:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-4-harlem-vs-thike
+    target:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-3-target-vs-thike
+    dello:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-7-day-1-dello-vs-thike
+    j-king:
+      battles: 2
+      wins: 0
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - kabanata-thike-hazky-vs-j-king-romano
+      - zoning-20-thike-vs-j-king
+    romano:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - kabanata-thike-hazky-vs-j-king-romano
+    marshall-bonifacio:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-8-day-2-thike-vs-marshall-bonifacio
+    j-skeelz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-2018-j-skeelz-vs-thike
+    zaito:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-6-zaito-vs-thike
+    numerhus:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-11-thike-vs-numerhus
+    pareng-elbiz:
+      battles: 2
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-8-thike-vs-pareng-elbiz
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+    c-quence:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+    pistolero:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+    luxuria:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+    frooz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-12-day-2-frooz-vs-thike
+  media:
+    total_views: 24768000
+    videos_with_views: 24
+    avg_duration_seconds: 1581
+    longest_battle_seconds: 2955

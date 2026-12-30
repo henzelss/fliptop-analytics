@@ -1,0 +1,38 @@
+id: 082-magnitude-rudic-vs-malupet
+rapper_a: rudic
+rapper_b: malupet
+team_a:
+- rudic
+team_b:
+- malupet
+participants:
+- rudic
+- malupet
+event_id: 082-magnitude
+event_name: 082 Magnitude
+event_date: '2011-09-24'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: rudic
+loser: malupet
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: tQ-S86bN-g0
+  url: https://www.youtube.com/watch?v=tQ-S86bN-g0
+  title: FlipTop - Rudic vs Malupet
+  published_at: null
+  view_count: 82000
+  like_count: null
+  comment_count: null
+  duration_seconds: 685
+  duration_formatted: '11:25'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=tQ-S86bN-g0
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

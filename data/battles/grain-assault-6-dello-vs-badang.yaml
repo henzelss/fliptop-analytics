@@ -1,0 +1,38 @@
+id: grain-assault-6-dello-vs-badang
+rapper_a: dello
+rapper_b: badang
+team_a:
+- dello
+team_b:
+- badang
+participants:
+- dello
+- badang
+event_id: grain-assault-6
+event_name: Grain Assault 6
+event_date: '2015-02-07'
+battle_format: 1v1
+tournament: Isabuhay 2015
+tournament_round: null
+is_judged: true
+rounds: null
+winner: dello
+loser: badang
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 9OYcH1Om_0s
+  url: https://www.youtube.com/watch?v=9OYcH1Om_0s
+  title: FlipTop - Dello vs Badang @ Isabuhay 2015
+  published_at: '2015-04-18T21:53:04-07:00'
+  view_count: 10000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1529
+  duration_formatted: '25:29'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=9OYcH1Om_0s
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

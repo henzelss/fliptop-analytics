@@ -1,0 +1,230 @@
+id: illtimate
+stage_name: Illtimate
+real_name: null
+division: Central Luzon
+hometown: Mabalacat, Pampanga
+reppin:
+- Himself
+debut_date: '2019-03-22'
+year_joined: 2019
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/illtimate
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 11
+    verified_battles: 11
+    wins: 5
+    losses: 6
+    draws: 0
+    unknown: 0
+    win_percentage: 45.5
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 2
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 9
+      verified_battles: 9
+      wins: 4
+      losses: 5
+      draws: 0
+      unknown: 0
+      win_percentage: 44.4
+    2v2:
+      battles: 2
+      verified_battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 3
+      verified_battles: 3
+      wins: 1
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 33.3
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-manila-illtimate-vs-vitrum
+  - second-sight-8-illtimate-vs-c-quence
+  - ahon-11-day-2-illtimate-vs-luxuria
+  - second-sight-9-goriong-talas-vs-illtimate
+  - unibersikulo-9-illtimate-vs-duma
+  - unibersikulo-10-vitrum-illtimate-vs-arma-castillo
+  - ahon-12-day-2-illtimate-vs-onlison
+  - bwelta-balentong-9-jr-zero-vs-illtimate
+  - ahon-13-day-2-k-ram-slockone-vs-vitrum-illtimate
+  - second-sight-11-g-clown-vs-illtimate
+  - zoning-16-invictus-vs-illtimate
+  opponents:
+  - arma
+  - c-quence
+  - castillo
+  - duma
+  - g-clown
+  - goriong-talas
+  - invictus
+  - jr-zero
+  - k-ram
+  - luxuria
+  - onlison
+  - slockone
+  - vitrum
+  events:
+  - ahon-11-day-2
+  - ahon-12-day-2
+  - ahon-13-day-2
+  - bwelta-balentong-9
+  - second-sight-11
+  - second-sight-8
+  - second-sight-9
+  - unibersikulo-10
+  - unibersikulo-9
+  - won-minutes-manila
+  - zoning-16
+  head_to_head:
+    vitrum:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-manila-illtimate-vs-vitrum
+    c-quence:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-8-illtimate-vs-c-quence
+    luxuria:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-11-day-2-illtimate-vs-luxuria
+    goriong-talas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-9-goriong-talas-vs-illtimate
+    duma:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-9-illtimate-vs-duma
+    arma:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-10-vitrum-illtimate-vs-arma-castillo
+    castillo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-10-vitrum-illtimate-vs-arma-castillo
+    onlison:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-12-day-2-illtimate-vs-onlison
+    jr-zero:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-9-jr-zero-vs-illtimate
+    k-ram:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-2-k-ram-slockone-vs-vitrum-illtimate
+    slockone:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-2-k-ram-slockone-vs-vitrum-illtimate
+    g-clown:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-11-g-clown-vs-illtimate
+    invictus:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-16-invictus-vs-illtimate
+  media:
+    total_views: 4845000
+    videos_with_views: 11
+    avg_duration_seconds: 1726
+    longest_battle_seconds: 2394

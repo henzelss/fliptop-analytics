@@ -1,0 +1,38 @@
+id: won-minutes-cebu-arma-vs-renzaurus
+rapper_a: arma
+rapper_b: renzaurus
+team_a:
+- arma
+team_b:
+- renzaurus
+participants:
+- arma
+- renzaurus
+event_id: won-minutes-cebu
+event_name: Won Minutes (Cebu)
+event_date: '2019-04-12'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: arma
+loser: renzaurus
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: nBT9r21aMlw
+  url: https://www.youtube.com/watch?v=nBT9r21aMlw
+  title: FlipTop - Arma vs Renzaurus
+  published_at: null
+  view_count: 64000
+  like_count: null
+  comment_count: null
+  duration_seconds: 622
+  duration_formatted: '10:22'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=nBT9r21aMlw
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

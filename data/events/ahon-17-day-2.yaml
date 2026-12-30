@@ -1,0 +1,42 @@
+id: ahon-17-day-2
+name: Ahon 17 (Day 2)
+event_date: '2026-12-20'
+year: 2026
+location: Aseana City Event Grounds, Paranaque City, Metro Manila, Philippines
+division: null
+venue: Aseana City Event Grounds, Paranaque City, Metro Manila, Philippines
+tournament: Isabuhay 2026
+tournament_results: null
+participating_rappers:
+- 3rdy
+- article-clipted
+- blitzen
+- dave-denver
+- diddle
+- k-ram
+- keelan
+- loonie
+- m-zhayt
+- mastafeat
+- mhot
+- poison-13
+- sayadd
+- slockone
+- steven
+- sur-henyo
+- yuniko
+- zaki
+battle_ids:
+- ahon-17-day-2-loonie-vs-mhot
+- ahon-17-day-2-poison-13-vs-keelan
+- ahon-17-day-2-m-zhayt-vs-diddle
+- ahon-17-day-2-sayadd-vs-zaki
+- ahon-17-day-2-blitzen-vs-steven
+- ahon-17-day-2-sur-henyo-vs-mastafeat
+- ahon-17-day-2-slockone-vs-yuniko
+- ahon-17-day-2-k-ram-vs-3rdy
+- ahon-17-day-2-article-clipted-vs-dave-denver
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

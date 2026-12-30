@@ -1,0 +1,30 @@
+id: second-sight-6
+name: Second Sight 6
+event_date: '2018-03-16'
+year: 2018
+location: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+division: null
+venue: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+tournament: Isabuhay 2018
+tournament_results: null
+participating_rappers:
+- abra
+- batang-rebelde
+- batas
+- j-king
+- jonas
+- lhipkram
+- plazma
+- poison-13
+- sayadd
+- shehyee
+battle_ids:
+- second-sight-6-abra-vs-poison-13
+- second-sight-6-shehyee-vs-lhipkram
+- second-sight-6-batas-vs-jonas
+- second-sight-6-plazma-vs-batang-rebelde
+- second-sight-6-sayadd-vs-j-king
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

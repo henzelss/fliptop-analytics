@@ -1,0 +1,42 @@
+id: hukuman-shehyee-smugglaz-vs-stielo-jaytee
+rapper_a: Shehyee / Smugglaz
+rapper_b: Stielo / JayTee
+team_a: &id001
+- shehyee
+- smugglaz
+team_b: &id002
+- stielo
+- jaytee
+participants:
+- shehyee
+- smugglaz
+- stielo
+- jaytee
+event_id: hukuman
+event_name: Hukuman
+event_date: '2012-03-17'
+battle_format: 2v2
+tournament: Dos Por Dos 2012
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: z25KcOcbyNQ
+  url: https://www.youtube.com/watch?v=z25KcOcbyNQ
+  title: FlipTop - Shehyee/Smugglaz vs Stielo/JayTee @ Dos Por Dos Tournament
+  published_at: null
+  view_count: 6500000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1679
+  duration_formatted: '27:59'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=z25KcOcbyNQ
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

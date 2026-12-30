@@ -1,0 +1,145 @@
+id: redd-blot
+stage_name: Redd Blot
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2010-09-25'
+year_joined: 2010
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/videos/battle/2-on-2-tanza-cavite
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 4
+    verified_battles: 3
+    wins: 0
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 0.0
+    current_win_streak: 0
+    current_loss_streak: 3
+    longest_win_streak: 0
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 2
+      verified_battles: 2
+      wins: 0
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    2v2:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - down-n-south-goriong-talas-vs-redd-blot
+  - 2-on-2-tanza-cavite-goriong-talas-redd-blot-vs-harlem-juan-lazy
+  - grafilipinas-badang-vs-redd-blot
+  - hukuman-goriong-talas-red-blot-vs-crazymix-bassilyo
+  opponents:
+  - badang
+  - bassilyo
+  - crazymix
+  - goriong-talas
+  - harlem
+  - juan-lazy
+  events:
+  - 2-on-2-tanza-cavite
+  - down-n-south
+  - grafilipinas
+  - hukuman
+  head_to_head:
+    goriong-talas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - down-n-south-goriong-talas-vs-redd-blot
+    harlem:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - 2-on-2-tanza-cavite-goriong-talas-redd-blot-vs-harlem-juan-lazy
+    juan-lazy:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - 2-on-2-tanza-cavite-goriong-talas-redd-blot-vs-harlem-juan-lazy
+    badang:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grafilipinas-badang-vs-redd-blot
+    crazymix:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - hukuman-goriong-talas-red-blot-vs-crazymix-bassilyo
+    bassilyo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - hukuman-goriong-talas-red-blot-vs-crazymix-bassilyo
+  media:
+    total_views: 2925000
+    videos_with_views: 3
+    avg_duration_seconds: 1134
+    longest_battle_seconds: 1789

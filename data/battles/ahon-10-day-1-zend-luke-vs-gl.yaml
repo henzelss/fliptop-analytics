@@ -1,0 +1,38 @@
+id: ahon-10-day-1-zend-luke-vs-gl
+rapper_a: zend-luke
+rapper_b: gl
+team_a:
+- zend-luke
+team_b:
+- gl
+participants:
+- zend-luke
+- gl
+event_id: ahon-10-day-1
+event_name: Ahon 10 (Day 1)
+event_date: '2019-12-13'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: gl
+loser: zend-luke
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: IPw-r5LW30U
+  url: https://www.youtube.com/watch?v=IPw-r5LW30U
+  title: FlipTop - Zend Luke vs GL
+  published_at: null
+  view_count: 1400000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1403
+  duration_formatted: '23:23'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=IPw-r5LW30U
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

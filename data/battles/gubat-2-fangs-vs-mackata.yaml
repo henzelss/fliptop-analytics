@@ -1,0 +1,38 @@
+id: gubat-2-fangs-vs-mackata
+rapper_a: fangs
+rapper_b: mackata
+team_a:
+- fangs
+team_b:
+- mackata
+participants:
+- fangs
+- mackata
+event_id: gubat-2
+event_name: Gubat 2
+event_date: '2014-10-18'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: fangs
+loser: mackata
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 1xv3-I5Rmc4
+  url: https://www.youtube.com/watch?v=1xv3-I5Rmc4
+  title: FlipTop - Fangs vs Mackata
+  published_at: null
+  view_count: 235000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1038
+  duration_formatted: '17:18'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=1xv3-I5Rmc4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

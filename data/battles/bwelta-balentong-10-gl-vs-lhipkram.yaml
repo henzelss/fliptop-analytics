@@ -1,0 +1,38 @@
+id: bwelta-balentong-10-gl-vs-lhipkram
+rapper_a: gl
+rapper_b: lhipkram
+team_a:
+- gl
+team_b:
+- lhipkram
+participants:
+- gl
+- lhipkram
+event_id: bwelta-balentong-10
+event_name: Bwelta Balentong 10
+event_date: '2023-10-07'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: lhipkram
+loser: gl
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: YJsxEwgp-fc
+  url: https://www.youtube.com/watch?v=YJsxEwgp-fc
+  title: FlipTop - GL vs Lhipkram
+  published_at: null
+  view_count: 3400000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2266
+  duration_formatted: '37:46'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=YJsxEwgp-fc
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

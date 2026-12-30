@@ -1,0 +1,381 @@
+id: k-ram
+stage_name: K-Ram
+real_name: null
+division: Calabarzon
+hometown: Dasmarinas, Cavite
+reppin:
+- Chillionaire Clo.
+- Palifornia
+- 3GS
+- Urban Cali
+debut_date: '2019-03-22'
+year_joined: 2019
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/k-ram
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 24
+    verified_battles: 23
+    wins: 11
+    losses: 12
+    draws: 0
+    unknown: 0
+    win_percentage: 47.8
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 4
+    longest_loss_streak: 6
+  by_format:
+    1v1:
+      battles: 21
+      verified_battles: 21
+      wins: 10
+      losses: 11
+      draws: 0
+      unknown: 0
+      win_percentage: 47.6
+    2v2:
+      battles: 2
+      verified_battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 3
+      verified_battles: 3
+      wins: 1
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 33.3
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-manila-k-ram-vs-one-lie-ace
+  - unibersikulo-7-youngone-vs-k-ram
+  - bwelta-balentong-7-day-1-k-ram-vs-luxuria
+  - bwelta-balentong-7-day-2-k-ram-vs-vitrum
+  - ahon-11-day-2-yuniko-vs-k-ram
+  - second-sight-9-mastafeat-vs-k-ram
+  - zoning-12-c-quence-vs-k-ram
+  - zoning-13-k-ram-vs-jdee
+  - ahon-12-day-1-sirdeo-vs-k-ram
+  - zoning-14-cripli-vs-k-ram
+  - zoning-15-k-ram-vs-pen-pluma
+  - zoning-15-m-zhayt-manda-baliw-vs-k-ram-slockone
+  - ahon-13-day-2-k-ram-slockone-vs-vitrum-illtimate
+  - zoning-16-k-ram-vs-zaki
+  - gubat-12-day-1-nikki-vs-k-ram
+  - ahon-14-day-1-jonas-vs-k-ram
+  - ahon-15-day-1-cripli-towpher-vs-k-ram-slockone
+  - second-sight-14-k-ram-vs-kenzer
+  - unibersikulo-13-lhipkram-vs-k-ram
+  - ahon-16-day-2-k-ram-vs-empithri
+  - zoning-22-towpher-vs-k-ram
+  - write-off-way-2-day-2-k-ram-vs-blizzard
+  - bwelta-balentong-13-zaito-vs-k-ram
+  - ahon-17-day-2-k-ram-vs-3rdy
+  opponents:
+  - 3rdy
+  - blizzard
+  - c-quence
+  - cripli
+  - empithri
+  - illtimate
+  - jdee
+  - jonas
+  - kenzer
+  - lhipkram
+  - luxuria
+  - m-zhayt
+  - manda-baliw
+  - mastafeat
+  - nikki
+  - one-lie-ace
+  - pen-pluma
+  - sirdeo
+  - slockone
+  - towpher
+  - vitrum
+  - youngone
+  - yuniko
+  - zaito
+  - zaki
+  events:
+  - ahon-11-day-2
+  - ahon-12-day-1
+  - ahon-13-day-2
+  - ahon-14-day-1
+  - ahon-15-day-1
+  - ahon-16-day-2
+  - ahon-17-day-2
+  - bwelta-balentong-13
+  - bwelta-balentong-7-day-1
+  - bwelta-balentong-7-day-2
+  - gubat-12-day-1
+  - second-sight-14
+  - second-sight-9
+  - unibersikulo-13
+  - unibersikulo-7
+  - won-minutes-manila
+  - write-off-way-2-day-2
+  - zoning-12
+  - zoning-13
+  - zoning-14
+  - zoning-15
+  - zoning-16
+  - zoning-22
+  head_to_head:
+    one-lie-ace:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-manila-k-ram-vs-one-lie-ace
+    youngone:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-7-youngone-vs-k-ram
+    luxuria:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-7-day-1-k-ram-vs-luxuria
+    vitrum:
+      battles: 2
+      wins: 2
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-7-day-2-k-ram-vs-vitrum
+      - ahon-13-day-2-k-ram-slockone-vs-vitrum-illtimate
+    yuniko:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-11-day-2-yuniko-vs-k-ram
+    mastafeat:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-9-mastafeat-vs-k-ram
+    c-quence:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-12-c-quence-vs-k-ram
+    jdee:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-13-k-ram-vs-jdee
+    sirdeo:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-12-day-1-sirdeo-vs-k-ram
+    cripli:
+      battles: 2
+      wins: 0
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-14-cripli-vs-k-ram
+      - ahon-15-day-1-cripli-towpher-vs-k-ram-slockone
+    pen-pluma:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-15-k-ram-vs-pen-pluma
+    m-zhayt:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-15-m-zhayt-manda-baliw-vs-k-ram-slockone
+    manda-baliw:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-15-m-zhayt-manda-baliw-vs-k-ram-slockone
+    slockone:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-15-m-zhayt-manda-baliw-vs-k-ram-slockone
+    illtimate:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-13-day-2-k-ram-slockone-vs-vitrum-illtimate
+    zaki:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-16-k-ram-vs-zaki
+    nikki:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-12-day-1-nikki-vs-k-ram
+    jonas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-14-day-1-jonas-vs-k-ram
+    towpher:
+      battles: 2
+      wins: 0
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-15-day-1-cripli-towpher-vs-k-ram-slockone
+      - zoning-22-towpher-vs-k-ram
+    kenzer:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-14-k-ram-vs-kenzer
+    lhipkram:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-13-lhipkram-vs-k-ram
+    empithri:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-16-day-2-k-ram-vs-empithri
+    blizzard:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - write-off-way-2-day-2-k-ram-vs-blizzard
+    zaito:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-13-zaito-vs-k-ram
+    3rdy:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-17-day-2-k-ram-vs-3rdy
+  media:
+    total_views: 52829000
+    videos_with_views: 23
+    avg_duration_seconds: 1899
+    longest_battle_seconds: 2638

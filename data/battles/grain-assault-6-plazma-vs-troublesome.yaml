@@ -1,0 +1,38 @@
+id: grain-assault-6-plazma-vs-troublesome
+rapper_a: plazma
+rapper_b: troublesome
+team_a:
+- plazma
+team_b:
+- troublesome
+participants:
+- plazma
+- troublesome
+event_id: grain-assault-6
+event_name: Grain Assault 6
+event_date: '2015-02-07'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: plazma
+loser: troublesome
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: BvFp_-EBK_o
+  url: https://www.youtube.com/watch?v=BvFp_-EBK_o
+  title: FlipTop - Plazma vs Troublesome
+  published_at: null
+  view_count: 231000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1033
+  duration_formatted: '17:13'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=BvFp_-EBK_o
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

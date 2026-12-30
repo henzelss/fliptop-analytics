@@ -1,0 +1,38 @@
+id: pakusganay-2-nikki-vs-silent-effect
+rapper_a: nikki
+rapper_b: silent-effect
+team_a:
+- nikki
+team_b:
+- silent-effect
+participants:
+- nikki
+- silent-effect
+event_id: pakusganay-2
+event_name: Pakusganay 2
+event_date: '2016-07-16'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: nikki
+loser: silent-effect
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: vOuPV_syJGk
+  url: https://www.youtube.com/watch?v=vOuPV_syJGk
+  title: FlipTop - Nikki vs Silent Effect
+  published_at: null
+  view_count: 1700000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1767
+  duration_formatted: '29:27'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=vOuPV_syJGk
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

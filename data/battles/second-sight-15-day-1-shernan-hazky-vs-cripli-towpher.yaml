@@ -1,0 +1,42 @@
+id: second-sight-15-day-1-shernan-hazky-vs-cripli-towpher
+rapper_a: Shernan / Hazky
+rapper_b: CripLi / Towpher
+team_a: &id002
+- shernan
+- hazky
+team_b: &id001
+- cripli
+- towpher
+participants:
+- shernan
+- hazky
+- cripli
+- towpher
+event_id: second-sight-15-day-1
+event_name: Second Sight 15 (Day 1)
+event_date: '2026-04-25'
+battle_format: 2v2
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: OERJTazLFOk
+  url: https://www.youtube.com/watch?v=OERJTazLFOk
+  title: FlipTop - Shernan / Hazky vs CripLi / Towpher
+  published_at: '2026-05-04T04:26:17-07:00'
+  view_count: 3200000
+  like_count: null
+  comment_count: null
+  duration_seconds: 3291
+  duration_formatted: '54:51'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=OERJTazLFOk
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

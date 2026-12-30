@@ -1,0 +1,38 @@
+id: won-minutes-2023-visayas-kenzer-vs-chibi
+rapper_a: kenzer
+rapper_b: chibi
+team_a:
+- kenzer
+team_b:
+- chibi
+participants:
+- kenzer
+- chibi
+event_id: won-minutes-2023-visayas
+event_name: Won Minutes 2023 (Visayas)
+event_date: '2023-04-15'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: kenzer
+loser: chibi
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: i_Iu_G4l-iU
+  url: https://www.youtube.com/watch?v=i_Iu_G4l-iU
+  title: FlipTop - Kenzer vs Chibi | Won Minutes Visayas
+  published_at: null
+  view_count: 110000
+  like_count: null
+  comment_count: null
+  duration_seconds: 742
+  duration_formatted: '12:22'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=i_Iu_G4l-iU
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

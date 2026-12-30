@@ -1,0 +1,471 @@
+id: pareng-elbiz
+stage_name: Pareng Elbiz
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2012-03-17'
+year_joined: 2012
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 26
+    verified_battles: 25
+    wins: 16
+    losses: 9
+    draws: 0
+    unknown: 0
+    win_percentage: 64.0
+    current_win_streak: 1
+    current_loss_streak: 0
+    longest_win_streak: 7
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 18
+      verified_battles: 18
+      wins: 10
+      losses: 8
+      draws: 0
+      unknown: 0
+      win_percentage: 55.6
+    2v2:
+      battles: 7
+      verified_battles: 7
+      wins: 6
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 85.7
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 11
+      verified_battles: 11
+      wins: 7
+      losses: 4
+      draws: 0
+      unknown: 0
+      win_percentage: 63.6
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - hukuman-frooz-pareng-elbiz-vs-supreme-flip
+  - dos-por-dos-zoning-shehyee-smugglaz-vs-frooz-pareng-elbiz
+  - aspakan-pareng-elbiz-vs-jaffie
+  - ahon-4-day-2-pareng-elbiz-vs-dopee
+  - tournament-zoning-frooz-pareng-elbiz-vs-yelshawn-bogchick
+  - tournament-round-2-day-2-frooz-pareng-elbiz-vs-abra-apekz
+  - tournament-semis-frooz-pareng-elbiz-vs-icaruz-rapido
+  - unibersikulo-2-frooz-pareng-elbiz-vs-crazymix-bassilyo
+  - second-sight-2-pareng-elbiz-vs-aklas
+  - kataga-2-melchrist-vs-pareng-elbiz
+  - zoning-quarter-finals-pareng-elbiz-vs-lil-john
+  - ahon-5-day-1-pareng-elbiz-vs-andy-g
+  - unibersikulo-3-zaito-vs-pareng-elbiz
+  - ahon-6-day-2-pareng-elbiz-vs-badang
+  - second-sight-5-shernan-vs-pareng-elbiz
+  - second-sight-8-jonas-vs-pareng-elbiz
+  - bwelta-balentong-7-day-1-romano-vs-pareng-elbiz
+  - ahon-11-day-2-harlem-vs-pareng-elbiz
+  - bwelta-balentong-8-thike-vs-pareng-elbiz
+  - zoning-12-hazky-vs-pareng-elbiz
+  - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+  - ahon-12-day-1-pareng-elbiz-vs-luxuria
+  - zoning-14-pareng-elbiz-vs-zend-luke
+  - bwelta-balentong-9-poison-13-vs-pareng-elbiz
+  - ahon-13-day-1-pareng-elbiz-vs-asser
+  - pakusganay-7-frooz-pareng-elbiz-vs-mac-t-g-spot
+  opponents:
+  - abra
+  - aklas
+  - andy-g
+  - apekz
+  - asser
+  - badang
+  - bassilyo
+  - bogchick
+  - c-quence
+  - crazymix
+  - dopee
+  - frooz
+  - g-spot
+  - harlem
+  - hazky
+  - icaruz
+  - jaffie
+  - jonas
+  - lil-john
+  - luxuria
+  - m-zhayt
+  - mac-t
+  - melchrist
+  - pistolero
+  - poison-13
+  - rapido
+  - romano
+  - shehyee
+  - shernan
+  - smugglaz
+  - thike
+  - yelshawn
+  - zaito
+  - zend-luke
+  events:
+  - ahon-11-day-2
+  - ahon-12-day-1
+  - ahon-13-day-1
+  - ahon-4-day-2
+  - ahon-5-day-1
+  - ahon-6-day-2
+  - aspakan
+  - bwelta-balentong-7-day-1
+  - bwelta-balentong-8
+  - bwelta-balentong-9
+  - dos-por-dos-zoning
+  - hukuman
+  - kataga-2
+  - pakusganay-7
+  - second-sight-2
+  - second-sight-5
+  - second-sight-8
+  - tournament-round-2-day-2
+  - tournament-semis
+  - tournament-zoning
+  - unibersikulo-2
+  - unibersikulo-3
+  - zoning-12
+  - zoning-14
+  - zoning-quarter-finals
+  head_to_head:
+    frooz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - hukuman-frooz-pareng-elbiz-vs-supreme-flip
+    shehyee:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - dos-por-dos-zoning-shehyee-smugglaz-vs-frooz-pareng-elbiz
+    smugglaz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - dos-por-dos-zoning-shehyee-smugglaz-vs-frooz-pareng-elbiz
+    jaffie:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - aspakan-pareng-elbiz-vs-jaffie
+    dopee:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-4-day-2-pareng-elbiz-vs-dopee
+    bogchick:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-zoning-frooz-pareng-elbiz-vs-yelshawn-bogchick
+    yelshawn:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-zoning-frooz-pareng-elbiz-vs-yelshawn-bogchick
+    abra:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-round-2-day-2-frooz-pareng-elbiz-vs-abra-apekz
+    apekz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-round-2-day-2-frooz-pareng-elbiz-vs-abra-apekz
+    icaruz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-semis-frooz-pareng-elbiz-vs-icaruz-rapido
+    rapido:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-semis-frooz-pareng-elbiz-vs-icaruz-rapido
+    crazymix:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-2-frooz-pareng-elbiz-vs-crazymix-bassilyo
+    bassilyo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-2-frooz-pareng-elbiz-vs-crazymix-bassilyo
+    aklas:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-2-pareng-elbiz-vs-aklas
+    melchrist:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - kataga-2-melchrist-vs-pareng-elbiz
+    lil-john:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-quarter-finals-pareng-elbiz-vs-lil-john
+    andy-g:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-5-day-1-pareng-elbiz-vs-andy-g
+    zaito:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-3-zaito-vs-pareng-elbiz
+    badang:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-6-day-2-pareng-elbiz-vs-badang
+    shernan:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-5-shernan-vs-pareng-elbiz
+    jonas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-8-jonas-vs-pareng-elbiz
+    romano:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-7-day-1-romano-vs-pareng-elbiz
+    harlem:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-11-day-2-harlem-vs-pareng-elbiz
+    thike:
+      battles: 2
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-8-thike-vs-pareng-elbiz
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+    hazky:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-12-hazky-vs-pareng-elbiz
+    m-zhayt:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+    c-quence:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+    pistolero:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+    luxuria:
+      battles: 2
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+      - ahon-12-day-1-pareng-elbiz-vs-luxuria
+    zend-luke:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-14-pareng-elbiz-vs-zend-luke
+    poison-13:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-9-poison-13-vs-pareng-elbiz
+    asser:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-1-pareng-elbiz-vs-asser
+    mac-t:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-7-frooz-pareng-elbiz-vs-mac-t-g-spot
+    g-spot:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-7-frooz-pareng-elbiz-vs-mac-t-g-spot
+  media:
+    total_views: 44269000
+    videos_with_views: 24
+    avg_duration_seconds: 1695
+    longest_battle_seconds: 2461
+previous_names:
+- Elbiz

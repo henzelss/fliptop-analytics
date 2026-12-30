@@ -1,0 +1,38 @@
+id: ahon-11-day-1-goriong-talas-vs-batang-rebelde
+rapper_a: goriong-talas
+rapper_b: batang-rebelde
+team_a:
+- goriong-talas
+team_b:
+- batang-rebelde
+participants:
+- goriong-talas
+- batang-rebelde
+event_id: ahon-11-day-1
+event_name: Ahon 11 (Day 1)
+event_date: '2020-12-01'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: batang-rebelde
+loser: goriong-talas
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: KkhNR9Fj_qc
+  url: https://www.youtube.com/watch?v=KkhNR9Fj_qc
+  title: FlipTop - Goriong Talas vs Batang Rebelde
+  published_at: null
+  view_count: 400000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1807
+  duration_formatted: '30:07'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=KkhNR9Fj_qc
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

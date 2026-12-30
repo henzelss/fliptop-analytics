@@ -1,0 +1,41 @@
+id: ahon-15-day-1
+name: Ahon 15 (Day 1)
+event_date: '2024-12-20'
+year: 2024
+location: The Tent, Gatchalian Drive, Las Pinas City, Metro Manila, Philippines
+division: null
+venue: The Tent, Gatchalian Drive, Las Pinas City, Metro Manila, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- 3rdy
+- cripli
+- ej-power
+- frooz
+- k-ram
+- lhipkram
+- manda-baliw
+- meraj
+- pistolero
+- ruffian
+- saint-ice
+- sayadd
+- shehyee
+- shernan
+- slockone
+- tipsy-d
+- towpher
+- zaki
+battle_ids:
+- ahon-15-day-1-shehyee-vs-ej-power
+- ahon-15-day-1-tipsy-d-vs-frooz
+- ahon-15-day-1-shernan-vs-pistolero-2
+- ahon-15-day-1-lhipkram-vs-sayadd
+- ahon-15-day-1-cripli-towpher-vs-k-ram-slockone
+- ahon-15-day-1-manda-baliw-vs-meraj
+- ahon-15-day-1-ruffian-vs-saint-ice
+- ahon-15-day-1-zaki-vs-3rdy
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

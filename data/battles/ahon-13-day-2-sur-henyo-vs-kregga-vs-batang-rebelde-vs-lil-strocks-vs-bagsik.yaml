@@ -1,0 +1,44 @@
+id: ahon-13-day-2-sur-henyo-vs-kregga-vs-batang-rebelde-vs-lil-strocks-vs-bagsik
+rapper_a: Sur Henyo
+rapper_b: Kregga
+team_a: []
+team_b: []
+participants:
+- sur-henyo
+- kregga
+- batang-rebelde
+- lil-strocks
+- bagsik
+event_id: ahon-13-day-2
+event_name: Ahon 13 (Day 2)
+event_date: '2022-12-17'
+battle_format: royal_rumble
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sur-henyo
+loser:
+- kregga
+- batang-rebelde
+- lil-strocks
+- bagsik
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: k7RrIem98A4
+  url: https://www.youtube.com/watch?v=k7RrIem98A4
+  title: FlipTop - Sur Henyo vs Kregga vs Batang Rebelde vs LilStrocks vs Bagsik *ROYAL
+    RUMBLE*
+  published_at: null
+  view_count: 1100000
+  like_count: null
+  comment_count: null
+  duration_seconds: 3156
+  duration_formatted: '52:36'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=k7RrIem98A4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

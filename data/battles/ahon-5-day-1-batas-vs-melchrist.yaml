@@ -1,0 +1,38 @@
+id: ahon-5-day-1-batas-vs-melchrist
+rapper_a: batas
+rapper_b: melchrist
+team_a:
+- batas
+team_b:
+- melchrist
+participants:
+- batas
+- melchrist
+event_id: ahon-5-day-1
+event_name: Ahon 5 (Day 1)
+event_date: '2014-12-09'
+battle_format: 1v1
+tournament: Isabuhay 2014
+tournament_round: null
+is_judged: true
+rounds: null
+winner: batas
+loser: melchrist
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: E96ewuV_aL8
+  url: https://www.youtube.com/watch?v=E96ewuV_aL8
+  title: FlipTop - Batas vs Melchrist @ Isabuhay Finals 2
+  published_at: '2015-02-12T02:54:37-08:00'
+  view_count: 1300000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1576
+  duration_formatted: '26:16'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=E96ewuV_aL8
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

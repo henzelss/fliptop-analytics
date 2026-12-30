@@ -1,0 +1,38 @@
+id: gubat-tweng-vs-batang-x
+rapper_a: tweng
+rapper_b: batang-x
+team_a:
+- tweng
+team_b:
+- batang-x
+participants:
+- tweng
+- batang-x
+event_id: gubat
+event_name: Gubat
+event_date: '2014-04-25'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: batang-x
+loser: tweng
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: hhgbmSMzYak
+  url: https://www.youtube.com/watch?v=hhgbmSMzYak
+  title: FlipTop - Tweng vs Batang X
+  published_at: null
+  view_count: 423000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1497
+  duration_formatted: '24:57'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=hhgbmSMzYak
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

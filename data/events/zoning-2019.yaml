@@ -1,0 +1,36 @@
+id: zoning-2019
+name: Zoning 2019
+event_date: '2019-06-29'
+year: 2019
+location: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+division: null
+venue: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+tournament: Isabuhay 2019
+tournament_results: null
+participating_rappers:
+- apekz
+- asser
+- blkd
+- g-clown
+- invictus
+- lanzeta
+- lhipkram
+- lil-weng
+- numerhus
+- plazma
+- poison-13
+- sixth-threat
+- tipsy-d
+- zaito
+battle_ids:
+- zoning-2019-numerhus-vs-lil-weng
+- zoning-2019-plazma-vs-invictus
+- zoning-2019-lhipkram-vs-g-clown
+- zoning-2019-lanzeta-vs-sixth-threat
+- zoning-2019-apekz-vs-asser
+- zoning-2019-blkd-vs-poison-13
+- zoning-2019-tipsy-d-vs-zaito
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

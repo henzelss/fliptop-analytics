@@ -1,0 +1,49 @@
+id: ahon-10-day-2
+name: Ahon 10 (Day 2)
+event_date: '2019-12-14'
+year: 2019
+location: TIU Theater, Mezzanine, Makati Cinema Square, Makati City, Metro Manila,
+  Philippines
+division: null
+venue: TIU Theater, Mezzanine, Makati Cinema Square, Makati City, Metro Manila, Philippines
+tournament: Isabuhay 2019
+tournament_results: null
+participating_rappers:
+- apekz
+- apoc
+- blkd
+- cripli
+- damsa
+- duma
+- fukuda
+- j-blaque
+- j-king
+- jonas
+- lanzeta
+- lhipkram
+- m-zhayt
+- marshall-bonifacio
+- numerhus
+- pistolero
+- plazma
+- range
+- romano
+- shernan
+- sixth-threat
+- sur-henyo
+- towpher
+battle_ids:
+- ahon-10-day-2-sixth-threat-vs-apekz
+- ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+- ahon-10-day-2-jonas-vs-range
+- ahon-10-day-2-damsa-vs-numerhus
+- ahon-10-day-2-towpher-vs-marshall-bonifacio
+- ahon-10-day-2-lanzeta-vs-apoc
+- ahon-10-day-2-blkd-vs-fukuda
+- ahon-10-day-2-j-king-vs-cripli
+- ahon-10-day-2-sur-henyo-vs-plazma
+- ahon-10-day-2-j-blaque-vs-duma
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

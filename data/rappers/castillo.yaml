@@ -1,0 +1,255 @@
+id: castillo
+stage_name: Castillo
+real_name: null
+division: Visayas
+hometown: Iloilo City
+reppin:
+- 3GS
+- Panda Gang
+- Holla Gang
+debut_date: '2019-04-12'
+year_joined: 2019
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/castillo
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 12
+    verified_battles: 12
+    wins: 5
+    losses: 7
+    draws: 0
+    unknown: 0
+    win_percentage: 41.7
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 2
+    longest_loss_streak: 5
+  by_format:
+    1v1:
+      battles: 10
+      verified_battles: 10
+      wins: 5
+      losses: 5
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    2v2:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    royal_rumble:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    tournament:
+      battles: 3
+      verified_battles: 3
+      wins: 1
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 33.3
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-cebu-castillo-vs-jamhen-j
+  - won-minutes-cebu-2-castillo-vs-parz
+  - unibersikulo-10-vitrum-illtimate-vs-arma-castillo
+  - ahon-12-day-2-bagsik-vs-castillo
+  - gubat-10-cnine-vs-castillo
+  - bwelta-balentong-9-pistolero-vs-castillo
+  - ahon-13-day-1-zaito-vs-c-quence-vs-cnine-vs-prince-rhyme-vs-castillo
+  - second-sight-11-jdee-vs-castillo
+  - gubat-12-day-1-jonas-vs-castillo
+  - ahon-14-day-2-batang-rebelde-vs-castillo
+  - gubat-14-chris-ace-vs-castillo
+  - gubat-15-keelan-vs-castillo
+  opponents:
+  - bagsik
+  - batang-rebelde
+  - c-quence
+  - chris-ace
+  - cnine
+  - illtimate
+  - jamhen-j
+  - jdee
+  - jonas
+  - keelan
+  - parz
+  - pistolero
+  - prince-rhyme
+  - vitrum
+  - zaito
+  events:
+  - ahon-12-day-2
+  - ahon-13-day-1
+  - ahon-14-day-2
+  - bwelta-balentong-9
+  - gubat-10
+  - gubat-12-day-1
+  - gubat-14
+  - gubat-15
+  - second-sight-11
+  - unibersikulo-10
+  - won-minutes-cebu
+  - won-minutes-cebu-2
+  head_to_head:
+    jamhen-j:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-cebu-castillo-vs-jamhen-j
+    parz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-cebu-2-castillo-vs-parz
+    vitrum:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-10-vitrum-illtimate-vs-arma-castillo
+    illtimate:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-10-vitrum-illtimate-vs-arma-castillo
+    bagsik:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-12-day-2-bagsik-vs-castillo
+    cnine:
+      battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+      battle_ids:
+      - gubat-10-cnine-vs-castillo
+      - ahon-13-day-1-zaito-vs-c-quence-vs-cnine-vs-prince-rhyme-vs-castillo
+    pistolero:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-9-pistolero-vs-castillo
+    zaito:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-1-zaito-vs-c-quence-vs-cnine-vs-prince-rhyme-vs-castillo
+    c-quence:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-1-zaito-vs-c-quence-vs-cnine-vs-prince-rhyme-vs-castillo
+    prince-rhyme:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-1-zaito-vs-c-quence-vs-cnine-vs-prince-rhyme-vs-castillo
+    jdee:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-11-jdee-vs-castillo
+    jonas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-12-day-1-jonas-vs-castillo
+    batang-rebelde:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-14-day-2-batang-rebelde-vs-castillo
+    chris-ace:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-14-chris-ace-vs-castillo
+    keelan:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-15-keelan-vs-castillo
+  media:
+    total_views: 10260000
+    videos_with_views: 12
+    avg_duration_seconds: 2043
+    longest_battle_seconds: 3070

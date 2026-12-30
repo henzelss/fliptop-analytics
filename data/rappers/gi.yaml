@@ -1,0 +1,139 @@
+id: gi
+stage_name: GI
+real_name: null
+division: Visayas
+hometown: Guadalupe, Cebu
+reppin:
+- Pro-Rhymers
+- Rapollo
+debut_date: '2018-07-14'
+year_joined: 2018
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/gi
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 5
+    verified_battles: 5
+    wins: 1
+    losses: 4
+    draws: 0
+    unknown: 0
+    win_percentage: 20.0
+    current_win_streak: 0
+    current_loss_streak: 4
+    longest_win_streak: 1
+    longest_loss_streak: 4
+  by_format:
+    1v1:
+      battles: 5
+      verified_battles: 5
+      wins: 1
+      losses: 4
+      draws: 0
+      unknown: 0
+      win_percentage: 20.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - gubat-7-gi-vs-munchito
+  - gubat-8-chris-ace-vs-gi
+  - gubat-9-gi-vs-lil-strocks
+  - gubat-10-makii-vs-gi
+  - gubat-11-pen-pluma-vs-gi
+  opponents:
+  - chris-ace
+  - lil-strocks
+  - makii
+  - munchito
+  - pen-pluma
+  events:
+  - gubat-10
+  - gubat-11
+  - gubat-7
+  - gubat-8
+  - gubat-9
+  head_to_head:
+    munchito:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-7-gi-vs-munchito
+    chris-ace:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-8-chris-ace-vs-gi
+    lil-strocks:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-9-gi-vs-lil-strocks
+    makii:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-10-makii-vs-gi
+    pen-pluma:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-11-pen-pluma-vs-gi
+  media:
+    total_views: 5571000
+    videos_with_views: 5
+    avg_duration_seconds: 1781
+    longest_battle_seconds: 2227

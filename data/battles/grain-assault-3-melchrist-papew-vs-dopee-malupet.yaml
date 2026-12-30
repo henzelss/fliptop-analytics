@@ -1,0 +1,42 @@
+id: grain-assault-3-melchrist-papew-vs-dopee-malupet
+rapper_a: Melchrist / Papew
+rapper_b: Dopee / Malupet
+team_a: &id001
+- melchrist
+- papew
+team_b: &id002
+- dopee
+- malupet
+participants:
+- melchrist
+- papew
+- dopee
+- malupet
+event_id: grain-assault-3
+event_name: Grain Assault 3
+event_date: '2012-02-26'
+battle_format: 2v2
+tournament: Dos Por Dos 2012
+tournament_round: null
+is_judged: true
+rounds: null
+winner: *id001
+loser: *id002
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: lFmEdzjc6EA
+  url: https://www.youtube.com/watch?v=lFmEdzjc6EA
+  title: FlipTop - MelChrist/Papew vs Dopee/Malupet @ Dos Por Dos Tournament
+  published_at: null
+  view_count: 414000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1623
+  duration_formatted: '27:03'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=lFmEdzjc6EA
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

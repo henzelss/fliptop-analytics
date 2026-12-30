@@ -1,0 +1,112 @@
+id: j-lem
+stage_name: J-Lem
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2012-09-08'
+year_joined: 2012
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 3
+    verified_battles: 3
+    wins: 0
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 0.0
+    current_win_streak: 0
+    current_loss_streak: 3
+    longest_win_streak: 0
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 3
+      verified_battles: 3
+      wins: 0
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - kataga-g-clown-vs-j-lem
+  - tournament-zoning-aklas-vs-j-lem
+  - kataga-2-bogchick-vs-j-lem
+  opponents:
+  - aklas
+  - bogchick
+  - g-clown
+  events:
+  - kataga
+  - kataga-2
+  - tournament-zoning
+  head_to_head:
+    g-clown:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - kataga-g-clown-vs-j-lem
+    aklas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tournament-zoning-aklas-vs-j-lem
+    bogchick:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - kataga-2-bogchick-vs-j-lem
+  media:
+    total_views: 694000
+    videos_with_views: 2
+    avg_duration_seconds: 978
+    longest_battle_seconds: 1034

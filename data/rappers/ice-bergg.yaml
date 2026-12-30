@@ -1,0 +1,112 @@
+id: ice-bergg
+stage_name: Ice Bergg
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2014-10-18'
+year_joined: 2014
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 3
+    verified_battles: 3
+    wins: 0
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 0.0
+    current_win_streak: 0
+    current_loss_streak: 3
+    longest_win_streak: 0
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 3
+      verified_battles: 3
+      wins: 0
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - gubat-2-sak-maestro-vs-ice-bergg
+  - gubat-3-sincity-vs-ice-bergg
+  - gubat-4-nikki-vs-ice-bergg
+  opponents:
+  - nikki
+  - sak-maestro
+  - sincity
+  events:
+  - gubat-2
+  - gubat-3
+  - gubat-4
+  head_to_head:
+    sak-maestro:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-2-sak-maestro-vs-ice-bergg
+    sincity:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-3-sincity-vs-ice-bergg
+    nikki:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-4-nikki-vs-ice-bergg
+  media:
+    total_views: 2716000
+    videos_with_views: 3
+    avg_duration_seconds: 1587
+    longest_battle_seconds: 1910

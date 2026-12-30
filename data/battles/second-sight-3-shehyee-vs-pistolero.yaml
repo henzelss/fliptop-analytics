@@ -1,0 +1,38 @@
+id: second-sight-3-shehyee-vs-pistolero
+rapper_a: shehyee
+rapper_b: pistolero
+team_a:
+- shehyee
+team_b:
+- pistolero
+participants:
+- shehyee
+- pistolero
+event_id: second-sight-3
+event_name: Second Sight 3
+event_date: '2015-03-13'
+battle_format: 1v1
+tournament: Isabuhay 2015
+tournament_round: null
+is_judged: true
+rounds: null
+winner: pistolero
+loser: shehyee
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: fzJ2qunagog
+  url: https://www.youtube.com/watch?v=fzJ2qunagog
+  title: FlipTop - Shehyee vs Pistolero @ Isabuhay 2015
+  published_at: '2018-12-30T02:33:38-08:00'
+  view_count: 2400000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2528
+  duration_formatted: '42:08'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=fzJ2qunagog
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

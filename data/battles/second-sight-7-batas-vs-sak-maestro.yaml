@@ -1,0 +1,38 @@
+id: second-sight-7-batas-vs-sak-maestro
+rapper_a: batas
+rapper_b: sak-maestro
+team_a:
+- batas
+team_b:
+- sak-maestro
+participants:
+- batas
+- sak-maestro
+event_id: second-sight-7
+event_name: Second Sight 7
+event_date: '2019-04-27'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sak-maestro
+loser: batas
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: EfaNugB3A9o
+  url: https://www.youtube.com/watch?v=EfaNugB3A9o
+  title: FlipTop - Batas vs Sak Maestro
+  published_at: '2019-06-22T03:48:21-07:00'
+  view_count: 8200000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1993
+  duration_formatted: '33:13'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=EfaNugB3A9o
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

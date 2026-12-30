@@ -1,0 +1,373 @@
+id: aklas
+stage_name: Aklas
+real_name: null
+division: Metro Manila
+hometown: Las Pinas, Iloilo
+reppin:
+- Mulat Krew
+- Batch 1
+- S.O.S
+debut_date: '2010-09-25'
+year_joined: 2010
+titles:
+- Isabuhay 2013 Champion
+source_urls:
+- https://www.fliptop.com.ph/emcees/aklas
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 22
+    verified_battles: 19
+    wins: 13
+    losses: 6
+    draws: 0
+    unknown: 0
+    win_percentage: 68.4
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 5
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 16
+      verified_battles: 16
+      wins: 11
+      losses: 5
+      draws: 0
+      unknown: 0
+      win_percentage: 68.8
+    2v2:
+      battles: 3
+      verified_battles: 3
+      wins: 2
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 66.7
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 8
+      verified_battles: 8
+      wins: 5
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 62.5
+    exhibition:
+      battles: 3
+      verified_battles: 3
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - down-n-south-aklas-vs-kahir
+  - gapo-de-gulat-aklas-vs-lirikal
+  - ahon-2-day-2-damsa-flict-g-vs-aklas-sayadd
+  - gapo-de-gulat-2-prosecutor-billy-vs-aklas
+  - fliptop-ilocos-norte-goriong-talas-vs-aklas
+  - grain-assault-3-aklas-sayadd-vs-maxford-g-spot
+  - dos-por-dos-zoning-aklas-sayadd-vs-melchrist-papew
+  - different-ways-2-aklas-vs-silent-effect
+  - different-ways-2-aklas-vs-zero-hour
+  - dos-por-dos-semis-apekz-vs-aklas
+  - ahon-4-day-1-pricetagg-vs-aklas
+  - tournament-zoning-aklas-vs-j-lem
+  - tournament-round-2-day-1-aklas-vs-jade-wunn
+  - tournament-semis-aklas-vs-sinio
+  - unibersikulo-2-aklas-vs-blkd
+  - grain-assault-5-aklas-vs-akt
+  - grain-assault-5-aklas-vs-batang-rebelde
+  - second-sight-2-pareng-elbiz-vs-aklas
+  - gubat-2-aklas-vs-tweng
+  - ahon-5-day-2-loonie-vs-aklas
+  - ahon-6-day-2-abra-vs-aklas
+  - gubat-4-aklas-vs-asser
+  opponents:
+  - abra
+  - akt
+  - apekz
+  - asser
+  - batang-rebelde
+  - blkd
+  - damsa
+  - flict-g
+  - g-spot
+  - goriong-talas
+  - j-lem
+  - jade-wunn
+  - kahir
+  - lirikal
+  - loonie
+  - maxford
+  - melchrist
+  - papew
+  - pareng-elbiz
+  - pricetagg
+  - prosecutor-billy
+  - silent-effect
+  - sinio
+  - tweng
+  - zero-hour
+  events:
+  - ahon-2-day-2
+  - ahon-4-day-1
+  - ahon-5-day-2
+  - ahon-6-day-2
+  - different-ways-2
+  - dos-por-dos-semis
+  - dos-por-dos-zoning
+  - down-n-south
+  - fliptop-ilocos-norte
+  - gapo-de-gulat
+  - gapo-de-gulat-2
+  - grain-assault-3
+  - grain-assault-5
+  - gubat-2
+  - gubat-4
+  - second-sight-2
+  - tournament-round-2-day-1
+  - tournament-semis
+  - tournament-zoning
+  - unibersikulo-2
+  head_to_head:
+    kahir:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - down-n-south-aklas-vs-kahir
+    lirikal:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gapo-de-gulat-aklas-vs-lirikal
+    damsa:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-2-day-2-damsa-flict-g-vs-aklas-sayadd
+    flict-g:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-2-day-2-damsa-flict-g-vs-aklas-sayadd
+    prosecutor-billy:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gapo-de-gulat-2-prosecutor-billy-vs-aklas
+    goriong-talas:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - fliptop-ilocos-norte-goriong-talas-vs-aklas
+    maxford:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-3-aklas-sayadd-vs-maxford-g-spot
+    g-spot:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-3-aklas-sayadd-vs-maxford-g-spot
+    melchrist:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - dos-por-dos-zoning-aklas-sayadd-vs-melchrist-papew
+    papew:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - dos-por-dos-zoning-aklas-sayadd-vs-melchrist-papew
+    silent-effect:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - different-ways-2-aklas-vs-silent-effect
+    zero-hour:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - different-ways-2-aklas-vs-zero-hour
+    apekz:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - dos-por-dos-semis-apekz-vs-aklas
+    pricetagg:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-4-day-1-pricetagg-vs-aklas
+    j-lem:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-zoning-aklas-vs-j-lem
+    jade-wunn:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-round-2-day-1-aklas-vs-jade-wunn
+    sinio:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-semis-aklas-vs-sinio
+    blkd:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-2-aklas-vs-blkd
+    akt:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - grain-assault-5-aklas-vs-akt
+    batang-rebelde:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-5-aklas-vs-batang-rebelde
+    pareng-elbiz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-2-pareng-elbiz-vs-aklas
+    tweng:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-2-aklas-vs-tweng
+    loonie:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-5-day-2-loonie-vs-aklas
+    abra:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-6-day-2-abra-vs-aklas
+    asser:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-4-aklas-vs-asser
+  media:
+    total_views: 106358000
+    videos_with_views: 20
+    avg_duration_seconds: 1412
+    longest_battle_seconds: 2562

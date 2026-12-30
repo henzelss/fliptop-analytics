@@ -1,0 +1,38 @@
+id: won-minutes-manila-lemi-vs-c-quence
+rapper_a: lemi
+rapper_b: c-quence
+team_a:
+- lemi
+team_b:
+- c-quence
+participants:
+- lemi
+- c-quence
+event_id: won-minutes-manila
+event_name: Won Minutes (Manila)
+event_date: '2019-03-22'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: c-quence
+loser: lemi
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: Wh30oebR_MQ
+  url: https://www.youtube.com/watch?v=Wh30oebR_MQ
+  title: FlipTop - Lemi vs C-Quence
+  published_at: null
+  view_count: 142000
+  like_count: null
+  comment_count: null
+  duration_seconds: 660
+  duration_formatted: '11:00'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=Wh30oebR_MQ
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

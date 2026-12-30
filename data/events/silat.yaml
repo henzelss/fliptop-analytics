@@ -1,0 +1,37 @@
+id: silat
+name: Silat
+event_date: '2011-04-09'
+year: 2011
+location: ' B-Side, The Collective, Makati City, Philippines'
+division: null
+venue: ' B-Side, The Collective, Makati City, Philippines'
+tournament: null
+tournament_results: null
+participating_rappers:
+- aaron-g
+- cleave-heckler
+- double-dice
+- fuego
+- josh-g
+- kris-delano
+- libs
+- mc-stiff
+- one3d
+- plazma
+- prot-g
+- sincity
+- tactmatic
+- zain-azrai
+battle_ids:
+- silat-prot-g-vs-tactmatic
+- silat-plazma-vs-double-dice
+- silat-libs-vs-mc-stiff
+- silat-sincity-vs-prot-g
+- silat-cleave-heckler-vs-aaron-g
+- silat-one3d-vs-kris-delano
+- silat-zain-azrai-vs-fuego
+- silat-josh-g-vs-mc-stiff
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

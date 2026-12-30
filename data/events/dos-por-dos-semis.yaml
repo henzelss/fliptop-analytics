@@ -1,0 +1,39 @@
+id: dos-por-dos-semis
+name: Dos Por Dos Semis
+event_date: '2012-07-06'
+year: 2012
+location: B-Side, The Collective, Malugay Street, Makati City, Metro Manila, Philippines
+division: null
+venue: B-Side, The Collective, Malugay Street, Makati City, Metro Manila, Philippines
+tournament: Dos Por Dos 2012
+tournament_results: null
+participating_rappers:
+- abra
+- aklas
+- akt
+- apekz
+- batang-rebelde
+- harlem
+- icaruz
+- juan-lazy
+- kamandag
+- loonie
+- melchrist
+- mizayld
+- papew
+- rapido
+- sayantipiko
+- shehyee
+- smugglaz
+- third-d
+- tipsy-d
+- zaito
+battle_ids:
+- dos-por-dos-semis-calabarzon-division-vs-central-luzon-division
+- dos-por-dos-semis-melchrist-papew-vs-harlem-juan-lazy
+- dos-por-dos-semis-loonie-abra-vs-shehyee-smugglaz
+- dos-por-dos-semis-apekz-vs-aklas
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

@@ -1,0 +1,27 @@
+id: zoning-10
+name: Zoning 10
+event_date: '2020-07-03'
+year: 2020
+location: Quarantine Battle
+division: null
+venue: Quarantine Battle
+tournament: null
+tournament_results: null
+participating_rappers:
+- akt
+- batang-rebelde
+- duma
+- goriong-talas
+- jdee
+- numerhus
+- sirdeo
+- slockone
+battle_ids:
+- zoning-10-goriong-talas-vs-numerhus
+- zoning-10-sirdeo-vs-slockone
+- zoning-10-batang-rebelde-vs-akt
+- zoning-10-duma-vs-jdee
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

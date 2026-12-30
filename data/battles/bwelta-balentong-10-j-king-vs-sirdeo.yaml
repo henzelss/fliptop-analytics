@@ -1,0 +1,38 @@
+id: bwelta-balentong-10-j-king-vs-sirdeo
+rapper_a: j-king
+rapper_b: sirdeo
+team_a:
+- j-king
+team_b:
+- sirdeo
+participants:
+- j-king
+- sirdeo
+event_id: bwelta-balentong-10
+event_name: Bwelta Balentong 10
+event_date: '2023-10-07'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sirdeo
+loser: j-king
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: BY4g5_Idhv4
+  url: https://www.youtube.com/watch?v=BY4g5_Idhv4
+  title: FlipTop - J-King vs SirDeo
+  published_at: null
+  view_count: 1100000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1994
+  duration_formatted: '33:14'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=BY4g5_Idhv4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

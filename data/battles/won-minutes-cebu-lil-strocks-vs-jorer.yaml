@@ -1,0 +1,38 @@
+id: won-minutes-cebu-lil-strocks-vs-jorer
+rapper_a: lil-strocks
+rapper_b: jorer
+team_a:
+- lil-strocks
+team_b:
+- jorer
+participants:
+- lil-strocks
+- jorer
+event_id: won-minutes-cebu
+event_name: Won Minutes (Cebu)
+event_date: '2019-04-12'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: lil-strocks
+loser: jorer
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: PI47hp869MM
+  url: https://www.youtube.com/watch?v=PI47hp869MM
+  title: FlipTop - Lil Strocks vs Jorer
+  published_at: null
+  view_count: 151000
+  like_count: null
+  comment_count: null
+  duration_seconds: 885
+  duration_formatted: '14:45'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=PI47hp869MM
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

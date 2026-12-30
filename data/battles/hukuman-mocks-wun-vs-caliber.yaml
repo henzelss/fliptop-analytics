@@ -1,0 +1,38 @@
+id: hukuman-mocks-wun-vs-caliber
+rapper_a: mocks-wun
+rapper_b: caliber
+team_a:
+- mocks-wun
+team_b:
+- caliber
+participants:
+- mocks-wun
+- caliber
+event_id: hukuman
+event_name: Hukuman
+event_date: '2012-03-17'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: mocks-wun
+loser: caliber
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: h2ZuWPg8iZg
+  url: https://www.youtube.com/watch?v=h2ZuWPg8iZg
+  title: FlipTop - Mocks Wun vs Caliber
+  published_at: null
+  view_count: 240000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1100
+  duration_formatted: '18:20'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=h2ZuWPg8iZg
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

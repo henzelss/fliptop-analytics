@@ -1,0 +1,38 @@
+id: ahon-7-day-1-shehyee-vs-sinio
+rapper_a: shehyee
+rapper_b: sinio
+team_a:
+- shehyee
+team_b:
+- sinio
+participants:
+- shehyee
+- sinio
+event_id: ahon-7-day-1
+event_name: Ahon 7 (Day 1)
+event_date: '2016-12-16'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: sinio
+loser: shehyee
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: yg1W-LdDb_I
+  url: https://www.youtube.com/watch?v=yg1W-LdDb_I
+  title: FlipTop - Shehyee vs Sinio
+  published_at: null
+  view_count: 58000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2610
+  duration_formatted: '43:30'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=yg1W-LdDb_I
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

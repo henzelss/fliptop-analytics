@@ -1,0 +1,42 @@
+id: zoning-21
+name: Zoning 21
+event_date: '2025-10-25'
+year: 2025
+location: Matchpoint Sports Bar, Mandaluyong City, Metro Manila, Philippines
+division: null
+venue: Matchpoint Sports Bar, Mandaluyong City, Metro Manila, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- atoms
+- aubrey
+- bagsik
+- batang-rebelde
+- blzr
+- caspher
+- class-g
+- cygnus
+- dave-denver
+- jawz
+- karisma
+- pamoso
+- plaridhel
+- plazma
+- sensei
+- shehyee
+- yuniko
+- zend-luke
+battle_ids:
+- zoning-21-deadpan-vs-miasonin
+- zoning-21-zend-luke-vs-yuniko
+- zoning-21-plazma-vs-plaridhel
+- zoning-21-jawz-vs-dave-denver
+- zoning-21-caspher-vs-sensei
+- zoning-21-pamoso-vs-blzr
+- zoning-21-aubrey-vs-karisma
+- zoning-21-atoms-vs-class-g
+- zoning-21-bagsik-vs-cygnus
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

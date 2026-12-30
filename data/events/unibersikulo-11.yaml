@@ -1,0 +1,36 @@
+id: unibersikulo-11
+name: Unibersikulo 11
+event_date: '2022-10-15'
+year: 2022
+location: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+division: null
+venue: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+tournament: Isabuhay 2022
+tournament_results: null
+participating_rappers:
+- asser
+- bagsik
+- c-quence
+- cripli
+- gl
+- goriong-talas
+- luxuria
+- manda-baliw
+- pistolero
+- plazma
+- poison-13
+- sayadd
+- yuniko
+- zend-luke
+battle_ids:
+- unibersikulo-11-pistolero-vs-goriong-talas
+- unibersikulo-11-poison-13-vs-luxuria
+- unibersikulo-11-sayadd-vs-gl
+- unibersikulo-11-plazma-vs-zend-luke
+- unibersikulo-11-asser-vs-cripli
+- unibersikulo-11-yuniko-vs-c-quence
+- unibersikulo-11-bagsik-vs-manda-baliw
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

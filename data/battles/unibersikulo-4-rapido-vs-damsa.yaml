@@ -1,0 +1,38 @@
+id: unibersikulo-4-rapido-vs-damsa
+rapper_a: rapido
+rapper_b: damsa
+team_a:
+- rapido
+team_b:
+- damsa
+participants:
+- rapido
+- damsa
+event_id: unibersikulo-4
+event_name: Unibersikulo 4
+event_date: '2016-10-29'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: damsa
+loser: rapido
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: DtqYEwOxa20
+  url: https://www.youtube.com/watch?v=DtqYEwOxa20
+  title: FlipTop - Rapido vs Damsa
+  published_at: null
+  view_count: 1400000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1438
+  duration_formatted: '23:58'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=DtqYEwOxa20
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

@@ -1,0 +1,149 @@
+id: asero
+stage_name: Asero
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2010-10-29'
+year_joined: 2010
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/videos/battle/tournament-zoning
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 6
+    verified_battles: 6
+    wins: 2
+    losses: 4
+    draws: 0
+    unknown: 0
+    win_percentage: 33.3
+    current_win_streak: 1
+    current_loss_streak: 0
+    longest_win_streak: 1
+    longest_loss_streak: 4
+  by_format:
+    1v1:
+      battles: 6
+      verified_battles: 6
+      wins: 2
+      losses: 4
+      draws: 0
+      unknown: 0
+      win_percentage: 33.3
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - gapo-de-gulat-daddy-joe-d-vs-asero
+  - ahon-2-day-2-asero-vs-melchrist
+  - hukuman-silencer-vs-asero
+  - aspakan-righteous1-vs-asero
+  - tournament-zoning-flict-g-vs-asero
+  - aspakan-2-asero-vs-jaffie
+  opponents:
+  - daddy-joe-d
+  - flict-g
+  - jaffie
+  - melchrist
+  - righteous1
+  - silencer
+  events:
+  - ahon-2-day-2
+  - aspakan
+  - aspakan-2
+  - gapo-de-gulat
+  - hukuman
+  - tournament-zoning
+  head_to_head:
+    daddy-joe-d:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gapo-de-gulat-daddy-joe-d-vs-asero
+    melchrist:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-2-day-2-asero-vs-melchrist
+    silencer:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - hukuman-silencer-vs-asero
+    righteous1:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-righteous1-vs-asero
+    flict-g:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - tournament-zoning-flict-g-vs-asero
+    jaffie:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - aspakan-2-asero-vs-jaffie
+  media:
+    total_views: 1636666
+    videos_with_views: 6
+    avg_duration_seconds: 900
+    longest_battle_seconds: 1015

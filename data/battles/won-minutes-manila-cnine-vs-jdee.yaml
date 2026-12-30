@@ -1,0 +1,38 @@
+id: won-minutes-manila-cnine-vs-jdee
+rapper_a: cnine
+rapper_b: jdee
+team_a:
+- cnine
+team_b:
+- jdee
+participants:
+- cnine
+- jdee
+event_id: won-minutes-manila
+event_name: Won Minutes (Manila)
+event_date: '2019-03-22'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: cnine
+loser: jdee
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: sx2QZLRCSs4
+  url: https://www.youtube.com/watch?v=sx2QZLRCSs4
+  title: FlipTop - CNine vs JDee
+  published_at: null
+  view_count: 132000
+  like_count: null
+  comment_count: null
+  duration_seconds: 793
+  duration_formatted: '13:13'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=sx2QZLRCSs4
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

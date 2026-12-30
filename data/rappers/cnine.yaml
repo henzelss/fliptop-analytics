@@ -1,0 +1,330 @@
+id: cnine
+stage_name: CNine
+real_name: null
+division: Central Luzon
+hometown: Malolos, Bulacan
+reppin:
+- 3GS
+- BFPRO
+- Himagsikan
+debut_date: '2019-03-22'
+year_joined: 2019
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/cnine
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 18
+    verified_battles: 17
+    wins: 11
+    losses: 6
+    draws: 0
+    unknown: 1
+    win_percentage: 64.7
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 4
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 16
+      verified_battles: 16
+      wins: 10
+      losses: 6
+      draws: 0
+      unknown: 0
+      win_percentage: 62.5
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 1
+      verified_battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+    tournament:
+      battles: 2
+      verified_battles: 2
+      wins: 0
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - won-minutes-manila-cnine-vs-jdee
+  - unibersikulo-8-cnine-vs-mastafeat
+  - bwelta-balentong-7-day-2-yuniko-vs-cnine
+  - ahon-11-day-1-jonas-vs-cnine
+  - second-sight-9-g-clown-vs-cnine
+  - zoning-11-cnine-vs-plaridhel
+  - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+  - unibersikulo-9-cnine-vs-bagsik
+  - zoning-13-jr-zero-vs-cnine
+  - ahon-12-day-2-cnine-vs-c-quence
+  - gubat-10-cnine-vs-castillo
+  - bwelta-balentong-9-damsa-vs-cnine
+  - ahon-13-day-1-zaito-vs-c-quence-vs-cnine-vs-prince-rhyme-vs-castillo
+  - second-sight-11-slockone-vs-cnine
+  - zoning-16-cnine-vs-manda-baliw
+  - ahon-14-day-1-cnine-vs-karisma
+  - zoning-19-cnine-vs-cygnus
+  - zoning-20-cnine-vs-3rdy
+  opponents:
+  - 3rdy
+  - bagsik
+  - c-quence
+  - castillo
+  - cygnus
+  - damsa
+  - g-clown
+  - harlem
+  - jdee
+  - jonas
+  - jr-zero
+  - karisma
+  - luxuria
+  - manda-baliw
+  - mastafeat
+  - pistolero
+  - plaridhel
+  - prince-rhyme
+  - slockone
+  - yuniko
+  - zaito
+  events:
+  - ahon-11-day-1
+  - ahon-12-day-2
+  - ahon-13-day-1
+  - ahon-14-day-1
+  - bwelta-balentong-7-day-2
+  - bwelta-balentong-9
+  - gubat-10
+  - second-sight-11
+  - second-sight-9
+  - unibersikulo-8
+  - unibersikulo-9
+  - won-minutes-manila
+  - zoning-11
+  - zoning-12
+  - zoning-13
+  - zoning-16
+  - zoning-19
+  - zoning-20
+  head_to_head:
+    jdee:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - won-minutes-manila-cnine-vs-jdee
+    mastafeat:
+      battles: 2
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-8-cnine-vs-mastafeat
+      - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+    yuniko:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-7-day-2-yuniko-vs-cnine
+    jonas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-11-day-1-jonas-vs-cnine
+    g-clown:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-9-g-clown-vs-cnine
+    plaridhel:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-11-cnine-vs-plaridhel
+    harlem:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+    luxuria:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+    pistolero:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+    slockone:
+      battles: 2
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 1
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+      - second-sight-11-slockone-vs-cnine
+    bagsik:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-9-cnine-vs-bagsik
+    jr-zero:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-13-jr-zero-vs-cnine
+    c-quence:
+      battles: 2
+      wins: 2
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-12-day-2-cnine-vs-c-quence
+      - ahon-13-day-1-zaito-vs-c-quence-vs-cnine-vs-prince-rhyme-vs-castillo
+    castillo:
+      battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+      battle_ids:
+      - gubat-10-cnine-vs-castillo
+      - ahon-13-day-1-zaito-vs-c-quence-vs-cnine-vs-prince-rhyme-vs-castillo
+    damsa:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-9-damsa-vs-cnine
+    zaito:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-13-day-1-zaito-vs-c-quence-vs-cnine-vs-prince-rhyme-vs-castillo
+    prince-rhyme:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-13-day-1-zaito-vs-c-quence-vs-cnine-vs-prince-rhyme-vs-castillo
+    manda-baliw:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-16-cnine-vs-manda-baliw
+    karisma:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-14-day-1-cnine-vs-karisma
+    cygnus:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-19-cnine-vs-cygnus
+    3rdy:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-20-cnine-vs-3rdy
+  media:
+    total_views: 13655000
+    videos_with_views: 18
+    avg_duration_seconds: 1803
+    longest_battle_seconds: 3070

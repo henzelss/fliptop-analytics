@@ -1,0 +1,615 @@
+id: pistolero
+stage_name: Pistolero
+real_name: null
+division: Metro Manila
+hometown: Tondo
+reppin:
+- Tondo Tribe
+- 3GS
+- Hush Musik
+debut_date: '2014-04-11'
+year_joined: 2014
+titles:
+- Isabuhay 2022 Champion
+source_urls:
+- https://www.fliptop.com.ph/emcees/pistolero
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 42
+    verified_battles: 38
+    wins: 25
+    losses: 13
+    draws: 0
+    unknown: 1
+    win_percentage: 65.8
+    current_win_streak: 1
+    current_loss_streak: 0
+    longest_win_streak: 7
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 37
+      verified_battles: 37
+      wins: 25
+      losses: 12
+      draws: 0
+      unknown: 0
+      win_percentage: 67.6
+    2v2:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 12
+      verified_battles: 12
+      wins: 8
+      losses: 4
+      draws: 0
+      unknown: 0
+      win_percentage: 66.7
+    exhibition:
+      battles: 3
+      verified_battles: 3
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - second-sight-2-shernan-vs-pistolero
+  - aspakan-2-m-zhayt-vs-pistolero
+  - zoning-semifinals-damsa-vs-pistolero
+  - ahon-5-day-1-pistolero-vs-kregga
+  - second-sight-3-shehyee-vs-pistolero
+  - bwelta-balentong-2-pistolero-vs-romano
+  - 082-magnitude-3-pistolero-vs-nikki
+  - ahon-6-day-2-pistolero-vs-andy-g
+  - grain-assault-7-pistolero-vs-j-king
+  - second-sight-4-sayadd-vs-pistolero
+  - unibersikulo-4-melchrist-vs-pistolero
+  - ahon-7-day-2-pistolero-vs-range
+  - unibersikulo-5-pricetagg-kris-delano-vs-pistolero-prince-rhyme
+  - zoning-b-batang-rebelde-vs-pistolero
+  - ahon-8-day-2-pistolero-vs-lanzeta
+  - pakusganay-4-pistolero-vs-aelekz
+  - bwelta-balentong-5-plazma-vs-pistolero
+  - unibersikulo-6-abra-vs-pistolero
+  - ahon-9-day-2-shehyee-vs-pistolero
+  - second-sight-7-pistolero-vs-luxuria
+  - unibersikulo-7-pistolero-vs-emar-industriya
+  - ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+  - the-fliptop-festival-day-1-pistolero-vs-fukuda
+  - ahon-11-day-1-batas-vs-pistolero
+  - zoning-11-hazky-vs-pistolero
+  - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+  - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+  - ahon-12-day-1-pistolero-vs-marshall-bonifacio
+  - zoning-14-pistolero-vs-plaridhel
+  - bwelta-balentong-9-pistolero-vs-castillo
+  - unibersikulo-11-pistolero-vs-goriong-talas
+  - ahon-13-day-2-pistolero-vs-luxuria
+  - second-sight-11-pistolero-luxuria-vs-mastafeat-hearty
+  - gubat-12-day-2-pistolero-vs-zend-luke
+  - ahon-14-day-1-pistolero-vs-j-blaque
+  - gubat-14-pistolero-vs-frooz
+  - ahon-15-day-1-shernan-vs-pistolero-2
+  - bwelta-balentong-12-pistolero-vs-invictus
+  - ahon-16-day-1-pistolero-vs-harlem
+  - write-off-way-2-day-1-pistolero-vs-jabo
+  - bwelta-balentong-13-pistolero-vs-saint-ice
+  - ahon-17-day-1-pistolero-vs-ban
+  opponents:
+  - abra
+  - aelekz
+  - andy-g
+  - ban
+  - batang-rebelde
+  - batas
+  - c-quence
+  - castillo
+  - cnine
+  - damsa
+  - emar-industriya
+  - frooz
+  - fukuda
+  - goriong-talas
+  - harlem
+  - hazky
+  - hearty
+  - invictus
+  - j-blaque
+  - j-king
+  - jabo
+  - kregga
+  - kris-delano
+  - lanzeta
+  - lhipkram
+  - luxuria
+  - m-zhayt
+  - marshall-bonifacio
+  - mastafeat
+  - melchrist
+  - nikki
+  - pareng-elbiz
+  - plaridhel
+  - plazma
+  - pricetagg
+  - range
+  - romano
+  - saint-ice
+  - sayadd
+  - shehyee
+  - shernan
+  - slockone
+  - thike
+  - zend-luke
+  events:
+  - 082-magnitude-3
+  - ahon-10-day-2
+  - ahon-11-day-1
+  - ahon-12-day-1
+  - ahon-13-day-2
+  - ahon-14-day-1
+  - ahon-15-day-1
+  - ahon-16-day-1
+  - ahon-17-day-1
+  - ahon-5-day-1
+  - ahon-6-day-2
+  - ahon-7-day-2
+  - ahon-8-day-2
+  - ahon-9-day-2
+  - aspakan-2
+  - bwelta-balentong-12
+  - bwelta-balentong-13
+  - bwelta-balentong-2
+  - bwelta-balentong-5
+  - bwelta-balentong-9
+  - grain-assault-7
+  - gubat-12-day-2
+  - gubat-14
+  - pakusganay-4
+  - second-sight-11
+  - second-sight-2
+  - second-sight-3
+  - second-sight-4
+  - second-sight-7
+  - the-fliptop-festival-day-1
+  - unibersikulo-11
+  - unibersikulo-4
+  - unibersikulo-5
+  - unibersikulo-6
+  - unibersikulo-7
+  - write-off-way-2-day-1
+  - zoning-11
+  - zoning-12
+  - zoning-14
+  - zoning-b
+  - zoning-semifinals
+  head_to_head:
+    shernan:
+      battles: 3
+      wins: 2
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-2-shernan-vs-pistolero
+      - ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+      - ahon-15-day-1-shernan-vs-pistolero-2
+    m-zhayt:
+      battles: 3
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-2-m-zhayt-vs-pistolero
+      - ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+    damsa:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-semifinals-damsa-vs-pistolero
+    kregga:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-5-day-1-pistolero-vs-kregga
+    shehyee:
+      battles: 2
+      wins: 1
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+      battle_ids:
+      - second-sight-3-shehyee-vs-pistolero
+      - ahon-9-day-2-shehyee-vs-pistolero
+    romano:
+      battles: 2
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-2-pistolero-vs-romano
+      - ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+    nikki:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - 082-magnitude-3-pistolero-vs-nikki
+    andy-g:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-6-day-2-pistolero-vs-andy-g
+    j-king:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-7-pistolero-vs-j-king
+    sayadd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-4-sayadd-vs-pistolero
+    melchrist:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-4-melchrist-vs-pistolero
+    range:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-7-day-2-pistolero-vs-range
+    pricetagg:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-5-pricetagg-kris-delano-vs-pistolero-prince-rhyme
+    kris-delano:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-5-pricetagg-kris-delano-vs-pistolero-prince-rhyme
+    batang-rebelde:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-b-batang-rebelde-vs-pistolero
+    lanzeta:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-8-day-2-pistolero-vs-lanzeta
+    aelekz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-4-pistolero-vs-aelekz
+    plazma:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-5-plazma-vs-pistolero
+    abra:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-6-abra-vs-pistolero
+    luxuria:
+      battles: 4
+      wins: 2
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-7-pistolero-vs-luxuria
+      - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+      - ahon-13-day-2-pistolero-vs-luxuria
+    emar-industriya:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-7-pistolero-vs-emar-industriya
+    lhipkram:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-10-day-2-shernan-vs-m-zhayt-vs-pistolero-vs-lhipkram-vs-romano
+    fukuda:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - the-fliptop-festival-day-1-pistolero-vs-fukuda
+    batas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-11-day-1-batas-vs-pistolero
+    hazky:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-11-hazky-vs-pistolero
+    harlem:
+      battles: 2
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+      - ahon-16-day-1-pistolero-vs-harlem
+    mastafeat:
+      battles: 2
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+      - second-sight-11-pistolero-luxuria-vs-mastafeat-hearty
+    cnine:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+    slockone:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 1
+      win_percentage: null
+      battle_ids:
+      - zoning-12-harlem-luxuria-mastafeat-vs-pistolero-cnine-slockone
+    thike:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+    c-quence:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+    pareng-elbiz:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - zoning-12-m-zhayt-thike-c-quence-vs-pistolero-pareng-elbiz-luxuria
+    marshall-bonifacio:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-12-day-1-pistolero-vs-marshall-bonifacio
+    plaridhel:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-14-pistolero-vs-plaridhel
+    castillo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-9-pistolero-vs-castillo
+    goriong-talas:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-11-pistolero-vs-goriong-talas
+    hearty:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - second-sight-11-pistolero-luxuria-vs-mastafeat-hearty
+    zend-luke:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-12-day-2-pistolero-vs-zend-luke
+    j-blaque:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-14-day-1-pistolero-vs-j-blaque
+    frooz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-14-pistolero-vs-frooz
+    invictus:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-12-pistolero-vs-invictus
+    jabo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - write-off-way-2-day-1-pistolero-vs-jabo
+    saint-ice:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-13-pistolero-vs-saint-ice
+    ban:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-17-day-1-pistolero-vs-ban
+  media:
+    total_views: 74356000
+    videos_with_views: 40
+    avg_duration_seconds: 1860
+    longest_battle_seconds: 3248

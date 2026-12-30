@@ -1,0 +1,54 @@
+id: ahon-12-day-1
+name: Ahon 12 (Day 1)
+event_date: '2021-12-01'
+year: 2021
+location: Quarantine Battle
+division: null
+venue: Quarantine Battle
+tournament: null
+tournament_results: null
+participating_rappers:
+- akt
+- apoc
+- batang-rebelde
+- damsa
+- don-pao
+- fukuda
+- gl
+- harlem
+- hazky
+- jdee
+- jr-zero
+- k-ram
+- kregga
+- lanzeta
+- luxuria
+- marshall-bonifacio
+- mastafeat
+- pareng-elbiz
+- pistolero
+- plazma
+- poison-13
+- range
+- sirdeo
+- yuniko
+- zaki
+- zend-luke
+battle_ids:
+- ahon-12-day-1-apoc-vs-zend-luke
+- ahon-12-day-1-gl-vs-yuniko
+- ahon-12-day-1-poison-13-vs-akt
+- ahon-12-day-1-jdee-vs-jr-zero
+- ahon-12-day-1-don-pao-vs-zaki
+- ahon-12-day-1-harlem-vs-mastafeat
+- ahon-12-day-1-lanzeta-vs-damsa
+- ahon-12-day-1-plazma-vs-fukuda
+- ahon-12-day-1-pareng-elbiz-vs-luxuria
+- ahon-12-day-1-kregga-vs-batang-rebelde
+- ahon-12-day-1-pistolero-vs-marshall-bonifacio
+- ahon-12-day-1-sirdeo-vs-k-ram
+- ahon-12-day-1-range-vs-hazky
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

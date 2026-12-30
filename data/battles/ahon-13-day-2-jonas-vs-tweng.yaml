@@ -1,0 +1,38 @@
+id: ahon-13-day-2-jonas-vs-tweng
+rapper_a: jonas
+rapper_b: tweng
+team_a:
+- jonas
+team_b:
+- tweng
+participants:
+- jonas
+- tweng
+event_id: ahon-13-day-2
+event_name: Ahon 13 (Day 2)
+event_date: '2022-12-17'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: jonas
+loser: tweng
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: r82YacsQJJg
+  url: https://www.youtube.com/watch?v=r82YacsQJJg
+  title: FlipTop - Jonas vs Tweng
+  published_at: null
+  view_count: 1900000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1849
+  duration_formatted: '30:49'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=r82YacsQJJg
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

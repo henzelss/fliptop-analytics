@@ -1,0 +1,278 @@
+id: smugglaz
+stage_name: Smugglaz
+real_name: null
+division: Metro Manila
+hometown: Tondo
+reppin:
+- Shockra
+- VBM
+- Hiphop22
+- SPR
+debut_date: '2010-09-25'
+year_joined: 2010
+titles:
+- Dos Por Dos 2012 Champion
+source_urls:
+- https://www.fliptop.com.ph/emcees/smugglaz
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 13
+    verified_battles: 12
+    wins: 10
+    losses: 2
+    draws: 0
+    unknown: 0
+    win_percentage: 83.3
+    current_win_streak: 2
+    current_loss_streak: 0
+    longest_win_streak: 8
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 8
+      verified_battles: 8
+      wins: 6
+      losses: 2
+      draws: 0
+      unknown: 0
+      win_percentage: 75.0
+    2v2:
+      battles: 4
+      verified_battles: 4
+      wins: 4
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 5
+      verified_battles: 5
+      wins: 4
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 80.0
+    exhibition:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - down-n-south-damsa-vs-smugglaz
+  - zoning-smugglaz-vs-caliber
+  - bara-ko-barako-smugglaz-vs-apekz
+  - hukuman-shehyee-smugglaz-vs-stielo-jaytee
+  - dos-por-dos-zoning-shehyee-smugglaz-vs-frooz-pareng-elbiz
+  - dos-por-dos-semis-loonie-abra-vs-shehyee-smugglaz
+  - unibersikulo-shehyee-smugglaz-vs-harlem-juan-lazy
+  - ahon-5-day-1-smugglaz-vs-zaito
+  - ahon-6-day-1-smugglaz-vs-apoc
+  - kataga-3-smugglaz-vs-m-zhayt
+  - bwelta-balentong-3-smugglaz-vs-rapido
+  - ahon-7-day-1-smugglaz-vs-g-clown
+  - ahon-14-day-1-smugglaz-vs-charron
+  opponents:
+  - abra
+  - apekz
+  - apoc
+  - caliber
+  - charron
+  - damsa
+  - frooz
+  - g-clown
+  - harlem
+  - jaytee
+  - juan-lazy
+  - loonie
+  - m-zhayt
+  - pareng-elbiz
+  - rapido
+  - stielo
+  - zaito
+  events:
+  - ahon-14-day-1
+  - ahon-5-day-1
+  - ahon-6-day-1
+  - ahon-7-day-1
+  - bara-ko-barako
+  - bwelta-balentong-3
+  - dos-por-dos-semis
+  - dos-por-dos-zoning
+  - down-n-south
+  - hukuman
+  - kataga-3
+  - unibersikulo
+  - zoning
+  head_to_head:
+    damsa:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - down-n-south-damsa-vs-smugglaz
+    caliber:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-smugglaz-vs-caliber
+    apekz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bara-ko-barako-smugglaz-vs-apekz
+    stielo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - hukuman-shehyee-smugglaz-vs-stielo-jaytee
+    jaytee:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - hukuman-shehyee-smugglaz-vs-stielo-jaytee
+    frooz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - dos-por-dos-zoning-shehyee-smugglaz-vs-frooz-pareng-elbiz
+    pareng-elbiz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - dos-por-dos-zoning-shehyee-smugglaz-vs-frooz-pareng-elbiz
+    loonie:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - dos-por-dos-semis-loonie-abra-vs-shehyee-smugglaz
+    abra:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - dos-por-dos-semis-loonie-abra-vs-shehyee-smugglaz
+    harlem:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-shehyee-smugglaz-vs-harlem-juan-lazy
+    juan-lazy:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-shehyee-smugglaz-vs-harlem-juan-lazy
+    zaito:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-5-day-1-smugglaz-vs-zaito
+    apoc:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-6-day-1-smugglaz-vs-apoc
+    m-zhayt:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - kataga-3-smugglaz-vs-m-zhayt
+    rapido:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-3-smugglaz-vs-rapido
+    g-clown:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-7-day-1-smugglaz-vs-g-clown
+    charron:
+      battles: 1
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+      battle_ids:
+      - ahon-14-day-1-smugglaz-vs-charron
+  media:
+    total_views: 156300000
+    videos_with_views: 13
+    avg_duration_seconds: 1883
+    longest_battle_seconds: 3208

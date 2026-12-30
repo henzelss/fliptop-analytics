@@ -1,0 +1,51 @@
+id: ahon-14-day-2
+name: Ahon 14 (Day 2)
+event_date: '2023-12-15'
+year: 2023
+location: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+division: null
+venue: TIU Theater, Makati Cinema Square, Makati City, Metro Manila, Philippines
+tournament: Isabuhay 2023
+tournament_results: null
+participating_rappers:
+- 3rdy
+- batang-rebelde
+- castillo
+- class-g
+- emar-industriya
+- empithri
+- frooz
+- fukuda
+- goriong-talas
+- harlem
+- hazky
+- invictus
+- kenzer
+- lhipkram
+- m-zhayt
+- marshall-bonifacio
+- mhot
+- murdz
+- onaks
+- rg
+- sayadd
+- sickreto
+- sur-henyo
+- zend-luke
+battle_ids:
+- ahon-14-day-2-mhot-vs-sayadd
+- ahon-14-day-2-hazky-vs-invictus
+- ahon-14-day-2-m-zhayt-vs-marshall-bonifacio
+- ahon-14-day-2-lhipkram-vs-goriong-talas
+- ahon-14-day-2-frooz-vs-fukuda
+- ahon-14-day-2-zend-luke-vs-emar-industriya
+- ahon-14-day-2-harlem-vs-sur-henyo
+- ahon-14-day-2-batang-rebelde-vs-castillo
+- ahon-14-day-2-onaks-vs-kenzer
+- ahon-14-day-2-class-g-vs-3rdy
+- ahon-14-day-2-sickreto-vs-murdz
+- ahon-14-day-2-empithri-vs-rg
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

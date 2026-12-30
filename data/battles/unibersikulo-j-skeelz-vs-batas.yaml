@@ -1,0 +1,38 @@
+id: unibersikulo-j-skeelz-vs-batas
+rapper_a: j-skeelz
+rapper_b: batas
+team_a:
+- j-skeelz
+team_b:
+- batas
+participants:
+- j-skeelz
+- batas
+event_id: unibersikulo
+event_name: Unibersikulo
+event_date: '2012-07-31'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: j-skeelz
+loser: batas
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: WYG4IYhWTds
+  url: https://www.youtube.com/watch?v=WYG4IYhWTds
+  title: FlipTop - J-Skeelz vs Batas
+  published_at: null
+  view_count: 11000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1520
+  duration_formatted: '25:20'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=WYG4IYhWTds
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

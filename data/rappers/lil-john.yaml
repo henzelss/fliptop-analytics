@@ -1,0 +1,304 @@
+id: lil-john
+stage_name: Lil John
+real_name: null
+division: null
+hometown: null
+reppin: []
+debut_date: '2014-04-11'
+year_joined: 2014
+titles: []
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 19
+    verified_battles: 19
+    wins: 7
+    losses: 12
+    draws: 0
+    unknown: 0
+    win_percentage: 36.8
+    current_win_streak: 0
+    current_loss_streak: 2
+    longest_win_streak: 2
+    longest_loss_streak: 6
+  by_format:
+    1v1:
+      battles: 19
+      verified_battles: 19
+      wins: 7
+      losses: 12
+      draws: 0
+      unknown: 0
+      win_percentage: 36.8
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - second-sight-2-silencer-vs-lil-john
+  - kataga-2-lil-john-vs-damsa
+  - zoning-quarter-finals-pareng-elbiz-vs-lil-john
+  - zoning-semifinals-batang-rebelde-vs-lil-john
+  - ahon-5-day-1-thike-vs-lil-john
+  - second-sight-3-g-clown-vs-lil-john
+  - aspakan-3-lil-john-vs-mocks-wun
+  - gubat-4-lil-john-vs-zeus
+  - aspakan-4-lil-john-vs-lanzeta
+  - bwelta-balentong-3-lil-john-vs-ej-power
+  - ahon-7-day-1-zaito-vs-lil-john
+  - kabanata-lil-john-vs-hearty
+  - pakusganay-3-lil-john-vs-nikki
+  - bwelta-balentong-4-plazma-vs-lil-john
+  - zoning-b-lil-john-vs-khen-magat
+  - ahon-8-day-1-lil-john-vs-sayadd
+  - gubat-7-lil-john-vs-tweng
+  - ahon-9-day-2-blkd-vs-lil-john
+  - bwelta-balentong-6-lil-john-vs-cripli
+  opponents:
+  - batang-rebelde
+  - blkd
+  - cripli
+  - damsa
+  - ej-power
+  - g-clown
+  - hearty
+  - khen-magat
+  - lanzeta
+  - mocks-wun
+  - nikki
+  - pareng-elbiz
+  - plazma
+  - sayadd
+  - silencer
+  - thike
+  - tweng
+  - zaito
+  - zeus
+  events:
+  - ahon-5-day-1
+  - ahon-7-day-1
+  - ahon-8-day-1
+  - ahon-9-day-2
+  - aspakan-3
+  - aspakan-4
+  - bwelta-balentong-3
+  - bwelta-balentong-4
+  - bwelta-balentong-6
+  - gubat-4
+  - gubat-7
+  - kabanata
+  - kataga-2
+  - pakusganay-3
+  - second-sight-2
+  - second-sight-3
+  - zoning-b
+  - zoning-quarter-finals
+  - zoning-semifinals
+  head_to_head:
+    silencer:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-2-silencer-vs-lil-john
+    damsa:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - kataga-2-lil-john-vs-damsa
+    pareng-elbiz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-quarter-finals-pareng-elbiz-vs-lil-john
+    batang-rebelde:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-semifinals-batang-rebelde-vs-lil-john
+    thike:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-5-day-1-thike-vs-lil-john
+    g-clown:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-3-g-clown-vs-lil-john
+    mocks-wun:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - aspakan-3-lil-john-vs-mocks-wun
+    zeus:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-4-lil-john-vs-zeus
+    lanzeta:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - aspakan-4-lil-john-vs-lanzeta
+    ej-power:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-3-lil-john-vs-ej-power
+    zaito:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-7-day-1-zaito-vs-lil-john
+    hearty:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - kabanata-lil-john-vs-hearty
+    nikki:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-3-lil-john-vs-nikki
+    plazma:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-4-plazma-vs-lil-john
+    khen-magat:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - zoning-b-lil-john-vs-khen-magat
+    sayadd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-8-day-1-lil-john-vs-sayadd
+    tweng:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-7-lil-john-vs-tweng
+    blkd:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-9-day-2-blkd-vs-lil-john
+    cripli:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-6-lil-john-vs-cripli
+  media:
+    total_views: 39030000
+    videos_with_views: 19
+    avg_duration_seconds: 1470
+    longest_battle_seconds: 2051

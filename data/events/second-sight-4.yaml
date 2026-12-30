@@ -1,0 +1,45 @@
+id: second-sight-4
+name: Second Sight 4
+event_date: '2016-05-07'
+year: 2016
+location: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+division: null
+venue: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+tournament: Isabuhay 2016
+tournament_results: null
+participating_rappers:
+- batang-rebelde
+- cripli
+- damsa
+- dilim
+- el-quiel
+- harlem
+- jonas
+- kris-delano
+- lanzeta
+- lhipkram
+- m-zhayt
+- mhot
+- nerdskillz
+- pistolero
+- plazma
+- poison-13
+- prince-rhyme
+- sayadd
+- sibil
+- thike
+- towpher
+battle_ids:
+- second-sight-4-plazma-vs-m-zhayt
+- second-sight-4-sayadd-vs-pistolero
+- second-sight-4-damsa-vs-jonas
+- second-sight-4-poison-13-vs-towpher
+- second-sight-4-lanzeta-vs-mhot-vs-cripli-vs-sibil-vs-dilim
+- second-sight-4-batang-rebelde-vs-kris-delano
+- second-sight-4-lhipkram-vs-el-quiel
+- second-sight-4-harlem-vs-thike
+- second-sight-4-nerdskillz-vs-prince-rhyme
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

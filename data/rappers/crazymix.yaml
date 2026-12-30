@@ -1,0 +1,293 @@
+id: crazymix
+stage_name: Crazymix
+real_name: null
+division: Metro Manila
+hometown: Marikina
+reppin:
+- Crazy Family Badboys
+- Shockra
+- Puyat Records
+- Blck Mrkt
+debut_date: '2012-03-17'
+year_joined: 2012
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/crazymix
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 11
+    verified_battles: 11
+    wins: 7
+    losses: 4
+    draws: 0
+    unknown: 0
+    win_percentage: 63.6
+    current_win_streak: 0
+    current_loss_streak: 1
+    longest_win_streak: 4
+    longest_loss_streak: 2
+  by_format:
+    1v1:
+      battles: 3
+      verified_battles: 3
+      wins: 2
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 66.7
+    2v2:
+      battles: 8
+      verified_battles: 8
+      wins: 5
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 62.5
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 8
+      verified_battles: 8
+      wins: 5
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 62.5
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - hukuman-goriong-talas-red-blot-vs-crazymix-bassilyo
+  - dos-por-dos-zoning-crazymix-bassilyo-vs-loonie-abra
+  - kataga-crazymix-vs-rapido
+  - ahon-4-day-1-crazymix-vs-akt
+  - tournament-zoning-crazymix-bassilyo-vs-mocks-wun-verse1
+  - tournament-round-2-day-1-crazymix-bassilyo-vs-target-j-skeelz
+  - tournament-semis-crazymix-bassilyo-vs-tipsy-d-third-d
+  - unibersikulo-2-frooz-pareng-elbiz-vs-crazymix-bassilyo
+  - ahon-5-day-2-crazymix-vs-damsa
+  - unibersikulo-5-crazymix-bassilyo-vs-cripli-towpher
+  - zoning-a-shernan-m-zhayt-vs-crazymix-bassilyo
+  opponents:
+  - abra
+  - akt
+  - cripli
+  - damsa
+  - frooz
+  - goriong-talas
+  - j-skeelz
+  - loonie
+  - m-zhayt
+  - mocks-wun
+  - pareng-elbiz
+  - rapido
+  - redd-blot
+  - shernan
+  - target
+  - third-d
+  - tipsy-d
+  - towpher
+  - verse1
+  events:
+  - ahon-4-day-1
+  - ahon-5-day-2
+  - dos-por-dos-zoning
+  - hukuman
+  - kataga
+  - tournament-round-2-day-1
+  - tournament-semis
+  - tournament-zoning
+  - unibersikulo-2
+  - unibersikulo-5
+  - zoning-a
+  head_to_head:
+    goriong-talas:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - hukuman-goriong-talas-red-blot-vs-crazymix-bassilyo
+    redd-blot:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - hukuman-goriong-talas-red-blot-vs-crazymix-bassilyo
+    loonie:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - dos-por-dos-zoning-crazymix-bassilyo-vs-loonie-abra
+    abra:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - dos-por-dos-zoning-crazymix-bassilyo-vs-loonie-abra
+    rapido:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - kataga-crazymix-vs-rapido
+    akt:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-4-day-1-crazymix-vs-akt
+    mocks-wun:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-zoning-crazymix-bassilyo-vs-mocks-wun-verse1
+    verse1:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-zoning-crazymix-bassilyo-vs-mocks-wun-verse1
+    target:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-round-2-day-1-crazymix-bassilyo-vs-target-j-skeelz
+    j-skeelz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-round-2-day-1-crazymix-bassilyo-vs-target-j-skeelz
+    tipsy-d:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-semis-crazymix-bassilyo-vs-tipsy-d-third-d
+    third-d:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - tournament-semis-crazymix-bassilyo-vs-tipsy-d-third-d
+    frooz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-2-frooz-pareng-elbiz-vs-crazymix-bassilyo
+    pareng-elbiz:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - unibersikulo-2-frooz-pareng-elbiz-vs-crazymix-bassilyo
+    damsa:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-5-day-2-crazymix-vs-damsa
+    cripli:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-5-crazymix-bassilyo-vs-cripli-towpher
+    towpher:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-5-crazymix-bassilyo-vs-cripli-towpher
+    shernan:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-a-shernan-m-zhayt-vs-crazymix-bassilyo
+    m-zhayt:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - zoning-a-shernan-m-zhayt-vs-crazymix-bassilyo
+  media:
+    total_views: 31803000
+    videos_with_views: 7
+    avg_duration_seconds: 1725
+    longest_battle_seconds: 2266

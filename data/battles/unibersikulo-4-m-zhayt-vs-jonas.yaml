@@ -1,0 +1,38 @@
+id: unibersikulo-4-m-zhayt-vs-jonas
+rapper_a: m-zhayt
+rapper_b: jonas
+team_a:
+- m-zhayt
+team_b:
+- jonas
+participants:
+- m-zhayt
+- jonas
+event_id: unibersikulo-4
+event_name: Unibersikulo 4
+event_date: '2016-10-29'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: m-zhayt
+loser: jonas
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: JGe7xiw4Xtg
+  url: https://www.youtube.com/watch?v=JGe7xiw4Xtg
+  title: FlipTop - M Zhayt vs Jonas
+  published_at: null
+  view_count: 903000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1405
+  duration_formatted: '23:25'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=JGe7xiw4Xtg
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

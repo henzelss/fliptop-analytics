@@ -1,0 +1,45 @@
+id: gubat-5
+name: Gubat 5
+event_date: '2016-09-24'
+year: 2016
+location: CAP Center, Osmena Blvd., Metro Cebu, Cebu, Philippines
+division: null
+venue: CAP Center, Osmena Blvd., Metro Cebu, Cebu, Philippines
+tournament: Isabuhay 2016
+tournament_results: null
+participating_rappers:
+- aelekz
+- apekz
+- asser
+- chaliz
+- chris-ace
+- damsa
+- flict-g
+- j-blaque
+- jamal
+- jecoy
+- mackata
+- makii
+- marshall-bonifacio
+- martin
+- munchito
+- plazma
+- raizen
+- range
+- shernan
+- vampi
+- zeus
+battle_ids:
+- gubat-5-plazma-vs-asser
+- gubat-5-apekz-vs-shernan
+- gubat-5-flict-g-vs-damsa
+- gubat-5-range-vs-chaliz
+- gubat-5-aelekz-vs-j-blaque
+- gubat-5-chris-ace-vs-martin
+- gubat-5-marshall-bonifacio-vs-jamal
+- gubat-5-mackata-vs-jecoy
+- gubat-5-makii-vs-zeus-vs-munchito-vs-vampi-vs-raizen
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

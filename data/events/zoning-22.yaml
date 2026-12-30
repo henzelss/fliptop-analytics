@@ -1,0 +1,39 @@
+id: zoning-22
+name: Zoning 22
+event_date: '2026-07-04'
+year: 2026
+location: MetroTent, Pasig City, Metro Manila, Philippines
+division: null
+venue: MetroTent, Pasig City, Metro Manila, Philippines
+tournament: Isabuhay 2026
+tournament_results: null
+participating_rappers:
+- 3rdy
+- batang-rebelde
+- dave-denver
+- jamy-sykes
+- k-ram
+- keelan
+- m-zhayt
+- manda-baliw
+- poison-13
+- ruffian
+- saint-ice
+- sak-maestro
+- shehyee
+- slockone
+- towpher
+- yuniko
+battle_ids:
+- zoning-22-poison-13-vs-yuniko
+- zoning-22-m-zhayt-vs-saint-ice
+- zoning-22-shehyee-vs-slockone
+- zoning-22-sak-maestro-vs-manda-baliw
+- zoning-22-towpher-vs-k-ram
+- zoning-22-batang-rebelde-vs-3rdy
+- zoning-22-ruffian-vs-keelan
+- zoning-22-dave-denver-vs-jamy-sykes
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

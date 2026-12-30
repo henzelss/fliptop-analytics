@@ -1,0 +1,38 @@
+id: sabong-sumulong-lil-sisa-vs-hearty
+rapper_a: lil-sisa
+rapper_b: hearty
+team_a:
+- lil-sisa
+team_b:
+- hearty
+participants:
+- lil-sisa
+- hearty
+event_id: sabong-sumulong
+event_name: Sabong Sumulong
+event_date: '2010-11-12'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: lil-sisa
+loser: hearty
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: bP_NEGKsMHE
+  url: https://www.youtube.com/watch?v=bP_NEGKsMHE
+  title: FlipTop - Lil Sisa vs Hearty Tha Bomb (Femcee Battle)
+  published_at: null
+  view_count: 10000000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1023
+  duration_formatted: '17:03'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=bP_NEGKsMHE
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

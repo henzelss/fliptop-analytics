@@ -1,0 +1,28 @@
+id: ahon-17-day-2-article-clipted-vs-dave-denver
+rapper_a: article-clipted
+rapper_b: dave-denver
+team_a:
+- article-clipted
+team_b:
+- dave-denver
+participants:
+- article-clipted
+- dave-denver
+event_id: ahon-17-day-2
+event_name: Ahon 17 (Day 2)
+event_date: '2026-12-20'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: article-clipted
+loser: dave-denver
+decision_type: split_decision
+judge_votes: 3-2
+youtube: null
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: Video not yet uploaded to YouTube

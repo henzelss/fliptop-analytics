@@ -1,0 +1,54 @@
+id: ahon-dello-vs-target
+rapper_a: dello
+rapper_b: target
+team_a:
+- dello
+team_b:
+- target
+participants:
+- dello
+- target
+event_id: ahon
+event_name: Ahon
+event_date: '2010-05-15'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: dello
+loser: target
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 0eJm70U0TiE
+  url: https://www.youtube.com/watch?v=0eJm70U0TiE
+  title: FlipTop - Dello vs Target pt. 1
+  published_at: null
+  view_count: 24500000
+  like_count: null
+  comment_count: null
+  duration_seconds: 918
+  duration_formatted: '15:18'
+  parts:
+  - label: Part 1
+    video_id: 0eJm70U0TiE
+    url: https://www.youtube.com/watch?v=0eJm70U0TiE
+    title: FlipTop - Dello vs Target pt. 1
+    view_count: 16000000
+    duration_seconds: 510
+    duration_formatted: '8:30'
+  - label: Part 2
+    video_id: 1nu-djugtrM
+    url: https://www.youtube.com/watch?v=1nu-djugtrM
+    title: FlipTop - Dello vs Target pt. 2
+    view_count: 8500000
+    duration_seconds: 408
+    duration_formatted: '6:48'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=1nu-djugtrM
+- https://www.youtube.com/watch?v=0eJm70U0TiE
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

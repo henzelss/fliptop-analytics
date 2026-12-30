@@ -1,0 +1,225 @@
+id: empithri
+stage_name: Empithri
+real_name: null
+division: Visayas
+hometown: Surigao City, SDN & Babybay City, Leyte
+reppin:
+- SURB League
+- RAPOLLO
+- Batakanay
+- A-Zylum
+debut_date: '2023-04-14'
+year_joined: 2023
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/empithri
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 12
+    verified_battles: 12
+    wins: 6
+    losses: 6
+    draws: 0
+    unknown: 0
+    win_percentage: 50.0
+    current_win_streak: 2
+    current_loss_streak: 0
+    longest_win_streak: 3
+    longest_loss_streak: 3
+  by_format:
+    1v1:
+      battles: 12
+      verified_battles: 12
+      wins: 6
+      losses: 6
+      draws: 0
+      unknown: 0
+      win_percentage: 50.0
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 1
+      verified_battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - gubat-11-ban-vs-empithri
+  - gubat-12-day-1-empithri-vs-murdz
+  - ahon-14-day-2-empithri-vs-rg
+  - gubat-13-empithri-vs-kenzer
+  - pakusganay-8-empithri-vs-3rdy
+  - second-sight-14-cripli-vs-empithri
+  - gubat-15-marshall-bonifacio-vs-empithri
+  - bwelta-balentong-12-m-zhayt-vs-empithri
+  - ahon-16-day-2-k-ram-vs-empithri
+  - second-sight-15-day-1-jonas-vs-empithri
+  - pakusganay-9-plaridhel-vs-empithri
+  - ahon-17-day-1-vitrum-vs-empithri
+  opponents:
+  - 3rdy
+  - ban
+  - cripli
+  - jonas
+  - k-ram
+  - kenzer
+  - m-zhayt
+  - marshall-bonifacio
+  - murdz
+  - plaridhel
+  - rg
+  - vitrum
+  events:
+  - ahon-14-day-2
+  - ahon-16-day-2
+  - ahon-17-day-1
+  - bwelta-balentong-12
+  - gubat-11
+  - gubat-12-day-1
+  - gubat-13
+  - gubat-15
+  - pakusganay-8
+  - pakusganay-9
+  - second-sight-14
+  - second-sight-15-day-1
+  head_to_head:
+    ban:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - gubat-11-ban-vs-empithri
+    murdz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-12-day-1-empithri-vs-murdz
+    rg:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-14-day-2-empithri-vs-rg
+    kenzer:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-13-empithri-vs-kenzer
+    3rdy:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - pakusganay-8-empithri-vs-3rdy
+    cripli:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-14-cripli-vs-empithri
+    marshall-bonifacio:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-15-marshall-bonifacio-vs-empithri
+    m-zhayt:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-12-m-zhayt-vs-empithri
+    k-ram:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-16-day-2-k-ram-vs-empithri
+    jonas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - second-sight-15-day-1-jonas-vs-empithri
+    plaridhel:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - pakusganay-9-plaridhel-vs-empithri
+    vitrum:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-17-day-1-vitrum-vs-empithri
+  media:
+    total_views: 8384000
+    videos_with_views: 11
+    avg_duration_seconds: 2062
+    longest_battle_seconds: 2416

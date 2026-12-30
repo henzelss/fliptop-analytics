@@ -1,0 +1,38 @@
+id: second-sight-apekz-vs-harlem
+rapper_a: apekz
+rapper_b: harlem
+team_a:
+- apekz
+team_b:
+- harlem
+participants:
+- apekz
+- harlem
+event_id: second-sight
+event_name: Second Sight
+event_date: '2010-03-20'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: apekz
+loser: harlem
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: HYXGRNluj-o
+  url: https://www.youtube.com/watch?v=HYXGRNluj-o
+  title: FlipTop - Apekz vs Harlem (Freestyle)
+  published_at: null
+  view_count: 1200000
+  like_count: null
+  comment_count: null
+  duration_seconds: 624
+  duration_formatted: '10:24'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=HYXGRNluj-o
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

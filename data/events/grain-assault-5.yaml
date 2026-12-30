@@ -1,0 +1,38 @@
+id: grain-assault-5
+name: Grain Assault 5
+event_date: '2014-02-07'
+year: 2014
+location: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+division: null
+venue: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- aklas
+- akt
+- batang-rebelde
+- ejo
+- flict-g
+- g-clown
+- goriong-talas
+- kris-delano
+- mocks-wun
+- rapido
+- sak-maestro
+- sayadd
+- sinio
+- thike
+- zero-hour
+battle_ids:
+- grain-assault-5-sinio-vs-rapido
+- grain-assault-5-flict-g-vs-sak-maestro
+- grain-assault-5-sayadd-vs-zero-hour
+- grain-assault-5-aklas-vs-batang-rebelde
+- grain-assault-5-thike-vs-ejo
+- grain-assault-5-mocks-wun-vs-g-clown
+- grain-assault-5-goriong-talas-vs-kris-delano
+- grain-assault-5-aklas-vs-akt
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

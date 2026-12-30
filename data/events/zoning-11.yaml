@@ -1,0 +1,39 @@
+id: zoning-11
+name: Zoning 11
+event_date: '2021-06-03'
+year: 2021
+location: Quarantine Battle
+division: null
+venue: Quarantine Battle
+tournament: Isabuhay 2020
+tournament_results: null
+participating_rappers:
+- bonet
+- c-quence
+- cnine
+- gameboy
+- hazky
+- jr-zero
+- kregga
+- marshall-bonifacio
+- onlison
+- pistolero
+- plaridhel
+- poison-13
+- sirdeo
+- supremo
+- tipsy-d
+- zend-luke
+battle_ids:
+- zoning-11-tipsy-d-vs-poison-13
+- zoning-11-hazky-vs-pistolero
+- zoning-11-sirdeo-vs-c-quence
+- zoning-11-kregga-vs-marshall-bonifacio
+- zoning-11-zend-luke-vs-jr-zero
+- zoning-11-cnine-vs-plaridhel
+- zoning-11-gameboy-vs-onlison
+- zoning-11-supremo-vs-bonet
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

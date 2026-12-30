@@ -1,0 +1,33 @@
+id: zoning-quarter-finals
+name: Zoning Quarter Finals
+event_date: '2014-09-30'
+year: 2014
+location: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+division: null
+venue: B-Side, The Collective, Malugay Street, Makati City, Metro Manila Philippines
+tournament: Isabuhay 2014
+tournament_results: null
+participating_rappers:
+- badang
+- batas
+- damsa
+- kris-delano
+- left-eye-blind
+- lil-john
+- m-zhayt
+- omar-baliw
+- pareng-elbiz
+- prosecutor-billy
+- rudic
+- thike
+battle_ids:
+- zoning-quarter-finals-batas-vs-rudic
+- zoning-quarter-finals-kris-delano-vs-prosecutor-billy
+- zoning-quarter-finals-pareng-elbiz-vs-lil-john
+- zoning-quarter-finals-omar-baliw-vs-left-eye-blind
+- zoning-quarter-finals-thike-vs-badang
+- zoning-quarter-finals-m-zhayt-vs-damsa
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

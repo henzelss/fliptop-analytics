@@ -1,0 +1,38 @@
+id: grain-assault-5-aklas-vs-akt
+rapper_a: aklas
+rapper_b: akt
+team_a:
+- aklas
+team_b:
+- akt
+participants:
+- aklas
+- akt
+event_id: grain-assault-5
+event_name: Grain Assault 5
+event_date: '2014-02-07'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: aklas
+loser: akt
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: kZ5wejOOawU
+  url: https://www.youtube.com/watch?v=kZ5wejOOawU
+  title: FlipTop - Aklas vs Nico
+  published_at: null
+  view_count: 835000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1432
+  duration_formatted: '23:52'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=kZ5wejOOawU
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

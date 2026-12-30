@@ -1,0 +1,38 @@
+id: won-minutes-davao-classico-vs-zucchetto
+rapper_a: classico
+rapper_b: zucchetto
+team_a:
+- classico
+team_b:
+- zucchetto
+participants:
+- classico
+- zucchetto
+event_id: won-minutes-davao
+event_name: Won Minutes (Davao)
+event_date: '2019-03-29'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: zucchetto
+loser: classico
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 6779WtjrhaY
+  url: https://www.youtube.com/watch?v=6779WtjrhaY
+  title: FlipTop - Classico vs Zucchetto
+  published_at: null
+  view_count: 86000
+  like_count: null
+  comment_count: null
+  duration_seconds: 716
+  duration_formatted: '11:56'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=6779WtjrhaY
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

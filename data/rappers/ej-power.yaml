@@ -1,0 +1,236 @@
+id: ej-power
+stage_name: EJ Power
+real_name: null
+division: Central Luzon
+hometown: Bataan
+reppin:
+- Olympuz
+- Outbox
+- Danger Zone
+debut_date: '2015-10-10'
+year_joined: 2015
+titles: []
+source_urls:
+- https://www.fliptop.com.ph/emcees/ej-power
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+statistics:
+  overall:
+    battles: 13
+    verified_battles: 13
+    wins: 10
+    losses: 3
+    draws: 0
+    unknown: 0
+    win_percentage: 76.9
+    current_win_streak: 3
+    current_loss_streak: 0
+    longest_win_streak: 3
+    longest_loss_streak: 1
+  by_format:
+    1v1:
+      battles: 13
+      verified_battles: 13
+      wins: 10
+      losses: 3
+      draws: 0
+      unknown: 0
+      win_percentage: 76.9
+    2v2:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    royal_rumble:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+    tournament:
+      battles: 3
+      verified_battles: 3
+      wins: 2
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 66.7
+    exhibition:
+      battles: 0
+      verified_battles: 0
+      wins: 0
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: null
+  battle_ids:
+  - aspakan-3-ej-power-vs-rich-flo
+  - ahon-6-day-3-ej-power-vs-el-quiel
+  - grain-assault-7-jonas-vs-ej-power
+  - bwelta-balentong-3-lil-john-vs-ej-power
+  - ahon-7-day-1-m-zhayt-vs-ej-power
+  - second-sight-5-frooz-vs-ej-power
+  - ahon-13-day-1-abra-vs-ej-power
+  - gubat-13-poison-13-vs-ej-power
+  - unibersikulo-12-ej-power-vs-romano
+  - bwelta-balentong-11-gl-vs-ej-power
+  - ahon-15-day-1-shehyee-vs-ej-power
+  - ahon-16-day-2-ej-power-vs-vitrum
+  - bwelta-balentong-13-hazky-vs-ej-power
+  opponents:
+  - abra
+  - el-quiel
+  - frooz
+  - gl
+  - hazky
+  - jonas
+  - lil-john
+  - m-zhayt
+  - poison-13
+  - rich-flo
+  - romano
+  - shehyee
+  - vitrum
+  events:
+  - ahon-13-day-1
+  - ahon-15-day-1
+  - ahon-16-day-2
+  - ahon-6-day-3
+  - ahon-7-day-1
+  - aspakan-3
+  - bwelta-balentong-11
+  - bwelta-balentong-13
+  - bwelta-balentong-3
+  - grain-assault-7
+  - gubat-13
+  - second-sight-5
+  - unibersikulo-12
+  head_to_head:
+    rich-flo:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - aspakan-3-ej-power-vs-rich-flo
+    el-quiel:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-6-day-3-ej-power-vs-el-quiel
+    jonas:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - grain-assault-7-jonas-vs-ej-power
+    lil-john:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-3-lil-john-vs-ej-power
+    m-zhayt:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-7-day-1-m-zhayt-vs-ej-power
+    frooz:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - second-sight-5-frooz-vs-ej-power
+    abra:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - ahon-13-day-1-abra-vs-ej-power
+    poison-13:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - gubat-13-poison-13-vs-ej-power
+    romano:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - unibersikulo-12-ej-power-vs-romano
+    gl:
+      battles: 1
+      wins: 0
+      losses: 1
+      draws: 0
+      unknown: 0
+      win_percentage: 0.0
+      battle_ids:
+      - bwelta-balentong-11-gl-vs-ej-power
+    shehyee:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-15-day-1-shehyee-vs-ej-power
+    vitrum:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - ahon-16-day-2-ej-power-vs-vitrum
+    hazky:
+      battles: 1
+      wins: 1
+      losses: 0
+      draws: 0
+      unknown: 0
+      win_percentage: 100.0
+      battle_ids:
+      - bwelta-balentong-13-hazky-vs-ej-power
+  media:
+    total_views: 47214000
+    videos_with_views: 13
+    avg_duration_seconds: 2141
+    longest_battle_seconds: 3352

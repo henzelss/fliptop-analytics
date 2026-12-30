@@ -1,0 +1,38 @@
+id: unibersikulo-6-abra-vs-pistolero
+rapper_a: abra
+rapper_b: pistolero
+team_a:
+- abra
+team_b:
+- pistolero
+participants:
+- abra
+- pistolero
+event_id: unibersikulo-6
+event_name: Unibersikulo 6
+event_date: '2018-10-20'
+battle_format: 1v1
+tournament: Isabuhay 2018
+tournament_round: null
+is_judged: true
+rounds: null
+winner: pistolero
+loser: abra
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: UIu1GS1usiQ
+  url: https://www.youtube.com/watch?v=UIu1GS1usiQ
+  title: FlipTop - Abra vs Pistolero @ Isabuhay 2018 Semi-Finals
+  published_at: null
+  view_count: 1900000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1444
+  duration_formatted: '24:04'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=UIu1GS1usiQ
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

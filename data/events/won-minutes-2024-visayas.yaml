@@ -1,0 +1,27 @@
+id: won-minutes-2024-visayas
+name: Won Minutes 2024 (Visayas)
+event_date: '2024-04-19'
+year: 2024
+location: Azul Tuslob Buwa, Gorordo Ave, Metro Cebu, Philippines
+division: null
+venue: Azul Tuslob Buwa, Gorordo Ave, Metro Cebu, Philippines
+tournament: null
+tournament_results: null
+participating_rappers:
+- barbarian
+- ivar
+- lawrence
+- loon
+- pen-pluma
+- rg
+- ryl
+- zero-mb
+battle_ids:
+- won-minutes-2024-visayas-pen-pluma-vs-rg
+- won-minutes-2024-visayas-ivar-vs-ryl
+- won-minutes-2024-visayas-zero-mb-vs-loon
+- won-minutes-2024-visayas-barbarian-vs-lawrence
+source_urls:
+- https://www.matchboxstats.com/
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified

@@ -1,0 +1,38 @@
+id: zoning-19-blzr-vs-antonym
+rapper_a: blzr
+rapper_b: antonym
+team_a:
+- blzr
+team_b:
+- antonym
+participants:
+- blzr
+- antonym
+event_id: zoning-19
+event_name: Zoning 19
+event_date: '2025-05-31'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: antonym
+loser: blzr
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: yUVSb5_jO84
+  url: https://www.youtube.com/watch?v=yUVSb5_jO84
+  title: FlipTop - BLZR vs Antonym
+  published_at: null
+  view_count: 217000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1713
+  duration_formatted: '28:33'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=yUVSb5_jO84
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

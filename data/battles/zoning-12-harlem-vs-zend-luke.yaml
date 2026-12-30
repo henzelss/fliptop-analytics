@@ -1,0 +1,38 @@
+id: zoning-12-harlem-vs-zend-luke
+rapper_a: harlem
+rapper_b: zend-luke
+team_a:
+- harlem
+team_b:
+- zend-luke
+participants:
+- harlem
+- zend-luke
+event_id: zoning-12
+event_name: Zoning 12
+event_date: '2021-06-05'
+battle_format: 1v1
+tournament: Isabuhay 2021
+tournament_round: null
+is_judged: true
+rounds: null
+winner: zend-luke
+loser: harlem
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: RMkisdubvnQ
+  url: https://www.youtube.com/watch?v=RMkisdubvnQ
+  title: FlipTop - Harlem vs Zend Luke @ Isabuhay 2021
+  published_at: '2021-07-18T03:22:16-07:00'
+  view_count: 1300000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1957
+  duration_formatted: '32:37'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=RMkisdubvnQ
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

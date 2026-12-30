@@ -1,0 +1,38 @@
+id: ahon-9-day-1-tipsy-d-vs-sak-maestro
+rapper_a: tipsy-d
+rapper_b: sak-maestro
+team_a:
+- tipsy-d
+team_b:
+- sak-maestro
+participants:
+- tipsy-d
+- sak-maestro
+event_id: ahon-9-day-1
+event_name: Ahon 9 (Day 1)
+event_date: '2018-12-14'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: tipsy-d
+loser: sak-maestro
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: 80b0N-IJJU8
+  url: https://www.youtube.com/watch?v=80b0N-IJJU8
+  title: FlipTop - Tipsy D vs Sak Maestro
+  published_at: '2018-12-26T04:15:08-08:00'
+  view_count: 9300000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1956
+  duration_formatted: '32:36'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=80b0N-IJJU8
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

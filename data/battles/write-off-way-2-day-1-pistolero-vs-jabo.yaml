@@ -1,0 +1,38 @@
+id: write-off-way-2-day-1-pistolero-vs-jabo
+rapper_a: pistolero
+rapper_b: jabo
+team_a:
+- pistolero
+team_b:
+- jabo
+participants:
+- pistolero
+- jabo
+event_id: write-off-way-2-day-1
+event_name: Write Off Way 2 (Day 1)
+event_date: '2026-08-01'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: pistolero
+loser: jabo
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: rF-akVv-TBc
+  url: https://www.youtube.com/watch?v=rF-akVv-TBc
+  title: FlipTop - Pistolero vs Jabo
+  published_at: '2026-09-03T05:44:25-07:00'
+  view_count: 2400000
+  like_count: null
+  comment_count: null
+  duration_seconds: 2436
+  duration_formatted: '40:36'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=rF-akVv-TBc
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

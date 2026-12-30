@@ -1,0 +1,38 @@
+id: tectonics-2-batas-vs-shazaam
+rapper_a: batas
+rapper_b: shazaam
+team_a:
+- batas
+team_b:
+- shazaam
+participants:
+- batas
+- shazaam
+event_id: tectonics-2
+event_name: Tectonics 2
+event_date: '2013-04-27'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: batas
+loser: shazaam
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: j-UVdpN9n40
+  url: https://www.youtube.com/watch?v=j-UVdpN9n40
+  title: FlipTop - Batas vs Shazaam
+  published_at: null
+  view_count: 397000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1065
+  duration_formatted: '17:45'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=j-UVdpN9n40
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

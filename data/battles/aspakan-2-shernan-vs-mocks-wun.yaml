@@ -1,0 +1,38 @@
+id: aspakan-2-shernan-vs-mocks-wun
+rapper_a: shernan
+rapper_b: mocks-wun
+team_a:
+- shernan
+team_b:
+- mocks-wun
+participants:
+- shernan
+- mocks-wun
+event_id: aspakan-2
+event_name: Aspakan 2
+event_date: '2014-07-19'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: shernan
+loser: mocks-wun
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: khpGSHEolQE
+  url: https://www.youtube.com/watch?v=khpGSHEolQE
+  title: FlipTop - Shernan vs Mocks Wun
+  published_at: null
+  view_count: 4100000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1542
+  duration_formatted: '25:42'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=khpGSHEolQE
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null

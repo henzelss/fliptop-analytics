@@ -1,0 +1,38 @@
+id: aspakan-pareng-elbiz-vs-jaffie
+rapper_a: pareng-elbiz
+rapper_b: jaffie
+team_a:
+- pareng-elbiz
+team_b:
+- jaffie
+participants:
+- pareng-elbiz
+- jaffie
+event_id: aspakan
+event_name: Aspakan
+event_date: '2012-10-06'
+battle_format: 1v1
+tournament: null
+tournament_round: null
+is_judged: true
+rounds: null
+winner: pareng-elbiz
+loser: jaffie
+decision_type: other_documented
+judge_votes: null
+youtube:
+  video_id: -D6mQMbL3SU
+  url: https://www.youtube.com/watch?v=-D6mQMbL3SU
+  title: FlipTop - Elbiz vs Jaffie
+  published_at: null
+  view_count: 639000
+  like_count: null
+  comment_count: null
+  duration_seconds: 1181
+  duration_formatted: '19:41'
+source_urls:
+- https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=-D6mQMbL3SU
+collected_at: '2026-12-30T11:04:15Z'
+verification_status: verified
+notes: null
