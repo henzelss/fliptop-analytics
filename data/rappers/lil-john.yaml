@@ -1,13 +1,15 @@
 id: lil-john
 stage_name: Lil John
 real_name: null
-division: null
-hometown: null
-reppin: []
+division: Metro Manila
+hometown: Paranaque
+reppin:
+- Paranaque Rebels
 debut_date: '2014-04-11'
 year_joined: 2014
 titles: []
 source_urls:
+- https://www.fliptop.com.ph/emcees/liljohn
 - https://www.matchboxstats.com/
 collected_at: '2026-12-30T11:04:15Z'
 verification_status: verified
@@ -304,3 +306,5 @@ statistics:
     avg_views: 2054211
     avg_duration_seconds: 1470
     longest_battle_seconds: 2051
+former_reppin:
+- 3GS

@@ -1,13 +1,19 @@
 id: poison-13
 stage_name: Poison 13
 real_name: null
-division: null
-hometown: null
-reppin: []
+division: Central Luzon
+hometown: Bataan
+reppin:
+- Rhyming in Tandem
+- TLNR
+- Beatpro
+- Home Made
 debut_date: '2015-10-10'
 year_joined: 2015
-titles: []
+titles:
+- Isabuhay 2026 Champion
 source_urls:
+- https://www.fliptop.com.ph/emcees/poison13
 - https://www.matchboxstats.com/
 collected_at: '2026-12-30T11:04:15Z'
 verification_status: verified
@@ -571,3 +577,5 @@ statistics:
 previous_names: []
 alter_egos:
 - Markong Bungo
+former_reppin:
+- 3GS

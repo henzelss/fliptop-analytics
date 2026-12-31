@@ -7,7 +7,6 @@ reppin:
 - 032 Souldierz
 - 999 Squad
 - Island Boy$
-- 3GS
 debut_date: '2014-04-25'
 year_joined: 2014
 titles: []
@@ -234,3 +233,5 @@ statistics:
     avg_views: 381182
     avg_duration_seconds: 1518
     longest_battle_seconds: 2227
+former_reppin:
+- 3GS

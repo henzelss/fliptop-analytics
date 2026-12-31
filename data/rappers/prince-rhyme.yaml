@@ -4,7 +4,6 @@ real_name: null
 division: Metro Manila
 hometown: Gentri, Cavite & Pasay
 reppin:
-- 3GS
 - Debt Slave Apparel
 debut_date: '2015-12-13'
 year_joined: 2015
@@ -263,3 +262,5 @@ statistics:
     avg_views: 775583
     avg_duration_seconds: 1903
     longest_battle_seconds: 3070
+former_reppin:
+- 3GS

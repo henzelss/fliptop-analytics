@@ -6,7 +6,6 @@ hometown: Cabanatuan
 reppin:
 - Cmpro
 - Outright
-- 3GS
 - Teritoryo
 debut_date: '2015-10-10'
 year_joined: 2015
@@ -369,3 +368,5 @@ statistics:
     avg_views: 2978261
     avg_duration_seconds: 1811
     longest_battle_seconds: 2427
+former_reppin:
+- 3GS

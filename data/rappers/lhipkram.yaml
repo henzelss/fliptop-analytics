@@ -4,7 +4,6 @@ real_name: null
 division: Metro Manila
 hometown: Malaban, Las Pinas
 reppin:
-- 3GS
 - URBAN CALI
 - Team Pinsan
 debut_date: '2015-12-13'
@@ -506,3 +505,5 @@ statistics:
     avg_views: 2410355
     avg_duration_seconds: 2110
     longest_battle_seconds: 3265
+former_reppin:
+- 3GS

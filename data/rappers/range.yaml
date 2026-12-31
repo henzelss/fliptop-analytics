@@ -4,7 +4,6 @@ real_name: null
 division: Visayas
 hometown: Cebu
 reppin:
-- 3GS
 - Skepthrone Squad
 debut_date: '2014-04-25'
 year_joined: 2014
@@ -295,3 +294,5 @@ statistics:
     avg_views: 2910444
     avg_duration_seconds: 1626
     longest_battle_seconds: 2360
+former_reppin:
+- 3GS

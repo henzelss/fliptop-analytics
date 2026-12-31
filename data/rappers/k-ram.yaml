@@ -6,7 +6,6 @@ hometown: Dasmarinas, Cavite
 reppin:
 - Chillionaire Clo.
 - Palifornia
-- 3GS
 - Urban Cali
 debut_date: '2019-03-22'
 year_joined: 2019
@@ -381,3 +380,5 @@ statistics:
     avg_views: 2301261
     avg_duration_seconds: 1899
     longest_battle_seconds: 2638
+former_reppin:
+- 3GS

@@ -7,7 +7,6 @@ reppin:
 - Breezy Music
 - Anak Ng Madre
 - Beats By Foe
-- 3GS
 debut_date: '2011-12-17'
 year_joined: 2011
 titles: []
@@ -558,3 +557,5 @@ statistics:
     avg_views: 2638514
     avg_duration_seconds: 1863
     longest_battle_seconds: 2670
+former_reppin:
+- 3GS

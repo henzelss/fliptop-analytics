@@ -4,7 +4,6 @@ real_name: null
 division: Calabarzon
 hometown: La Pinas
 reppin:
-- 3GS
 - Team Kumpronta
 - Team KLB
 - South Choppers
@@ -466,3 +465,5 @@ statistics:
     avg_views: 1106280
     avg_duration_seconds: 1848
     longest_battle_seconds: 2976
+former_reppin:
+- 3GS

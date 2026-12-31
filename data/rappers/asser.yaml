@@ -4,7 +4,6 @@ real_name: null
 division: Visayas
 hometown: Cebu
 reppin:
-- 3GS
 - Indika
 - Sevenwordz Production
 debut_date: '2014-04-25'
@@ -359,3 +358,5 @@ statistics:
     avg_views: 1304167
     avg_duration_seconds: 1628
     longest_battle_seconds: 2270
+former_reppin:
+- 3GS

@@ -83,6 +83,11 @@ export function RapperProfile() {
                 Reppin: <span className="text-zinc-300">{rapper.reppin.join(', ')}</span>
               </div>
             )}
+            {rapper.former_reppin && rapper.former_reppin.length > 0 && (
+              <div className="text-xs text-zinc-500">
+                Former Reppin: <span className="text-zinc-400">{rapper.former_reppin.join(', ')}</span>
+              </div>
+            )}
             <div className="flex flex-wrap items-center gap-3 pt-1">
               {officialUrl && (
                 <a

@@ -35,6 +35,10 @@ properties:
     type: array
     items:
       type: string
+  former_reppin:
+    type: array
+    items:
+      type: string
   debut_date:
     type: ["string", "null"]
   year_joined:

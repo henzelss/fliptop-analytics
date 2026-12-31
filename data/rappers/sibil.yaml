@@ -7,7 +7,6 @@ reppin:
 - 13Kabalyero
 - Repablikan
 - Poema
-- 3GS
 - Marshall Brand Clothing
 debut_date: '2015-12-13'
 year_joined: 2015
@@ -171,3 +170,5 @@ statistics:
     avg_views: 2350000
     avg_duration_seconds: 1821
     longest_battle_seconds: 2324
+former_reppin:
+- 3GS

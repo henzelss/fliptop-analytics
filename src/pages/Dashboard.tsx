@@ -26,6 +26,7 @@ export function Dashboard() {
         return (
           r.stage_name.toLowerCase().includes(q) ||
           r.reppin.some((g) => g.toLowerCase().includes(q)) ||
+          (r.former_reppin ?? []).some((g) => g.toLowerCase().includes(q)) ||
           (r.alter_egos ?? []).some((a) => a.toLowerCase().includes(q)) ||
           (r.previous_names ?? []).some((p) => p.toLowerCase().includes(q)) ||
           (r.division ?? '').toLowerCase().includes(q) ||
@@ -132,6 +133,11 @@ export function Dashboard() {
                     {r.reppin.length > 0 && (
                       <div className="text-[11px] text-zinc-400 truncate">
                         Reppin: <span className="text-zinc-300">{r.reppin.join(', ')}</span>
+                      </div>
+                    )}
+                    {r.former_reppin && r.former_reppin.length > 0 && (
+                      <div className="text-[11px] text-zinc-500 truncate">
+                        Former: <span className="text-zinc-400">{r.former_reppin.join(', ')}</span>
                       </div>
                     )}
                     <div className="flex flex-wrap gap-2 text-[10px] font-mono">

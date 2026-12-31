@@ -1,13 +1,17 @@
 id: lil-strocks
 stage_name: Lil Strocks
 real_name: null
-division: null
-hometown: null
-reppin: []
+division: Visayas
+hometown: San Miguel, Bohol
+reppin:
+- Burl
+- Shaman Ubec
+- Rapollo
 debut_date: '2019-04-12'
 year_joined: 2019
 titles: []
 source_urls:
+- https://www.fliptop.com.ph/emcees/lilstrocks
 - https://www.matchboxstats.com/
 collected_at: '2026-12-30T11:04:15Z'
 verification_status: verified
@@ -238,3 +242,5 @@ statistics:
     avg_views: 620545
     avg_duration_seconds: 1716
     longest_battle_seconds: 3156
+former_reppin:
+- 3GS

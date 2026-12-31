@@ -4,7 +4,6 @@ real_name: null
 division: Visayas
 hometown: Iloilo City
 reppin:
-- 3GS
 - Panda Gang
 - Holla Gang
 debut_date: '2019-04-12'
@@ -255,3 +254,5 @@ statistics:
     avg_views: 855083
     avg_duration_seconds: 2043
     longest_battle_seconds: 3070
+former_reppin:
+- 3GS

@@ -4,7 +4,6 @@ real_name: null
 division: Metro Manila
 hometown: Muntinlupa
 reppin:
-- 3GS
 - Muntinlupa’s Most Wanted
 - Allstar Production
 debut_date: '2014-04-11'
@@ -540,3 +539,5 @@ statistics:
     avg_views: 9050000
     avg_duration_seconds: 2070
     longest_battle_seconds: 3291
+former_reppin:
+- 3GS

@@ -4,7 +4,6 @@ real_name: null
 division: Central Luzon
 hometown: Malolos, Bulacan
 reppin:
-- 3GS
 - BFPRO
 - Himagsikan
 debut_date: '2019-03-22'
@@ -330,3 +329,5 @@ statistics:
     avg_views: 758611
     avg_duration_seconds: 1803
     longest_battle_seconds: 3070
+former_reppin:
+- 3GS

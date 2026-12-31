@@ -61,6 +61,7 @@ export interface Rapper {
   division: string | null;
   hometown: string | null;
   reppin: string[];
+  former_reppin?: string[];
   debut_date: string | null;
   year_joined: number | null;
   titles: string[];

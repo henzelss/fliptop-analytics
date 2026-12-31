@@ -3,7 +3,9 @@ stage_name: Mocks Wun
 real_name: null
 division: null
 hometown: null
-reppin: []
+reppin:
+- 045 Records
+- URP
 debut_date: '2011-11-05'
 year_joined: 2011
 titles: []

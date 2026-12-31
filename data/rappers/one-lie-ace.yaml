@@ -4,7 +4,6 @@ real_name: null
 division: Calabarzon
 hometown: General Trias, Cavite
 reppin:
-- 3GS
 - Katropar
 - GSounds Entertainment
 debut_date: '2019-03-22'
@@ -186,3 +185,5 @@ statistics:
     avg_views: 271375
     avg_duration_seconds: 1410
     longest_battle_seconds: 1870
+former_reppin:
+- 3GS

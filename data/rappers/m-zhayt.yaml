@@ -4,7 +4,6 @@ real_name: null
 division: Metro Manila
 hometown: Pasig
 reppin:
-- 3GS
 - Rapskallion
 - Motus Battle League
 - MLove
@@ -679,3 +678,5 @@ statistics:
 previous_names: []
 alter_egos:
 - Eveready
+former_reppin:
+- 3GS

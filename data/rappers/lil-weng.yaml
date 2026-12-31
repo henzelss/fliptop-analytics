@@ -1,13 +1,18 @@
 id: lil-weng
 stage_name: Lil Weng
 real_name: null
-division: null
-hometown: null
-reppin: []
+division: Calabarzon
+hometown: San Pedro, Laguna
+reppin:
+- Tpakstyle
+- Playazpro
+- Team OG
+- South Movement
 debut_date: '2019-03-22'
 year_joined: 2019
 titles: []
 source_urls:
+- https://www.fliptop.com.ph/emcees/lilweng
 - https://battlerapph.com/battles/yuniko-vs-lil-weng
 - https://www.fliptop.com.ph/videos/battle/won-minutes-manila
 - https://www.matchboxstats.com/
@@ -138,3 +143,5 @@ statistics:
     avg_views: 538800
     avg_duration_seconds: 1253
     longest_battle_seconds: 1654
+former_reppin:
+- 3GS

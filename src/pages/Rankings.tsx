@@ -35,6 +35,7 @@ export function Rankings() {
       return (
         r.stage_name.toLowerCase().includes(q) ||
         r.reppin.some((g) => g.toLowerCase().includes(q)) ||
+        (r.former_reppin ?? []).some((g) => g.toLowerCase().includes(q)) ||
         (r.alter_egos ?? []).some((a) => a.toLowerCase().includes(q)) ||
         (r.previous_names ?? []).some((p) => p.toLowerCase().includes(q)) ||
         (r.division ?? '').toLowerCase().includes(q) ||

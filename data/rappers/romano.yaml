@@ -4,7 +4,6 @@ real_name: null
 division: Central Luzon
 hometown: Cabanatuan
 reppin:
-- 3GS
 - Outright
 - Cursebox
 - Rappscab Music
@@ -413,3 +412,5 @@ statistics:
     avg_views: 3033261
     avg_duration_seconds: 1869
     longest_battle_seconds: 2657
+former_reppin:
+- 3GS
