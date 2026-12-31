@@ -24,9 +24,9 @@ judge_scorecard:
 - judge: Tipsy D
   vote: mhot
   round_1: loonie
-  round_2: loonie
-  round_3: null
-  notes: R1 & R2 Loonie, overall round performance to Mhot
+  round_2: null
+  round_3: loonie
+  notes: R1 & R3 Loonie, overall round performance to Mhot
 - judge: Shernan
   vote: loonie
   round_1: loonie
