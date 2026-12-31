@@ -99,43 +99,6 @@ def main() -> None:
 
     sorted_battles = sorted(battles.values(), key=sort_key_date)
 
-    # Chronological 1v1 ELO calculation
-    elo: dict[str, float] = defaultdict(lambda: 1500.0)
-    elo_peak: dict[str, float] = defaultdict(lambda: 1500.0)
-    elo_battles: dict[str, int] = defaultdict(int)
-    upset_wins: dict[str, int] = defaultdict(int)
-
-    for b in sorted_battles:
-        parts = b.get("participants") or []
-        if (
-            b.get("battle_format") == "1v1"
-            and b.get("is_judged", True)
-            and b.get("verification_status") == "verified"
-            and len(parts) == 2
-        ):
-            ra, rb = parts[0], parts[1]
-            ea = 1.0 / (1.0 + 10.0 ** ((elo[rb] - elo[ra]) / 400.0))
-            eb = 1.0 - ea
-            if b.get("decision_type") == "draw":
-                sa, sb = 0.5, 0.5
-            elif is_rapper_winner(b, ra):
-                sa, sb = 1.0, 0.0
-                if elo[rb] > elo[ra]:
-                    upset_wins[ra] += 1
-            elif is_rapper_winner(b, rb):
-                sa, sb = 0.0, 1.0
-                if elo[ra] > elo[rb]:
-                    upset_wins[rb] += 1
-            else:
-                continue
-
-            elo[ra] += 32.0 * (sa - ea)
-            elo[rb] += 32.0 * (sb - eb)
-            elo_peak[ra] = max(elo_peak[ra], elo[ra])
-            elo_peak[rb] = max(elo_peak[rb], elo[rb])
-            elo_battles[ra] += 1
-            elo_battles[rb] += 1
-
     # Index battles per rapper
     rapper_battles: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for b in sorted_battles:
@@ -279,10 +242,6 @@ def main() -> None:
         overall["longest_loss_streak"] = max_loss
         decided_overall = overall["wins"] + overall["losses"] + overall["draws"]
         overall["wilson_score"] = wilson_score(overall["wins"], decided_overall)
-        overall["elo_rating"] = round(elo[rid]) if elo_battles[rid] > 0 else None
-        overall["elo_peak"] = round(elo_peak[rid]) if elo_battles[rid] > 0 else None
-        overall["elo_provisional"] = elo_battles[rid] < 5
-        overall["upset_wins"] = upset_wins[rid]
 
         total_views = 0
         videos_with_views = 0

@@ -30,10 +30,6 @@ statistics:
     longest_win_streak: 6
     longest_loss_streak: 3
     wilson_score: 40.7
-    elo_rating: 1523
-    elo_peak: 1565
-    elo_provisional: false
-    upset_wins: 5
   by_format:
     1v1:
       battles: 19

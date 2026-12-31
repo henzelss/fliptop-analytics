@@ -148,17 +148,17 @@ export function RapperProfile() {
                 2v2: {by_format['2v2'].wins}-{by_format['2v2'].losses} · Promo: {by_format.promo.battles}
               </div>
             </div>
-            <div className="border-l border-zinc-800 pl-6">
-              <div className="text-[11px] font-mono uppercase text-zinc-500">1v1 ELO</div>
-              <div className="text-2xl font-bold font-mono text-sky-400 mt-0.5">
-                {overall.elo_rating ?? '—'}
-                {overall.elo_rating != null && overall.elo_provisional ? '?' : ''}
+            {overall.wilson_score != null && (
+              <div className="border-l border-zinc-800 pl-6">
+                <div className="text-[11px] font-mono uppercase text-zinc-500">Wilson %</div>
+                <div className="text-2xl font-bold font-mono text-amber-400 mt-0.5">
+                  {overall.wilson_score}%
+                </div>
+                <div className="text-[11px] font-mono text-zinc-500 mt-0.5" title="95% CI lower-bound win rate">
+                  95% CI win rate
+                </div>
               </div>
-              <div className="text-[11px] font-mono text-zinc-500 mt-0.5">
-                {overall.elo_peak != null ? `Peak ${overall.elo_peak}` : 'No 1v1'}
-                {overall.wilson_score != null ? ` · W: ${overall.wilson_score}%` : ''}
-              </div>
-            </div>
+            )}
           </div>
         </div>
 

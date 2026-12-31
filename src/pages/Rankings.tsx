@@ -4,7 +4,7 @@ import { Search, ArrowUpDown, AlertTriangle } from 'lucide-react';
 import { db, formatViews } from '../data/useDatabase';
 import type { Rapper } from '../types/fliptop';
 
-type SortKey = 'elo' | 'wilson' | 'win_percentage' | 'wins' | 'battles' | 'losses' | 'views';
+type SortKey = 'wilson' | 'win_percentage' | 'wins' | 'battles' | 'losses' | 'views';
 type FormatFilter = 'overall' | '1v1' | '2v2' | 'royal_rumble' | 'tournament';
 
 export function Rankings() {
@@ -59,10 +59,7 @@ export function Rankings() {
       const bb = getBucket(b);
       let va = 0;
       let vb = 0;
-      if (sortKey === 'elo') {
-        va = a.statistics.overall.elo_rating ?? -1;
-        vb = b.statistics.overall.elo_rating ?? -1;
-      } else if (sortKey === 'wilson') {
+      if (sortKey === 'wilson') {
         va = a.statistics.overall.wilson_score ?? -1;
         vb = b.statistics.overall.wilson_score ?? -1;
       } else if (sortKey === 'win_percentage') {
@@ -200,11 +197,6 @@ export function Rankings() {
                     Wilson % <ArrowUpDown className="w-3 h-3" />
                   </button>
                 </th>
-                <th className="py-3 px-4 text-right">
-                  <button onClick={() => toggleSort('elo')} className="inline-flex items-center gap-1 hover:text-white" title="1v1 ELO Rating">
-                    ELO <ArrowUpDown className="w-3 h-3" />
-                  </button>
-                </th>
                 <th className="py-3 px-4 text-right hidden md:table-cell">
                   <button onClick={() => toggleSort('views')} className="inline-flex items-center gap-1 hover:text-white">
                     YT Views <ArrowUpDown className="w-3 h-3" />
@@ -250,10 +242,6 @@ export function Rankings() {
                     </td>
                     <td className="py-3 px-4 text-right font-mono text-xs text-zinc-300 hidden lg:table-cell">
                       {r.statistics.overall.wilson_score != null ? `${r.statistics.overall.wilson_score}%` : '—'}
-                    </td>
-                    <td className="py-3 px-4 text-right font-mono text-xs text-amber-400 font-semibold">
-                      {r.statistics.overall.elo_rating ?? '—'}
-                      {r.statistics.overall.elo_rating != null && r.statistics.overall.elo_provisional ? '?' : ''}
                     </td>
                     <td className="py-3 px-4 text-right font-mono text-xs text-sky-400 hidden md:table-cell">
                       {formatViews(r.statistics.media?.total_views)}

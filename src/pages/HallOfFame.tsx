@@ -2,27 +2,23 @@ import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   Award,
-  TrendingUp,
   Trophy,
   Swords,
   Eye,
   BarChart2,
   Flame,
-  Zap,
   Crown,
 } from 'lucide-react';
 import { db, formatViews } from '../data/useDatabase';
 import type { Rapper } from '../types/fliptop';
 
 type CategoryKey =
-  | 'elo'
   | 'wilson'
   | 'wins'
   | 'battles'
   | 'views'
   | 'avg_views'
-  | 'streak'
-  | 'upsets';
+  | 'streak';
 
 interface CategoryMeta {
   key: CategoryKey;
@@ -33,13 +29,6 @@ interface CategoryMeta {
 }
 
 const CATEGORIES: CategoryMeta[] = [
-  {
-    key: 'elo',
-    label: 'ELO Rating',
-    description: 'Chronological 1v1 skill rating starting at 1500 (excludes provisional < 5 battles).',
-    icon: TrendingUp,
-    metricLabel: 'ELO',
-  },
   {
     key: 'wilson',
     label: 'Wilson Win Rate',
@@ -82,20 +71,11 @@ const CATEGORIES: CategoryMeta[] = [
     icon: Flame,
     metricLabel: 'Streak',
   },
-  {
-    key: 'upsets',
-    label: 'Upset Wins',
-    description: '1v1 victories over opponents with a higher ELO rating at the time of battle.',
-    icon: Zap,
-    metricLabel: 'Upsets',
-  },
 ];
 
 function getScore(r: Rapper, cat: CategoryKey): number {
   const o = r.statistics.overall;
   switch (cat) {
-    case 'elo':
-      return o.elo_rating ?? 0;
     case 'wilson':
       return o.wilson_score ?? 0;
     case 'wins':
@@ -108,16 +88,12 @@ function getScore(r: Rapper, cat: CategoryKey): number {
       return r.statistics.media?.avg_views ?? 0;
     case 'streak':
       return o.longest_win_streak;
-    case 'upsets':
-      return o.upset_wins ?? 0;
   }
 }
 
 function formatMetric(r: Rapper, cat: CategoryKey): string {
   const o = r.statistics.overall;
   switch (cat) {
-    case 'elo':
-      return `${o.elo_rating ?? '—'}${o.elo_provisional ? '?' : ''}`;
     case 'wilson':
       return o.wilson_score != null ? `${o.wilson_score}%` : '—';
     case 'wins':
@@ -130,27 +106,21 @@ function formatMetric(r: Rapper, cat: CategoryKey): string {
       return formatViews(r.statistics.media?.avg_views);
     case 'streak':
       return `${o.longest_win_streak}W`;
-    case 'upsets':
-      return `${o.upset_wins ?? 0}`;
   }
 }
 
 export function HallOfFame() {
-  const [category, setCategory] = useState<CategoryKey>('elo');
+  const [category, setCategory] = useState<CategoryKey>('wilson');
   const activeMeta = CATEGORIES.find((c) => c.key === category) ?? CATEGORIES[0];
 
   const leaders = useMemo(() => {
     const eligible = db.rappers.filter((r) => {
       const o = r.statistics.overall;
       switch (category) {
-        case 'elo':
-          return o.elo_rating != null && !o.elo_provisional;
         case 'wilson':
           return o.verified_battles >= 5 && o.wilson_score != null;
         case 'avg_views':
           return (r.statistics.media?.videos_with_views ?? 0) >= 3;
-        case 'upsets':
-          return (o.upset_wins ?? 0) > 0;
         case 'streak':
           return o.longest_win_streak > 0;
         default:
@@ -194,7 +164,7 @@ export function HallOfFame() {
           Hall of Fame
         </h1>
         <p className="text-sm text-zinc-400 mt-0.5">
-          All-time FlipTop leaderboards across skill rating, consistency, longevity, and cultural reach.
+          All-time FlipTop leaderboards across consistency, longevity, win streaks, and cultural reach.
         </p>
       </div>
 
@@ -275,7 +245,6 @@ export function HallOfFame() {
                 <th className="py-2.5 px-3">Division</th>
                 <th className="py-2.5 px-3 text-right">1v1 Record</th>
                 <th className="py-2.5 px-3 text-right">1v1 Win %</th>
-                <th className="py-2.5 px-3 text-right">ELO</th>
                 <th className="py-2.5 px-3 text-right text-amber-400">{activeMeta.metricLabel}</th>
               </tr>
             </thead>
@@ -304,10 +273,6 @@ export function HallOfFame() {
                       {r.statistics.by_format['1v1'].win_percentage != null
                         ? `${r.statistics.by_format['1v1'].win_percentage}%`
                         : '—'}
-                    </td>
-                    <td className="py-2.5 px-3 text-right font-mono text-xs text-zinc-300">
-                      {o.elo_rating ?? '—'}
-                      {o.elo_rating != null && o.elo_provisional ? '?' : ''}
                     </td>
                     <td className="py-2.5 px-3 text-right font-mono font-semibold text-amber-400">
                       {formatMetric(r, category)}

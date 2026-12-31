@@ -18,10 +18,6 @@ export interface OverallStats extends StatBucket {
   longest_win_streak: number;
   longest_loss_streak: number;
   wilson_score?: number | null;
-  elo_rating?: number | null;
-  elo_peak?: number | null;
-  elo_provisional?: boolean;
-  upset_wins?: number;
 }
 
 export interface HeadToHeadRecord {
