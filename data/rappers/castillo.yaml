@@ -252,6 +252,6 @@ statistics:
   media:
     total_views: 10261000
     videos_with_views: 12
-    avg_views: 855000
+    avg_views: 855083
     avg_duration_seconds: 2043
     longest_battle_seconds: 3070
