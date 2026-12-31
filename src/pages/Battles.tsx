@@ -1,16 +1,21 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Search } from 'lucide-react';
+import { Search, Shuffle, X } from 'lucide-react';
 import { db, formatSide, formatWinner, formatViews } from '../data/useDatabase';
 import { VerificationBadge } from '../components/VerificationBadge';
 import { YouTubeLinks } from '../components/YouTubeLinks';
+import { SpoilerReveal } from '../context/SpoilerContext';
+import type { Battle } from '../types/fliptop';
+
+type BattleSort = 'newest' | 'oldest' | 'views' | 'duration';
 
 export function Battles() {
   const [query, setQuery] = useState('');
   const [year, setYear] = useState('all');
   const [format, setFormat] = useState('all');
   const [status, setStatus] = useState('all');
-  const [eventFilter, setEventFilter] = useState('all');
+  const [sortBy, setSortBy] = useState<BattleSort>('newest');
+  const [randomBattle, setRandomBattle] = useState<Battle | null>(null);
 
   const years = useMemo(() => {
     const set = new Set<string>();
@@ -24,11 +29,10 @@ export function Battles() {
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return db.battles.filter((b) => {
+    const list = db.battles.filter((b) => {
       if (year !== 'all' && !(b.event_date ?? '').startsWith(year)) return false;
       if (format !== 'all' && b.battle_format !== format) return false;
       if (status !== 'all' && b.verification_status !== status) return false;
-      if (eventFilter !== 'all' && b.event_id !== eventFilter) return false;
       if (!q) return true;
       const sideA = formatSide(b.team_a, b.rapper_a).toLowerCase();
       const sideB = formatSide(b.team_b, b.rapper_b).toLowerCase();
@@ -41,7 +45,25 @@ export function Battles() {
         (b.tournament ?? '').toLowerCase().includes(q)
       );
     });
-  }, [query, year, format, status, eventFilter]);
+
+    return [...list].sort((a, b) => {
+      if (sortBy === 'views') {
+        return (b.youtube?.view_count ?? -1) - (a.youtube?.view_count ?? -1);
+      }
+      if (sortBy === 'duration') {
+        return (b.youtube?.duration_seconds ?? -1) - (a.youtube?.duration_seconds ?? -1);
+      }
+      const da = a.event_date ?? '0000';
+      const dbDate = b.event_date ?? '0000';
+      return sortBy === 'oldest' ? da.localeCompare(dbDate) : dbDate.localeCompare(da);
+    });
+  }, [query, year, format, status, sortBy]);
+
+  const pickRandomBattle = () => {
+    const pool = filtered.length > 0 ? filtered : db.battles;
+    const picked = pool[Math.floor(Math.random() * pool.length)];
+    setRandomBattle(picked ?? null);
+  };
 
   return (
     <div className="space-y-6">
@@ -53,7 +75,7 @@ export function Battles() {
       </div>
 
       {/* Filters */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 bg-zinc-900/60 border border-zinc-800 rounded-lg p-3">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-3 bg-zinc-900/60 border border-zinc-800 rounded-lg p-3">
         <div className="relative lg:col-span-2">
           <Search className="w-4 h-4 text-zinc-500 absolute left-3 top-1/2 -translate-y-1/2" />
           <input
@@ -98,11 +120,78 @@ export function Battles() {
           <option value="unknown">Unknown</option>
           <option value="unverified">Unverified</option>
         </select>
+
+        <select
+          value={sortBy}
+          onChange={(e) => setSortBy(e.target.value as BattleSort)}
+          className="bg-zinc-950 border border-zinc-800 rounded-md px-2.5 py-1.5 text-xs text-zinc-200 focus:outline-none focus:border-amber-500/60"
+        >
+          <option value="newest">Sort: Newest</option>
+          <option value="oldest">Sort: Oldest</option>
+          <option value="views">Sort: Most Viewed</option>
+          <option value="duration">Sort: Longest</option>
+        </select>
       </div>
 
-      <div className="text-xs font-mono text-zinc-500">
-        Showing {filtered.length} of {db.battles.length} battles
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="text-xs font-mono text-zinc-500">
+          Showing {filtered.length} of {db.battles.length} battles
+        </div>
+        <button
+          type="button"
+          onClick={pickRandomBattle}
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-medium bg-amber-500/15 hover:bg-amber-500/25 text-amber-400 border border-amber-500/30 transition-colors cursor-pointer"
+        >
+          <Shuffle className="w-3.5 h-3.5" />
+          <span>Random Battle</span>
+        </button>
       </div>
+
+      {randomBattle && (
+        <div className="rounded-lg border border-amber-500/40 bg-amber-500/5 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div className="space-y-1">
+            <div className="text-[11px] font-mono uppercase tracking-wider text-amber-400 flex items-center gap-1.5">
+              <Shuffle className="w-3 h-3" /> Random Pick · {randomBattle.event_name} ({randomBattle.event_date ?? '—'})
+            </div>
+            <div className="text-base font-bold text-white">
+              {formatSide(randomBattle.team_a, randomBattle.rapper_a)} vs{' '}
+              {formatSide(randomBattle.team_b, randomBattle.rapper_b)}
+            </div>
+            <div className="text-xs text-zinc-300 flex flex-wrap items-center gap-3">
+              <span>
+                Winner:{' '}
+                <SpoilerReveal>
+                  <span className="font-medium text-emerald-400">{formatWinner(randomBattle)}</span>
+                  {randomBattle.judge_votes && (
+                    <span className="ml-1 font-mono text-amber-300">({randomBattle.judge_votes})</span>
+                  )}
+                </SpoilerReveal>
+              </span>
+              {randomBattle.youtube?.view_count != null && (
+                <span className="font-mono text-sky-400">
+                  {formatViews(randomBattle.youtube.view_count)} views
+                </span>
+              )}
+              {randomBattle.youtube?.duration_formatted && (
+                <span className="font-mono text-zinc-400">
+                  {randomBattle.youtube.duration_formatted}
+                </span>
+              )}
+            </div>
+          </div>
+          <div className="flex items-center gap-2 shrink-0">
+            <YouTubeLinks youtube={randomBattle.youtube} />
+            <button
+              type="button"
+              onClick={() => setRandomBattle(null)}
+              className="p-1.5 rounded text-zinc-400 hover:text-white hover:bg-zinc-800"
+              aria-label="Dismiss random battle"
+            >
+              <X className="w-4 h-4" />
+            </button>
+          </div>
+        </div>
+      )}
 
       {/* Table */}
       <div className="rounded-lg border border-zinc-800 bg-zinc-900/60 overflow-hidden">
@@ -144,10 +233,12 @@ export function Battles() {
                     )}
                   </td>
                   <td className="py-2.5 px-4 text-zinc-200">
-                    {formatWinner(b)}
-                    {b.judge_votes && (
-                      <span className="ml-1.5 font-mono text-[11px] text-amber-300">({b.judge_votes})</span>
-                    )}
+                    <SpoilerReveal>
+                      {formatWinner(b)}
+                      {b.judge_votes && (
+                        <span className="ml-1.5 font-mono text-[11px] text-amber-300">({b.judge_votes})</span>
+                      )}
+                    </SpoilerReveal>
                   </td>
                   <td className="py-2.5 px-4 text-zinc-300">
                     <div>{b.event_name}</div>

@@ -17,6 +17,11 @@ export interface OverallStats extends StatBucket {
   current_loss_streak: number;
   longest_win_streak: number;
   longest_loss_streak: number;
+  wilson_score?: number | null;
+  elo_rating?: number | null;
+  elo_peak?: number | null;
+  elo_provisional?: boolean;
+  upset_wins?: number;
 }
 
 export interface HeadToHeadRecord {
@@ -45,6 +50,7 @@ export interface RapperStatistics {
   media?: {
     total_views: number;
     videos_with_views: number;
+    avg_views?: number | null;
     avg_duration_seconds: number | null;
     longest_battle_seconds: number | null;
   };

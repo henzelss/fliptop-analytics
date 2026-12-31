@@ -4,13 +4,13 @@ import { Search, ArrowUpDown, AlertTriangle } from 'lucide-react';
 import { db, formatViews } from '../data/useDatabase';
 import type { Rapper } from '../types/fliptop';
 
-type SortKey = 'win_percentage' | 'wins' | 'battles' | 'losses' | 'views';
+type SortKey = 'elo' | 'wilson' | 'win_percentage' | 'wins' | 'battles' | 'losses' | 'views';
 type FormatFilter = 'overall' | '1v1' | '2v2' | 'royal_rumble' | 'tournament';
 
 export function Rankings() {
   const [query, setQuery] = useState('');
   const [division, setDivision] = useState('all');
-  const [format, setFormat] = useState<FormatFilter>('overall');
+  const [format, setFormat] = useState<FormatFilter>('1v1');
   const [sortKey, setSortKey] = useState<SortKey>('win_percentage');
   const [sortAsc, setSortAsc] = useState(false);
   const [minVerified, setMinVerified] = useState(3);
@@ -59,7 +59,13 @@ export function Rankings() {
       const bb = getBucket(b);
       let va = 0;
       let vb = 0;
-      if (sortKey === 'win_percentage') {
+      if (sortKey === 'elo') {
+        va = a.statistics.overall.elo_rating ?? -1;
+        vb = b.statistics.overall.elo_rating ?? -1;
+      } else if (sortKey === 'wilson') {
+        va = a.statistics.overall.wilson_score ?? -1;
+        vb = b.statistics.overall.wilson_score ?? -1;
+      } else if (sortKey === 'win_percentage') {
         va = ba.win_percentage ?? -1;
         vb = bb.win_percentage ?? -1;
       } else if (sortKey === 'views') {
@@ -128,9 +134,9 @@ export function Rankings() {
             onChange={(e) => setFormat(e.target.value as FormatFilter)}
             className="bg-zinc-950 border border-zinc-800 rounded-md px-2.5 py-1.5 text-xs text-zinc-200 focus:outline-none focus:border-amber-500/60"
           >
-            <option value="overall">All Judged Formats</option>
-            <option value="1v1">1v1 Only</option>
-            <option value="2v2">2v2 Only</option>
+            <option value="1v1">1v1 Official (Personal)</option>
+            <option value="overall">Overall (1v1 + 2v2 + Rumble)</option>
+            <option value="2v2">2v2 (Dos Por Dos)</option>
             <option value="royal_rumble">Royal Rumble</option>
             <option value="tournament">Tournament Battles</option>
           </select>
@@ -189,6 +195,16 @@ export function Rankings() {
                     Win % <ArrowUpDown className="w-3 h-3" />
                   </button>
                 </th>
+                <th className="py-3 px-4 text-right hidden lg:table-cell">
+                  <button onClick={() => toggleSort('wilson')} className="inline-flex items-center gap-1 hover:text-white" title="95% CI Wilson Score Win Rate">
+                    Wilson % <ArrowUpDown className="w-3 h-3" />
+                  </button>
+                </th>
+                <th className="py-3 px-4 text-right">
+                  <button onClick={() => toggleSort('elo')} className="inline-flex items-center gap-1 hover:text-white" title="1v1 ELO Rating">
+                    ELO <ArrowUpDown className="w-3 h-3" />
+                  </button>
+                </th>
                 <th className="py-3 px-4 text-right hidden md:table-cell">
                   <button onClick={() => toggleSort('views')} className="inline-flex items-center gap-1 hover:text-white">
                     YT Views <ArrowUpDown className="w-3 h-3" />
@@ -231,6 +247,13 @@ export function Rankings() {
                     <td className="py-3 px-4 text-right font-mono text-zinc-400">{b.draws}</td>
                     <td className="py-3 px-4 text-right font-mono font-semibold text-white">
                       {b.win_percentage != null ? `${b.win_percentage}%` : '—'}
+                    </td>
+                    <td className="py-3 px-4 text-right font-mono text-xs text-zinc-300 hidden lg:table-cell">
+                      {r.statistics.overall.wilson_score != null ? `${r.statistics.overall.wilson_score}%` : '—'}
+                    </td>
+                    <td className="py-3 px-4 text-right font-mono text-xs text-amber-400 font-semibold">
+                      {r.statistics.overall.elo_rating ?? '—'}
+                      {r.statistics.overall.elo_rating != null && r.statistics.overall.elo_provisional ? '?' : ''}
                     </td>
                     <td className="py-3 px-4 text-right font-mono text-xs text-sky-400 hidden md:table-cell">
                       {formatViews(r.statistics.media?.total_views)}

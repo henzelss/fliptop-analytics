@@ -28,6 +28,11 @@ statistics:
     current_loss_streak: 3
     longest_win_streak: 2
     longest_loss_streak: 3
+    wilson_score: 21.5
+    elo_rating: 1503
+    elo_peak: 1552
+    elo_provisional: false
+    upset_wins: 3
   by_format:
     1v1:
       battles: 8
@@ -172,5 +177,6 @@ statistics:
   media:
     total_views: 8575000
     videos_with_views: 8
+    avg_views: 1071875
     avg_duration_seconds: 1419
     longest_battle_seconds: 1669

@@ -7,12 +7,15 @@ import {
   GitCompare,
   Mic2,
   Database,
+  Crown,
 } from 'lucide-react';
 import { db } from '../data/useDatabase';
+import { SpoilerToggleButton } from '../context/SpoilerContext';
 
 const navItems = [
   { to: '/', label: 'Dashboard', icon: BarChart3 },
   { to: '/rankings', label: 'Rankings', icon: Trophy },
+  { to: '/hall-of-fame', label: 'Hall of Fame', icon: Crown },
   { to: '/battles', label: 'Battles', icon: Swords },
   { to: '/events', label: 'Events', icon: Calendar },
   { to: '/tournaments', label: 'Tournaments', icon: Trophy },
@@ -63,11 +66,14 @@ export function Layout() {
             ))}
           </nav>
 
-          <div className="hidden lg:flex items-center gap-2 text-[11px] font-mono text-zinc-400">
-            <Database className="w-3.5 h-3.5 text-emerald-400" />
-            <span>
-              {totals.verified_battles}/{totals.battles} verified ({verifiedPct}%)
-            </span>
+          <div className="flex items-center gap-3 shrink-0">
+            <SpoilerToggleButton />
+            <div className="hidden xl:flex items-center gap-2 text-[11px] font-mono text-zinc-400">
+              <Database className="w-3.5 h-3.5 text-emerald-400" />
+              <span>
+                {totals.verified_battles}/{totals.battles} verified ({verifiedPct}%)
+              </span>
+            </div>
           </div>
         </div>
       </header>

@@ -41,16 +41,35 @@ export function Dashboard() {
     ? ((totals.verified_battles / totals.battles) * 100).toFixed(1)
     : '0.0';
 
+  const formatCounts = useMemo(() => {
+    let oneVOne = 0;
+    let twoVTwo = 0;
+    let rumble = 0;
+    let promo = 0;
+    for (const b of battles) {
+      if (b.battle_format === 'promo' || !b.is_judged) promo += 1;
+      else if (b.battle_format === '1v1') oneVOne += 1;
+      else if (b.battle_format === '2v2') twoVTwo += 1;
+      else if (b.battle_format === 'royal_rumble') rumble += 1;
+    }
+    return { oneVOne, twoVTwo, rumble, promo };
+  }, [battles]);
+
   const mostActive = [...rappers]
-    .sort((a, b) => b.statistics.overall.battles - a.statistics.overall.battles)
+    .sort((a, b) => b.statistics.by_format['1v1'].battles - a.statistics.by_format['1v1'].battles)
     .slice(0, 8);
 
   const topWinning = [...rappers]
-    .filter((r) => r.statistics.overall.verified_battles >= 3 && r.statistics.overall.win_percentage !== null)
+    .filter(
+      (r) =>
+        r.statistics.by_format['1v1'].verified_battles >= 3 &&
+        r.statistics.by_format['1v1'].win_percentage !== null
+    )
     .sort(
       (a, b) =>
-        (b.statistics.overall.win_percentage ?? 0) - (a.statistics.overall.win_percentage ?? 0) ||
-        b.statistics.overall.wins - a.statistics.overall.wins
+        (b.statistics.by_format['1v1'].win_percentage ?? 0) -
+          (a.statistics.by_format['1v1'].win_percentage ?? 0) ||
+        b.statistics.by_format['1v1'].wins - a.statistics.by_format['1v1'].wins
     )
     .slice(0, 8);
 
@@ -106,8 +125,8 @@ export function Dashboard() {
                   >
                     <div className="flex items-center justify-between gap-2">
                       <span className="font-semibold text-sm text-white">{r.stage_name}</span>
-                      <span className="font-mono text-xs text-emerald-400">
-                        {r.statistics.overall.wins}W-{r.statistics.overall.losses}L
+                      <span className="font-mono text-xs text-emerald-400" title="Official 1v1 Judged Record">
+                        1v1: {r.statistics.by_format['1v1'].wins}W-{r.statistics.by_format['1v1'].losses}L
                       </span>
                     </div>
                     {r.reppin.length > 0 && (
@@ -117,6 +136,16 @@ export function Dashboard() {
                     )}
                     <div className="flex flex-wrap gap-2 text-[10px] font-mono">
                       {r.division && <span className="text-zinc-500">{r.division}</span>}
+                      {r.statistics.by_format['2v2'].battles > 0 && (
+                        <span className="text-sky-400">
+                          2v2: {r.statistics.by_format['2v2'].wins}-{r.statistics.by_format['2v2'].losses}
+                        </span>
+                      )}
+                      {r.statistics.by_format.promo.battles > 0 && (
+                        <span className="text-zinc-400">
+                          Promo: {r.statistics.by_format.promo.battles}
+                        </span>
+                      )}
                       {r.alter_egos && r.alter_egos.length > 0 && (
                         <span className="text-red-400">Alter Ego: {r.alter_egos.join(', ')}</span>
                       )}
@@ -143,7 +172,7 @@ export function Dashboard() {
             {totals.battles.toLocaleString()}
           </div>
           <div className="mt-1 text-xs text-zinc-500">
-            Across 2010–2026 events
+            {formatCounts.oneVOne} 1v1 · {formatCounts.twoVTwo} 2v2 · {formatCounts.promo} promo
           </div>
         </div>
 
@@ -252,11 +281,20 @@ export function Dashboard() {
                     </span>
                   )}
                 </div>
-                <div className="font-mono text-xs text-zinc-300">
-                  {r.statistics.overall.battles} battles{' '}
-                  <span className="text-zinc-500">
-                    ({r.statistics.overall.wins}-{r.statistics.overall.losses})
+                <div className="font-mono text-xs text-zinc-300 flex items-center gap-2">
+                  <span>
+                    1v1: {r.statistics.by_format['1v1'].wins}-{r.statistics.by_format['1v1'].losses}
                   </span>
+                  {r.statistics.by_format['2v2'].battles > 0 && (
+                    <span className="text-sky-400/90 hidden sm:inline">
+                      · 2v2: {r.statistics.by_format['2v2'].wins}-{r.statistics.by_format['2v2'].losses}
+                    </span>
+                  )}
+                  {r.statistics.by_format.promo.battles > 0 && (
+                    <span className="text-zinc-500 hidden md:inline">
+                      · Promo: {r.statistics.by_format.promo.battles}
+                    </span>
+                  )}
                 </div>
               </div>
             ))}
@@ -269,34 +307,37 @@ export function Dashboard() {
             <h2 className="text-sm font-semibold text-white flex items-center gap-2">
               <Award className="w-4 h-4 text-emerald-400" />
               Top Winning Emcees
-              <span className="text-[11px] font-normal text-zinc-500">(min. 3 verified)</span>
+              <span className="text-[11px] font-normal text-zinc-500">(1v1 Official, min. 3)</span>
             </h2>
             <Link to="/rankings" className="text-xs text-amber-400 hover:underline">
               Full rankings →
             </Link>
           </div>
           <div className="divide-y divide-zinc-800/70">
-            {topWinning.map((r, idx) => (
-              <div key={r.id} className="py-2.5 flex items-center justify-between text-sm">
-                <div className="flex items-center gap-3">
-                  <span className="font-mono text-xs text-zinc-500 w-5">{idx + 1}.</span>
-                  <Link
-                    to={`/rappers/${r.id}`}
-                    className="font-medium text-zinc-100 hover:text-amber-400 transition-colors"
-                  >
-                    {r.stage_name}
-                  </Link>
+            {topWinning.map((r, idx) => {
+              const solo = r.statistics.by_format['1v1'];
+              return (
+                <div key={r.id} className="py-2.5 flex items-center justify-between text-sm">
+                  <div className="flex items-center gap-3">
+                    <span className="font-mono text-xs text-zinc-500 w-5">{idx + 1}.</span>
+                    <Link
+                      to={`/rappers/${r.id}`}
+                      className="font-medium text-zinc-100 hover:text-amber-400 transition-colors"
+                    >
+                      {r.stage_name}
+                    </Link>
+                  </div>
+                  <div className="font-mono text-xs flex items-center gap-3">
+                    <span className="text-zinc-400">
+                      {solo.wins}W-{solo.losses}L
+                    </span>
+                    <span className="text-emerald-400 font-semibold w-12 text-right">
+                      {solo.win_percentage}%
+                    </span>
+                  </div>
                 </div>
-                <div className="font-mono text-xs flex items-center gap-3">
-                  <span className="text-zinc-400">
-                    {r.statistics.overall.wins}W-{r.statistics.overall.losses}L
-                  </span>
-                  <span className="text-emerald-400 font-semibold w-12 text-right">
-                    {r.statistics.overall.win_percentage}%
-                  </span>
-                </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </div>

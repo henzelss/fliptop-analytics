@@ -12,6 +12,7 @@ import {
 } from '../data/useDatabase';
 import { VerificationBadge } from '../components/VerificationBadge';
 import { YouTubeLinks } from '../components/YouTubeLinks';
+import { SpoilerReveal } from '../context/SpoilerContext';
 
 export function RapperProfile() {
   const { id } = useParams<{ id: string }>();
@@ -119,28 +120,43 @@ export function RapperProfile() {
           </div>
 
           {/* Career Record Box */}
-          <div className="flex items-center gap-6 bg-zinc-950/80 border border-zinc-800 rounded-lg px-5 py-4 shrink-0">
+          <div className="flex flex-wrap items-center gap-6 bg-zinc-950/80 border border-zinc-800 rounded-lg px-5 py-4 shrink-0">
             <div>
-              <div className="text-[11px] font-mono uppercase text-zinc-500">Verified Record</div>
+              <div className="text-[11px] font-mono uppercase text-zinc-500">Official 1v1 Record</div>
               <div className="text-2xl font-bold font-mono text-white mt-0.5">
-                <span className="text-emerald-400">{overall.wins}</span>
+                <span className="text-emerald-400">{by_format['1v1'].wins}</span>
                 <span className="text-zinc-600">-</span>
-                <span className="text-rose-400">{overall.losses}</span>
-                {overall.draws > 0 && (
+                <span className="text-rose-400">{by_format['1v1'].losses}</span>
+                {by_format['1v1'].draws > 0 && (
                   <>
                     <span className="text-zinc-600">-</span>
-                    <span className="text-zinc-300">{overall.draws}</span>
+                    <span className="text-zinc-300">{by_format['1v1'].draws}</span>
                   </>
                 )}
               </div>
               <div className="text-[11px] text-zinc-500 mt-0.5">
-                {overall.battles} documented ({overall.unknown} unknown)
+                {by_format['1v1'].win_percentage != null ? `${by_format['1v1'].win_percentage}% win` : 'No 1v1'} · {by_format['1v1'].battles} 1v1
               </div>
             </div>
             <div className="border-l border-zinc-800 pl-6">
-              <div className="text-[11px] font-mono uppercase text-zinc-500">Win %</div>
-              <div className="text-2xl font-bold font-mono text-amber-400 mt-0.5">
-                {overall.win_percentage != null ? `${overall.win_percentage}%` : '—'}
+              <div className="text-[11px] font-mono uppercase text-zinc-500">Overall (All Formats)</div>
+              <div className="text-lg font-bold font-mono text-zinc-200 mt-0.5">
+                {overall.wins}-{overall.losses}
+                {overall.draws > 0 ? `-${overall.draws}` : ''}
+              </div>
+              <div className="text-[11px] font-mono text-zinc-500 mt-0.5">
+                2v2: {by_format['2v2'].wins}-{by_format['2v2'].losses} · Promo: {by_format.promo.battles}
+              </div>
+            </div>
+            <div className="border-l border-zinc-800 pl-6">
+              <div className="text-[11px] font-mono uppercase text-zinc-500">1v1 ELO</div>
+              <div className="text-2xl font-bold font-mono text-sky-400 mt-0.5">
+                {overall.elo_rating ?? '—'}
+                {overall.elo_rating != null && overall.elo_provisional ? '?' : ''}
+              </div>
+              <div className="text-[11px] font-mono text-zinc-500 mt-0.5">
+                {overall.elo_peak != null ? `Peak ${overall.elo_peak}` : 'No 1v1'}
+                {overall.wilson_score != null ? ` · W: ${overall.wilson_score}%` : ''}
               </div>
             </div>
           </div>
@@ -243,10 +259,12 @@ export function RapperProfile() {
                   <td className="py-2.5 px-4 font-mono text-xs text-zinc-400">{b.event_date ?? '—'}</td>
                   <td className="py-2.5 px-4 font-mono text-xs text-zinc-400">{b.battle_format}</td>
                   <td className="py-2.5 px-4 text-zinc-200">
-                    {formatWinner(b)}
-                    {b.judge_votes && (
-                      <span className="ml-1.5 font-mono text-[11px] text-amber-300">({b.judge_votes})</span>
-                    )}
+                    <SpoilerReveal>
+                      {formatWinner(b)}
+                      {b.judge_votes && (
+                        <span className="ml-1.5 font-mono text-[11px] text-amber-300">({b.judge_votes})</span>
+                      )}
+                    </SpoilerReveal>
                   </td>
                   <td className="py-2.5 px-4 text-right font-mono text-xs text-zinc-400">
                     {b.youtube?.duration_formatted ?? '—'}
