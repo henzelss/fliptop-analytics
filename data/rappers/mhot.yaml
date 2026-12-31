@@ -302,8 +302,8 @@ statistics:
       battle_ids:
       - ahon-17-day-2-loonie-vs-mhot
   media:
-    total_views: 86038000
-    videos_with_views: 15
-    avg_views: 5735867
-    avg_duration_seconds: 1792
-    longest_battle_seconds: 3229
+    total_views: 86400000
+    videos_with_views: 16
+    avg_views: 5400000
+    avg_duration_seconds: 1888
+    longest_battle_seconds: 3336

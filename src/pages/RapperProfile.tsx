@@ -12,6 +12,7 @@ import {
 } from '../data/useDatabase';
 import { VerificationBadge } from '../components/VerificationBadge';
 import { YouTubeLinks } from '../components/YouTubeLinks';
+import { JudgeScorecardButton } from '../components/JudgeScorecardButton';
 import { SpoilerReveal } from '../context/SpoilerContext';
 
 export function RapperProfile() {
@@ -269,6 +270,7 @@ export function RapperProfile() {
                       {b.judge_votes && (
                         <span className="ml-1.5 font-mono text-[11px] text-amber-300">({b.judge_votes})</span>
                       )}
+                      <JudgeScorecardButton battle={b} />
                     </SpoilerReveal>
                   </td>
                   <td className="py-2.5 px-4 text-right font-mono text-xs text-zinc-400">

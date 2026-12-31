@@ -94,6 +94,15 @@ export interface YouTubeMeta {
   parts?: YouTubePart[];
 }
 
+export interface JudgeVoteEntry {
+  judge: string;
+  vote: string;
+  round_1?: string | null;
+  round_2?: string | null;
+  round_3?: string | null;
+  notes?: string | null;
+}
+
 export interface Battle {
   id: string;
   rapper_a: string | null;
@@ -113,6 +122,7 @@ export interface Battle {
   loser: string | string[] | null;
   decision_type: DecisionType;
   judge_votes: string | null;
+  judge_scorecard?: JudgeVoteEntry[] | null;
   youtube: YouTubeMeta | null;
   source_urls: string[];
   collected_at: string;

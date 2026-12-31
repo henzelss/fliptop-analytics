@@ -4,6 +4,7 @@ import { Search, Shuffle, X } from 'lucide-react';
 import { db, formatSide, formatWinner, formatViews } from '../data/useDatabase';
 import { VerificationBadge } from '../components/VerificationBadge';
 import { YouTubeLinks } from '../components/YouTubeLinks';
+import { JudgeScorecardButton } from '../components/JudgeScorecardButton';
 import { SpoilerReveal } from '../context/SpoilerContext';
 import type { Battle } from '../types/fliptop';
 
@@ -165,6 +166,7 @@ export function Battles() {
                   {randomBattle.judge_votes && (
                     <span className="ml-1 font-mono text-amber-300">({randomBattle.judge_votes})</span>
                   )}
+                  <JudgeScorecardButton battle={randomBattle} />
                 </SpoilerReveal>
               </span>
               {randomBattle.youtube?.view_count != null && (
@@ -238,6 +240,7 @@ export function Battles() {
                       {b.judge_votes && (
                         <span className="ml-1.5 font-mono text-[11px] text-amber-300">({b.judge_votes})</span>
                       )}
+                      <JudgeScorecardButton battle={b} />
                     </SpoilerReveal>
                   </td>
                   <td className="py-2.5 px-4 text-zinc-300">

@@ -60,6 +60,18 @@ properties:
     enum: ["unanimous_decision", "split_decision", "draw", "other_documented", "unknown"]
   judge_votes:
     type: ["string", "null"]
+  judge_scorecard:
+    type: ["array", "null"]
+    items:
+      type: object
+      required: ["judge", "vote"]
+      properties:
+        judge: { type: string }
+        vote: { type: string }
+        round_1: { type: ["string", "null"] }
+        round_2: { type: ["string", "null"] }
+        round_3: { type: ["string", "null"] }
+        notes: { type: ["string", "null"] }
   youtube:
     type: ["object", "null"]
     properties:

@@ -15,14 +15,79 @@ battle_format: 1v1
 tournament: null
 tournament_round: null
 is_judged: true
-rounds: null
+rounds: 3
 winner: loonie
 loser: mhot
 decision_type: split_decision
 judge_votes: 6-3
-youtube: null
+judge_scorecard:
+- judge: Tipsy D
+  vote: mhot
+  round_1: loonie
+  round_2: loonie
+  round_3: null
+  notes: R1 & R2 Loonie, overall round performance to Mhot
+- judge: Shernan
+  vote: loonie
+  round_1: loonie
+  round_2: loonie
+  round_3: mhot
+  notes: Voted Loonie (2 rounds to 1)
+- judge: GL
+  vote: loonie
+  round_1: loonie
+  round_2: mhot
+  round_3: loonie
+  notes: null
+- judge: Pistolero
+  vote: mhot
+  round_1: loonie
+  round_2: mhot
+  round_3: mhot
+  notes: null
+- judge: Katana
+  vote: loonie
+  round_1: loonie
+  round_2: null
+  round_3: null
+  notes: R1 Loonie, judged overall to Loonie
+- judge: Sayadd
+  vote: loonie
+  round_1: loonie
+  round_2: tie
+  round_3: loonie
+  notes: null
+- judge: Vitrum
+  vote: loonie
+  round_1: loonie
+  round_2: tie
+  round_3: loonie
+  notes: null
+- judge: Marshall Bonifacio
+  vote: loonie
+  round_1: loonie
+  round_2: mhot
+  round_3: loonie
+  notes: null
+- judge: Plazma
+  vote: mhot
+  round_1: loonie
+  round_2: mhot
+  round_3: mhot
+  notes: null
+youtube:
+  video_id: VX9WcYZV-VI
+  url: https://www.youtube.com/watch?v=VX9WcYZV-VI
+  title: FlipTop - Loonie vs Mhot
+  published_at: null
+  view_count: 362000
+  like_count: null
+  comment_count: null
+  duration_seconds: 3336
+  duration_formatted: '55:36'
 source_urls:
 - https://www.matchboxstats.com/
+- https://www.youtube.com/watch?v=VX9WcYZV-VI
 collected_at: '2026-12-30T11:04:15Z'
 verification_status: verified
-notes: Video not yet uploaded to YouTube
+notes: null
