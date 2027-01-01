@@ -1,13 +1,18 @@
 id: pareng-elbiz
 stage_name: Pareng Elbiz
 real_name: null
-division: null
-hometown: null
-reppin: []
+division: Metro Manila
+hometown: Quezon City
+reppin:
+- Filmico
+- Lil Nyce Records
+- Snootch Beats
 debut_date: '2012-03-17'
 year_joined: 2012
-titles: []
+titles:
+- Dos Por Dos 2013 Champion
 source_urls:
+- https://www.fliptop.com.ph/emcees/elbiz
 - https://www.matchboxstats.com/
 collected_at: '2026-12-30T11:04:15Z'
 verification_status: verified

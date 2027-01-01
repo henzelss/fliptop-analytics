@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useMemo, useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { Search, Shuffle, X } from 'lucide-react';
 import { db, formatSide, formatWinner, formatViews } from '../data/useDatabase';
@@ -9,6 +9,7 @@ import { SpoilerReveal } from '../context/SpoilerContext';
 import type { Battle } from '../types/fliptop';
 
 type BattleSort = 'newest' | 'oldest' | 'views' | 'duration';
+const PAGE_SIZE = 50;
 
 export function Battles() {
   const [query, setQuery] = useState('');
@@ -17,6 +18,11 @@ export function Battles() {
   const [status, setStatus] = useState('all');
   const [sortBy, setSortBy] = useState<BattleSort>('newest');
   const [randomBattle, setRandomBattle] = useState<Battle | null>(null);
+  const [page, setPage] = useState(1);
+
+  useEffect(() => {
+    setPage(1);
+  }, [query, year, format, status, sortBy]);
 
   const years = useMemo(() => {
     const set = new Set<string>();
@@ -59,6 +65,13 @@ export function Battles() {
       return sortBy === 'oldest' ? da.localeCompare(dbDate) : dbDate.localeCompare(da);
     });
   }, [query, year, format, status, sortBy]);
+
+  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  const currentPage = Math.min(page, totalPages);
+  const pagedBattles = useMemo(
+    () => filtered.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE),
+    [filtered, currentPage]
+  );
 
   const pickRandomBattle = () => {
     const pool = filtered.length > 0 ? filtered : db.battles;
@@ -214,7 +227,7 @@ export function Battles() {
               </tr>
             </thead>
             <tbody className="divide-y divide-zinc-800/70">
-              {filtered.map((b) => (
+              {pagedBattles.map((b) => (
                 <tr key={b.id} className="hover:bg-zinc-800/30">
                   <td className="py-2.5 px-4 font-medium text-zinc-100">
                     {b.team_a.length === 1 ? (
@@ -269,7 +282,7 @@ export function Battles() {
               ))}
               {filtered.length === 0 && (
                 <tr>
-                  <td colSpan={9} className="py-8 text-center text-zinc-500">
+                  <td colSpan={10} className="py-8 text-center text-zinc-500">
                     No battles match your filters.
                   </td>
                 </tr>
@@ -277,6 +290,31 @@ export function Battles() {
             </tbody>
           </table>
         </div>
+        {totalPages > 1 && (
+          <div className="px-4 py-3 border-t border-zinc-800 bg-zinc-950/50 flex items-center justify-between text-xs font-mono text-zinc-400">
+            <span>
+              Page {currentPage} of {totalPages} ({filtered.length} battles)
+            </span>
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                disabled={currentPage <= 1}
+                onClick={() => setPage((p) => Math.max(1, p - 1))}
+                className="px-2.5 py-1 rounded border border-zinc-800 bg-zinc-900 hover:bg-zinc-800 disabled:opacity-40 cursor-pointer disabled:cursor-default"
+              >
+                Prev
+              </button>
+              <button
+                type="button"
+                disabled={currentPage >= totalPages}
+                onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
+                className="px-2.5 py-1 rounded border border-zinc-800 bg-zinc-900 hover:bg-zinc-800 disabled:opacity-40 cursor-pointer disabled:cursor-default"
+              >
+                Next
+              </button>
+            </div>
+          </div>
+        )}
       </div>
     </div>
   );
