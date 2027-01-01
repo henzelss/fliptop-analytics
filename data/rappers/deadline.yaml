@@ -145,8 +145,8 @@ statistics:
       battle_ids:
       - write-off-way-day-2-deadline-vs-yagi
   media:
-    total_views: 1127000
+    total_views: 1128000
     videos_with_views: 5
-    avg_views: 225400
+    avg_views: 225600
     avg_duration_seconds: 1782
     longest_battle_seconds: 2374

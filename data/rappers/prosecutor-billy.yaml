@@ -167,9 +167,9 @@ statistics:
       battle_ids:
       - aspakan-3-prosecutor-billy-vs-j-king
   media:
-    total_views: 2928000
+    total_views: 2929000
     videos_with_views: 8
-    avg_views: 366000
+    avg_views: 366125
     avg_duration_seconds: 1224
     longest_battle_seconds: 1641
 previous_names:

@@ -570,9 +570,9 @@ statistics:
       battle_ids:
       - ahon-17-day-2-poison-13-vs-keelan
   media:
-    total_views: 109989000
+    total_views: 110590000
     videos_with_views: 41
-    avg_views: 2682659
+    avg_views: 2697317
     avg_duration_seconds: 1735
     longest_battle_seconds: 2598
 previous_names: []

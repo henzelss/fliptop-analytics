@@ -671,9 +671,9 @@ statistics:
       battle_ids:
       - ahon-17-day-2-m-zhayt-vs-diddle
   media:
-    total_views: 110748000
+    total_views: 110749000
     videos_with_views: 41
-    avg_views: 2701171
+    avg_views: 2701195
     avg_duration_seconds: 1916
     longest_battle_seconds: 3265
 previous_names: []

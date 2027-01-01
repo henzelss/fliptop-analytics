@@ -199,8 +199,8 @@ statistics:
       battle_ids:
       - write-off-way-2-day-1-hespero-vs-andros
   media:
-    total_views: 3702000
+    total_views: 3703000
     videos_with_views: 8
-    avg_views: 462750
+    avg_views: 462875
     avg_duration_seconds: 2181
     longest_battle_seconds: 3537

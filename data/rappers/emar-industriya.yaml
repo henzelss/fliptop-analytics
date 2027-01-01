@@ -230,9 +230,9 @@ statistics:
       battle_ids:
       - ahon-16-day-1-jonas-vs-emar-industriya
   media:
-    total_views: 13259000
+    total_views: 13260000
     videos_with_views: 13
-    avg_views: 1019923
+    avg_views: 1020000
     avg_duration_seconds: 1735
     longest_battle_seconds: 2679
 previous_names: []

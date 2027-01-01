@@ -159,8 +159,8 @@ statistics:
       battle_ids:
       - zoning-21-atoms-vs-class-g
   media:
-    total_views: 5024000
+    total_views: 5025000
     videos_with_views: 7
-    avg_views: 717714
+    avg_views: 717857
     avg_duration_seconds: 2009
     longest_battle_seconds: 2371

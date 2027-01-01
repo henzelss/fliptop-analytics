@@ -192,8 +192,8 @@ statistics:
       battle_ids:
       - write-off-way-2-day-2-sirdeo-vs-negho-gy
   media:
-    total_views: 3684000
+    total_views: 3686000
     videos_with_views: 8
-    avg_views: 460500
+    avg_views: 460750
     avg_duration_seconds: 2058
     longest_battle_seconds: 2917
