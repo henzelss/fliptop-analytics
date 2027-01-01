@@ -9,12 +9,14 @@ import {
   Tooltip,
   CartesianGrid,
 } from 'recharts';
-import { Swords, Users, Calendar, CheckCircle2, Eye, Flame, Award, ExternalLink, Search } from 'lucide-react';
+import { Swords, Users, Calendar, CheckCircle2, Eye, EyeOff, Flame, Award, ExternalLink, Search, Youtube } from 'lucide-react';
 import { db, formatSide, formatWinner, formatViews } from '../data/useDatabase';
-import { VerificationBadge } from '../components/VerificationBadge';
+import { YouTubeLinks } from '../components/YouTubeLinks';
 
 export function Dashboard() {
   const [searchQuery, setSearchQuery] = useState('');
+  const [showRecentResults, setShowRecentResults] = useState(false);
+  const [revealedIds, setRevealedIds] = useState<Record<string, boolean>>({});
   const { summary, rappers, battles } = db;
   const { totals, yearly_activity } = summary;
 
@@ -79,7 +81,14 @@ export function Dashboard() {
     .sort((a, b) => (b.youtube?.view_count ?? 0) - (a.youtube?.view_count ?? 0))
     .slice(0, 8);
 
-  const recentBattles = battles.slice(0, 8);
+  const recentYoutube = useMemo(
+    () =>
+      [...battles]
+        .filter((b) => Boolean(b.youtube?.url))
+        .sort((a, b) => (b.event_date ?? '').localeCompare(a.event_date ?? ''))
+        .slice(0, 8),
+    [battles]
+  );
 
   return (
     <div className="space-y-6">
@@ -398,26 +407,71 @@ export function Dashboard() {
         </div>
 
         <div className="rounded-lg border border-zinc-800 bg-zinc-900/60 p-5">
-          <div className="flex items-center justify-between mb-3">
-            <h2 className="text-sm font-semibold text-white">Latest Documented Battles</h2>
-            <Link to="/battles" className="text-xs text-amber-400 hover:underline">
-              Search database →
-            </Link>
+          <div className="flex items-center justify-between gap-2 mb-3">
+            <h2 className="text-sm font-semibold text-white flex items-center gap-2">
+              <Youtube className="w-4 h-4 text-red-500" />
+              Recent YouTube Battles
+            </h2>
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => setShowRecentResults((v) => !v)}
+                className={`inline-flex items-center gap-1 px-2 py-0.5 rounded text-[11px] font-mono border transition-colors cursor-pointer ${
+                  showRecentResults
+                    ? 'bg-zinc-800 text-zinc-200 border-zinc-700'
+                    : 'bg-amber-500/10 text-amber-400 border-amber-500/30'
+                }`}
+                title="Toggle battle winners on recent YouTube uploads"
+              >
+                {showRecentResults ? <Eye className="w-3 h-3" /> : <EyeOff className="w-3 h-3" />}
+                <span>{showRecentResults ? 'Results ON' : 'No Spoiler'}</span>
+              </button>
+              <Link to="/battles" className="text-xs text-amber-400 hover:underline">
+                Browse all →
+              </Link>
+            </div>
           </div>
           <div className="divide-y divide-zinc-800/70">
-            {recentBattles.map((b) => (
-              <div key={b.id} className="py-2.5 flex items-center justify-between gap-3 text-sm">
-                <div className="min-w-0">
-                  <div className="font-medium text-zinc-100 truncate">
-                    {formatSide(b.team_a, b.rapper_a)} vs {formatSide(b.team_b, b.rapper_b)}
+            {recentYoutube.map((b) => {
+              const isRevealed = showRecentResults || Boolean(revealedIds[b.id]);
+              return (
+                <div key={b.id} className="py-2.5 flex items-center justify-between gap-3 text-sm">
+                  <div className="min-w-0">
+                    <div className="font-medium text-zinc-100 truncate">
+                      {formatSide(b.team_a, b.rapper_a)} vs {formatSide(b.team_b, b.rapper_b)}
+                    </div>
+                    <div className="text-xs text-zinc-500 flex flex-wrap items-center gap-x-2 gap-y-0.5">
+                      <span className="truncate">{b.event_name}</span>
+                      <span>•</span>
+                      {isRevealed ? (
+                        <span className="text-emerald-400 font-medium">
+                          {formatWinner(b)}
+                          {b.judge_votes ? ` (${b.judge_votes})` : ''}
+                        </span>
+                      ) : (
+                        <button
+                          type="button"
+                          onClick={() =>
+                            setRevealedIds((prev) => ({ ...prev, [b.id]: true }))
+                          }
+                          className="text-[11px] font-mono text-zinc-400 hover:text-amber-400 underline decoration-dotted cursor-pointer"
+                        >
+                          Reveal result
+                        </button>
+                      )}
+                    </div>
                   </div>
-                  <div className="text-xs text-zinc-500 truncate">
-                    {b.event_name} • Winner: <span className="text-zinc-300">{formatWinner(b)}</span>
+                  <div className="flex items-center gap-2.5 shrink-0">
+                    {b.youtube?.view_count != null && (
+                      <span className="font-mono text-xs text-sky-400 hidden sm:inline">
+                        {formatViews(b.youtube.view_count)}
+                      </span>
+                    )}
+                    <YouTubeLinks youtube={b.youtube} />
                   </div>
                 </div>
-                <VerificationBadge status={b.verification_status} isJudged={b.is_judged} />
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </div>
