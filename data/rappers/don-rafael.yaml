@@ -15,25 +15,25 @@ statistics:
   overall:
     battles: 3
     verified_battles: 3
-    wins: 2
-    losses: 1
+    wins: 1
+    losses: 2
     draws: 0
     unknown: 0
-    win_percentage: 66.7
+    win_percentage: 33.3
     current_win_streak: 0
-    current_loss_streak: 1
-    longest_win_streak: 2
-    longest_loss_streak: 1
-    wilson_score: 20.8
+    current_loss_streak: 2
+    longest_win_streak: 1
+    longest_loss_streak: 2
+    wilson_score: 6.1
   by_format:
     1v1:
       battles: 3
       verified_battles: 3
-      wins: 2
-      losses: 1
+      wins: 1
+      losses: 2
       draws: 0
       unknown: 0
-      win_percentage: 66.7
+      win_percentage: 33.3
     2v2:
       battles: 0
       verified_battles: 0
@@ -90,11 +90,11 @@ statistics:
       - won-minutes-2024-luzon-2-don-rafael-vs-ets
     keelan:
       battles: 1
-      wins: 1
-      losses: 0
+      wins: 0
+      losses: 1
       draws: 0
       unknown: 0
-      win_percentage: 100.0
+      win_percentage: 0.0
       battle_ids:
       - bwelta-balentong-11-don-rafael-vs-keelan
     bisente:

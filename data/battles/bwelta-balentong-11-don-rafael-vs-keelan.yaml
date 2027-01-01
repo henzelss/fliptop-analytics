@@ -16,8 +16,8 @@ tournament: null
 tournament_round: null
 is_judged: true
 rounds: null
-winner: don-rafael
-loser: keelan
+winner: keelan
+loser: don-rafael
 decision_type: other_documented
 judge_votes: null
 youtube:
