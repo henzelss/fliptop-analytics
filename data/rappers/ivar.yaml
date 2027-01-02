@@ -131,8 +131,8 @@ statistics:
       battle_ids:
       - gubat-16-shaboy-vs-ivar
   media:
-    total_views: 2523000
+    total_views: 2525000
     videos_with_views: 5
-    avg_views: 504600
+    avg_views: 505000
     avg_duration_seconds: 1775
     longest_battle_seconds: 2389

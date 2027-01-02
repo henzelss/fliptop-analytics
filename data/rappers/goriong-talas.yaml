@@ -539,9 +539,9 @@ statistics:
       battle_ids:
       - second-sight-15-day-2-goriong-talas-vs-ruffian
   media:
-    total_views: 32548000
+    total_views: 32549000
     videos_with_views: 33
-    avg_views: 986303
+    avg_views: 986333
     avg_duration_seconds: 1640
     longest_battle_seconds: 3645
 previous_names:

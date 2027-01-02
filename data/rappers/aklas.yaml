@@ -368,8 +368,8 @@ statistics:
       battle_ids:
       - gubat-4-aklas-vs-asser
   media:
-    total_views: 106361000
+    total_views: 106362000
     videos_with_views: 20
-    avg_views: 5318050
+    avg_views: 5318100
     avg_duration_seconds: 1412
     longest_battle_seconds: 2562

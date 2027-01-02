@@ -534,9 +534,9 @@ statistics:
       battle_ids:
       - ahon-17-day-1-gl-vs-shernan
   media:
-    total_views: 289600000
+    total_views: 289700000
     videos_with_views: 32
-    avg_views: 9050000
+    avg_views: 9053125
     avg_duration_seconds: 2070
     longest_battle_seconds: 3291
 former_reppin:

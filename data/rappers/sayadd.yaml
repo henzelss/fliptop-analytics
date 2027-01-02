@@ -539,9 +539,9 @@ statistics:
       battle_ids:
       - ahon-17-day-2-sayadd-vs-zaki
   media:
-    total_views: 47052000
+    total_views: 47053000
     videos_with_views: 36
-    avg_views: 1307000
+    avg_views: 1307028
     avg_duration_seconds: 1466
     longest_battle_seconds: 2161
 previous_names: []

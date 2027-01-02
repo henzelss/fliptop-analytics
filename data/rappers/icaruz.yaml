@@ -274,8 +274,8 @@ statistics:
       battle_ids:
       - kataga-2-thike-vs-icaruz
   media:
-    total_views: 7602000
+    total_views: 7603000
     videos_with_views: 8
-    avg_views: 950250
+    avg_views: 950375
     avg_duration_seconds: 1654
     longest_battle_seconds: 2461

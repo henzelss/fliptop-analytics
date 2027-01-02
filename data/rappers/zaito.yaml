@@ -670,8 +670,8 @@ statistics:
       battle_ids:
       - ahon-17-day-1-zaito-vs-jonas
   media:
-    total_views: 256500000
+    total_views: 256600000
     videos_with_views: 36
-    avg_views: 7125000
+    avg_views: 7127778
     avg_duration_seconds: 1555
     longest_battle_seconds: 3070

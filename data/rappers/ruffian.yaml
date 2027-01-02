@@ -230,8 +230,8 @@ statistics:
       battle_ids:
       - zoning-22-ruffian-vs-keelan
   media:
-    total_views: 14670000
+    total_views: 14671000
     videos_with_views: 13
-    avg_views: 1128462
+    avg_views: 1128538
     avg_duration_seconds: 2311
     longest_battle_seconds: 2839

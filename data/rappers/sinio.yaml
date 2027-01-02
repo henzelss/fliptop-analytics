@@ -406,8 +406,8 @@ statistics:
       battle_ids:
       - ahon-15-day-3-sinio-vs-poison-13
   media:
-    total_views: 413500000
+    total_views: 413600000
     videos_with_views: 22
-    avg_views: 18795455
+    avg_views: 18800000
     avg_duration_seconds: 1982
     longest_battle_seconds: 3588

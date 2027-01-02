@@ -533,8 +533,8 @@ statistics:
       battle_ids:
       - second-sight-15-day-1-harlem-vs-manda-baliw
   media:
-    total_views: 48399000
+    total_views: 48401000
     videos_with_views: 32
-    avg_views: 1512469
+    avg_views: 1512531
     avg_duration_seconds: 1764
     longest_battle_seconds: 3208

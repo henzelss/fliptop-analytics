@@ -554,9 +554,9 @@ statistics:
       battle_ids:
       - second-sight-15-day-2-frooz-vs-keelan
   media:
-    total_views: 77367000
+    total_views: 77371000
     videos_with_views: 32
-    avg_views: 2417719
+    avg_views: 2417844
     avg_duration_seconds: 1726
     longest_battle_seconds: 2461
 previous_names:

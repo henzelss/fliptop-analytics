@@ -417,8 +417,8 @@ statistics:
       battle_ids:
       - ahon-12-day-2-frooz-vs-thike
   media:
-    total_views: 24769000
+    total_views: 24770000
     videos_with_views: 24
-    avg_views: 1032042
+    avg_views: 1032083
     avg_duration_seconds: 1581
     longest_battle_seconds: 2955

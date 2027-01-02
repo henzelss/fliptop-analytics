@@ -390,8 +390,8 @@ statistics:
       battle_ids:
       - second-sight-12-apoc-vs-ruffian
   media:
-    total_views: 34161000
+    total_views: 34162000
     videos_with_views: 21
-    avg_views: 1626714
+    avg_views: 1626762
     avg_duration_seconds: 1482
     longest_battle_seconds: 2508

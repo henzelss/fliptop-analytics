@@ -119,8 +119,8 @@ statistics:
       battle_ids:
       - zoning-20-hespero-vs-r-zone
   media:
-    total_views: 637000
+    total_views: 638000
     videos_with_views: 4
-    avg_views: 159250
+    avg_views: 159500
     avg_duration_seconds: 1430
     longest_battle_seconds: 2154
